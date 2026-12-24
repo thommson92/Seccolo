@@ -33,8 +33,15 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/minigames.js` | Ablauf von Bombe und Imposter |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling und Logo |
-| `python/` | Hilfsskripte zum Bearbeiten der Karten |
-| `js/test.js` | Alte Kopie der Spiellogik, wird von der Seite nicht verwendet. Kein automatischer Test |
+| `tests/`, `package.json` | Automatische Prüfung der Karten |
+
+## Karten prüfen
+
+```sh
+npm test
+```
+
+Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request und auf `main` aus.
 
 ## Veröffentlichen
 

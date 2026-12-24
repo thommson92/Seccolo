@@ -7,12 +7,8 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 1. Passende Datei aus der Tabelle unten wählen.
 2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
 3. Text ändern.
-4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer15` nach `koffer14`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` fehlt).
-5. Prüfen, ob die Datei gültiges JSON ist. Eine fehlerhafte Datei wird beim Laden komplett übersprungen, sichtbar nur als Meldung in der Browser-Konsole.
-
-```sh
-python3 -m json.tool activities/koffer.json > /dev/null && echo OK
-```
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer15` nach `koffer14`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
+5. `npm test` ausführen. Die Prüfung meldet zum Beispiel fehlende Angaben, doppelte IDs oder Texte und zu wenige Spieler für die `X` im Text. Ungeprüft würde eine Datei mit ungültigem JSON beim Laden komplett übersprungen.
 
 ## Felder
 
@@ -62,11 +58,11 @@ Ein großes `X` in einem normalen Wort wie „Xylophon“ würde ebenfalls erset
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 15 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 12 |
 | `single.json` | `single` | Trinkkarten für eine Person | 16 |
-| `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 62 |
+| `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 61 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 20 |
 | `vote.json` | `vote` | Abstimmungen | 44 |
 
-Stand 24.12.2026: 538 Einträge, davon 537 geladen. 19 Karten haben `needsSpace`.
+Stand 24.12.2026: 537 Einträge, davon 536 geladen. 19 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -74,11 +70,4 @@ Stand 24.12.2026: 538 Einträge, davon 537 geladen. 19 Karten haben `needsSpace`
 - **Imposter-Wörter** haben keinen `text`, sondern nur `word`, `topic` und `id`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
-- **Neue Datei oder Kategorie:** Den Dateinamen in `ladeJSONDateien()` in `js/index.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/game.js`. Fehlt eins von beiden, erscheinen die Karten nie.
-
-## Hilfsskripte
-
-Beide Skripte in `python/` enthalten feste Pfade zu einem bestimmten Rechner, die vor dem Ausführen angepasst werden müssen.
-
-- `addKeyValueToJSON.py` nummeriert die IDs **aller** Karten nach ihrer Position neu und überschreibt die Dateien. Wegen der Lücke bei `allDrink15` würde es bestehende IDs verschieben, also **nicht mehr auf alle Dateien anwenden**. Trotz des Namens fügt es nur IDs hinzu.
-- `editJSON.py` ergänzt in einer Datei bei jeder Karte dasselbe Feld und speichert das Ergebnis als neue Datei.
+- **Neue Datei oder Kategorie:** Den Dateinamen in `ladeJSONDateien()` in `js/index.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/game.js`. Fehlt eins von beiden, erscheinen die Karten nie. Eine vergessene Datei meldet `npm test`, einen fehlenden Anteil nicht.

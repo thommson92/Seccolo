@@ -49,5 +49,5 @@ Stand 24.12.2026, im Browser mit 2 und 4 Spielern in beiden Modi über 16 Runden
 - **`game.html` lässt sich nicht direkt öffnen.** Ohne vorherigen Besuch der Startseite fehlen die Karten in `sessionStorage`, und die Seite bricht mit einem Fehler ab.
 - **Gleiche Kategorien können aufeinander folgen.** `shuffleWithCategoryConstraint()` mischt trotz des Namens nur zufällig.
 - **`endAfterRows` hat keine Wirkung.** Die Dauer einer Trinkregel steht fest in `addDrinkRules()`.
-- **`kettenBildung.json` wird nicht geladen.** Die Datei fehlt in der Liste in `js/index.js`, und die Kategorie fehlt in der Verteilung.
+- **`kettenBildung.json` wird nicht geladen.** Die Datei fehlt in der Liste in `js/index.js`, und die Kategorie fehlt in der Verteilung. In `tests/karten.test.js` steht sie als bekannte Ausnahme.
 - **Textkarten mit Zeitangabe haben keinen Timer.** Die Gruppe muss selbst stoppen.

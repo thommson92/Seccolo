@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 24.12.2026 | Karten automatisch prüfen, `js/test.js` und `python/` entfernen (PR 10) | Fehlerhafte Karten vor dem Veröffentlichen finden. Die alten Dateien wurden nicht genutzt, ein Skript hätte alle Karten-IDs neu nummeriert |
 | 24.12.2026 | Karte `allDrink15` entfernt (PR 9) | Kein Partythema, kann jemanden in der Runde ernsthaft treffen |
 | 24.12.2026 | Tischmodus, Bombe und Imposter als erste neue Spielarten (PR 9) | Neue Spielarten statt nur weiterer Textkarten, auch für wenig Platz am Tisch |
 | 24.12.2026 | Neue Spielarten werden erst mit Thomson geplant, dann gebaut | Umfang gemeinsam festlegen |
