@@ -1,0 +1,73 @@
+# Karten schreiben
+
+Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, muss keinen Code ändern.
+
+## Neue Karte in fünf Schritten
+
+1. Passende Datei aus der Tabelle unten wählen.
+2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
+3. Text ändern.
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer15` nach `koffer14`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
+5. `npm test` ausführen. Die Prüfung meldet zum Beispiel fehlende Angaben, doppelte IDs oder Texte und zu wenige Spieler für die `X` im Text. Ungeprüft würde eine Datei mit ungültigem JSON beim Laden komplett übersprungen.
+
+## Felder
+
+```json
+{
+    "text": ["X packt den Koffer. Wer scheitert, trinkt 2 Schlücke."],
+    "playersNeeded": 1,
+    "multiStep": false,
+    "category": "koffer",
+    "endAfterRows": 0,
+    "id": "koffer15"
+}
+```
+
+| Feld | Bedeutung |
+| --- | --- |
+| `text` | Liste mit einem oder zwei Texten. Der zweite ist die Auflösung oder das Ende einer Trinkregel |
+| `playersNeeded` | Wie viele Spieler ausgelost werden. Mindestens so viele wie `X` in einem Text |
+| `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
+| `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
+| `endAfterRows` | Wird zurzeit nicht ausgewertet. Wert der Nachbarkarten übernehmen |
+| `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor |
+| `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
+| `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
+
+## Platzhalter X
+
+Jedes große `X` wird durch einen Spielernamen ersetzt, das erste durch den ersten ausgelosten Spieler, das zweite durch den zweiten. Zwei `X` sind also immer zwei verschiedene Personen. Soll dieselbe Person noch einmal gemeint sein, den Satz mit „du“ oder „diese Person“ formulieren.
+
+Ein großes `X` in einem normalen Wort wie „Xylophon“ würde ebenfalls ersetzt und ist deshalb zu vermeiden.
+
+## Dateien und Kategorien
+
+| Datei | Kategorie | Inhalt | Karten |
+| --- | --- | --- | --- |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 26 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 22 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 10 |
+| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 34 |
+| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 75 |
+| `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 21 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 44 davon auch als Bombe | 104 |
+| `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 12 |
+| `imposter.json` | `imposter` | Geheime Wörter mit Thema | 64 |
+| `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
+| `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 15 |
+| `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 12 |
+| `single.json` | `single` | Trinkkarten für eine Person | 16 |
+| `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 61 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 20 |
+| `vote.json` | `vote` | Abstimmungen | 44 |
+
+Stand 24.12.2026: 537 Einträge, davon 536 geladen. 19 Karten haben `needsSpace`.
+
+## Besonderheiten
+
+- **Kurzform:** In `activitySingle.json`, `allDrink.json` und `categories.json` genügen `text` und `id`, in `vote.json` zusätzlich `multiStep`. Den Rest ergänzt `prepareArray()` in `js/index.js`.
+- **Imposter-Wörter** haben keinen `text`, sondern nur `word`, `topic` und `id`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
+- **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
+- **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
+- **Neue Datei oder Kategorie:** Den Dateinamen in `ladeJSONDateien()` in `js/index.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/game.js`. Fehlt eins von beiden, erscheinen die Karten nie. Eine vergessene Datei meldet `npm test`, einen fehlenden Anteil nicht.

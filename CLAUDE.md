@@ -1,0 +1,32 @@
+# Seccolo: Kontext für Claude
+
+Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
+
+Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Build, keine Abhängigkeiten. Automatisch geprüft werden bisher nur die Karten, nicht die Spiellogik.
+
+## Vor der Arbeit lesen
+
+- Spiellogik ändern: [docs/architektur.md](docs/architektur.md)
+- Karten hinzufügen oder ändern: [docs/karten.md](docs/karten.md)
+- Grundsätzliches ändern: [docs/entscheidungen.md](docs/entscheidungen.md)
+
+## Regeln
+
+- **`main` ist live.** GitHub Pages veröffentlicht jeden Merge sofort. Änderungen laufen über einen Branch und einen Pull Request.
+- **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder `showText()` in `js/game.js` verwenden, in `js/minigames.js` auch `addParagraph()` und `addButton()`.
+- **Das Repo ist öffentlich.** Keine Zugangsdaten und keine privaten Angaben committen.
+- **Neue Spielarten zuerst mit Thomson planen,** dann bauen.
+- **Sprache:** Oberfläche, Karten, Kommentare und Dokumentation sind deutsch.
+- **Karten-IDs nicht ändern oder doppelt vergeben.** Neue Karten ans Ende der Datei.
+- **Dokumentation im selben Pull Request anpassen,** wenn sich Ablauf, Kartenformat, Struktur oder eine Entscheidung ändert.
+
+## Starten und prüfen
+
+```sh
+npm test                      # Karten prüfen, ohne Installation
+python3 -m http.server 5500   # Seite lokal starten
+```
+
+http://localhost:5500/ immer über die Startseite öffnen, denn nur sie lädt die Karten. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+
+Spiellogik gehört nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`.

@@ -1,0 +1,55 @@
+# Seccolo
+
+Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Picolo. Ein Handy reicht: Eine Person ist Spielleiter, liest die Karten vor und tippt auf „Weiter“.
+
+**Spielen:** https://thommson92.github.io/Seccolo/
+
+## So läuft ein Spiel
+
+1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu.
+2. Namen eingeben. Jeder Name darf nur einmal vorkommen.
+3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Zwei Spielarten haben einen eigenen Ablauf:
+   - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
+   - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
+4. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen dabei nicht noch einmal.
+
+## Lokal starten
+
+Die Seite lädt ihre Karten per `fetch` und braucht deshalb einen lokalen Webserver. Ein Doppelklick auf `index.html` genügt nicht.
+
+```sh
+python3 -m http.server 5500
+```
+
+Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration in `.vscode/launch.json`. Installieren oder bauen muss man nichts. Bootstrap kommt von einem CDN, für das richtige Aussehen ist also Internet nötig.
+
+## Aufbau
+
+| Pfad | Inhalt |
+| --- | --- |
+| `index.html`, `js/index.js` | Startseite: Spielerzahl und Spielort wählen, Karten laden |
+| `html/player.html`, `js/player.js` | Namen eingeben und prüfen |
+| `html/game.html`, `js/game.js` | Runde zusammenstellen und Karten anzeigen |
+| `js/minigames.js` | Ablauf von Bombe und Imposter |
+| `activities/*.json` | Alle Karten, nach Art getrennt |
+| `css/style.css`, `img/` | Eigenes Styling und Logo |
+| `tests/`, `package.json` | Automatische Prüfung der Karten |
+
+## Karten prüfen
+
+```sh
+npm test
+```
+
+Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request und auf `main` aus.
+
+## Veröffentlichen
+
+GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live.
+
+## Mehr Dokumentation
+
+- [Architektur](docs/architektur.md): Datenfluss, Aufbau einer Runde, bekannte Einschränkungen
+- [Karten schreiben](docs/karten.md): Dateiformat und Anleitung für neue Karten
+- [Entscheidungen](docs/entscheidungen.md): Was wann festgelegt wurde und warum
+- [CLAUDE.md](CLAUDE.md): Kurzfassung und Regeln für die Arbeit mit Claude
