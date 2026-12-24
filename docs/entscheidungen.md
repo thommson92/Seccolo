@@ -1,0 +1,16 @@
+# Entscheidungen
+
+Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und bekommt einen Hinweis. Einträge vor Dezember 2026 sind aus Commits, Pull Requests und alten Notizen rekonstruiert.
+
+| Zeitpunkt | Entscheidung | Grund |
+| --- | --- | --- |
+| 24.12.2026 | Die nächste Version startet mit Tischmodus, Bombe und Imposter. Noch nicht in `main` | Neue Spielarten statt nur weiterer Textkarten, auch für wenig Platz am Tisch |
+| 24.12.2026 | Neue Spielarten werden erst mit Thomson geplant, dann gebaut | Umfang gemeinsam festlegen |
+| 24.12.2026 | Spielernamen nur als reinen Text anzeigen (PR 7) | Ein präparierter Link konnte fremden Code ausführen |
+| 24.12.2026 | Hosting über GitHub Pages, seccolo.com wird nicht mehr genutzt. Der S3-Workflow ist entfernt (PR 7) | Pages veröffentlicht `main` direkt, ein eigenes Deployment entfällt |
+| Dezember 2025 | Gespielte Karten-IDs per URL an die nächste Runde geben (PR 5, 6) | Keine Wiederholungen in Folgerunden |
+| Dezember 2025 | Karten-IDs aus Dateiname plus Nummer | Eindeutig ohne zentrale Liste |
+| April 2025 | Karten nach Art auf einzelne Dateien verteilen | Nicht überliefert |
+| April 2025 | Automatisch nach AWS S3 veröffentlichen. **Überholt** seit 24.12.2026 | Nicht überliefert |
+| Januar 2025 | Trinkregeln zufällig einstreuen und nach festem Abstand aufheben | Nicht überliefert |
+| Januar 2025 | Karten aus dem Code in JSON-Dateien auslagern | Nicht überliefert |
