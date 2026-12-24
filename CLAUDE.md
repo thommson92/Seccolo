@@ -2,7 +2,7 @@
 
 Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
 
-Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Build, keine Abhängigkeiten. Automatisch geprüft werden bisher nur die Karten, nicht die Spiellogik.
+Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Build, keine Abhängigkeiten. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
 
 ## Vor der Arbeit lesen
 
@@ -23,10 +23,10 @@ Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Bu
 ## Starten und prüfen
 
 ```sh
-npm test                      # Karten prüfen, ohne Installation
+npm test                      # Karten und Rundenaufbau prüfen, ohne Installation
 python3 -m http.server 5500   # Seite lokal starten
 ```
 
-http://localhost:5500/ immer über die Startseite öffnen, denn nur sie lädt die Karten. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
 
-Spiellogik gehört nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`.
+Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`.

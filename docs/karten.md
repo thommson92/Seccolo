@@ -66,8 +66,8 @@ Stand 24.12.2026: 537 Einträge, davon 536 geladen. 19 Karten haben `needsSpace`
 
 ## Besonderheiten
 
-- **Kurzform:** In `activitySingle.json`, `allDrink.json` und `categories.json` genügen `text` und `id`, in `vote.json` zusätzlich `multiStep`. Den Rest ergänzt `prepareArray()` in `js/index.js`.
+- **Kurzform:** In `activitySingle.json`, `allDrink.json` und `categories.json` genügen `text` und `id`, in `vote.json` zusätzlich `multiStep`. Den Rest ergänzt `prepareArray()` in `js/cards.js`.
 - **Imposter-Wörter** haben keinen `text`, sondern nur `word`, `topic` und `id`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
-- **Neue Datei oder Kategorie:** Den Dateinamen in `ladeJSONDateien()` in `js/index.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/game.js`. Fehlt eins von beiden, erscheinen die Karten nie. Eine vergessene Datei meldet `npm test`, einen fehlenden Anteil nicht.
+- **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Eine vergessene Datei meldet `npm test`, einen fehlenden Anteil nicht.

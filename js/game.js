@@ -4,7 +4,6 @@ const players = [];
 urlParams.forEach((value, key) => {
     if (key.startsWith('player')) players.push(value);
 });
-const playersInOrder = [...players]; // Sitzreihenfolge, players wird später gemischt
 const tableMode = urlParams.get('mode') === 'tisch';
 const playedActivityIdsParam = urlParams.get('activityIds');
 const playedActivityIds = playedActivityIdsParam ? playedActivityIdsParam.split(',') : [];
@@ -15,179 +14,16 @@ if (players.length === 0) {
     throw new Error('Keine Spieler übergeben');
 }
 
-// Set an Aktivitäten mit "X" als Platzhalter für Spielernamen
-let activities = JSON.parse(sessionStorage.getItem('activities'))
-activities = activities.filter(
-    activity => !playedActivityIds.includes(activity.id)
-        && players.length >= (activity.minPlayers || 0)
-        && !(tableMode && activity.needsSpace)
-);
-
 // Funktion, um Spieler zufällig auszuwählen
 function getRandomPlayers(count) {
-    const shuffled = players.sort(() => 0.5 - Math.random());
-    return shuffled.slice(0, count);
+    return shuffle(players).slice(0, count);
 }
 
-// Helper function to enforce category constraints while shuffling
-function shuffleWithCategoryConstraint(result) {
-
-    // Aktivitäten filtern, wenn Spieleranzahl 2 ist
-    const shuffled = [...result];
-
-    // Mische Random
-    for (let i = shuffled.length - 1; i > 0; i--) {
-        // Zufälligen Index generieren
-        const j = Math.floor(Math.random() * (i + 1));
-    
-        // Elemente tauschen
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-    }
-    // Returniere
-    return shuffled;   
-}
-
-function getRandomActivities(activities, category, count) {
-    
-    // Filtere die Aktivitäten nach der angegebenen Kategorie
-    const filteredActivities = activities.filter(activity => activity.category === category);
-
-    // Prüfe, ob genügend Aktivitäten vorhanden sind
-    if (filteredActivities.length < count) {
-        console.error('Nicht genügend Aktivitäten in dieser Kategorie.: ', category);
-        return [];
-    }
-
-    // Mische das Array der gefilterten Aktivitäten zufällig
-    for (let i = filteredActivities.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [filteredActivities[i], filteredActivities[j]] = [filteredActivities[j], filteredActivities[i]];
-    }
-
-    // Gebe die angeforderte Anzahl an zufälligen Aktivitäten zurück
-    return filteredActivities.slice(0, count);
-}
-
-function pickBombs(activities, count) {
-    const suitable = activities.filter(activity => activity.bombText);
-    if (suitable.length < count) return [];
-    return getRandomActivities(suitable, 'categories', count)
-        .map(activity => ({ ...activity, category: 'bombe' }));
-}
-
-function ensureCategoryDistribution(activitiesTemp, amount) {
-
-    // Kategorien und deren Mindestanzahl definieren
-    let categoryRequirements = {
-        'allDrink' : Math.round(0.1*amount),
-        'single' : Math.round(0.1*amount),
-        'koffer': Math.round(0.05*amount),
-        'vote' : Math.round(0.1*amount),
-        'singlePlayerActivity' : Math.round(0.1*amount),
-        'aufdieEins' : Math.round(0.05*amount),
-        'sprichwort' : Math.round(0.1*amount),
-        'singlePlayerSatzbildung' : Math.round(0.05*amount),
-        'categories' : Math.round(0.1*amount),
-        'allPlayerActivity' : Math.round(0.1*amount),
-        'drinkRules' : Math.round(0.05*amount)
-    };
-
-    // Bomben nutzen geeignete Kategorien und ersetzen dafür eine Kategorie-Karte
-    const bombs = pickBombs(activitiesTemp, Math.round(0.05*amount));
-    const bombIds = bombs.map(bomb => bomb.id);
-    categoryRequirements.categories -= bombs.length;
-
-    // Imposter ersetzt ein Sprichwort, braucht aber mindestens 3 Spieler
-    if (players.length >= 3) {
-        categoryRequirements.imposter = Math.round(0.05*amount);
-        categoryRequirements.sprichwort -= categoryRequirements.imposter;
-    }
-
-    // Am Tisch ersetzen Tischkarten einen Teil der Einzelaufgaben und Trinkkarten
-    if (tableMode) {
-        categoryRequirements.tableActivity = Math.round(0.1*amount);
-        categoryRequirements.singlePlayerActivity = Math.round(0.05*amount);
-        categoryRequirements.allDrink = Math.round(0.05*amount);
-    }
-
-    // Aktivitäten filtern, wenn Spieleranzahl 2 ist
-    let activitiesRaw = activitiesTemp.filter(activity => !bombIds.includes(activity.id));
-
-    //let activities = activitiesTemp;
-    if (players.length === 2) {
-        activities = activitiesRaw.filter(activity => activity.playersNeeded < 3);
-        categoryRequirements.doublePlayerActivity = Math.round(0.1*amount);
-    } else {
-        categoryRequirements.doublePlayerActivity = Math.round(0.05*amount);
-        categoryRequirements.tripplePlayerActivity = Math.round(0.05*amount);
-    }
- 
-    // Initialisiere regulare Aktivitäten
-    let resultsRegular    = [...bombs];
-    let resultsDrinkRules = [];
-    for (const [category, count] of Object.entries(categoryRequirements)) {
-        let randomlySelectedActivities = getRandomActivities(activitiesRaw, category, count);
-        if (category === "drinkRules") {
-            resultsDrinkRules.push(...randomlySelectedActivities);
-        } else {
-            resultsRegular.push(...randomlySelectedActivities);
-        }
-    }
- 
-    // Sicherstellen, dass keine zwei Aktivitäten derselben Kategorie direkt aufeinander folgen
-    let shuffledConstraintActivities = shuffleWithCategoryConstraint(resultsRegular);
-
-    // Füge alle Trinkregeln hinzu und hebe diese nach 5 Schritten wieder auf
-    let finalActivities = addDrinkRules(shuffledConstraintActivities, resultsDrinkRules);
-    return finalActivities;
-}
-
-function generateUniqueRandomNumbers(n, min, max) {
-    if (n > (max - min + 1)) {
-      throw new Error(`Es können maximal ${max - min + 1} einzigartige Zahlen generiert werden.`);
-    }
-  
-    let numbers = [];
-    while (numbers.length < n) {
-      let randomNum = Math.floor(Math.random() * (max - min + 1)) + min; // Zufallszahl im Bereich [min, max]
-      if (!numbers.includes(randomNum)) {
-        numbers.push(randomNum);
-      }
-    }
-    return numbers;
-}
-
-function addDrinkRules(shuffledConstraintActivities, resultsDrinkRules) {
-
-    // Kopie
-    let finalActivities = [...shuffledConstraintActivities];
-
-    // Erstelle n random numbers
-    let indizes = generateUniqueRandomNumbers(resultsDrinkRules.length, 1, finalActivities.length - 5);
-    
-    // Iteriere über indizes und füge ein
-    for (let i = 0; i < indizes.length; i++) {
-        finalActivities.splice(indizes[i], 0, resultsDrinkRules[i]);
-    }
-
-    // Iteriere über Aktivitäten und Füge die Enden der Trinkregeln ein
-    for (let i = 0; i < finalActivities.length; i++) {
-        if (finalActivities[i].category === "drinkRules") {
-            let tempDrinkRule = JSON.parse(JSON.stringify(finalActivities[i]))
-            tempDrinkRule.text[0] = tempDrinkRule.text[1]
-            tempDrinkRule.category = "drinkRuleFinished" // To not being performed again in for loop
-            finalActivities.splice(i+5, 0, tempDrinkRule);
-        }
-    }
-
-    return finalActivities;
-}
-
-// Aktivitäten zufällig mischen und abarbeiten
-let rounds = 20;
-let shuffledActivities = ensureCategoryDistribution(activities, rounds);
+// Karten dieser Runde und wo wir gerade stehen
+let shuffledActivities = [];
 let currentActivityIndex = 0;
 let currentStep = 0;
+let multiStepPlayers = [];
 
 // Platzhalter "X" durch Spielernamen ersetzen
 function replacePlaceholders(text, selectedPlayers) {
@@ -214,15 +50,10 @@ function showNextActivity() {
         showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
         nextButton.textContent = "Neues Spiel starten";
         nextButton.addEventListener('click', () => {
-            const playerParams = playersInOrder.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
-            const activityIds = shuffledActivities.map(activity => activity.id).join(',');
-            let combinedIds = activityIds;
-            if (playedActivityIds.length > 0) {
-            combinedIds = activityIds
-                ? activityIds + ',' + playedActivityIds.join(',')
-                : playedActivityIds.join(',');
-            }
-            const activityParam = `activityIds=${encodeURIComponent(combinedIds)}`;
+            const playerParams = players.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
+            // Kommas bleiben unkodiert, sonst würde der Link nach vielen Runden zu lang
+            const playedIds = mergePlayedIds(shuffledActivities, playedActivityIds);
+            const activityParam = `activityIds=${playedIds.map(encodeURIComponent).join(',')}`;
             const modeParam = tableMode ? '&mode=tisch' : '';
             window.location.href = `game.html?${playerParams}&${activityParam}${modeParam}`;
         });
@@ -240,7 +71,7 @@ function showNextActivity() {
         if (activity.category === 'bombe') {
             startBomb(activityContainer, activity, getRandomPlayers(1)[0], onDone);
         } else {
-            startImposter(activityContainer, activity, playersInOrder, onDone);
+            startImposter(activityContainer, activity, players, onDone);
         }
         return;
     }
@@ -263,9 +94,33 @@ function showNextActivity() {
     }
 }
 
-// Initiale Aktivität anzeigen
-document.getElementById('nextButton').addEventListener('click', showNextActivity);
-showNextActivity();
+// Karten holen, Runde zusammenstellen und erste Karte anzeigen
+async function startGame() {
+    const activityContainer = document.getElementById('activityContainer');
+    const nextButton = document.getElementById('nextButton');
+
+    nextButton.disabled = true;
+    showText(activityContainer, 'Karten werden geladen …');
+    const cards = await getCards('../activities/');
+    nextButton.disabled = false;
+
+    if (cards.length === 0) {
+        showText(activityContainer, 'Die Karten konnten nicht geladen werden. Prüfe deine Internetverbindung.');
+        nextButton.textContent = 'Nochmal versuchen';
+        nextButton.addEventListener('click', () => window.location.reload());
+        return;
+    }
+
+    shuffledActivities = ensureCategoryDistribution(cards, {
+        playerCount: players.length,
+        tableMode,
+        playedIds: playedActivityIds
+    });
+    nextButton.addEventListener('click', showNextActivity);
+    showNextActivity();
+}
+
+startGame();
 
 // Bestätigung für "Zurück zum Start"
 document.getElementById('backButton').addEventListener('click', function(event) {

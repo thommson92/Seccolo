@@ -1,6 +1,6 @@
 // Prüft alle Karten in activities/. Starten mit: npm test
 //
-// Die Karten werden über das echte js/index.js geladen. So gelten hier dieselbe
+// Die Karten werden über das echte js/cards.js geladen. So gelten hier dieselbe
 // Dateiliste und dieselben ergänzten Angaben (prepareArray) wie im Spiel.
 
 const test = require('node:test');
@@ -15,25 +15,22 @@ const CARD_DIR = path.join(ROOT, 'activities');
 // Dateien, die das Spiel absichtlich (noch) nicht lädt
 const NOT_LOADED = ['kettenBildung.json'];
 
-// Führt js/index.js ohne Browser aus und gibt zurück, was es geladen hat
+// Führt js/cards.js ohne Browser aus und gibt zurück, was es geladen hat
 async function loadCardsLikeTheGame() {
     const loadedFiles = [];
     const errors = [];
-    let stored;
     const context = vm.createContext({
-        console: { error: (...args) => errors.push(args.join(' ')), log() {} },
+        console: { error: (...args) => errors.push(args.join(' ')) },
         fetch: async url => {
             loadedFiles.push(path.basename(url));
-            const content = fs.readFileSync(path.join(ROOT, url), 'utf8');
-            return { json: async () => JSON.parse(content) };
-        },
-        sessionStorage: { setItem: (key, value) => { stored = value; } }
+            const content = fs.readFileSync(url, 'utf8');
+            return { ok: true, json: async () => JSON.parse(content) };
+        }
     });
-    const source = fs.readFileSync(path.join(ROOT, 'js/index.js'), 'utf8');
-    // Der letzte Ausdruck in index.js ist der Aufruf von ladeJSONDateien()
-    await vm.runInContext(source, context);
-    assert.ok(stored, 'js/index.js hat keine Karten gespeichert');
-    return { cards: JSON.parse(stored), loadedFiles, errors };
+    vm.runInContext(fs.readFileSync(path.join(ROOT, 'js/cards.js'), 'utf8'), context);
+    const { cards } = await context.loadCards(CARD_DIR + path.sep);
+    // Über JSON, damit die Objekte aus derselben Umgebung stammen wie die Tests
+    return { cards: JSON.parse(JSON.stringify(cards)), loadedFiles, errors };
 }
 
 const loading = loadCardsLikeTheGame();
