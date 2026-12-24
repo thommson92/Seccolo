@@ -6,15 +6,6 @@
     "configurations": [
 
         {
-            "name": "Launch Node",
-            "program": "${workspaceFolder}/js/test.js",
-            "request": "launch",
-            "skipFiles": [
-                "<node_internals>/**"
-            ],
-            "type": "node",
-        },
-        {
             "type": "chrome",
             "request": "launch",
             "name": "Chrome mit \"localhost\" starten",
