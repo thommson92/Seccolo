@@ -7,7 +7,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 1. Passende Datei aus der Tabelle unten wählen.
 2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
 3. Text ändern.
-4. Die ID hochzählen: Dateiname ohne Endung plus nächste Nummer, zum Beispiel `koffer15` nach `koffer14`.
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer15` nach `koffer14`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` fehlt).
 5. Prüfen, ob die Datei gültiges JSON ist. Eine fehlerhafte Datei wird beim Laden komplett übersprungen, sichtbar nur als Meldung in der Browser-Konsole.
 
 ```sh
@@ -34,6 +34,9 @@ python3 -m json.tool activities/koffer.json > /dev/null && echo OK
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
 | `endAfterRows` | Wird zurzeit nicht ausgewertet. Wert der Nachbarkarten übernehmen |
+| `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor |
+| `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
 ## Platzhalter X
@@ -50,22 +53,26 @@ Ein großes `X` in einem normalen Wort wie „Xylophon“ würde ebenfalls erset
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 22 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 10 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 34 |
-| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 76 |
+| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 75 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 21 |
-| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen | 104 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 44 davon auch als Bombe | 104 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 12 |
+| `imposter.json` | `imposter` | Geheime Wörter mit Thema | 64 |
 | `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 15 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 12 |
 | `single.json` | `single` | Trinkkarten für eine Person | 16 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 62 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 20 |
 | `vote.json` | `vote` | Abstimmungen | 44 |
 
-Stand 24.12.2026: 455 Karten, davon 454 geladen.
+Stand 24.12.2026: 538 Einträge, davon 537 geladen. 19 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
 - **Kurzform:** In `activitySingle.json`, `allDrink.json` und `categories.json` genügen `text` und `id`, in `vote.json` zusätzlich `multiStep`. Den Rest ergänzt `prepareArray()` in `js/index.js`.
+- **Imposter-Wörter** haben keinen `text`, sondern nur `word`, `topic` und `id`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
+- **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `ladeJSONDateien()` in `js/index.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/game.js`. Fehlt eins von beiden, erscheinen die Karten nie.
 
@@ -73,5 +80,5 @@ Stand 24.12.2026: 455 Karten, davon 454 geladen.
 
 Beide Skripte in `python/` enthalten feste Pfade zu einem bestimmten Rechner, die vor dem Ausführen angepasst werden müssen.
 
-- `addKeyValueToJSON.py` nummeriert die IDs **aller** Karten nach ihrer Position neu und überschreibt die Dateien. Trotz des Namens fügt es nur IDs hinzu.
+- `addKeyValueToJSON.py` nummeriert die IDs **aller** Karten nach ihrer Position neu und überschreibt die Dateien. Wegen der Lücke bei `allDrink15` würde es bestehende IDs verschieben, also **nicht mehr auf alle Dateien anwenden**. Trotz des Namens fügt es nur IDs hinzu.
 - `editJSON.py` ergänzt in einer Datei bei jeder Karte dasselbe Feld und speichert das Ergebnis als neue Datei.

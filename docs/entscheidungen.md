@@ -4,7 +4,8 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
-| 24.12.2026 | Die nächste Version startet mit Tischmodus, Bombe und Imposter. Noch nicht in `main` | Neue Spielarten statt nur weiterer Textkarten, auch für wenig Platz am Tisch |
+| 24.12.2026 | Karte `allDrink15` entfernt (PR 9) | Kein Partythema, kann jemanden in der Runde ernsthaft treffen |
+| 24.12.2026 | Tischmodus, Bombe und Imposter als erste neue Spielarten (PR 9) | Neue Spielarten statt nur weiterer Textkarten, auch für wenig Platz am Tisch |
 | 24.12.2026 | Neue Spielarten werden erst mit Thomson geplant, dann gebaut | Umfang gemeinsam festlegen |
 | 24.12.2026 | Spielernamen nur als reinen Text anzeigen (PR 7) | Ein präparierter Link konnte fremden Code ausführen |
 | 24.12.2026 | Hosting über GitHub Pages, seccolo.com wird nicht mehr genutzt. Der S3-Workflow ist entfernt (PR 7) | Pages veröffentlicht `main` direkt, ein eigenes Deployment entfällt |

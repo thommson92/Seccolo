@@ -13,7 +13,7 @@ Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Bu
 ## Regeln
 
 - **`main` ist live.** GitHub Pages veröffentlicht jeden Merge sofort. Änderungen laufen über einen Branch und einen Pull Request.
-- **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder `showText()` in `js/game.js` verwenden.
+- **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder `showText()` in `js/game.js` verwenden, in `js/minigames.js` auch `addParagraph()` und `addButton()`.
 - **Das Repo ist öffentlich.** Keine Zugangsdaten und keine privaten Angaben committen.
 - **Neue Spielarten zuerst mit Thomson planen,** dann bauen.
 - **Sprache:** Oberfläche, Karten, Kommentare und Dokumentation sind deutsch.
@@ -26,6 +26,6 @@ Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Bu
 python3 -m http.server 5500
 ```
 
-http://localhost:5500/ immer über die Startseite öffnen, denn nur sie lädt die Karten. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+http://localhost:5500/ immer über die Startseite öffnen, denn nur sie lädt die Karten. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
 
-`js/test.js` ist kein Test, sondern eine alte Kopie der Spiellogik. Änderungen gehören nach `js/game.js`.
+`js/test.js` ist kein Test, sondern eine alte Kopie der Spiellogik. Änderungen gehören nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`.
