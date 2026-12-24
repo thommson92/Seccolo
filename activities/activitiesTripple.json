@@ -47,7 +47,8 @@
         "multiStep": false,
         "category": "tripplePlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesTripple4"
+        "id": "activitiesTripple4",
+        "needsSpace": true
     },
     {
         "text": [

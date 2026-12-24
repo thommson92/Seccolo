@@ -1,0 +1,222 @@
+[
+    {
+        "text": [
+            "Zählt gemeinsam bis 15, ohne Reihenfolge und ohne Absprache. Sprechen zwei gleichzeitig, trinken beide 1 Schluck und ihr beginnt von vorn. Nach 3 Fehlversuchen trinken alle 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten0"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig irgendein Wort. Sucht dann beide ein Wort, das dazwischen liegt, bis ihr dasselbe sagt. Klappt es nicht in 5 Versuchen, trinkt ihr beide 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten1"
+    },
+    {
+        "text": [
+            "X drehe eine Münze auf dem Tisch. Solange sie sich dreht, trommeln alle mit beiden Händen auf den Tisch. Wer als Letzter aufhört, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten2"
+    },
+    {
+        "text": [
+            "Verhör! X und X, ihr habt gestern zusammen etwas angestellt. Sprecht euch 30 Sekunden ab. Danach hält sich eine Person die Ohren zu, während die Runde die andere befragt, und umgekehrt. Für jeden Widerspruch trinkt ihr beide 1 Schluck."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten3"
+    },
+    {
+        "text": [
+            "Daumenkrieg! X gegen X. Der Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten4"
+    },
+    {
+        "text": [
+            "Armdrücken! X gegen X. Der Gewinner verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten5"
+    },
+    {
+        "text": [
+            "Turmbau! X und X, stapelt 30 Sekunden lang, was auf dem Tisch liegt. Der höhere Turm verteilt 3 Schlücke. Volle Gläser sind tabu."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten6"
+    },
+    {
+        "text": [
+            "X trommle ein bekanntes Lied auf den Tisch. Wer es zuerst errät, verteilt 2 Schlücke. Errät es keiner, trinkst du selbst."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten7"
+    },
+    {
+        "text": [
+            "Legt beide Hände flach auf den Tisch und überkreuzt sie mit euren Nachbarn. X klopft zuerst, dann klopft reihum die nächste Hand. Zweimal Klopfen dreht die Richtung um. Wer patzt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten8"
+    },
+    {
+        "text": [
+            "Ruhe am Tisch! Wer ab jetzt zuerst spricht oder lacht, trinkt 3 Schlücke. Schaut euch dabei gegenseitig an."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten9"
+    },
+    {
+        "text": [
+            "Zum Glück, leider! X beginnt eine Geschichte. Reihum geht sie weiter, abwechselnd mit 'Zum Glück ...' und 'Leider ...'. Wer stockt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten10"
+    },
+    {
+        "text": [
+            "X zeige nur mit den Händen, was du zuletzt gegessen hast. Wer es zuerst errät, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten11"
+    },
+    {
+        "text": [
+            "Schätzt reihum, wie viele Kontakte X im Handy gespeichert hat. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten12"
+    },
+    {
+        "text": [
+            "X du bist ab jetzt Experte für Bierdeckel. Die Runde stellt dir 3 Fachfragen. Zögerst du oder musst du lachen, trinkst du 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten13"
+    },
+    {
+        "text": [
+            "X die Runde stellt dir 5 Fragen. Du darfst weder 'Ja' noch 'Nein' sagen. Rutscht es dir raus, trinkst du 2 Schlücke, sonst verteilst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten14"
+    },
+    {
+        "text": [
+            "X schließe die Augen. Die anderen nehmen etwas vom Tisch weg. Errätst du, was fehlt, verteilst du 2 Schlücke, sonst trinkst du sie selbst."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten15"
+    },
+    {
+        "text": [
+            "X und X, schnippt einen Kronkorken oder eine Münze über den Tisch. Wer näher an der Tischkante landet, ohne runterzufallen, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten16"
+    },
+    {
+        "text": [
+            "Zählt reihum bis 21. Bei jeder Zahl mit einer 7 und jedem Vielfachen von 7 wird stattdessen auf den Tisch geklopft. X beginnt. Wer patzt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten17"
+    },
+    {
+        "text": [
+            "X nenne eine Zahl. Auf 3 zeigt jeder 0 bis 5 Finger. Stimmt die Summe mit deiner Zahl überein, verteilst du 5 Schlücke, sonst trinkst du 1 Schluck."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten18"
+    },
+    {
+        "text": [
+            "X und X, schaut euch 10 Sekunden lang genau an und dreht euch dann voneinander weg. Die Runde fragt jeden 3 Details über den anderen ab. Für jede falsche Antwort 1 Schluck."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "endAfterRows": 0,
+        "id": "tischkarten19"
+    }
+]

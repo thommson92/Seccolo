@@ -91,12 +91,6 @@
     },
     {
         "text": [
-            "Alle die schon mal mit einem/r Minderjährigen geschlafen haben, als sie schon Volljährig waren, trinken 2 Schlücke."
-        ],
-        "id": "allDrink15"
-    },
-    {
-        "text": [
             "Trinke 2 Schlücke wenn du meistens nackt schläfst."
         ],
         "id": "allDrink16"
@@ -123,7 +117,8 @@
         "text": [
             "Alle, die es schaffen an ihrem großen Zeh zu lutschen, verteilen 2 Schlücke."
         ],
-        "id": "allDrink20"
+        "id": "allDrink20",
+        "needsSpace": true
     },
     {
         "text": [
