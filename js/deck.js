@@ -116,6 +116,62 @@ function addDrinkRules(cards, drinkRules) {
     return round;
 }
 
+// Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt
+const TWO_PLAYER_SUBSTITUTES = {
+    imposter: 'sprichwort',
+    tripplePlayerActivity: 'doublePlayerActivity'
+};
+
+// Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
+// gespielt und bleiben, ebenso Länge der Runde und Position der Trinkregeln.
+function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
+    const fits = card => playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
+    const adapted = [...round];
+    let changed = false;
+
+    function replaceCard(index, category) {
+        const usedIds = adapted.map(card => card.id);
+        const candidates = allCards.filter(card =>
+            card.category === category && fits(card) && !(tableMode && card.needsSpace) && !usedIds.includes(card.id)
+        );
+        const [replacement] = drawCards(candidates, 1, playedIds);
+        if (!replacement) return;
+        adapted[index] = replacement;
+        changed = true;
+    }
+
+    // Zu wenige Spieler: unpassende Karten austauschen
+    for (let i = nextIndex; i < adapted.length; i++) {
+        const { category } = adapted[i];
+        if (!fits(adapted[i])) replaceCard(i, TWO_PLAYER_SUBSTITUTES[category] || category);
+    }
+
+    // Ab 3 Spielern: Imposter und Dreieraufgabe nachholen, falls sie in der Runde fehlen
+    if (playerCount >= 3) {
+        for (const [category, substitute] of Object.entries(TWO_PLAYER_SUBSTITUTES)) {
+            if (adapted.some(card => card.category === category)) continue;
+            const index = adapted.findIndex((card, i) => i >= nextIndex && card.category === substitute);
+            if (index !== -1) replaceCard(index, category);
+        }
+    }
+
+    return changed ? reshuffleUpcoming(adapted, nextIndex) : adapted;
+}
+
+// Mischt die kommenden Karten neu, falls sonst eine Kategorie zweimal hintereinander käme.
+// Trinkregeln bleiben an ihrer Stelle, damit ihre Dauer stimmt.
+function reshuffleUpcoming(round, nextIndex) {
+    const isDrinkRule = card => card.category === 'drinkRules' || card.category === 'drinkRuleFinished';
+    const slots = round.map((_, i) => i).filter(i => i >= nextIndex && !isDrinkRule(round[i]));
+    const upcoming = slots.map(i => round[i]);
+    const result = [...round];
+    for (let attempt = 0; attempt < 500 && hasSameCategoryInARow(result.slice(Math.max(0, nextIndex - 1))); attempt++) {
+        const shuffled = shuffle(upcoming);
+        slots.forEach((slot, i) => { result[slot] = shuffled[i]; });
+    }
+    return result;
+}
+
 // Setzt die Karten dieser Runde an den Anfang der gespielten, jede ID nur einmal
 function mergePlayedIds(round, playedIds) {
     return [...new Set([...round.map(card => card.id), ...playedIds])];

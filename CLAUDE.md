@@ -27,6 +27,6 @@ npm test                      # Karten und Rundenaufbau prüfen, ohne Installati
 python3 -m http.server 5500   # Seite lokal starten
 ```
 
-http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Dabei auch einmal über „Spieler ändern“ von 3 auf 2 Spieler und zurück wechseln. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
 
-Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`.
+Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`, der Dialog „Spieler ändern“ nach `js/playerlist.js`.

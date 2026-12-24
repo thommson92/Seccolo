@@ -91,3 +91,48 @@ test('Mischen ist fair und verändert die Vorlage nicht', () => {
     // Bei 5 Spielern ist jeder fünfte Zug zufällig dieselbe Person
     assert.ok(Math.abs(sameAgain / draws - 0.2) < 0.02, `${sameAgain / draws}`);
 });
+
+// Passt Runden an jeder Stelle von einer Spielerzahl auf eine andere an
+async function forManyChanges(from, to, check) {
+    const cards = await loading;
+    for (const tableMode of [false, true]) {
+        for (let i = 0; i < REPEATS; i++) {
+            const round = ensureCategoryDistribution(cards, { playerCount: from, tableMode });
+            const nextIndex = i % (round.length + 1);
+            const adapted = context.adaptRound(round, nextIndex, cards, { playerCount: to, tableMode });
+            check({ round, nextIndex, adapted, tableMode });
+        }
+    }
+}
+
+const countCategory = (cards, category) => cards.filter(card => card.category === category).length;
+
+for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
+    test(`Wechsel von ${from} auf ${to} Spieler: Runde bleibt vollständig und passend`, () =>
+        forManyChanges(from, to, ({ round, nextIndex, adapted, tableMode }) => {
+            assert.equal(adapted.length, round.length);
+            assert.deepEqual(adapted.slice(0, nextIndex), round.slice(0, nextIndex));
+            for (const card of adapted.slice(nextIndex)) {
+                assert.ok(Math.max(card.minPlayers || 0, card.playersNeeded) <= to, card.id);
+                if (tableMode) assert.ok(!card.needsSpace, card.id);
+            }
+            const ids = adapted.filter(card => card.category !== 'drinkRuleFinished').map(card => card.id);
+            assert.equal(new Set(ids).size, ids.length);
+            for (const category of ['drinkRules', 'drinkRuleFinished']) {
+                const position = cards => cards.findIndex(card => card.category === category);
+                assert.equal(position(adapted), position(round));
+            }
+            // Kurz vor Schluss kann es unvermeidbar sein, dass sich eine Kategorie wiederholt
+            if (nextIndex <= 10) assert.equal(hasSameCategoryInARow(adapted), false);
+        }));
+}
+
+test('ab 3 Spielern kommen Imposter und Dreieraufgabe in die laufende Runde', () =>
+    forManyChanges(2, 3, ({ round, nextIndex, adapted }) => {
+        const upcoming = round.slice(nextIndex);
+        assert.equal(countCategory(adapted, 'imposter'), Math.min(1, countCategory(upcoming, 'sprichwort')));
+        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(1, countCategory(upcoming, 'doublePlayerActivity')));
+    }));
+
+test('ohne Wechsel zwischen 2 und 3 Spielern bleibt die Runde unverändert', () =>
+    forManyChanges(4, 5, ({ round, adapted }) => assert.deepEqual(adapted, round)));

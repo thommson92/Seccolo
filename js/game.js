@@ -20,10 +20,12 @@ function getRandomPlayers(count) {
 }
 
 // Karten dieser Runde und wo wir gerade stehen
+let allCards = [];
 let shuffledActivities = [];
 let currentActivityIndex = 0;
 let currentStep = 0;
 let multiStepPlayers = [];
+let shownText = null; // Vorlage der sichtbaren Karte, null bei Bombe, Imposter und Spielende
 
 // Platzhalter "X" durch Spielernamen ersetzen
 function replacePlaceholders(text, selectedPlayers) {
@@ -41,21 +43,74 @@ function showText(container, text) {
     container.replaceChildren(heading);
 }
 
+// Textkarte mit den ausgelosten Spielern anzeigen
+function showCardText(text) {
+    shownText = text;
+    showText(document.getElementById('activityContainer'), replacePlaceholders(text, multiStepPlayers));
+}
+
+function setButtonsVisible(visible) {
+    document.getElementById('nextButton').classList.toggle('d-none', !visible);
+    document.getElementById('playersButton').classList.toggle('d-none', !visible);
+}
+
+// Link zu einem Spiel mit den aktuellen Spielern
+function gameUrl(playedIds) {
+    const playerParams = players.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
+    // Kommas bleiben unkodiert, sonst würde der Link nach vielen Runden zu lang
+    const activityParam = playedIds.length > 0 ? `&activityIds=${playedIds.map(encodeURIComponent).join(',')}` : '';
+    const modeParam = tableMode ? '&mode=tisch' : '';
+    return `game.html?${playerParams}${activityParam}${modeParam}`;
+}
+
+// Nach jeder Änderung an players: kommende Karten anpassen und den Link aktualisieren,
+// damit die Änderung auch ein Neuladen der Seite übersteht
+function applyPlayerChange() {
+    // Bei currentStep 1 ist die sichtbare Karte noch nicht zu Ende
+    shuffledActivities = adaptRound(shuffledActivities, currentActivityIndex + currentStep, allCards, {
+        playerCount: players.length,
+        tableMode,
+        playedIds: playedActivityIds
+    });
+    history.replaceState(null, '', gameUrl(playedActivityIds));
+}
+
+function addPlayer(name) {
+    players.push(name);
+    applyPlayerChange();
+}
+
+function removePlayer(name) {
+    players.splice(players.indexOf(name), 1);
+    applyPlayerChange();
+
+    // Steht die Person auf der sichtbaren Karte, springt jemand anderes ein
+    const position = multiStepPlayers.indexOf(name);
+    if (shownText === null || position === -1) return;
+    const [substitute] = shuffle(players.filter(player => !multiStepPlayers.includes(player)));
+    if (substitute !== undefined) {
+        multiStepPlayers[position] = substitute;
+        showCardText(shownText);
+        return;
+    }
+
+    // Zu wenige Spieler für diese Karte, also weiter zur nächsten
+    currentActivityIndex += currentStep;
+    currentStep = 0;
+    showNextActivity();
+}
+
 // Nächste Aktivität anzeigen
 function showNextActivity() {
     const activityContainer = document.getElementById('activityContainer');
     const nextButton = document.getElementById('nextButton');
 
     if (currentActivityIndex >= shuffledActivities.length) { // || currentActivityIndex == 20)
+        shownText = null;
         showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
         nextButton.textContent = "Neues Spiel starten";
         nextButton.addEventListener('click', () => {
-            const playerParams = players.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
-            // Kommas bleiben unkodiert, sonst würde der Link nach vielen Runden zu lang
-            const playedIds = mergePlayedIds(shuffledActivities, playedActivityIds);
-            const activityParam = `activityIds=${playedIds.map(encodeURIComponent).join(',')}`;
-            const modeParam = tableMode ? '&mode=tisch' : '';
-            window.location.href = `game.html?${playerParams}&${activityParam}${modeParam}`;
+            window.location.href = gameUrl(mergePlayedIds(shuffledActivities, playedActivityIds));
         });
         return;
     }
@@ -63,11 +118,12 @@ function showNextActivity() {
     const activity = shuffledActivities[currentActivityIndex];
     activityContainer.classList.remove('bomb-exploded');
 
-    // Bombe und Imposter haben einen eigenen Ablauf, "Weiter" erscheint erst danach
+    // Bombe und Imposter haben einen eigenen Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
     if (activity.category === 'bombe' || activity.category === 'imposter') {
         currentActivityIndex++;
-        nextButton.classList.add('d-none');
-        const onDone = () => nextButton.classList.remove('d-none');
+        shownText = null;
+        setButtonsVisible(false);
+        const onDone = () => setButtonsVisible(true);
         if (activity.category === 'bombe') {
             startBomb(activityContainer, activity, getRandomPlayers(1)[0], onDone);
         } else {
@@ -78,8 +134,7 @@ function showNextActivity() {
 
     if (currentStep === 0) {
         multiStepPlayers = getRandomPlayers(activity.playersNeeded);
-        const activityText = replacePlaceholders(activity.text[0], multiStepPlayers);
-        showText(activityContainer, activityText);
+        showCardText(activity.text[0]);
 
         if (activity.multiStep) {
             currentStep = 1;
@@ -87,8 +142,7 @@ function showNextActivity() {
             currentActivityIndex++;
         }
     } else {
-        const activityText = replacePlaceholders(activity.text[1], multiStepPlayers);
-        showText(activityContainer, activityText);
+        showCardText(activity.text[1]);
         currentActivityIndex++;
         currentStep = 0;
     }
@@ -101,22 +155,23 @@ async function startGame() {
 
     nextButton.disabled = true;
     showText(activityContainer, 'Karten werden geladen …');
-    const cards = await getCards('../activities/');
+    allCards = await getCards('../activities/');
     nextButton.disabled = false;
 
-    if (cards.length === 0) {
+    if (allCards.length === 0) {
         showText(activityContainer, 'Die Karten konnten nicht geladen werden. Prüfe deine Internetverbindung.');
         nextButton.textContent = 'Nochmal versuchen';
         nextButton.addEventListener('click', () => window.location.reload());
         return;
     }
 
-    shuffledActivities = ensureCategoryDistribution(cards, {
+    shuffledActivities = ensureCategoryDistribution(allCards, {
         playerCount: players.length,
         tableMode,
         playedIds: playedActivityIds
     });
     nextButton.addEventListener('click', showNextActivity);
+    document.getElementById('playersButton').disabled = false;
     showNextActivity();
 }
 

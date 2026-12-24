@@ -43,6 +43,15 @@ Bombe und Imposter laufen in `js/minigames.js`. `showNextActivity()` blendet „
 - **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton, Vibration und ein eingeschalteter Bildschirm dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
 
+## Spieler während des Spiels ändern
+
+Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während Bombe und Imposter ist der Knopf ausgeblendet.
+
+- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler Imposter gegen Sprichwort und Dreier- gegen Zweieraufgabe. Beim Wechsel auf 3 läuft es umgekehrt, falls die Karte in der Runde fehlt. Länge der Runde und Position der Trinkregel bleiben gleich.
+- **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler dafür nicht, kommt die nächste Karte.
+- **Reihenfolge:** Neue Spieler kommen ans Ende der Liste, das Handy erreicht sie bei Imposter also zuletzt.
+- **Link:** Die Namen in der URL werden mitgeändert. Nach einem Neuladen beginnt eine neue Runde mit den aktuellen Spielern.
+
 ## Bekannte Einschränkungen
 
 Stand 24.12.2026.
