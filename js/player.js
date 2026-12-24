@@ -1,6 +1,7 @@
 // URL-Parameter lesen
 const urlParams = new URLSearchParams(window.location.search);
 const players = parseInt(urlParams.get('players'), 10);
+const tableMode = urlParams.get('mode') === 'tisch';
 
 // Spieleranzahl validieren
 if (isNaN(players) || players < 2 || players > 12) {
@@ -60,5 +61,6 @@ document.getElementById('playerForm').addEventListener('submit', function(event)
     // Beispielsweise zu "game.html" navigieren mit den Namen als Query-Parameter
     const queryParams = new URLSearchParams();
     names.forEach((name, index) => queryParams.append(`player${index + 1}`, name));
+    if (tableMode) queryParams.append('mode', 'tisch');
     window.location.href = `game.html?${queryParams.toString()}`;
 });

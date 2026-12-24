@@ -1,0 +1,322 @@
+[
+    {
+        "word": "Pizza",
+        "topic": "Essen",
+        "id": "imposter0"
+    },
+    {
+        "word": "Döner",
+        "topic": "Essen",
+        "id": "imposter1"
+    },
+    {
+        "word": "Sushi",
+        "topic": "Essen",
+        "id": "imposter2"
+    },
+    {
+        "word": "Spaghetti",
+        "topic": "Essen",
+        "id": "imposter3"
+    },
+    {
+        "word": "Currywurst",
+        "topic": "Essen",
+        "id": "imposter4"
+    },
+    {
+        "word": "Pfannkuchen",
+        "topic": "Essen",
+        "id": "imposter5"
+    },
+    {
+        "word": "Käsefondue",
+        "topic": "Essen",
+        "id": "imposter6"
+    },
+    {
+        "word": "Popcorn",
+        "topic": "Essen",
+        "id": "imposter7"
+    },
+    {
+        "word": "Glühwein",
+        "topic": "Trinken",
+        "id": "imposter8"
+    },
+    {
+        "word": "Kaffee",
+        "topic": "Trinken",
+        "id": "imposter9"
+    },
+    {
+        "word": "Tequila",
+        "topic": "Trinken",
+        "id": "imposter10"
+    },
+    {
+        "word": "Kakao",
+        "topic": "Trinken",
+        "id": "imposter11"
+    },
+    {
+        "word": "Aperol Spritz",
+        "topic": "Trinken",
+        "id": "imposter12"
+    },
+    {
+        "word": "Flughafen",
+        "topic": "Orte",
+        "id": "imposter13"
+    },
+    {
+        "word": "Sauna",
+        "topic": "Orte",
+        "id": "imposter14"
+    },
+    {
+        "word": "Freibad",
+        "topic": "Orte",
+        "id": "imposter15"
+    },
+    {
+        "word": "Kino",
+        "topic": "Orte",
+        "id": "imposter16"
+    },
+    {
+        "word": "Baumarkt",
+        "topic": "Orte",
+        "id": "imposter17"
+    },
+    {
+        "word": "Zahnarztpraxis",
+        "topic": "Orte",
+        "id": "imposter18"
+    },
+    {
+        "word": "Fitnessstudio",
+        "topic": "Orte",
+        "id": "imposter19"
+    },
+    {
+        "word": "Friedhof",
+        "topic": "Orte",
+        "id": "imposter20"
+    },
+    {
+        "word": "Tankstelle",
+        "topic": "Orte",
+        "id": "imposter21"
+    },
+    {
+        "word": "Campingplatz",
+        "topic": "Orte",
+        "id": "imposter22"
+    },
+    {
+        "word": "Pinguin",
+        "topic": "Tiere",
+        "id": "imposter23"
+    },
+    {
+        "word": "Giraffe",
+        "topic": "Tiere",
+        "id": "imposter24"
+    },
+    {
+        "word": "Igel",
+        "topic": "Tiere",
+        "id": "imposter25"
+    },
+    {
+        "word": "Faultier",
+        "topic": "Tiere",
+        "id": "imposter26"
+    },
+    {
+        "word": "Qualle",
+        "topic": "Tiere",
+        "id": "imposter27"
+    },
+    {
+        "word": "Papagei",
+        "topic": "Tiere",
+        "id": "imposter28"
+    },
+    {
+        "word": "Mücke",
+        "topic": "Tiere",
+        "id": "imposter29"
+    },
+    {
+        "word": "Regenschirm",
+        "topic": "Gegenstände",
+        "id": "imposter30"
+    },
+    {
+        "word": "Zahnbürste",
+        "topic": "Gegenstände",
+        "id": "imposter31"
+    },
+    {
+        "word": "Staubsauger",
+        "topic": "Gegenstände",
+        "id": "imposter32"
+    },
+    {
+        "word": "Fernbedienung",
+        "topic": "Gegenstände",
+        "id": "imposter33"
+    },
+    {
+        "word": "Kühlschrank",
+        "topic": "Gegenstände",
+        "id": "imposter34"
+    },
+    {
+        "word": "Wecker",
+        "topic": "Gegenstände",
+        "id": "imposter35"
+    },
+    {
+        "word": "Luftmatratze",
+        "topic": "Gegenstände",
+        "id": "imposter36"
+    },
+    {
+        "word": "Klobürste",
+        "topic": "Gegenstände",
+        "id": "imposter37"
+    },
+    {
+        "word": "Pilot",
+        "topic": "Berufe",
+        "id": "imposter38"
+    },
+    {
+        "word": "Friseur",
+        "topic": "Berufe",
+        "id": "imposter39"
+    },
+    {
+        "word": "Lehrer",
+        "topic": "Berufe",
+        "id": "imposter40"
+    },
+    {
+        "word": "Clown",
+        "topic": "Berufe",
+        "id": "imposter41"
+    },
+    {
+        "word": "Feuerwehrmann",
+        "topic": "Berufe",
+        "id": "imposter42"
+    },
+    {
+        "word": "Türsteher",
+        "topic": "Berufe",
+        "id": "imposter43"
+    },
+    {
+        "word": "Karaoke",
+        "topic": "Freizeit",
+        "id": "imposter44"
+    },
+    {
+        "word": "Skifahren",
+        "topic": "Freizeit",
+        "id": "imposter45"
+    },
+    {
+        "word": "Angeln",
+        "topic": "Freizeit",
+        "id": "imposter46"
+    },
+    {
+        "word": "Yoga",
+        "topic": "Freizeit",
+        "id": "imposter47"
+    },
+    {
+        "word": "Bowling",
+        "topic": "Freizeit",
+        "id": "imposter48"
+    },
+    {
+        "word": "Tanzkurs",
+        "topic": "Freizeit",
+        "id": "imposter49"
+    },
+    {
+        "word": "Escape Room",
+        "topic": "Freizeit",
+        "id": "imposter50"
+    },
+    {
+        "word": "Hochzeit",
+        "topic": "Anlässe",
+        "id": "imposter51"
+    },
+    {
+        "word": "Oktoberfest",
+        "topic": "Anlässe",
+        "id": "imposter52"
+    },
+    {
+        "word": "Silvester",
+        "topic": "Anlässe",
+        "id": "imposter53"
+    },
+    {
+        "word": "Weihnachten",
+        "topic": "Anlässe",
+        "id": "imposter54"
+    },
+    {
+        "word": "Junggesellenabschied",
+        "topic": "Anlässe",
+        "id": "imposter55"
+    },
+    {
+        "word": "Klassentreffen",
+        "topic": "Anlässe",
+        "id": "imposter56"
+    },
+    {
+        "word": "Karneval",
+        "topic": "Anlässe",
+        "id": "imposter57"
+    },
+    {
+        "word": "Harry Potter",
+        "topic": "Figuren",
+        "id": "imposter58"
+    },
+    {
+        "word": "Batman",
+        "topic": "Figuren",
+        "id": "imposter59"
+    },
+    {
+        "word": "Shrek",
+        "topic": "Figuren",
+        "id": "imposter60"
+    },
+    {
+        "word": "James Bond",
+        "topic": "Figuren",
+        "id": "imposter61"
+    },
+    {
+        "word": "Pikachu",
+        "topic": "Figuren",
+        "id": "imposter62"
+    },
+    {
+        "word": "Der Weihnachtsmann",
+        "topic": "Figuren",
+        "id": "imposter63"
+    }
+]

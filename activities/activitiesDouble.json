@@ -17,7 +17,8 @@
         "multiStep": false,
         "category": "doublePlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesDouble1"
+        "id": "activitiesDouble1",
+        "needsSpace": true
     },
     {
         "text": [
@@ -47,7 +48,8 @@
         "multiStep": false,
         "category": "doublePlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesDouble4"
+        "id": "activitiesDouble4",
+        "needsSpace": true
     },
     {
         "text": [
@@ -88,7 +90,8 @@
         "multiStep": false,
         "category": "doublePlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesDouble8"
+        "id": "activitiesDouble8",
+        "needsSpace": true
     },
     {
         "text": [
@@ -218,6 +221,7 @@
         "multiStep": false,
         "category": "doublePlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesDouble21"
+        "id": "activitiesDouble21",
+        "needsSpace": true
     }
 ]

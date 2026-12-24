@@ -4,6 +4,8 @@ const players = [];
 urlParams.forEach((value, key) => {
     if (key.startsWith('player')) players.push(value);
 });
+const playersInOrder = [...players]; // Sitzreihenfolge, players wird später gemischt
+const tableMode = urlParams.get('mode') === 'tisch';
 const playedActivityIdsParam = urlParams.get('activityIds');
 const playedActivityIds = playedActivityIdsParam ? playedActivityIdsParam.split(',') : [];
 
@@ -17,6 +19,8 @@ if (players.length === 0) {
 let activities = JSON.parse(sessionStorage.getItem('activities'))
 activities = activities.filter(
     activity => !playedActivityIds.includes(activity.id)
+        && players.length >= (activity.minPlayers || 0)
+        && !(tableMode && activity.needsSpace)
 );
 
 // Funktion, um Spieler zufällig auszuwählen
@@ -64,6 +68,13 @@ function getRandomActivities(activities, category, count) {
     return filteredActivities.slice(0, count);
 }
 
+function pickBombs(activities, count) {
+    const suitable = activities.filter(activity => activity.bombText);
+    if (suitable.length < count) return [];
+    return getRandomActivities(suitable, 'categories', count)
+        .map(activity => ({ ...activity, category: 'bombe' }));
+}
+
 function ensureCategoryDistribution(activitiesTemp, amount) {
 
     // Kategorien und deren Mindestanzahl definieren
@@ -81,8 +92,26 @@ function ensureCategoryDistribution(activitiesTemp, amount) {
         'drinkRules' : Math.round(0.05*amount)
     };
 
+    // Bomben nutzen geeignete Kategorien und ersetzen dafür eine Kategorie-Karte
+    const bombs = pickBombs(activitiesTemp, Math.round(0.05*amount));
+    const bombIds = bombs.map(bomb => bomb.id);
+    categoryRequirements.categories -= bombs.length;
+
+    // Imposter ersetzt ein Sprichwort, braucht aber mindestens 3 Spieler
+    if (players.length >= 3) {
+        categoryRequirements.imposter = Math.round(0.05*amount);
+        categoryRequirements.sprichwort -= categoryRequirements.imposter;
+    }
+
+    // Am Tisch ersetzen Tischkarten einen Teil der Einzelaufgaben und Trinkkarten
+    if (tableMode) {
+        categoryRequirements.tableActivity = Math.round(0.1*amount);
+        categoryRequirements.singlePlayerActivity = Math.round(0.05*amount);
+        categoryRequirements.allDrink = Math.round(0.05*amount);
+    }
+
     // Aktivitäten filtern, wenn Spieleranzahl 2 ist
-    let activitiesRaw = [...activitiesTemp];
+    let activitiesRaw = activitiesTemp.filter(activity => !bombIds.includes(activity.id));
 
     //let activities = activitiesTemp;
     if (players.length === 2) {
@@ -94,7 +123,7 @@ function ensureCategoryDistribution(activitiesTemp, amount) {
     }
  
     // Initialisiere regulare Aktivitäten
-    let resultsRegular    = [];
+    let resultsRegular    = [...bombs];
     let resultsDrinkRules = [];
     for (const [category, count] of Object.entries(categoryRequirements)) {
         let randomlySelectedActivities = getRandomActivities(activitiesRaw, category, count);
@@ -185,7 +214,7 @@ function showNextActivity() {
         showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
         nextButton.textContent = "Neues Spiel starten";
         nextButton.addEventListener('click', () => {
-            const playerParams = players.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
+            const playerParams = playersInOrder.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
             const activityIds = shuffledActivities.map(activity => activity.id).join(',');
             let combinedIds = activityIds;
             if (playedActivityIds.length > 0) {
@@ -194,12 +223,28 @@ function showNextActivity() {
                 : playedActivityIds.join(',');
             }
             const activityParam = `activityIds=${encodeURIComponent(combinedIds)}`;
-            window.location.href = `game.html?${playerParams}&${activityParam}`;
+            const modeParam = tableMode ? '&mode=tisch' : '';
+            window.location.href = `game.html?${playerParams}&${activityParam}${modeParam}`;
         });
         return;
     }
 
     const activity = shuffledActivities[currentActivityIndex];
+    activityContainer.classList.remove('bomb-exploded');
+
+    // Bombe und Imposter haben einen eigenen Ablauf, "Weiter" erscheint erst danach
+    if (activity.category === 'bombe' || activity.category === 'imposter') {
+        currentActivityIndex++;
+        nextButton.classList.add('d-none');
+        const onDone = () => nextButton.classList.remove('d-none');
+        if (activity.category === 'bombe') {
+            startBomb(activityContainer, activity, getRandomPlayers(1)[0], onDone);
+        } else {
+            startImposter(activityContainer, activity, playersInOrder, onDone);
+        }
+        return;
+    }
+
     if (currentStep === 0) {
         multiStepPlayers = getRandomPlayers(activity.playersNeeded);
         const activityText = replacePlaceholders(activity.text[0], multiStepPlayers);

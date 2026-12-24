@@ -34,13 +34,22 @@ function prepareArray(tempAkt, dateiname) {
       activity.multiStep = false;
     });
   }
+  else if (dateiname.includes("imposter")) {
+    tempAkt.forEach(activity => {
+      activity.playersNeeded = 0;
+      activity.minPlayers = 3;
+      activity.category = "imposter";
+      activity.endAfterRows = 0;
+      activity.multiStep = false;
+    });
+  }
   return tempAkt
 }
 
 async function ladeJSONDateien() {
   const dateien = ['activitiesAll.json','activitiesDouble.json','activitiesTripple.json',
     'activitySingle.json','allDrink.json','aufDieEins.json','categories.json','drinkRules.json',
-    'koffer.json','satzbildung.json','single.json','sprichwort.json','vote.json'
+    'imposter.json','koffer.json','satzbildung.json','single.json','sprichwort.json','tischkarten.json','vote.json'
   ]; 
   let activities = [];
 

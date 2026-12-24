@@ -9,25 +9,29 @@
         "text": [
             "X macht einen Purtzelbaum vorwärts oder trinkt 2 Schlücke."
         ],
-        "id": "activitySingle1"
+        "id": "activitySingle1",
+        "needsSpace": true
     },
     {
         "text": [
             "X macht einen Purtzelbaum rückwärts oder trinkt 2 Schlücke."
         ],
-        "id": "activitySingle2"
+        "id": "activitySingle2",
+        "needsSpace": true
     },
     {
         "text": [
             "X macht 3 Sekunden einen Handstand oder trinkt 2 Schlücke."
         ],
-        "id": "activitySingle3"
+        "id": "activitySingle3",
+        "needsSpace": true
     },
     {
         "text": [
             "X macht ein Rad oder trinkt 2 Schlücke."
         ],
-        "id": "activitySingle4"
+        "id": "activitySingle4",
+        "needsSpace": true
     },
     {
         "text": [
@@ -45,7 +49,8 @@
         "text": [
             "X zeig uns 5 Liegestützen oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle7"
+        "id": "activitySingle7",
+        "needsSpace": true
     },
     {
         "text": [
@@ -69,7 +74,8 @@
         "text": [
             "X tanze 10 Sekunden wie ein Roboter oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle11"
+        "id": "activitySingle11",
+        "needsSpace": true
     },
     {
         "text": [
@@ -135,7 +141,8 @@
         "text": [
             "X tanze wie ein Huhn oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle22"
+        "id": "activitySingle22",
+        "needsSpace": true
     },
     {
         "text": [
@@ -147,7 +154,8 @@
         "text": [
             "X tausche den Platz mit jemandem oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle24"
+        "id": "activitySingle24",
+        "needsSpace": true
     },
     {
         "text": [
@@ -165,13 +173,15 @@
         "text": [
             "X stelle dich auf ein Bein, schließ die Augen und zähle bis 15 oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle27"
+        "id": "activitySingle27",
+        "needsSpace": true
     },
     {
         "text": [
             "X mache 5 Hampelmänner oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle28"
+        "id": "activitySingle28",
+        "needsSpace": true
     },
     {
         "text": [
@@ -195,7 +205,8 @@
         "text": [
             "X gehe in Zeitlupe um alle Spieler herum oder trinke 2 Schlücke."
         ],
-        "id": "activitySingle32"
+        "id": "activitySingle32",
+        "needsSpace": true
     },
     {
         "text": [
