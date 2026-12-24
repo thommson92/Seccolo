@@ -22,6 +22,13 @@
         <!-- Button zur nächsten Seite -->
         <form action="./html/player.html" method="get">
             <input type="hidden" name="players" id="hiddenPlayerInput" value="2">
+            <p class="mb-2">Wo spielt ihr?</p>
+            <div class="btn-group w-100 mb-4" role="group" aria-label="Wo spielt ihr?">
+                <input type="radio" class="btn-check" name="mode" id="modeRoom" value="platz" checked>
+                <label class="btn btn-outline-primary" for="modeRoom">Mit Platz</label>
+                <input type="radio" class="btn-check" name="mode" id="modeTable" value="tisch">
+                <label class="btn btn-outline-primary" for="modeTable">Am Tisch</label>
+            </div>
             <button type="submit" class="btn btn-primary">Weiter</button>
         </form>
 

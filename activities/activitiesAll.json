@@ -98,7 +98,8 @@
         "multiStep": false,
         "category": "allPlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesAll9"
+        "id": "activitiesAll9",
+        "needsSpace": true
     },
     {
         "text": [
@@ -108,7 +109,8 @@
         "multiStep": false,
         "category": "allPlayerActivity",
         "endAfterRows": 0,
-        "id": "activitiesAll10"
+        "id": "activitiesAll10",
+        "needsSpace": true
     },
     {
         "text": [

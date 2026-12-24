@@ -3,7 +3,8 @@
         "text": [
             "Kategorie: Automarken! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories0"
+        "id": "categories0",
+        "bombText": "Automarken"
     },
     {
         "text": [
@@ -63,7 +64,8 @@
         "text": [
             "Kategorie: Fußballspieler! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories10"
+        "id": "categories10",
+        "bombText": "Fußballspieler"
     },
     {
         "text": [
@@ -75,19 +77,22 @@
         "text": [
             "Kategorie: Deutsche Promis! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories12"
+        "id": "categories12",
+        "bombText": "Deutsche Promis"
     },
     {
         "text": [
             "Kategorie: Tiere! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories13"
+        "id": "categories13",
+        "bombText": "Tiere"
     },
     {
         "text": [
             "Kategorie: Berufe! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories14"
+        "id": "categories14",
+        "bombText": "Berufe"
     },
     {
         "text": [
@@ -105,7 +110,8 @@
         "text": [
             "Kategorie: Möbelstücke! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories17"
+        "id": "categories17",
+        "bombText": "Möbelstücke"
     },
     {
         "text": [
@@ -123,13 +129,15 @@
         "text": [
             "Kategorie: Tiere, die im Wasser leben! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories20"
+        "id": "categories20",
+        "bombText": "Tiere, die im Wasser leben"
     },
     {
         "text": [
             "Kategorie: Musikinstrumente! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories21"
+        "id": "categories21",
+        "bombText": "Musikinstrumente"
     },
     {
         "text": [
@@ -147,43 +155,50 @@
         "text": [
             "Kategorie: Gemüse! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories24"
+        "id": "categories24",
+        "bombText": "Gemüse"
     },
     {
         "text": [
             "Kategorie: Obst! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories25"
+        "id": "categories25",
+        "bombText": "Obst"
     },
     {
         "text": [
             "Kategorie: Alkoholische Getränke! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories26"
+        "id": "categories26",
+        "bombText": "Alkoholische Getränke"
     },
     {
         "text": [
             "Kategorie: Körperteile! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories27"
+        "id": "categories27",
+        "bombText": "Körperteile"
     },
     {
         "text": [
             "Kategorie: Eissorten! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories28"
+        "id": "categories28",
+        "bombText": "Eissorten"
     },
     {
         "text": [
             "Kategorie: Marken! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories29"
+        "id": "categories29",
+        "bombText": "Marken"
     },
     {
         "text": [
             "Kategorie: Schulfächer! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories30"
+        "id": "categories30",
+        "bombText": "Schulfächer"
     },
     {
         "text": [
@@ -195,13 +210,15 @@
         "text": [
             "Kategorie: Farben! wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories32"
+        "id": "categories32",
+        "bombText": "Farben"
     },
     {
         "text": [
             "Kategorie: Sachen, die kleben! wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories33"
+        "id": "categories33",
+        "bombText": "Sachen, die kleben"
     },
     {
         "text": [
@@ -219,7 +236,8 @@
         "text": [
             "Kategorie: Filmtitel! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories36"
+        "id": "categories36",
+        "bombText": "Filmtitel"
     },
     {
         "text": [
@@ -231,7 +249,8 @@
         "text": [
             "Kategorie: Städte in Deutschland! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories38"
+        "id": "categories38",
+        "bombText": "Städte in Deutschland"
     },
     {
         "text": [
@@ -243,7 +262,8 @@
         "text": [
             "Kategorie: Smartphone-Apps! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories40"
+        "id": "categories40",
+        "bombText": "Smartphone-Apps"
     },
     {
         "text": [
@@ -261,7 +281,8 @@
         "text": [
             "Kategorie: Serien! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories43"
+        "id": "categories43",
+        "bombText": "Serien"
     },
     {
         "text": [
@@ -285,7 +306,8 @@
         "text": [
             "Kategorie: Sportarten! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories47"
+        "id": "categories47",
+        "bombText": "Sportarten"
     },
     {
         "text": [
@@ -315,7 +337,8 @@
         "text": [
             "Kategorie: Süßigkeiten! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories52"
+        "id": "categories52",
+        "bombText": "Süßigkeiten"
     },
     {
         "text": [
@@ -327,13 +350,15 @@
         "text": [
             "Kategorie: Begrüßungsfloskeln! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories54"
+        "id": "categories54",
+        "bombText": "Begrüßungsfloskeln"
     },
     {
         "text": [
             "Kategorie: Alternativen um 'Ja' zu sagen! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories55"
+        "id": "categories55",
+        "bombText": "Alternativen um 'Ja' zu sagen"
     },
     {
         "text": [
@@ -345,7 +370,8 @@
         "text": [
             "Kategorie: Ausreden fürs Zuspätkommen! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories57"
+        "id": "categories57",
+        "bombText": "Ausreden fürs Zuspätkommen"
     },
     {
         "text": [
@@ -357,25 +383,29 @@
         "text": [
             "Kategorie: Dinge die man tun kann, wenn einem langweilig ist! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories59"
+        "id": "categories59",
+        "bombText": "Dinge die man tun kann, wenn einem langweilig ist"
     },
     {
         "text": [
             "Kategorie: Momente im Leben, die nervig sind! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories60"
+        "id": "categories60",
+        "bombText": "Momente im Leben, die nervig sind"
     },
     {
         "text": [
             "Kategorie: McDonalds-Produkte! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories61"
+        "id": "categories61",
+        "bombText": "McDonalds-Produkte"
     },
     {
         "text": [
             "Kategorie: Pizzen! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories62"
+        "id": "categories62",
+        "bombText": "Pizzen"
     },
     {
         "text": [
@@ -435,31 +465,36 @@
         "text": [
             "Kategorie: Tiere im Zoo! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories72"
+        "id": "categories72",
+        "bombText": "Tiere im Zoo"
     },
     {
         "text": [
             "Kategorie: Dinge, die man nicht anfassen sollte! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories73"
+        "id": "categories73",
+        "bombText": "Dinge, die man nicht anfassen sollte"
     },
     {
         "text": [
             "Kategorie: Dinge, die man sammeln kann! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories74"
+        "id": "categories74",
+        "bombText": "Dinge, die man sammeln kann"
     },
     {
         "text": [
             "Kategorie: Internetseiten! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories75"
+        "id": "categories75",
+        "bombText": "Internetseiten"
     },
     {
         "text": [
             "Kategorie: Kleidungsstücke! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories76"
+        "id": "categories76",
+        "bombText": "Kleidungsstücke"
     },
     {
         "text": [
@@ -471,13 +506,15 @@
         "text": [
             "Kategorie: Verkehrsmittel! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories78"
+        "id": "categories78",
+        "bombText": "Verkehrsmittel"
     },
     {
         "text": [
             "Kategorie: Dinge, die leuchten! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories79"
+        "id": "categories79",
+        "bombText": "Dinge, die leuchten"
     },
     {
         "text": [
@@ -489,13 +526,15 @@
         "text": [
             "Kategorie: Dinge aus Holz! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories81"
+        "id": "categories81",
+        "bombText": "Dinge aus Holz"
     },
     {
         "text": [
             "Kategorie: Computerspiele! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories82"
+        "id": "categories82",
+        "bombText": "Computerspiele"
     },
     {
         "text": [
@@ -513,7 +552,8 @@
         "text": [
             "Kategorie: Süßspeisen! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories85"
+        "id": "categories85",
+        "bombText": "Süßspeisen"
     },
     {
         "text": [
@@ -525,13 +565,15 @@
         "text": [
             "Kategorie: Dinge mit einem Knopf! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories87"
+        "id": "categories87",
+        "bombText": "Dinge mit einem Knopf"
     },
     {
         "text": [
             "Kategorie: Alte Menschen-Namen! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories88"
+        "id": "categories88",
+        "bombText": "Alte Menschen-Namen"
     },
     {
         "text": [
@@ -549,7 +591,8 @@
         "text": [
             "Kategorie: Dinge, die man bei Ikea findet! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories91"
+        "id": "categories91",
+        "bombText": "Dinge, die man bei Ikea findet"
     },
     {
         "text": [
@@ -609,7 +652,8 @@
         "text": [
             "Kategorie: Kinderfilme! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
-        "id": "categories101"
+        "id": "categories101",
+        "bombText": "Kinderfilme"
     },
     {
         "text": [
