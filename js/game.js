@@ -162,11 +162,18 @@ let currentStep = 0;
 
 // Platzhalter "X" durch Spielernamen ersetzen
 function replacePlaceholders(text, selectedPlayers) {
-    let result = text;
-    selectedPlayers.forEach(player => {
-        result = result.replace('X', player);
-    });
-    return result;
+    let index = 0;
+    return text.replace(/X/g, placeholder =>
+        index < selectedPlayers.length ? selectedPlayers[index++] : placeholder
+    );
+}
+
+// Text als reinen Text anzeigen. Kein innerHTML: Spielernamen kommen aus der URL
+// und könnten sonst fremdes HTML oder JavaScript einschleusen.
+function showText(container, text) {
+    const heading = document.createElement('h3');
+    heading.textContent = text;
+    container.replaceChildren(heading);
 }
 
 // Nächste Aktivität anzeigen
@@ -175,7 +182,7 @@ function showNextActivity() {
     const nextButton = document.getElementById('nextButton');
 
     if (currentActivityIndex >= shuffledActivities.length) { // || currentActivityIndex == 20)
-        activityContainer.innerHTML = '<h3>Das Spiel ist vorbei! Prost!</h3>';
+        showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
         nextButton.textContent = "Neues Spiel starten";
         nextButton.addEventListener('click', () => {
             const playerParams = players.map((player, index) => `player${index}=${encodeURIComponent(player)}`).join('&');
@@ -196,7 +203,7 @@ function showNextActivity() {
     if (currentStep === 0) {
         multiStepPlayers = getRandomPlayers(activity.playersNeeded);
         const activityText = replacePlaceholders(activity.text[0], multiStepPlayers);
-        activityContainer.innerHTML = `<h3>${activityText}</h3>`;
+        showText(activityContainer, activityText);
 
         if (activity.multiStep) {
             currentStep = 1;
@@ -205,7 +212,7 @@ function showNextActivity() {
         }
     } else {
         const activityText = replacePlaceholders(activity.text[1], multiStepPlayers);
-        activityContainer.innerHTML = `<h3>${activityText}</h3>`;
+        showText(activityContainer, activityText);
         currentActivityIndex++;
         currentStep = 0;
     }
