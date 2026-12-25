@@ -54,8 +54,10 @@ Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. W
 
 Bombe und Imposter laufen in `js/minigames.js`. `showMinigame()` blendet „Weiter“ aus und ruft `startBomb()` oder `startImposter()` auf. Beide melden sich über `onDone`, sobald es weitergehen darf.
 
-- **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton, Vibration und ein eingeschalteter Bildschirm dazu.
+- **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
+
+Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen Spiels einen eingeschalteten Bildschirm an, auch wieder nach einem Wechsel in eine andere App. Der Browser darf das ablehnen, etwa im Energiesparmodus. Ein Test auf dem Handy geht nur über HTTPS, also nicht über die lokale Adresse des Rechners.
 
 ## Spieler während des Spiels ändern
 

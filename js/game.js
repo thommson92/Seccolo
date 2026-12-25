@@ -5,6 +5,7 @@ import { adaptRound, createRound, fillBlanks, mergePlayedIds, pickPlayers, repla
 import { startBomb, startImposter } from './minigames.js';
 import * as session from './session.js';
 import { showText } from './view.js';
+import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
 const urlParams = new URLSearchParams(window.location.search);
@@ -201,6 +202,7 @@ async function startGame() {
     showNextCard();
 }
 
+keepScreenOn();
 startGame();
 
 // Bestätigung für "Zurück zum Start"

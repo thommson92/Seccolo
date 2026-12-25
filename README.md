@@ -35,6 +35,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/cards.js` | Kartendateien laden und merken |
 | `js/deck.js` | Runde zusammenstellen: Karten ziehen und mischen |
 | `js/minigames.js` | Ablauf von Bombe und Imposter |
+| `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich gespielte Karten bis zum Schließen des Tabs |
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |

@@ -43,16 +43,6 @@ export function startBomb(container, activity, starter, onDone) {
         const AudioContextClass = window.AudioContext || window.webkitAudioContext;
         const audio = AudioContextClass ? new AudioContextClass() : null;
 
-        // Bildschirm anlassen, sonst sperrt sich das Handy beim Herumgeben
-        let wakeLock = null;
-        let exploded = false;
-        if (navigator.wakeLock) {
-            navigator.wakeLock.request('screen').then(lock => {
-                wakeLock = lock;
-                if (exploded) lock.release();
-            }).catch(() => {});
-        }
-
         showText(container, activity.bombText);
         addParagraph(container, '💣', 'bomb mb-0');
         container.classList.add('bomb-ticking');
@@ -63,11 +53,9 @@ export function startBomb(container, activity, starter, onDone) {
         const seconds = BOMB_MIN_SECONDS + Math.random() * (BOMB_MAX_SECONDS - BOMB_MIN_SECONDS);
 
         setTimeout(() => {
-            exploded = true;
             clearInterval(ticking);
             playExplosion(audio);
             if (navigator.vibrate) navigator.vibrate(800);
-            if (wakeLock) wakeLock.release();
             container.classList.remove('bomb-ticking');
             container.classList.add('bomb-exploded');
             showText(container, 'BUMM!');
