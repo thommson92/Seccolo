@@ -213,5 +213,119 @@
             "X denke dir einen neuen Spitznamen für dich aus oder trinke 2 Schlücke."
         ],
         "id": "activitySingle33"
+    },
+    {
+        "text": [
+            "X sprich die nächste Minute wie ein Nachrichtensprecher oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle34"
+    },
+    {
+        "text": [
+            "X erkläre in 20 Sekunden, wie {variante} funktioniert, oder trinke 2 Schlücke."
+        ],
+        "variants": [
+            "eine Waschmaschine",
+            "eine Kaffeemaschine",
+            "eine Spülmaschine",
+            "eine Mikrowelle",
+            "ein Kühlschrank",
+            "ein Staubsauger",
+            "ein Toaster",
+            "ein Föhn"
+        ],
+        "id": "activitySingle35"
+    },
+    {
+        "text": [
+            "X nenne in 10 Sekunden 5 Länder mit {variante} oder trinke 2 Schlücke."
+        ],
+        "variants": [
+            "'S'",
+            "'A'",
+            "'B'",
+            "'I'",
+            "'K'",
+            "'L'",
+            "'M'",
+            "'N'",
+            "'P'",
+            "'T'"
+        ],
+        "id": "activitySingle36"
+    },
+    {
+        "text": [
+            "X nenne alle Mitspieler in alphabetischer Reihenfolge. Bei einem Fehler trinkst du 2 Schlücke."
+        ],
+        "id": "activitySingle37"
+    },
+    {
+        "text": [
+            "X mache das Geräusch eines alten Druckers nach oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle38"
+    },
+    {
+        "text": [
+            "X verrate deinen peinlichsten Lieblingssong oder trinke 3 Schlücke."
+        ],
+        "id": "activitySingle39"
+    },
+    {
+        "text": [
+            "X verteidige 20 Sekunden lang Ananas auf Pizza oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle40"
+    },
+    {
+        "text": [
+            "X zeige der Runde deinen letzten Chat mit ChatGPT oder einer anderen KI-App oder trinke 3 Schlücke."
+        ],
+        "id": "activitySingle41"
+    },
+    {
+        "text": [
+            "X sage das Einmaleins der 7 fehlerfrei auf oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle42"
+    },
+    {
+        "text": [
+            "X erzähle von deinem schlimmsten Date oder trinke 3 Schlücke."
+        ],
+        "id": "activitySingle43"
+    },
+    {
+        "text": [
+            "X kommentiere 20 Sekunden lang wie ein Sportreporter, was hier gerade passiert, oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle44"
+    },
+    {
+        "text": [
+            "X berühre mit der Zunge deine Nase. Klappt es, verteile 3 Schlücke, sonst trinke 1."
+        ],
+        "id": "activitySingle45"
+    },
+    {
+        "text": [
+            "X sage einen Satz, ohne die Lippen zu bewegen. Versteht ihn niemand, trinkst du 2 Schlücke."
+        ],
+        "id": "activitySingle46"
+    },
+    {
+        "text": [
+            "X schreibe mit geschlossenen Augen den Namen einer anwesenden Person auf. Errät die Gruppe nicht, wessen Name das ist, trinkst du 2 Schlücke."
+        ],
+        "id": "activitySingle47",
+        "minPlayers": 3
+    },
+    {
+        "text": [
+            "X laufe wie ein Model einmal durch den Raum oder trinke 2 Schlücke."
+        ],
+        "needsSpace": true,
+        "id": "activitySingle48"
     }
 ]

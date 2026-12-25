@@ -289,8 +289,6 @@
             "Ein Herz und eine Seele! X und X, antwortet jeweils auf 3 gleichzeitig: {fragen} Für jede verschiedene Antwort trinkt ihr beide 1 Schluck."
         ],
         "variants": [
-            "Süß oder salzig?",
-            "Hund oder Katze?",
             "Anrufen oder schreiben?"
         ],
         "playersNeeded": 2,
@@ -372,5 +370,97 @@
         "category": "doublePlayerActivity",
         "endAfterRows": 0,
         "id": "activitiesDouble35"
+    },
+    {
+        "text": [
+            "X und X. Macht euch 30 Sekunden lang abwechselnd Komplimente. Wer zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder von euch 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble36"
+    },
+    {
+        "text": [
+            "X und X. Sagt auf 3 gleichzeitig, wer von euch der bessere Autofahrer ist. Seid ihr euch einig, verteilt ihr je 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble37"
+    },
+    {
+        "text": [
+            "X und X. Zählt abwechselnd in Dreierschritten bis 60. Jede Zahl muss auf Anhieb stimmen, Korrigieren gilt nicht. Wer sich verhaspelt, trinkt 2 Schlücke. Schafft ihr es bis 60, verteilt jeder von euch 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble38"
+    },
+    {
+        "text": [
+            "X beschreibe X mit genau drei Wörtern. Ist die beschriebene Person einverstanden, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble39"
+    },
+    {
+        "text": [
+            "X lies X aus der Hand und sage die nächsten 5 Jahre voraus. Ist die Runde nicht überzeugt, trinkst du 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesDouble40"
+    },
+    {
+        "text": [
+            "X nenne den Geburtstag von X. Tag und Monat richtig? Verteile 4 Schlücke. Sonst trinke 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble41"
+    },
+    {
+        "text": [
+            "X teste deinen schlechtesten Anmachspruch an X. Wird gelacht, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble42"
+    },
+    {
+        "text": [
+            "X und X. Haltet jeweils einen Arm waagerecht ausgestreckt. Wer ihn zuerst sinken lässt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble43"
+    },
+    {
+        "text": [
+            "X und X. Stellt euch Rücken an Rücken, geht gemeinsam in die Hocke und steht wieder auf. Klappt es nicht, trinkt ihr beide 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "needsSpace": true,
+        "id": "activitiesDouble44"
     }
 ]

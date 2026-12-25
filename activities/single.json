@@ -160,5 +160,155 @@
         "category": "single",
         "endAfterRows": 0,
         "id": "single15"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du heute schon geflucht hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single16"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal ein Date hast sitzen lassen, ohne dich zu verabschieden, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single17"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal ein Geschenk weiterverschenkt hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single18"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal so getan hast, als würdest du telefonieren, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single19"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn dein Handyakku unter 50 Prozent hat, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single20"
+    },
+    {
+        "text": [
+            "X! Verteile 3 Schlücke an die Person, die du am längsten kennst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single21"
+    },
+    {
+        "text": [
+            "X! Verteile 3 Schlücke an die Person, die du am kürzesten kennst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single22"
+    },
+    {
+        "text": [
+            "X! Verteile 3 Schlücke an die Person, die dir zuletzt eine Nachricht geschrieben hat, wenn sie hier ist. Ansonsten trinke sie selbst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single23"
+    },
+    {
+        "text": [
+            "X! Verteile 3 Schlücke an eine Person mit längeren Haaren als du, wenn möglich. Ansonsten trinke sie selbst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single24"
+    },
+    {
+        "text": [
+            "X! Verteile 3 Schlücke an eine Person, die besser kocht als du, wenn möglich. Ansonsten trinke sie selbst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single25"
+    },
+    {
+        "text": [
+            "X! Trinke so viele Schlücke, wie dein Vorname Vokale hat."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single26"
+    },
+    {
+        "text": [
+            "X! Du bist heute viel zu selten dran. Trinke 2 Schlücke und verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single27"
+    },
+    {
+        "text": [
+            "X! Heute ist dein Glückstag. Du musst nichts trinken und verteilst 4 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single28"
+    },
+    {
+        "text": [
+            "X! Suche dir einen Trinkpartner und trinkt gemeinsam 2 Schlücke auf eure Freundschaft."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single29"
+    },
+    {
+        "text": [
+            "X! Halte einen kurzen Trinkspruch. Danach trinken alle 1 Schluck."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "endAfterRows": 0,
+        "id": "single30"
     }
 ]

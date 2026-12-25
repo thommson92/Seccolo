@@ -130,5 +130,126 @@
         "category": "drinkRules",
         "endAfterRows": 5,
         "id": "drinkRules11"
+    },
+    {
+        "text": [
+            "X du bist ab sofort königlich. Wer dich ohne 'Eure Majestät' anspricht, trinkt 1 Schluck.",
+            "Die Monarchie ist abgeschafft. Alle dürfen wieder normal angesprochen werden."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules12"
+    },
+    {
+        "text": [
+            "Getrunken wird ab sofort nur noch mit der schwächeren Hand. Bei Verstoß 1 Schluck extra.",
+            "Es darf wieder mit jeder Hand getrunken werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules13"
+    },
+    {
+        "text": [
+            "Die Wörter 'Ja' und 'Nein' sind ab sofort verboten. Bei Verstoß 1 Schluck. (Vorlesen zählt nicht)",
+            "Es darf wieder Ja und Nein gesagt werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules14"
+    },
+    {
+        "text": [
+            "X stellt ab sofort die Fallen. Wer eine Frage von dir beantwortet, trinkt 1 Schluck.",
+            "Fragen dürfen wieder gefahrlos beantwortet werden."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules15"
+    },
+    {
+        "text": [
+            "X du bist Daumenmeister. Ein einziges Mal darfst du deinen Daumen auf die Tischkante legen, dann machen es alle nach. Der Letzte trinkt 2 Schlücke.",
+            "Der Daumenmeister geht in Rente."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules16"
+    },
+    {
+        "text": [
+            "Ab sofort darf niemand mehr mit dem Finger auf andere zeigen. Bei Verstoß 1 Schluck.",
+            "Es darf wieder gezeigt werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules17"
+    },
+    {
+        "text": [
+            "X du sprichst ab sofort von dir nur noch in der dritten Person. Für jedes 'Ich' trinkst du einen Schluck.",
+            "Es darf wieder 'Ich' gesagt werden."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules18"
+    },
+    {
+        "text": [
+            "X und X, ihr seid ab sofort Trinkpartner. Trinkt eine Person, trinkt die andere mit.",
+            "Die Trinkpartnerschaft ist aufgelöst."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules19"
+    },
+    {
+        "text": [
+            "Beim Trinken wird ab sofort der kleine Finger abgespreizt. Bei Verstoß 1 Schluck extra.",
+            "Es darf wieder ohne Etikette getrunken werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules20"
+    },
+    {
+        "text": [
+            "Ab sofort wird sich gesiezt. Wer jemanden duzt, trinkt 1 Schluck.",
+            "Das Du ist wieder angeboten."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules21"
+    },
+    {
+        "text": [
+            "Ab sofort darf kein Ellenbogen den Tisch berühren. Bei Verstoß 1 Schluck.",
+            "Die Ellenbogen dürfen wieder auf den Tisch."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "endAfterRows": 5,
+        "id": "drinkRules22"
     }
 ]

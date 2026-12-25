@@ -449,5 +449,83 @@
             "Alle mit einem Golf-Handicap kleiner 54 trinken 2 Schlücke."
         ],
         "id": "allDrink75"
+    },
+    {
+        "text": [
+            "Alle, die schon mal im Kino eingeschlafen sind, trinken 2 Schlücke."
+        ],
+        "id": "allDrink76"
+    },
+    {
+        "text": [
+            "Alle, die schon mal bei einer Prüfung geschummelt haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink77"
+    },
+    {
+        "text": [
+            "Alle, die schon mal betrunken etwas online bestellt haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink78"
+    },
+    {
+        "text": [
+            "Alle, die schon mal einen wichtigen Geburtstag vergessen haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink79"
+    },
+    {
+        "text": [
+            "Alle, die schon mal geblitzt wurden, trinken 2 Schlücke."
+        ],
+        "id": "allDrink80"
+    },
+    {
+        "text": [
+            "Alle, die schon mal Fallschirm oder Bungee gesprungen sind, verteilen 3 Schlücke."
+        ],
+        "id": "allDrink81"
+    },
+    {
+        "text": [
+            "Alle, die sich schon mal die Haare gefärbt haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink82"
+    },
+    {
+        "text": [
+            "Alle, die sich schon mal einen Knochen gebrochen haben, verteilen 2 Schlücke."
+        ],
+        "id": "allDrink83"
+    },
+    {
+        "text": [
+            "Alle Linkshänder verteilen 2 Schlücke."
+        ],
+        "id": "allDrink84"
+    },
+    {
+        "text": [
+            "Alle, die schon mal einen Zug oder Flug verpasst haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink85"
+    },
+    {
+        "text": [
+            "Alle, die schon mal ein Möbelstück falsch aufgebaut haben, trinken 2 Schlücke."
+        ],
+        "id": "allDrink86"
+    },
+    {
+        "text": [
+            "Alle, die schon mal im Fernsehen waren, verteilen 3 Schlücke."
+        ],
+        "id": "allDrink87"
+    },
+    {
+        "text": [
+            "Die Person mit dem kürzesten Heimweg trinkt 2 Schlücke."
+        ],
+        "id": "allDrink88"
     }
 ]
