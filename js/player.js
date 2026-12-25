@@ -1,17 +1,19 @@
+// Fragt die Namen der Spieler ab und startet das Spiel
+
 // URL-Parameter lesen
 const urlParams = new URLSearchParams(window.location.search);
-const players = parseInt(urlParams.get('players'), 10);
+const playerCount = parseInt(urlParams.get('players'), 10);
 const tableMode = urlParams.get('mode') === 'tisch';
 
 // Spieleranzahl validieren
-if (isNaN(players) || players < 2 || players > 12) {
+if (isNaN(playerCount) || playerCount < 2 || playerCount > 12) {
     document.body.innerHTML = '<div class="alert alert-danger">Ungültige Spieleranzahl!</div>';
     throw new Error('Ungültige Spieleranzahl');
 }
 
 // Spielerfelder erstellen
 const playerInputs = document.getElementById('playerInputs');
-for (let i = 1; i <= players; i++) {
+for (let i = 1; i <= playerCount; i++) {
     const inputGroup = document.createElement('div');
     inputGroup.className = 'mb-3';
     inputGroup.innerHTML = `
@@ -22,7 +24,7 @@ for (let i = 1; i <= players; i++) {
 }
 
 // Formular validieren und abschicken
-document.getElementById('playerForm').addEventListener('submit', function(event) {
+document.getElementById('playerForm').addEventListener('submit', event => {
     event.preventDefault();
 
     const names = [];
@@ -30,7 +32,7 @@ document.getElementById('playerForm').addEventListener('submit', function(event)
     const errorAlert = document.getElementById('errorAlert');
 
     // Namen sammeln und überprüfen
-    for (let i = 1; i <= players; i++) {
+    for (let i = 1; i <= playerCount; i++) {
         const input = document.getElementById(`player${i}`);
         const name = input.value.trim();
 
@@ -58,7 +60,6 @@ document.getElementById('playerForm').addEventListener('submit', function(event)
 
     // Weiter zum Spiel
     errorAlert.classList.add('d-none');
-    // Beispielsweise zu "game.html" navigieren mit den Namen als Query-Parameter
     const queryParams = new URLSearchParams();
     names.forEach((name, index) => queryParams.append(`player${index + 1}`, name));
     if (tableMode) queryParams.append('mode', 'tisch');

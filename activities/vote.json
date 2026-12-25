@@ -3,136 +3,172 @@
         "text": [
             "Abstimmung! Pizza oder Pasta? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Pizza oder Pasta?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote0",
-        "duoText": "Pizza oder Pasta?"
+        "category": "vote",
+        "id": "vote0"
     },
     {
         "text": [
             "Abstimmung! Urlaub in den Bergen oder am Strand. Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Berge oder Strand?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote1",
-        "duoText": "Berge oder Strand?"
+        "category": "vote",
+        "id": "vote1"
     },
     {
         "text": [
             "Abstimmung! Lieber blind oder taub sein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote2"
     },
     {
         "text": [
             "Abstimmung! Überlebenskampf gegen einen Wolf oder ein Wildschwein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote3"
     },
     {
         "text": [
             "Abstimmung! Mehr Freizeit oder mehr Gehalt? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Mehr Freizeit oder mehr Gehalt?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote4",
-        "duoText": "Mehr Freizeit oder mehr Gehalt?"
+        "category": "vote",
+        "id": "vote4"
     },
     {
         "text": [
             "Abstimmung! Nachwuchs steht an! Junge oder Mädchen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote5"
     },
     {
         "text": [
             "Abstimmung! Vodka Bull oder Jacky Cola? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Vodka Bull oder Jacky Cola?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote6",
-        "duoText": "Vodka Bull oder Jacky Cola?"
+        "category": "vote",
+        "id": "vote6"
     },
     {
         "text": [
             "Abstimmung! Für immer flüstern oder für immer schreien? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Für immer flüstern oder für immer schreien?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote7",
-        "duoText": "Für immer flüstern oder für immer schreien?"
+        "category": "vote",
+        "id": "vote7"
     },
     {
         "text": [
             "Abstimmung! Niemals duschen oder niemals Zähneputzen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote8"
     },
     {
         "text": [
             "Abstimmung! Eine Zombie-Apokalypse überleben oder im Mittelalter leben? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote9"
     },
     {
         "text": [
             "Abstimmung! Jeden Tag einen neuen Job haben oder für immer denselben langweiligen Job machen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote10"
     },
     {
         "text": [
             "Abstimmung! Immer Muskelkater haben oder immer einen leichten Sonnenbrand haben? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote11"
     },
     {
         "text": [
             "Abstimmung! Immer hungrig sein oder immer müde sein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Immer hungrig oder immer müde?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote12",
-        "duoText": "Immer hungrig oder immer müde?"
+        "category": "vote",
+        "id": "vote12"
     },
     {
         "text": [
             "Abstimmung! Nie wieder eine Waschmaschine oder eine Spülmaschine nutzen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote13"
     },
     {
         "text": [
             "Abstimmung! Gedanken lesen können, aber nicht abschalten können oder fliegen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Gedanken lesen oder fliegen können?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote14",
-        "duoText": "Gedanken lesen oder fliegen können?"
+        "category": "vote",
+        "id": "vote14"
     },
     {
         "text": [
             "Abstimmung! Unter Wasser atmen können oder im Dunkeln sehen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Unter Wasser atmen oder im Dunkeln sehen?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote15",
-        "duoText": "Unter Wasser atmen oder im Dunkeln sehen?"
+        "category": "vote",
+        "id": "vote15"
     },
     {
         "text": [
             "Abstimmung! Nur in die Vergangenheit reisen können oder nur in die Zukunft reisen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Reise in die Vergangenheit oder in die Zukunft?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote16",
-        "duoText": "Reise in die Vergangenheit oder in die Zukunft?"
+        "category": "vote",
+        "id": "vote16"
     },
     {
         "text": [
             "Abstimmung! Wer ist die schönste Person? ...",
             "Jede/s Hässlon ohne Stimme trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote17"
     },
     {
@@ -140,7 +176,9 @@
             "Abstimmung! Unbegrenzter Zugang zum Kino oder Essen bei McDonalds?",
             "Ronald McDonald trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote18"
     },
     {
@@ -148,155 +186,197 @@
             "Abstimmung! Superman oder Spiderman",
             "Spidy trinkt 2 Schlücke."
         ],
+        "duoText": "Superman oder Spiderman?",
+        "playersNeeded": 0,
         "multiStep": true,
-        "id": "vote19",
-        "duoText": "Superman oder Spiderman?"
+        "category": "vote",
+        "id": "vote19"
     },
     {
         "text": [
             "Abstimmung! Ein 10-fach besseres Gehör oder im Dunkeln sehen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote20"
     },
     {
         "text": [
             "Abstimmung! Nike oder Adidas? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Nike oder Adidas?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote21",
-        "duoText": "Nike oder Adidas?"
+        "category": "vote",
+        "id": "vote21"
     },
     {
         "text": [
             "Abstimmung! Lieber alle Sprachen der Welt oder mit Tieren sprechen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote22"
     },
     {
         "text": [
             "Abstimmung! Lieber nie wieder Alkohol oder nie wieder Internet? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote23"
     },
     {
         "text": [
             "Abstimmung! Ananas auf Pizza. Schmutz oder geile Kombination? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote24"
     },
     {
         "text": [
             "Abstimmung! Lieber den Browserverlauf oder das Gehalt offenlegen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote25"
     },
     {
         "text": [
             "Abstimmung! Lottogewinn: Einmalig 1 Million oder monatlich 10.000 €? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote26"
     },
     {
         "text": [
             "Abstimmung! Pommes entweder nur mit Mayo oder nur mit Ketchup? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Mayo oder Ketchup?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote27",
-        "duoText": "Mayo oder Ketchup?"
+        "category": "vote",
+        "id": "vote27"
     },
     {
         "text": [
             "Abstimmung! Kampf auf Leben und Tod gegen einen Bären oder einen Gorilla? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Kampf gegen einen Bären oder einen Gorilla?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote28",
-        "duoText": "Kampf gegen einen Bären oder einen Gorilla?"
+        "category": "vote",
+        "id": "vote28"
     },
     {
         "text": [
             "Abstimmung! Als Schauspieler in einem Horrorfilm oder einem Actionfilm mitspielen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Horrorfilm oder Actionfilm?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote29",
-        "duoText": "Horrorfilm oder Actionfilm?"
+        "category": "vote",
+        "id": "vote29"
     },
     {
         "text": [
             "Abstimmung! Jeden Tag nur noch das gleiche essen oder nie wieder dasselbe? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote30"
     },
     {
         "text": [
             "Abstimmung! Lieber nur noch barfuß laufen oder immer mit Skischuhen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote31"
     },
     {
         "text": [
             "Abstimmung! Lieber 10 Jahre in die Vergangenheit oder in die Zukunft reisen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote32"
     },
     {
         "text": [
             "Abstimmung! Zähneputzen vor oder nach dem Frühstück? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote33"
     },
     {
         "text": [
             "Abstimmung! Joko oder Klaas? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Joko oder Klaas?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote34",
-        "duoText": "Joko oder Klaas?"
+        "category": "vote",
+        "id": "vote34"
     },
     {
         "text": [
             "Abstimmung! Würdest du lieber ständig frieren oder ständig schwitzen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Ständig frieren oder ständig schwitzen?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote35",
-        "duoText": "Ständig frieren oder ständig schwitzen?"
+        "category": "vote",
+        "id": "vote35"
     },
     {
         "text": [
             "Abstimmung! Nie wieder feiern gehen oder nie wieder chillen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Nie wieder feiern oder nie wieder chillen?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote36",
-        "duoText": "Nie wieder feiern oder nie wieder chillen?"
+        "category": "vote",
+        "id": "vote36"
     },
     {
         "text": [
             "Abstimmung! Würdest du lieber 10 Enten in Menschengröße bekämpfen oder 100 Menschen in Entengröße? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote37"
     },
     {
         "text": [
             "Abstimmung! Nur noch rückwärts gehen können oder nur noch hüpfen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote38"
     },
     {
         "text": [
             "Abstimmung! Nie wieder im Bett schlafen oder nie wieder auf der Couch sitzen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": false,
+        "category": "vote",
         "id": "vote39"
     },
     {
@@ -304,16 +384,20 @@
             "Abstimmung! Lieber 1 Jahr im Knast oder auf einer einsamen Insel?",
             "Robinson Crusoe trinkt 2 Schlücke."
         ],
+        "duoText": "1 Jahr Knast oder einsame Insel?",
+        "playersNeeded": 0,
         "multiStep": true,
-        "id": "vote40",
-        "duoText": "1 Jahr Knast oder einsame Insel?"
+        "category": "vote",
+        "id": "vote40"
     },
     {
         "text": [
             "Abstimmung! Wer ist die tollpatschigste Person?",
             "Tollpatsch! Verschütte ein wenig deines Getränks und verteile 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote41"
     },
     {
@@ -321,175 +405,219 @@
             "Abstimmung! Wer ist die eitelste Person?",
             "Eitelpaket! Fahre dir einmal verführerisch durch die Haare und trinke 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote42"
     },
     {
         "text": [
-            "Abstimmung! Wer würde bei 'Wer wird Millionär' em ehesten gewinnen?",
+            "Abstimmung! Wer würde bei 'Wer wird Millionär' am ehesten gewinnen?",
             "Dagobert! Spendiere einer anderen Person einen Drink."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote43"
     },
     {
         "text": [
             "Abstimmung! Kaffee oder Tee? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Kaffee oder Tee?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote44",
-        "duoText": "Kaffee oder Tee?"
+        "category": "vote",
+        "id": "vote44"
     },
     {
         "text": [
             "Abstimmung! Hund oder Katze? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Hund oder Katze?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote45",
-        "duoText": "Hund oder Katze?"
+        "category": "vote",
+        "id": "vote45"
     },
     {
         "text": [
             "Abstimmung! Bier oder Wein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Bier oder Wein?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote46",
-        "duoText": "Bier oder Wein?"
+        "category": "vote",
+        "id": "vote46"
     },
     {
         "text": [
             "Abstimmung! Netflix-Abend oder Clubnacht? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Netflix-Abend oder Clubnacht?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote47",
-        "duoText": "Netflix-Abend oder Clubnacht?"
+        "category": "vote",
+        "id": "vote47"
     },
     {
         "text": [
             "Abstimmung! Süß oder salzig? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Süß oder salzig?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote48",
-        "duoText": "Süß oder salzig?"
+        "category": "vote",
+        "id": "vote48"
     },
     {
         "text": [
             "Abstimmung! Döner oder Burger? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Döner oder Burger?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote49",
-        "duoText": "Döner oder Burger?"
+        "category": "vote",
+        "id": "vote49"
     },
     {
         "text": [
             "Abstimmung! Android oder iPhone? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Android oder iPhone?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote50",
-        "duoText": "Android oder iPhone?"
+        "category": "vote",
+        "id": "vote50"
     },
     {
         "text": [
             "Abstimmung! Nie wieder Käse oder nie wieder Schokolade? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Nie wieder Käse oder nie wieder Schokolade?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote51",
-        "duoText": "Nie wieder Käse oder nie wieder Schokolade?"
+        "category": "vote",
+        "id": "vote51"
     },
     {
         "text": [
             "Abstimmung! Immer 10 Minuten zu spät oder immer 1 Stunde zu früh? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Immer 10 Minuten zu spät oder immer 1 Stunde zu früh?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote52",
-        "duoText": "Immer 10 Minuten zu spät oder immer 1 Stunde zu früh?"
+        "category": "vote",
+        "id": "vote52"
     },
     {
         "text": [
             "Abstimmung! Lieber jede Nachricht als Sprachnachricht oder nur noch per Brief kommunizieren? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Nur noch Sprachnachrichten oder nur noch Briefe?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote53",
-        "duoText": "Nur noch Sprachnachrichten oder nur noch Briefe?"
+        "category": "vote",
+        "id": "vote53"
     },
     {
         "text": [
             "Abstimmung! Unsichtbar sein oder die Zeit anhalten können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Unsichtbar sein oder die Zeit anhalten können?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote54",
-        "duoText": "Unsichtbar sein oder die Zeit anhalten können?"
+        "category": "vote",
+        "id": "vote54"
     },
     {
         "text": [
             "Abstimmung! Nur noch kalt duschen oder nur noch kalt essen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Nur noch kalt duschen oder nur noch kalt essen?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote55",
-        "duoText": "Nur noch kalt duschen oder nur noch kalt essen?"
+        "category": "vote",
+        "id": "vote55"
     },
     {
         "text": [
             "Abstimmung! Eine Woche ohne Handy oder eine Woche ohne Bett? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Eine Woche ohne Handy oder eine Woche ohne Bett?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote56",
-        "duoText": "Eine Woche ohne Handy oder eine Woche ohne Bett?"
+        "category": "vote",
+        "id": "vote56"
     },
     {
         "text": [
             "Abstimmung! Den eigenen Todestag kennen oder die eigene Todesursache? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Todestag oder Todesursache kennen?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote57",
-        "duoText": "Todestag oder Todesursache kennen?"
+        "category": "vote",
+        "id": "vote57"
     },
     {
         "text": [
             "Abstimmung! Lieber berühmt und pleite oder reich und unbekannt? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Berühmt und pleite oder reich und unbekannt?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote58",
-        "duoText": "Berühmt und pleite oder reich und unbekannt?"
+        "category": "vote",
+        "id": "vote58"
     },
     {
         "text": [
             "Abstimmung! Jeden Tag den gleichen Song hören oder nie wieder Musik? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Jeden Tag der gleiche Song oder nie wieder Musik?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote59",
-        "duoText": "Jeden Tag der gleiche Song oder nie wieder Musik?"
+        "category": "vote",
+        "id": "vote59"
     },
     {
         "text": [
             "Abstimmung! Für immer Sommer oder für immer Winter? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Für immer Sommer oder für immer Winter?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote60",
-        "duoText": "Für immer Sommer oder für immer Winter?"
+        "category": "vote",
+        "id": "vote60"
     },
     {
         "text": [
             "Abstimmung! Lieber mit den Eltern in den Urlaub oder mit dem Chef? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Urlaub mit den Eltern oder mit dem Chef?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote61",
-        "duoText": "Urlaub mit den Eltern oder mit dem Chef?"
+        "category": "vote",
+        "id": "vote61"
     },
     {
         "text": [
             "Abstimmung! Lieber beim Singen oder beim Tanzen gefilmt werden? Die Minderheit trinkt 2 Schlücke."
         ],
+        "duoText": "Beim Singen oder beim Tanzen gefilmt werden?",
+        "playersNeeded": 0,
         "multiStep": false,
-        "id": "vote62",
-        "duoText": "Beim Singen oder beim Tanzen gefilmt werden?"
+        "category": "vote",
+        "id": "vote62"
     },
     {
         "text": [
             "Abstimmung! Wer würde als Erstes im Dschungelcamp landen?",
             "Holt sie hier raus! Der Star trinkt 2 Schlücke."
         ],
+        "playersNeeded": 0,
         "multiStep": true,
+        "category": "vote",
         "id": "vote63"
     }
 ]

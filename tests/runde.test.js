@@ -1,32 +1,22 @@
 // Prüft, wie js/deck.js eine Runde zusammenstellt. Starten mit: npm test
 
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const path = require('node:path');
-const vm = require('node:vm');
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {
+    adaptRound, createRound, drawCards, fillBlanks, hasSameCategoryInARow, mergePlayedIds, replacePlaceholders, shuffle
+} from '../js/deck.js';
+import { loadAllCards } from './helpers.js';
 
-const ROOT = path.join(__dirname, '..');
 const REPEATS = 300; // Zufall: jede Eigenschaft muss in vielen Runden gelten
-
-const context = vm.createContext({
-    console,
-    fetch: async url => ({ ok: true, json: async () => JSON.parse(fs.readFileSync(url, 'utf8')) })
-});
-for (const file of ['cards.js', 'deck.js']) {
-    vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', file), 'utf8'), context);
-}
-const { ensureCategoryDistribution, hasSameCategoryInARow, mergePlayedIds, shuffle } = context;
-const loading = context.loadCards(path.join(ROOT, 'activities') + path.sep).then(result => result.cards);
+const cards = await loadAllCards();
 
 const SETTINGS = [2, 3, 5, 12].flatMap(playerCount =>
     [false, true].map(tableMode => ({ playerCount, tableMode }))
 );
 
-async function forManyRounds(check) {
-    const cards = await loading;
+function forManyRounds(check) {
     for (const settings of SETTINGS) {
-        for (let i = 0; i < REPEATS; i++) check(ensureCategoryDistribution(cards, settings), settings);
+        for (let i = 0; i < REPEATS; i++) check(createRound(cards, settings), settings);
     }
 }
 
@@ -56,12 +46,11 @@ test('eine Trinkregel beginnt nie die Runde und wird nach 5 Positionen aufgehobe
     assert.equal(round[end].text[0], round[start].text[1]);
 }));
 
-test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', async () => {
-    const cards = await loading;
+test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
     for (const settings of SETTINGS) {
         let playedIds = [];
         for (let i = 0; i < 40; i++) {
-            const round = ensureCategoryDistribution(cards, { ...settings, playedIds });
+            const round = createRound(cards, { ...settings, playedIds });
             assert.equal(round.length, 21, `Runde ${i + 1}`);
             playedIds = mergePlayedIds(round, playedIds);
         }
@@ -69,9 +58,22 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', async () => 
     }
 });
 
+// Fehlt eine Kategorie in categoryCounts(), erscheinen ihre Karten nie
+test('jede Kategorie kommt im Spiel vor', () => {
+    const played = new Set();
+    forManyRounds(round => round.forEach(card => played.add(card.category)));
+    const missing = [...new Set(cards.map(card => card.category))].filter(category => !played.has(category));
+    assert.deepEqual(missing, []);
+});
+
+test('jedes X wird der Reihe nach durch einen Namen ersetzt, auch wenn ein Name ein X enthält', () => {
+    assert.equal(replacePlaceholders('X gegen X', ['Xaver', 'Mia']), 'Xaver gegen Mia');
+    assert.equal(replacePlaceholders('X gegen X', ['Mia']), 'Mia gegen X');
+});
+
 test('Karten wiederholen sich erst, wenn ihre Kategorie durchgespielt ist, und dann die älteste zuerst', () => {
     const cards = ['a', 'b', 'c', 'd'].map(id => ({ id }));
-    const draw = (count, playedIds) => context.drawCards(cards, count, playedIds).map(card => card.id).join();
+    const draw = (count, playedIds) => drawCards(cards, count, playedIds).map(card => card.id).join();
     assert.equal(draw(1, ['c', 'b', 'a']), 'd');
     assert.equal(draw(2, ['c', 'b', 'a']), 'd,a');
     assert.equal(draw(2, ['d', 'c', 'b', 'a']), 'a,b');
@@ -93,13 +95,12 @@ test('Mischen ist fair und verändert die Vorlage nicht', () => {
 });
 
 // Passt Runden an jeder Stelle von einer Spielerzahl auf eine andere an
-async function forManyChanges(from, to, check) {
-    const cards = await loading;
+function forManyChanges(from, to, check) {
     for (const tableMode of [false, true]) {
         for (let i = 0; i < REPEATS; i++) {
-            const round = ensureCategoryDistribution(cards, { playerCount: from, tableMode });
+            const round = createRound(cards, { playerCount: from, tableMode });
             const nextIndex = i % (round.length + 1);
-            const adapted = context.adaptRound(round, nextIndex, cards, { playerCount: to, tableMode });
+            const adapted = adaptRound(round, nextIndex, cards, { playerCount: to, tableMode });
             check({ round, nextIndex, adapted, tableMode });
         }
     }
@@ -139,7 +140,7 @@ test('Lücken bekommen erst dann wieder denselben Inhalt, wenn alle dran waren',
     const texts = [];
     let used = [];
     for (let i = 0; i < 6; i++) {
-        const filled = context.fillBlanks(card, [], used);
+        const filled = fillBlanks(card, [], used);
         texts.push(filled.text);
         used = filled.used;
     }
@@ -147,12 +148,11 @@ test('Lücken bekommen erst dann wieder denselben Inhalt, wenn alle dran waren',
     assert.deepEqual(texts.slice(3), texts.slice(0, 3));
 });
 
-test('jede Lücke in den echten Karten wird gefüllt', async () => {
-    const cards = await loading;
+test('jede Lücke in den echten Karten wird gefüllt', () => {
     const withBlanks = cards.filter(card => card.text && card.text[0].includes('{'));
     assert.ok(withBlanks.length >= 3);
     for (const card of withBlanks) {
-        const { text, used } = context.fillBlanks(card, cards, []);
+        const { text, used } = fillBlanks(card, cards, []);
         assert.ok(!/[{}]|undefined/.test(text), text);
         assert.equal(used.length, card.text[0].includes('{fragen}') ? 3 : 1);
     }

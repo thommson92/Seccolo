@@ -1,10 +1,9 @@
 // Stellt eine Runde zusammen. Greift nicht auf die Seite zu und ist deshalb testbar.
 
-const ROUND_SIZE = 20;
 const DRINK_RULE_DURATION = 5; // So viele Positionen später wird eine Trinkregel aufgehoben
 
 // Mischt fair (Fisher-Yates) und lässt die übergebene Liste unverändert
-function shuffle(items) {
+export function shuffle(items) {
     const shuffled = [...items];
     for (let i = shuffled.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -13,7 +12,7 @@ function shuffle(items) {
     return shuffled;
 }
 
-function hasSameCategoryInARow(cards) {
+export function hasSameCategoryInARow(cards) {
     return cards.some((card, i) => i > 0 && card.category === cards[i - 1].category);
 }
 
@@ -30,7 +29,7 @@ function shuffleWithCategoryConstraint(cards) {
 
 // Zieht zufällige Karten, zuerst ungespielte. Reichen die nicht, kommen die Karten
 // zurück, die am längsten nicht dran waren. playedIds beginnt mit den neuesten.
-function drawCards(cards, count, playedIds) {
+export function drawCards(cards, count, playedIds) {
     const unplayed = shuffle(cards.filter(card => !playedIds.includes(card.id)));
     const oldestFirst = cards
         .filter(card => playedIds.includes(card.id))
@@ -52,7 +51,7 @@ const BLANKS = {
 
 // Füllt die Lücken einer Karte zufällig. usedOptions beginnt mit den zuletzt benutzten Inhalten,
 // damit dieselbe Karte in einer späteren Runde einen anderen Inhalt bekommt.
-function fillBlanks(card, cards, usedOptions) {
+export function fillBlanks(card, cards, usedOptions) {
     let text = card.text[0];
     let used = usedOptions;
     for (const [blank, { count, options }] of Object.entries(BLANKS)) {
@@ -65,68 +64,63 @@ function fillBlanks(card, cards, usedOptions) {
     return { text, used };
 }
 
-// Wählt aus jeder Kategorie eine feste Anzahl Karten und bringt sie in eine Reihenfolge
-function ensureCategoryDistribution(allCards, { playerCount, tableMode = false, playedIds = [], amount = ROUND_SIZE }) {
-    const cards = allCards.filter(card =>
-        playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
-    );
-
-    // Kategorien und deren Anzahl definieren
-    const categoryRequirements = {
-        'allDrink' : Math.round(0.1*amount),
-        'single' : Math.round(0.1*amount),
-        'koffer': Math.round(0.05*amount),
-        'vote' : Math.round(0.1*amount),
-        'singlePlayerActivity' : Math.round(0.1*amount),
-        'aufdieEins' : Math.round(0.05*amount),
-        'sprichwort' : Math.round(0.1*amount),
-        'singlePlayerSatzbildung' : Math.round(0.05*amount),
-        'categories' : Math.round(0.1*amount),
-        'allPlayerActivity' : Math.round(0.1*amount),
-        'drinkRules' : Math.round(0.05*amount)
+// Wie viele Karten jeder Kategorie eine Runde enthält. Zusammen sind es immer 20,
+// dazu kommt die Karte, die die Trinkregel wieder aufhebt.
+function categoryCounts({ playerCount, tableMode }) {
+    const counts = {
+        allDrink: 2,
+        single: 2,
+        koffer: 1,
+        vote: 2,
+        singlePlayerActivity: 2,
+        aufdieEins: 1,
+        sprichwort: 2,
+        singlePlayerSatzbildung: 1,
+        categories: 1,
+        bombe: 1,
+        allPlayerActivity: 2,
+        doublePlayerActivity: 2,
+        drinkRules: 1
     };
-
-    // Bomben nutzen geeignete Kategorien und ersetzen dafür eine Kategorie-Karte
-    const bombs = pickBombs(cards, Math.round(0.05*amount), playedIds);
-    const bombIds = bombs.map(bomb => bomb.id);
-    categoryRequirements.categories -= bombs.length;
-
-    // Imposter ersetzt ein Sprichwort, braucht aber mindestens 3 Spieler
-    if (playerCount >= 3) {
-        categoryRequirements.imposter = Math.round(0.05*amount);
-        categoryRequirements.sprichwort -= categoryRequirements.imposter;
-    }
 
     // Am Tisch ersetzen Tischkarten einen Teil der Einzelaufgaben und Trinkkarten
     if (tableMode) {
-        categoryRequirements.tableActivity = Math.round(0.1*amount);
-        categoryRequirements.singlePlayerActivity = Math.round(0.05*amount);
-        categoryRequirements.allDrink = Math.round(0.05*amount);
+        counts.tableActivity = 2;
+        counts.singlePlayerActivity = 1;
+        counts.allDrink = 1;
     }
 
-    // Aufgaben für drei gibt es erst ab 3 Spielern
-    if (playerCount === 2) {
-        categoryRequirements.doublePlayerActivity = Math.round(0.1*amount);
-    } else {
-        categoryRequirements.doublePlayerActivity = Math.round(0.1*amount);
-        categoryRequirements.tripplePlayerActivity = Math.round(0.1*amount);
-
-        // Dafür entfallen zwei einfache Trinkkarten. Am Tisch gibt es nur drei davon,
-        // dort bleibt zufällig eine der beiden Arten übrig.
-        categoryRequirements.allDrink = Math.round(0.05*amount);
-        categoryRequirements.single = Math.round(0.05*amount);
-        if (tableMode) categoryRequirements[Math.random() < 0.5 ? 'allDrink' : 'single'] = 0;
+    // Ab 3 Spielern ersetzt Imposter ein Sprichwort, und zwei Aufgaben für drei ersetzen
+    // zwei einfache Trinkkarten. Am Tisch gibt es nur drei davon, dort bleibt zufällig
+    // eine der beiden Arten übrig.
+    if (playerCount >= 3) {
+        counts.imposter = 1;
+        counts.sprichwort = 1;
+        counts.tripplePlayerActivity = 2;
+        counts.allDrink = 1;
+        counts.single = 1;
+        if (tableMode) counts[Math.random() < 0.5 ? 'allDrink' : 'single'] = 0;
     }
 
-    const regularCards = [...bombs];
-    const drinkRules = [];
-    for (const [category, count] of Object.entries(categoryRequirements)) {
-        const candidates = cards.filter(card => card.category === category && !bombIds.includes(card.id));
-        const drawn = drawCards(candidates, count, playedIds);
-        (category === 'drinkRules' ? drinkRules : regularCards).push(...drawn);
-    }
+    return counts;
+}
 
-    return addDrinkRules(shuffleWithCategoryConstraint(regularCards), drinkRules);
+// Wählt aus jeder Kategorie eine feste Anzahl Karten und bringt sie in eine Reihenfolge
+export function createRound(allCards, { playerCount, tableMode = false, playedIds = [] }) {
+    const cards = allCards.filter(card =>
+        playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
+    );
+    const { bombe, drinkRules, ...regularCounts } = categoryCounts({ playerCount, tableMode });
+
+    // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
+    const bombs = pickBombs(cards, bombe, playedIds);
+    const bombIds = bombs.map(bomb => bomb.id);
+    const draw = (category, count) => drawCards(
+        cards.filter(card => card.category === category && !bombIds.includes(card.id)), count, playedIds
+    );
+
+    const regularCards = Object.entries(regularCounts).flatMap(([category, count]) => draw(category, count));
+    return addDrinkRules(shuffleWithCategoryConstraint([...bombs, ...regularCards]), draw('drinkRules', drinkRules));
 }
 
 // Streut Trinkregeln ein, nie an erster Stelle, und hebt sie einige Karten später wieder auf
@@ -153,7 +147,7 @@ const TWO_PLAYER_SUBSTITUTES = {
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
 // gespielt und bleiben, ebenso Länge der Runde und Position der Trinkregeln.
-function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
+export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
     const fits = card => playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
     const adapted = [...round];
     let changed = false;
@@ -209,6 +203,14 @@ function reshuffleUpcoming(round, nextIndex) {
 }
 
 // Setzt die Karten dieser Runde an den Anfang der gespielten, jede ID nur einmal
-function mergePlayedIds(round, playedIds) {
+export function mergePlayedIds(round, playedIds) {
     return [...new Set([...round.map(card => card.id), ...playedIds])];
+}
+
+// Ersetzt jedes große X im Text der Reihe nach durch einen Spielernamen
+export function replacePlaceholders(text, selectedPlayers) {
+    let index = 0;
+    return text.replace(/X/g, placeholder =>
+        index < selectedPlayers.length ? selectedPlayers[index++] : placeholder
+    );
 }

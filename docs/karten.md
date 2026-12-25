@@ -18,7 +18,6 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
     "playersNeeded": 1,
     "multiStep": false,
     "category": "koffer",
-    "endAfterRows": 0,
     "id": "koffer25"
 }
 ```
@@ -29,7 +28,6 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `playersNeeded` | Wie viele Spieler ausgelost werden. Mindestens so viele wie `X` in einem Text |
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
-| `endAfterRows` | Wird zurzeit nicht ausgewertet. Wert der Nachbarkarten übernehmen |
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
 | `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
@@ -59,7 +57,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 37 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 52 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 44 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
@@ -68,7 +66,6 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
-| `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
 | `single.json` | `single` | Trinkkarten für eine Person | 31 |
@@ -76,12 +73,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 25.12.2026: 786 Einträge, davon 785 geladen. 21 Karten haben `needsSpace`.
+Stand 25.12.2026: 786 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
-- **Kurzform:** In `activitySingle.json`, `allDrink.json` und `categories.json` genügen `text` und `id`, in `vote.json` zusätzlich `multiStep`. Den Rest ergänzt `prepareArray()` in `js/cards.js`.
-- **Imposter-Wörter** haben keinen `text`, sondern nur `word`, `topic` und `id`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
+- **Ein Format für alle Dateien:** `playersNeeded`, `multiStep`, `category` und `id` stehen in jeder Karte. Unbekannte Angaben meldet `npm test`.
+- **Imposter-Wörter** haben keinen `text`, sondern `word` und `topic`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
-- **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `ensureCategoryDistribution()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Eine vergessene Datei meldet `npm test`, einen fehlenden Anteil nicht.
+- **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`.

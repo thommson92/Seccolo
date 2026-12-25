@@ -1,43 +1,22 @@
 // Prüft alle Karten in activities/. Starten mit: npm test
-//
-// Die Karten werden über das echte js/cards.js geladen. So gelten hier dieselbe
-// Dateiliste und dieselben ergänzten Angaben (prepareArray) wie im Spiel.
 
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const path = require('node:path');
-const vm = require('node:vm');
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { CARD_FILES } from '../js/cards.js';
+import { CARD_DIR, loadAllCards, readCardFile } from './helpers.js';
 
-const ROOT = path.join(__dirname, '..');
-const CARD_DIR = path.join(ROOT, 'activities');
+const cards = await loadAllCards();
 
-// Dateien, die das Spiel absichtlich (noch) nicht lädt
-const NOT_LOADED = ['kettenBildung.json'];
-
-// Führt js/cards.js ohne Browser aus und gibt zurück, was es geladen hat
-async function loadCardsLikeTheGame() {
-    const loadedFiles = [];
-    const errors = [];
-    const context = vm.createContext({
-        console: { error: (...args) => errors.push(args.join(' ')) },
-        fetch: async url => {
-            loadedFiles.push(path.basename(url));
-            const content = fs.readFileSync(url, 'utf8');
-            return { ok: true, json: async () => JSON.parse(content) };
-        }
-    });
-    vm.runInContext(fs.readFileSync(path.join(ROOT, 'js/cards.js'), 'utf8'), context);
-    const { cards } = await context.loadCards(CARD_DIR + path.sep);
-    // Über JSON, damit die Objekte aus derselben Umgebung stammen wie die Tests
-    return { cards: JSON.parse(JSON.stringify(cards)), loadedFiles, errors };
-}
-
-const loading = loadCardsLikeTheGame();
+// Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
+const KNOWN_FIELDS = [
+    'text', 'word', 'topic', 'variants', 'bombText', 'duoText', 'playersNeeded',
+    'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
+];
 
 // Sammelt alle Verstöße, damit ein Lauf jede fehlerhafte Karte nennt
-async function checkCards(findProblem) {
-    const { cards } = await loading;
+function checkCards(findProblem) {
     const problems = cards
         .map(card => [card.id, findProblem(card)])
         .filter(([, problem]) => problem)
@@ -51,23 +30,17 @@ function findDuplicates(values) {
 
 const countPlaceholders = text => (text.match(/X/g) || []).length;
 
-test('alle Kartendateien lassen sich laden', async () => {
-    const { cards, errors } = await loading;
-    assert.deepEqual(errors, []);
-    assert.ok(cards.length > 0);
-});
-
-test('jede Datei in activities/ wird vom Spiel geladen', async () => {
-    const { loadedFiles } = await loading;
+test('jede Datei in activities/ wird vom Spiel geladen', () => {
     const files = fs.readdirSync(CARD_DIR).filter(file => file.endsWith('.json'));
-    const forgotten = files.filter(file => !loadedFiles.includes(file) && !NOT_LOADED.includes(file));
-    assert.deepEqual(forgotten, []);
+    assert.deepEqual([...CARD_FILES].sort(), files.sort());
 });
 
 test('jede Karte hat gültige Pflichtangaben', () => checkCards(card => {
     if (!Number.isInteger(card.playersNeeded) || card.playersNeeded < 0) return 'playersNeeded fehlt oder ist ungültig';
     if (typeof card.multiStep !== 'boolean') return 'multiStep muss true oder false sein';
     if (!card.category) return 'category fehlt';
+    const unknown = Object.keys(card).filter(field => !KNOWN_FIELDS.includes(field));
+    if (unknown.length) return `unbekannte Angabe ${unknown.join(', ')}`;
 }));
 
 test('jede Karte hat einen Inhalt', () => checkCards(card => {
@@ -109,26 +82,22 @@ test('Lücken im Text lassen sich füllen', () => checkCards(card => {
     if (options.some(option => option.includes('X'))) return 'ein X in bombText, duoText oder variants würde durch einen Namen ersetzt';
 }));
 
-test('jede ID ist eindeutig', async () => {
-    const { cards } = await loading;
+test('jede ID ist eindeutig', () => {
     assert.deepEqual(findDuplicates(cards.map(card => card.id)), []);
 });
 
-test('jeder Karteninhalt kommt nur einmal vor', async () => {
-    const { cards } = await loading;
+test('jeder Karteninhalt kommt nur einmal vor', () => {
     assert.deepEqual(findDuplicates(cards.map(card => JSON.stringify(card.text ?? card.word))), []);
 });
 
 // Ein Tippfehler in der Kategorie führt sonst dazu, dass die Karte nie gezogen wird
-test('ID und Kategorie passen zur Datei', async () => {
-    const { cards, loadedFiles } = await loading;
-    const cardById = new Map(cards.map(card => [card.id, card]));
-    for (const file of loadedFiles) {
+test('ID und Kategorie passen zur Datei', () => {
+    for (const file of CARD_FILES) {
         const name = path.basename(file, '.json');
-        const ids = JSON.parse(fs.readFileSync(path.join(CARD_DIR, file), 'utf8')).map(card => card.id);
-        const wrongIds = ids.filter(id => !new RegExp(`^${name}\\d+$`).test(id));
+        const fileCards = readCardFile(file);
+        const wrongIds = fileCards.map(card => card.id).filter(id => !new RegExp(`^${name}\\d+$`).test(id));
         assert.deepEqual(wrongIds, [], `IDs in ${file} müssen aus "${name}" und einer Nummer bestehen`);
-        const categories = [...new Set(ids.map(id => cardById.get(id).category))];
+        const categories = [...new Set(fileCards.map(card => card.category))];
         assert.equal(categories.length, 1, `${file} enthält mehrere Kategorien: ${categories.join(', ')}`);
     }
 });

@@ -7,7 +7,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules0"
     },
     {
@@ -18,7 +17,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules1"
     },
     {
@@ -29,7 +27,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules2"
     },
     {
@@ -40,7 +37,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules3"
     },
     {
@@ -51,7 +47,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules4"
     },
     {
@@ -62,7 +57,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules5"
     },
     {
@@ -73,7 +67,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules6"
     },
     {
@@ -84,7 +77,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules7"
     },
     {
@@ -95,7 +87,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules8"
     },
     {
@@ -106,7 +97,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules9"
     },
     {
@@ -117,7 +107,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules10"
     },
     {
@@ -128,7 +117,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules11"
     },
     {
@@ -139,7 +127,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules12"
     },
     {
@@ -150,7 +137,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules13"
     },
     {
@@ -161,7 +147,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules14"
     },
     {
@@ -172,7 +157,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules15"
     },
     {
@@ -183,7 +167,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules16"
     },
     {
@@ -194,7 +177,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules17"
     },
     {
@@ -205,7 +187,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules18"
     },
     {
@@ -216,7 +197,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules19"
     },
     {
@@ -227,7 +207,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules20"
     },
     {
@@ -238,7 +217,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules21"
     },
     {
@@ -249,7 +227,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "drinkRules",
-        "endAfterRows": 5,
         "id": "drinkRules22"
     }
 ]
