@@ -227,5 +227,106 @@
         "category": "tripplePlayerActivity",
         "endAfterRows": 0,
         "id": "activitiesTripple21"
+    },
+    {
+        "text": [
+            "Reimduell! X gibt ein Wort vor. X und X reimen abwechselnd darauf. Wer zuerst nicht weiterweiß, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple22"
+    },
+    {
+        "text": [
+            "Gefühlsecht! X nennt eine Stimmung. X und X sagen darin nacheinander: {variante} Wer weniger überzeugt, trinkt 2 Schlücke."
+        ],
+        "variants": [
+            "'Wer hat meinen Joghurt gegessen?'",
+            "'Der Aufzug ist schon wieder kaputt.'",
+            "'Ich glaube, das ist nicht mein Hund.'",
+            "'Schatz, wir müssen reden.'",
+            "'Haben Sie eine Payback-Karte?'",
+            "'Die Pizza ist da.'",
+            "'Morgen fange ich mit Sport an.'",
+            "'Wo ist eigentlich mein Handy?'"
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple23"
+    },
+    {
+        "text": [
+            "X stelle eine Schätzfrage, deren Antwort du kennst. X und X schätzen. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple24"
+    },
+    {
+        "text": [
+            "Schere-Stein-Papier zu dritt! X, X und X spielt, bis eine Person allein verliert. Sie trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple25"
+    },
+    {
+        "text": [
+            "X, X und X sagt auf 3 gleichzeitig eine Farbe. Sagt ihr alle dieselbe, verteilt ihr zusammen 6 Schlücke, sonst trinkt jeder 1 Schluck."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple26"
+    },
+    {
+        "text": [
+            "Werbepause! X nennt einen Gegenstand. X und X verkaufen ihn jeweils 15 Sekunden lang. Wer schlechter wirbt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple27"
+    },
+    {
+        "text": [
+            "X summe ein Lied. X und X raten um die Wette. Wer es zuerst errät, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple28"
+    },
+    {
+        "text": [
+            "X, X und X findet in 30 Sekunden drei Dinge, die ihr alle gemeinsam habt. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple29"
+    },
+    {
+        "text": [
+            "X schließe die Augen. Eine der beiden Personen neben dir tippt dir auf die Schulter. Errätst du, wer es war, trinkt diese Person 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesTripple30"
     }
 ]

@@ -266,5 +266,123 @@
         "category": "allPlayerActivity",
         "endAfterRows": 0,
         "id": "activitiesAll25"
+    },
+    {
+        "text": [
+            "Alle zeigen auf 3 auf die Person, die am ehesten im Gefängnis landet. Jeder trinkt so viele Schlücke, wie Finger auf ihn zeigen."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesAll26"
+    },
+    {
+        "text": [
+            "Alle zeigen auf 3 auf die Person, die zuletzt nach Hause geht. Jeder trinkt so viele Schlücke, wie Finger auf ihn zeigen."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesAll27"
+    },
+    {
+        "text": [
+            "Jeder zeigt auf 3 mit den Fingern eine Zahl von 1 bis 5. Wer eine Zahl zeigt, die sonst niemand hat, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll28"
+    },
+    {
+        "text": [
+            "X nenne einen Buchstaben. Wer zuerst eine Stadt, ein Land oder einen Fluss damit nennt, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll29"
+    },
+    {
+        "text": [
+            "X gegen alle! Denke an eine Zahl zwischen 1 und 20. Reihum rät jeder genau einmal, du sagst nur 'höher' oder 'niedriger'. Trifft jemand die Zahl, trinkst du 3 Schlücke. Sonst trinken alle anderen 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesAll30"
+    },
+    {
+        "text": [
+            "Alle summen 30 Sekunden lang gleichzeitig ein Lied ihrer Wahl. X nenne danach zwei davon. Gelingt es dir, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesAll31"
+    },
+    {
+        "text": [
+            "Reihum zählt jeder eine Sache auf, die er heute gelernt hat. X beginnt. Wem nichts einfällt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll32"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "minPlayers": 3,
+        "id": "activitiesAll33"
+    },
+    {
+        "text": [
+            "Nennt reihum euer Sternzeichen ...",
+            "Löwen und Skorpione trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": true,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll34"
+    },
+    {
+        "text": [
+            "Wählt reihum: Frühaufsteher oder Langschläfer? ...",
+            "Frühaufsteher trinken 2 Schlücke, damit sie morgen auch mal ausschlafen."
+        ],
+        "playersNeeded": 0,
+        "multiStep": true,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll35"
+    },
+    {
+        "text": [
+            "Nennt reihum die letzte Ziffer eurer Handynummer ...",
+            "Wer eine 0, 3 oder 7 hat, trinkt 2 Schlücke. Bei einer 5 verteilst du sie."
+        ],
+        "playersNeeded": 0,
+        "multiStep": true,
+        "category": "allPlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesAll36"
     }
 ]

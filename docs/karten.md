@@ -7,7 +7,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 1. Passende Datei aus der Tabelle unten wählen.
 2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
 3. Text ändern.
-4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer15` nach `koffer14`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer25` nach `koffer24`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
 5. `npm test` ausführen. Die Prüfung meldet zum Beispiel fehlende Angaben, doppelte IDs oder Texte und zu wenige Spieler für die `X` im Text. Ungeprüft würde eine Datei mit ungültigem JSON beim Laden komplett übersprungen.
 
 ## Felder
@@ -19,7 +19,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
     "multiStep": false,
     "category": "koffer",
     "endAfterRows": 0,
-    "id": "koffer15"
+    "id": "koffer25"
 }
 ```
 
@@ -59,24 +59,24 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 26 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 36 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 22 |
-| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 34 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 37 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 45 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 31 |
+| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 42 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 75 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 21 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 44 davon auch als Bombe | 104 |
-| `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 12 |
+| `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 64 |
 | `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
-| `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 15 |
-| `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 12 |
-| `single.json` | `single` | Trinkkarten für eine Person | 16 |
+| `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
+| `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
+| `single.json` | `single` | Trinkkarten für eine Person | 31 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 61 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 20 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 44 |
 
-Stand 25.12.2026: 563 Einträge, davon 562 geladen. 19 Karten haben `needsSpace`.
+Stand 25.12.2026: 664 Einträge, davon 663 geladen. 20 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

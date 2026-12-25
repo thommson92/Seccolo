@@ -148,5 +148,105 @@
         "category": "koffer",
         "endAfterRows": 0,
         "id": "koffer14"
+    },
+    {
+        "text": [
+            "Ich packe meinen Festivalrucksack und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer15"
+    },
+    {
+        "text": [
+            "Ich packe meine Handtasche und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer16"
+    },
+    {
+        "text": [
+            "Ich packe mein Raumschiff und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer17"
+    },
+    {
+        "text": [
+            "Ich packe meine Schatztruhe und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer18"
+    },
+    {
+        "text": [
+            "Ich packe meinen Umzugskarton und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer19"
+    },
+    {
+        "text": [
+            "Ich packe meinen Kühlschrank und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer20"
+    },
+    {
+        "text": [
+            "Ich packe meine Badewanne und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer21"
+    },
+    {
+        "text": [
+            "Ich packe meinen Bollerwagen und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer22"
+    },
+    {
+        "text": [
+            "Ich packe meinen Fluchtwagen und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer23"
+    },
+    {
+        "text": [
+            "Ich gehe in die Bar und bestelle ... X beginnt. Reihum werden alle Getränke wiederholt und eines ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "endAfterRows": 0,
+        "id": "koffer24"
     }
 ]
