@@ -6,7 +6,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung0"
     },
     {
@@ -16,7 +15,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung1"
     },
     {
@@ -26,7 +24,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung2"
     },
     {
@@ -36,7 +33,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung3"
     },
     {
@@ -46,7 +42,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung4"
     },
     {
@@ -56,7 +51,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung5"
     },
     {
@@ -66,7 +60,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung6"
     },
     {
@@ -76,7 +69,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung7"
     },
     {
@@ -86,7 +78,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung8"
     },
     {
@@ -96,7 +87,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung9"
     },
     {
@@ -106,7 +96,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung10"
     },
     {
@@ -116,7 +105,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung11"
     },
     {
@@ -126,7 +114,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung12"
     },
     {
@@ -136,7 +123,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung13"
     },
     {
@@ -146,7 +132,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung14"
     },
     {
@@ -156,7 +141,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung15"
     },
     {
@@ -166,7 +150,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung16"
     },
     {
@@ -176,7 +159,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung17"
     },
     {
@@ -186,7 +168,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung18"
     },
     {
@@ -196,7 +177,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung19"
     },
     {
@@ -206,7 +186,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung20"
     },
     {
@@ -216,7 +195,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung21"
     },
     {
@@ -226,7 +204,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung22"
     },
     {
@@ -236,7 +213,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung23"
     },
     {
@@ -246,7 +222,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung24"
     },
     {
@@ -256,7 +231,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung25"
     },
     {
@@ -266,7 +240,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung26"
     },
     {
@@ -276,7 +249,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung27"
     },
     {
@@ -286,7 +258,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung28"
     },
     {
@@ -296,7 +267,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung29"
     },
     {
@@ -306,7 +276,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung30"
     },
     {
@@ -316,7 +285,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
-        "endAfterRows": 0,
         "id": "satzbildung31"
     }
 ]

@@ -6,7 +6,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins0"
     },
     {
@@ -16,7 +15,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins1"
     },
     {
@@ -26,7 +24,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins2"
     },
     {
@@ -36,7 +33,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins3"
     },
     {
@@ -46,7 +42,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins4"
     },
     {
@@ -56,7 +51,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins5"
     },
     {
@@ -66,7 +60,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins6"
     },
     {
@@ -76,7 +69,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins7"
     },
     {
@@ -86,7 +78,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins8"
     },
     {
@@ -96,7 +87,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins9"
     },
     {
@@ -106,7 +96,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins10"
     },
     {
@@ -116,7 +105,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins11"
     },
     {
@@ -126,17 +114,15 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins12"
     },
     {
         "text": [
-            "X welches Süßigkeit setzt du auf die 1? Wer dieser Süßigkeit nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+            "X welche Süßigkeit setzt du auf die 1? Wer dieser Süßigkeit nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins13"
     },
     {
@@ -146,7 +132,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins14"
     },
     {
@@ -156,7 +141,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins15"
     },
     {
@@ -166,7 +150,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins16"
     },
     {
@@ -176,7 +159,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins17"
     },
     {
@@ -186,7 +168,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins18"
     },
     {
@@ -196,7 +177,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins19"
     },
     {
@@ -206,177 +186,159 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins20"
     },
     {
         "text": [
             "X welche Pizza setzt du auf die 1? Wer dieser Pizza nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins21"
     },
     {
         "text": [
             "X welche Eissorte setzt du auf die 1? Wer dieser Sorte nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins22"
     },
     {
         "text": [
             "X welchen Käse setzt du auf die 1? Wer diesem Käse nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins23"
     },
     {
         "text": [
             "X welches Fast-Food-Restaurant setzt du auf die 1? Wer diesem Restaurant nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins24"
     },
     {
         "text": [
             "X welche Jahreszeit setzt du auf die 1? Wer dieser Jahreszeit nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins25"
     },
     {
         "text": [
             "X welche deutsche Stadt setzt du auf die 1? Wer dieser Stadt nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins26"
     },
     {
         "text": [
             "X welchen Partysong setzt du auf die 1? Wer diesem Song nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins27"
     },
     {
         "text": [
             "X welche Band setzt du auf die 1? Wer dieser Band nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins28"
     },
     {
         "text": [
             "X welchen Disneyfilm setzt du auf die 1? Wer diesem Film nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins29"
     },
     {
         "text": [
             "X welches Brettspiel setzt du auf die 1? Wer diesem Spiel nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins30"
     },
     {
         "text": [
             "X welche Automarke setzt du auf die 1? Wer dieser Marke nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins31"
     },
     {
         "text": [
             "X welchen Wochentag setzt du auf die 1? Wer diesem Tag nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins32"
     },
     {
         "text": [
             "X welche Superkraft setzt du auf die 1? Wer dieser Kraft nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins33"
     },
     {
         "text": [
             "X welches Obst setzt du auf die 1? Wer diesem Obst nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins34"
     },
     {
         "text": [
             "X welchen Brotbelag setzt du auf die 1? Wer diesem Belag nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins35"
     },
     {
         "text": [
             "X welches Emoji setzt du auf die 1? Wer diesem Emoji nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins36"
     },
     {
         "text": [
             "X welches Schulfach setzt du auf die 1? Wer diesem Fach nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
-        "multiStep": false,
         "playersNeeded": 1,
+        "multiStep": false,
         "category": "aufdieEins",
-        "endAfterRows": 0,
         "id": "aufDieEins37"
     }
 ]

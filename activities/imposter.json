@@ -2,426 +2,766 @@
     {
         "word": "Pizza",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter0"
     },
     {
         "word": "Döner",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter1"
     },
     {
         "word": "Sushi",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter2"
     },
     {
         "word": "Spaghetti",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter3"
     },
     {
         "word": "Currywurst",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter4"
     },
     {
         "word": "Pfannkuchen",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter5"
     },
     {
         "word": "Käsefondue",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter6"
     },
     {
         "word": "Popcorn",
         "topic": "Essen",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter7"
     },
     {
         "word": "Glühwein",
         "topic": "Trinken",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter8"
     },
     {
         "word": "Kaffee",
         "topic": "Trinken",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter9"
     },
     {
         "word": "Tequila",
         "topic": "Trinken",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter10"
     },
     {
         "word": "Kakao",
         "topic": "Trinken",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter11"
     },
     {
         "word": "Aperol Spritz",
         "topic": "Trinken",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter12"
     },
     {
         "word": "Flughafen",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter13"
     },
     {
         "word": "Sauna",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter14"
     },
     {
         "word": "Freibad",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter15"
     },
     {
         "word": "Kino",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter16"
     },
     {
         "word": "Baumarkt",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter17"
     },
     {
         "word": "Zahnarztpraxis",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter18"
     },
     {
         "word": "Fitnessstudio",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter19"
     },
     {
         "word": "Friedhof",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter20"
     },
     {
         "word": "Tankstelle",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter21"
     },
     {
         "word": "Campingplatz",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter22"
     },
     {
         "word": "Pinguin",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter23"
     },
     {
         "word": "Giraffe",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter24"
     },
     {
         "word": "Igel",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter25"
     },
     {
         "word": "Faultier",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter26"
     },
     {
         "word": "Qualle",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter27"
     },
     {
         "word": "Papagei",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter28"
     },
     {
         "word": "Mücke",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter29"
     },
     {
         "word": "Regenschirm",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter30"
     },
     {
         "word": "Zahnbürste",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter31"
     },
     {
         "word": "Staubsauger",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter32"
     },
     {
         "word": "Fernbedienung",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter33"
     },
     {
         "word": "Kühlschrank",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter34"
     },
     {
         "word": "Wecker",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter35"
     },
     {
         "word": "Luftmatratze",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter36"
     },
     {
         "word": "Klobürste",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter37"
     },
     {
         "word": "Pilot",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter38"
     },
     {
         "word": "Friseur",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter39"
     },
     {
         "word": "Lehrer",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter40"
     },
     {
         "word": "Clown",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter41"
     },
     {
         "word": "Feuerwehrmann",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter42"
     },
     {
         "word": "Türsteher",
         "topic": "Berufe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter43"
     },
     {
         "word": "Karaoke",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter44"
     },
     {
         "word": "Skifahren",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter45"
     },
     {
         "word": "Angeln",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter46"
     },
     {
         "word": "Yoga",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter47"
     },
     {
         "word": "Bowling",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter48"
     },
     {
         "word": "Tanzkurs",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter49"
     },
     {
         "word": "Escape Room",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter50"
     },
     {
         "word": "Hochzeit",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter51"
     },
     {
         "word": "Oktoberfest",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter52"
     },
     {
         "word": "Silvester",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter53"
     },
     {
         "word": "Weihnachten",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter54"
     },
     {
         "word": "Junggesellenabschied",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter55"
     },
     {
         "word": "Klassentreffen",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter56"
     },
     {
         "word": "Karneval",
         "topic": "Anlässe",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter57"
     },
     {
         "word": "Harry Potter",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter58"
     },
     {
         "word": "Batman",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter59"
     },
     {
         "word": "Shrek",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter60"
     },
     {
         "word": "James Bond",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter61"
     },
     {
         "word": "Pikachu",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter62"
     },
     {
         "word": "Der Weihnachtsmann",
         "topic": "Figuren",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter63"
     },
     {
         "word": "Bibliothek",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter64"
     },
     {
         "word": "Krankenhaus",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter65"
     },
     {
         "word": "Achterbahn",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter66"
     },
     {
         "word": "Aufzug",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter67"
     },
     {
         "word": "Autobahnraststätte",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter68"
     },
     {
         "word": "Ikea",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter69"
     },
     {
         "word": "Museum",
         "topic": "Orte",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter70"
     },
     {
         "word": "Känguru",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter71"
     },
     {
         "word": "Schildkröte",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter72"
     },
     {
         "word": "Waschbär",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter73"
     },
     {
         "word": "Delfin",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter74"
     },
     {
         "word": "Chamäleon",
         "topic": "Tiere",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter75"
     },
     {
         "word": "Toaster",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter76"
     },
     {
         "word": "Taschenlampe",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter77"
     },
     {
         "word": "Korkenzieher",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter78"
     },
     {
         "word": "Einkaufswagen",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter79"
     },
     {
         "word": "Bügeleisen",
         "topic": "Gegenstände",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter80"
     },
     {
         "word": "Minigolf",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter81"
     },
     {
         "word": "Schach",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter82"
     },
     {
         "word": "Puzzeln",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter83"
     },
     {
         "word": "Flohmarkt",
         "topic": "Freizeit",
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "imposter",
         "id": "imposter84"
     }
 ]

@@ -22,7 +22,7 @@ Die Seite lädt ihre Karten per `fetch` und braucht deshalb einen lokalen Webser
 python3 -m http.server 5500
 ```
 
-Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration in `.vscode/launch.json`. Installieren oder bauen muss man nichts. Bootstrap kommt von einem CDN, für das richtige Aussehen ist also Internet nötig.
+Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration in `.vscode/launch.json`. Installieren oder bauen muss man nichts. Bootstrap liegt als Kopie in `vendor/`.
 
 ## Aufbau
 
@@ -35,6 +35,9 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/cards.js` | Kartendateien laden und merken |
 | `js/deck.js` | Runde zusammenstellen: Karten ziehen und mischen |
 | `js/minigames.js` | Ablauf von Bombe und Imposter |
+| `js/session.js` | Merkt sich gespielte Karten bis zum Schließen des Tabs |
+| `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
+| `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten und Rundenaufbau |

@@ -7,7 +7,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten0"
     },
     {
@@ -18,7 +17,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten1"
     },
     {
@@ -29,7 +27,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten2"
     },
     {
@@ -40,7 +37,6 @@
         "minPlayers": 3,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten3"
     },
     {
@@ -51,7 +47,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten4"
     },
     {
@@ -62,7 +57,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten5"
     },
     {
@@ -73,7 +67,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten6"
     },
     {
@@ -84,7 +77,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten7"
     },
     {
@@ -95,7 +87,6 @@
         "minPlayers": 3,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten8"
     },
     {
@@ -106,7 +97,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten9"
     },
     {
@@ -117,7 +107,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten10"
     },
     {
@@ -128,7 +117,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten11"
     },
     {
@@ -139,7 +127,6 @@
         "minPlayers": 3,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten12"
     },
     {
@@ -150,7 +137,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten13"
     },
     {
@@ -161,7 +147,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten14"
     },
     {
@@ -172,7 +157,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten15"
     },
     {
@@ -183,7 +167,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten16"
     },
     {
@@ -194,7 +177,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten17"
     },
     {
@@ -205,7 +187,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten18"
     },
     {
@@ -216,7 +197,6 @@
         "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
         "id": "tischkarten19"
     },
     {
@@ -224,10 +204,9 @@
             "X und X, baut in 30 Sekunden aus einem Stück Papier oder einer Serviette ein Tier. Die Runde wählt das schönere. Der Verlierer trinkt 2 Schlücke."
         ],
         "playersNeeded": 2,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "tischkarten20"
     },
     {
@@ -235,10 +214,9 @@
             "X versteckt eine Münze oder etwas anderes Kleines in einer Faust. Die Runde einigt sich auf eine Hand. Liegt sie richtig, trinkst du 2 Schlücke, sonst alle anderen."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten21"
     },
     {
@@ -246,10 +224,9 @@
             "X beschreibe einen Gegenstand auf dem Tisch, ohne ihn anzusehen oder zu benennen. Wer ihn zuerst berührt, verteilt 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten22"
     },
     {
@@ -257,10 +234,9 @@
             "Legt alle einen Finger auf den Tisch. X erzählt eine Geschichte. Fällt das Wort 'Bier', ziehen alle den Finger weg. Der Letzte trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten23"
     },
     {
@@ -268,10 +244,9 @@
             "X balanciere eine Münze oder etwas anderes Flaches auf deinem Handrücken, bis du wieder an der Reihe bist. Fällt es vorher runter, trinkst du 3 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten24"
     },
     {
@@ -279,10 +254,9 @@
             "X lies etwas vor, das auf dem Tisch steht, und zwar so verführerisch wie möglich. Gibt es nichts zu lesen, beschreibe so einen Gegenstand. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten25"
     },
     {
@@ -290,10 +264,9 @@
             "X halte einen Gegenstand vom Tisch hoch. Reihum nennt jeder einen Zweck, für den er nicht gedacht ist. Wer stockt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 2,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 2,
         "id": "tischkarten26"
     },
     {
@@ -301,10 +274,9 @@
             "X und X, legt eure Stirn auf den Tisch. Die Runde stellt euch eine Frage zu etwas, das auf dem Tisch steht. Wer zuerst richtig antwortet, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "tableActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "tischkarten27"
     }
 ]

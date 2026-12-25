@@ -6,17 +6,19 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien und ergänzt fehlende Felder | Karten in `sessionStorage` unter `activities`, Spielerzahl und Spielort als `?players=4&mode=tisch` (oder `mode=platz`) |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `activities`, Spielerzahl und Spielort als `?players=4&mode=tisch` (oder `mode=platz`) |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch` |
-| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Beim Neustart zusätzlich die gespielten IDs als `activityIds=…` |
+| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Beim Neustart die gespielten IDs in `sessionStorage` unter `playedIds` |
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Alle Eingaben von `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
+Was schon gespielt wurde, verwaltet `js/session.js`. Es gilt, bis der Tab geschlossen wird, auch wenn man zwischendurch zur Startseite zurückkehrt.
+
+Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
 ## So entsteht eine Runde
 
-Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen (`minPlayers`) oder am Tisch zu viel Platz brauchen (`needsSpace`). Danach zieht `ensureCategoryDistribution()` für die Rundengröße 20 aus jeder Kategorie eine feste Anzahl zufälliger Karten:
+Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen (`minPlayers`) oder am Tisch zu viel Platz brauchen (`needsSpace`). Danach zieht `createRound()` aus jeder Kategorie eine feste Anzahl zufälliger Karten, zusammen 20. Die Anzahlen stehen in `categoryCounts()`:
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
@@ -36,11 +38,11 @@ Danach mischt `shuffleWithCategoryConstraint()` alle Karten außer der Trinkrege
 
 ## So wird eine Karte angezeigt
 
-`showNextActivity()` wählt zufällige Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
+`showNextCard()` in `js/game.js` wählt zufällige Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
 
 Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 
-Bombe und Imposter laufen in `js/minigames.js`. `showNextActivity()` blendet „Weiter“ aus und ruft `startBomb()` oder `startImposter()` auf. Beide melden sich über `onDone`, sobald es weitergehen darf.
+Bombe und Imposter laufen in `js/minigames.js`. `showMinigame()` blendet „Weiter“ aus und ruft `startBomb()` oder `startImposter()` auf. Beide melden sich über `onDone`, sobald es weitergehen darf.
 
 - **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton, Vibration und ein eingeschalteter Bildschirm dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
@@ -56,8 +58,6 @@ Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ru
 
 ## Bekannte Einschränkungen
 
-Stand 24.12.2026.
+Stand 25.12.2026.
 
-- **`endAfterRows` hat keine Wirkung.** Die Dauer einer Trinkregel steht fest in `addDrinkRules()`.
-- **`kettenBildung.json` wird nicht geladen.** Die Datei fehlt in `CARD_FILES` in `js/cards.js`, und die Kategorie fehlt in der Verteilung. In `tests/karten.test.js` steht sie als bekannte Ausnahme.
 - **Textkarten mit Zeitangabe haben keinen Timer.** Die Gruppe muss selbst stoppen.

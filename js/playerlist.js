@@ -1,6 +1,8 @@
 // Dialog "Spieler ändern" während des Spiels. Die Änderung selbst machen
 // addPlayer() und removePlayer() in js/game.js.
 
+import { addPlayer, players, removePlayer } from './game.js';
+
 const MIN_PLAYERS = 2;
 const MAX_PLAYERS = 12;
 

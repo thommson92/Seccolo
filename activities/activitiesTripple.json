@@ -6,7 +6,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple0"
     },
     {
@@ -16,7 +15,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple1"
     },
     {
@@ -26,17 +24,15 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple2"
     },
     {
         "text": [
-            "Sychrontrinken! X, X und X trinkt gleichzeitig einen Schluck. Schafft ihr es nicht, trinken alle drei 3 Schlücke."
+            "Synchrontrinken! X, X und X trinkt gleichzeitig einen Schluck. Schafft ihr es nicht, trinken alle drei 3 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple3"
     },
     {
@@ -44,11 +40,10 @@
             "Statuen-Standbild! X gibt ein Thema vor, X und X stellen dazu eine Statue nach. Die lustigere Statue verteilt 3 Schlücke."
         ],
         "playersNeeded": 3,
+        "needsSpace": true,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesTripple4",
-        "needsSpace": true
+        "id": "activitiesTripple4"
     },
     {
         "text": [
@@ -57,7 +52,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple5"
     },
     {
@@ -67,7 +61,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple6"
     },
     {
@@ -77,7 +70,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple7"
     },
     {
@@ -87,7 +79,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple8"
     },
     {
@@ -97,7 +88,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple9"
     },
     {
@@ -107,7 +97,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple10"
     },
     {
@@ -117,7 +106,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple11"
     },
     {
@@ -127,7 +115,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple12"
     },
     {
@@ -145,7 +132,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple13"
     },
     {
@@ -155,7 +141,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple14"
     },
     {
@@ -165,7 +150,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple15"
     },
     {
@@ -175,7 +159,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple16"
     },
     {
@@ -185,7 +168,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple17"
     },
     {
@@ -195,7 +177,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple18"
     },
     {
@@ -206,7 +187,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple19"
     },
     {
@@ -217,7 +197,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple20"
     },
     {
@@ -228,7 +207,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple21"
     },
     {
@@ -238,7 +216,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple22"
     },
     {
@@ -258,7 +235,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple23"
     },
     {
@@ -268,7 +244,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple24"
     },
     {
@@ -278,7 +253,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple25"
     },
     {
@@ -288,7 +262,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple26"
     },
     {
@@ -298,7 +271,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple27"
     },
     {
@@ -308,7 +280,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple28"
     },
     {
@@ -318,7 +289,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple29"
     },
     {
@@ -326,10 +296,9 @@
             "X schließe die Augen. Eine der beiden Personen neben dir tippt dir auf die Schulter. Errätst du, wer es war, trinkt diese Person 2 Schlücke, sonst trinkst du sie."
         ],
         "playersNeeded": 1,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesTripple30"
     },
     {
@@ -339,7 +308,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple31"
     },
     {
@@ -349,7 +317,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple32"
     },
     {
@@ -359,7 +326,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple33"
     },
     {
@@ -369,7 +335,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple34"
     },
     {
@@ -379,7 +344,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple35"
     },
     {
@@ -389,7 +353,6 @@
         "playersNeeded": 3,
         "multiStep": false,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple36"
     },
     {
@@ -400,7 +363,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple37"
     },
     {
@@ -411,7 +373,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple38"
     },
     {
@@ -422,7 +383,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple39"
     },
     {
@@ -433,7 +393,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple40"
     },
     {
@@ -444,7 +403,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple41"
     },
     {
@@ -455,7 +413,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple42"
     },
     {
@@ -466,7 +423,6 @@
         "playersNeeded": 3,
         "multiStep": true,
         "category": "tripplePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesTripple43"
     }
 ]
