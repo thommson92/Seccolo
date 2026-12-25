@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 25.12.2026 | Der Bildschirm bleibt während des ganzen Spiels an, nicht nur bei der Bombe | Wunsch von Thomson. Das Handy soll sich nicht sperren, während es herumgeht oder jemand es hochhält |
 | 25.12.2026 | Namen werden gleichmäßig ausgelost, höchstens eine Nennung Unterschied pro Runde | Wunsch von Thomson. Bei 8 Spielern wurde vorher in 37 % der Runden jemand nie genannt |
 | 25.12.2026 | Pro Runde Koffer oder Satzbildung und Bombe oder Imposter, dafür mehr „Alle, die …“ und Sprichwörter | Entscheidung von Thomson. Nicht jede Runde ist gleich zusammengesetzt |
 | 25.12.2026 | Abstimmungen erst ab 3 Spielern | Zu zweit gibt es keine Minderheit |
