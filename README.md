@@ -39,7 +39,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
-| `css/style.css`, `img/` | Eigenes Styling und Logo |
+| `css/style.css`, `img/` | Eigenes Styling, Logo und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten und Rundenaufbau |
 
 ## Tests

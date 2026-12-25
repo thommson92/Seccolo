@@ -5,6 +5,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 25.12.2026 | Wortkette als Karte in `activitiesAll.json` mit wechselndem Thema statt eigener Kategorie | Die einzige Karte in `kettenBildung.json` wurde nie geladen. Als eigene Kategorie käme sie in jeder Runde vor |
+| 25.12.2026 | Neues Logo: zwinkerndes Glas in den Farben der App, von Thomson aus drei Entwürfen ausgewählt | Das alte Bild wirkte überladen und passte farblich nicht zur App |
 | 25.12.2026 | Alle Karten haben dieselben Angaben, `endAfterRows` entfällt | Angaben hingen vorher vom Dateinamen ab, `endAfterRows` hatte keine Wirkung |
 | 25.12.2026 | Gespielte Karten in `sessionStorage` statt in der URL | Mit 786 Karten wäre der Link nach vielen Runden zu lang geworden |
 | 25.12.2026 | Bootstrap als Kopie im Repo, JavaScript als ES-Module | Kein fremder Server nötig, Abhängigkeiten zwischen den Dateien sind sichtbar |
