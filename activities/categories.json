@@ -666,5 +666,58 @@
             "Kategorie: Reality-TV-Stars! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
         ],
         "id": "categories103"
+    },
+    {
+        "text": [
+            "Kategorie: Märchen und Märchenfiguren! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "id": "categories104"
+    },
+    {
+        "text": [
+            "Kategorie: Disneyfiguren! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "bombText": "Disneyfiguren",
+        "id": "categories105"
+    },
+    {
+        "text": [
+            "Kategorie: Vögel! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "id": "categories106"
+    },
+    {
+        "text": [
+            "Kategorie: Dinge, die rund sind! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "bombText": "Dinge, die rund sind",
+        "id": "categories107"
+    },
+    {
+        "text": [
+            "Kategorie: Schimpfwörter, die auch Oma benutzen darf! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "bombText": "Schimpfwörter, die auch Oma benutzen darf",
+        "id": "categories108"
+    },
+    {
+        "text": [
+            "Kategorie: Inseln! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "id": "categories109"
+    },
+    {
+        "text": [
+            "Kategorie: Wörter für 'betrunken'! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "bombText": "Wörter für 'betrunken'",
+        "id": "categories110"
+    },
+    {
+        "text": [
+            "Kategorie: Dinge, die es früher gab und heute kaum noch! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
+        ],
+        "bombText": "Dinge, die es früher gab und heute kaum noch",
+        "id": "categories111"
     }
 ]

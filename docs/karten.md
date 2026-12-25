@@ -63,9 +63,9 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 45 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 31 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
-| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 75 |
+| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
-| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 44 davon auch als Bombe | 104 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 64 |
 | `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
@@ -76,7 +76,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 25.12.2026: 724 Einträge, davon 723 geladen. 21 Karten haben `needsSpace`.
+Stand 25.12.2026: 745 Einträge, davon 744 geladen. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
