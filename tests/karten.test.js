@@ -99,6 +99,16 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
     }
 }));
 
+test('Lücken im Text lassen sich füllen', () => checkCards(card => {
+    const blanks = (card.text || []).flatMap(text => text.match(/\{[^}]*\}/g) || []);
+    const unknown = blanks.filter(blank => !['{kategorie}', '{fragen}', '{variante}'].includes(blank));
+    if (unknown.length) return `unbekannte Lücke ${unknown.join(', ')}`;
+    if (card.text && /\{/.test(card.text[1] || '')) return 'Lücken werden nur im ersten Text gefüllt';
+    if (blanks.includes('{variante}') && !(card.variants || []).length) return 'für {variante} fehlt variants';
+    const options = [card.bombText, card.duoText, ...(card.variants || [])].filter(Boolean);
+    if (options.some(option => option.includes('X'))) return 'ein X in bombText, duoText oder variants würde durch einen Namen ersetzt';
+}));
+
 test('jede ID ist eindeutig', async () => {
     const { cards } = await loading;
     assert.deepEqual(findDuplicates(cards.map(card => card.id)), []);

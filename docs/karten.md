@@ -33,6 +33,8 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
 | `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
+| `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
+| `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
 ## Platzhalter X
@@ -41,13 +43,25 @@ Jedes große `X` wird durch einen Spielernamen ersetzt, das erste durch den erst
 
 Ein großes `X` in einem normalen Wort wie „Xylophon“ würde ebenfalls ersetzt und ist deshalb zu vermeiden.
 
+## Lücken mit wechselndem Inhalt
+
+Im ersten Text einer Karte kann eine Lücke stehen. Sie wird beim Anzeigen zufällig gefüllt, ein Inhalt kommt erst wieder, wenn alle anderen dran waren.
+
+| Lücke | Inhalt |
+| --- | --- |
+| `{kategorie}` | Eine Kategorie aus allen `bombText` in `categories.json` |
+| `{fragen}` | Drei Entweder-oder-Fragen aus allen `duoText` in `vote.json` und den `variants` der Karte |
+| `{variante}` | Ein Eintrag aus den `variants` der Karte |
+
+Die Inhalte dürfen kein großes `X` enthalten.
+
 ## Dateien und Kategorien
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
 | `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 26 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 22 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 10 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 36 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 22 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 34 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 75 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 21 |
@@ -62,7 +76,7 @@ Ein großes `X` in einem normalen Wort wie „Xylophon“ würde ebenfalls erset
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 20 |
 | `vote.json` | `vote` | Abstimmungen | 44 |
 
-Stand 24.12.2026: 537 Einträge, davon 536 geladen. 19 Karten haben `needsSpace`.
+Stand 25.12.2026: 563 Einträge, davon 562 geladen. 19 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

@@ -49,6 +49,17 @@ function showCardText(text) {
     showText(document.getElementById('activityContainer'), replacePlaceholders(text, multiStepPlayers));
 }
 
+// Lücken im Text füllen und merken, was schon dran war, auch über mehrere Runden
+function fillCardText(activity) {
+    const usedOptions = JSON.parse(sessionStorage.getItem('usedOptions') || '[]');
+    // Was in dieser Runde als eigene Karte vorkommt, soll nicht zusätzlich in einer Lücke stehen
+    const roundIds = shuffledActivities.map(card => card.id);
+    const otherCards = allCards.filter(card => !roundIds.includes(card.id));
+    const { text, used } = fillBlanks(activity, otherCards, usedOptions);
+    sessionStorage.setItem('usedOptions', JSON.stringify(used));
+    return text;
+}
+
 function setButtonsVisible(visible) {
     document.getElementById('nextButton').classList.toggle('d-none', !visible);
     document.getElementById('playersButton').classList.toggle('d-none', !visible);
@@ -134,7 +145,7 @@ function showNextActivity() {
 
     if (currentStep === 0) {
         multiStepPlayers = getRandomPlayers(activity.playersNeeded);
-        showCardText(activity.text[0]);
+        showCardText(fillCardText(activity));
 
         if (activity.multiStep) {
             currentStep = 1;

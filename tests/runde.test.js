@@ -127,11 +127,42 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
         }));
 }
 
-test('ab 3 Spielern kommen Imposter und Dreieraufgabe in die laufende Runde', () =>
+test('Aufgaben für zwei und drei kommen je zweimal vor, dafür weniger Trinkkarten', () => forManyRounds((round, { playerCount, tableMode }) => {
+    assert.equal(countCategory(round, 'doublePlayerActivity'), 2);
+    assert.equal(countCategory(round, 'tripplePlayerActivity'), playerCount === 2 ? 0 : 2);
+    const drinkCards = countCategory(round, 'allDrink') + countCategory(round, 'single');
+    assert.equal(drinkCards, (tableMode ? 3 : 4) - (playerCount === 2 ? 0 : 2));
+}));
+
+test('Lücken bekommen erst dann wieder denselben Inhalt, wenn alle dran waren', () => {
+    const card = { text: ['X baut eine {variante}.'], variants: ['A', 'B', 'C'] };
+    const texts = [];
+    let used = [];
+    for (let i = 0; i < 6; i++) {
+        const filled = context.fillBlanks(card, [], used);
+        texts.push(filled.text);
+        used = filled.used;
+    }
+    assert.equal(new Set(texts.slice(0, 3)).size, 3);
+    assert.deepEqual(texts.slice(3), texts.slice(0, 3));
+});
+
+test('jede Lücke in den echten Karten wird gefüllt', async () => {
+    const cards = await loading;
+    const withBlanks = cards.filter(card => card.text && card.text[0].includes('{'));
+    assert.ok(withBlanks.length >= 3);
+    for (const card of withBlanks) {
+        const { text, used } = context.fillBlanks(card, cards, []);
+        assert.ok(!/[{}]|undefined/.test(text), text);
+        assert.equal(used.length, card.text[0].includes('{fragen}') ? 3 : 1);
+    }
+});
+
+test('ab 3 Spielern kommen Imposter und Dreieraufgaben in die laufende Runde', () =>
     forManyChanges(2, 3, ({ round, nextIndex, adapted }) => {
         const upcoming = round.slice(nextIndex);
         assert.equal(countCategory(adapted, 'imposter'), Math.min(1, countCategory(upcoming, 'sprichwort')));
-        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(1, countCategory(upcoming, 'doublePlayerActivity')));
+        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(1, countCategory(upcoming, 'allDrink')) + Math.min(1, countCategory(upcoming, 'single')));
     }));
 
 test('ohne Wechsel zwischen 2 und 3 Spielern bleibt die Runde unverändert', () =>

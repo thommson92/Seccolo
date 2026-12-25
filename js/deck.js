@@ -43,6 +43,28 @@ function pickBombs(cards, count, playedIds) {
         .map(card => ({ ...card, category: 'bombe' }));
 }
 
+// Lücken in Kartentexten wie "{kategorie}" und woher ihr Inhalt kommt
+const BLANKS = {
+    '{kategorie}': { count: 1, options: (card, cards) => cards.map(other => other.bombText) },
+    '{fragen}': { count: 3, options: (card, cards) => [...(card.variants || []), ...cards.map(other => other.duoText)] },
+    '{variante}': { count: 1, options: card => card.variants || [] }
+};
+
+// Füllt die Lücken einer Karte zufällig. usedOptions beginnt mit den zuletzt benutzten Inhalten,
+// damit dieselbe Karte in einer späteren Runde einen anderen Inhalt bekommt.
+function fillBlanks(card, cards, usedOptions) {
+    let text = card.text[0];
+    let used = usedOptions;
+    for (const [blank, { count, options }] of Object.entries(BLANKS)) {
+        if (!text.includes(blank)) continue;
+        const candidates = options(card, cards).filter(Boolean).map(id => ({ id }));
+        const drawn = drawCards(candidates, count, used).map(option => option.id);
+        text = text.replace(blank, () => drawn.join(' '));
+        used = [...new Set([...drawn, ...used])];
+    }
+    return { text, used };
+}
+
 // Wählt aus jeder Kategorie eine feste Anzahl Karten und bringt sie in eine Reihenfolge
 function ensureCategoryDistribution(allCards, { playerCount, tableMode = false, playedIds = [], amount = ROUND_SIZE }) {
     const cards = allCards.filter(card =>
@@ -86,8 +108,14 @@ function ensureCategoryDistribution(allCards, { playerCount, tableMode = false, 
     if (playerCount === 2) {
         categoryRequirements.doublePlayerActivity = Math.round(0.1*amount);
     } else {
-        categoryRequirements.doublePlayerActivity = Math.round(0.05*amount);
-        categoryRequirements.tripplePlayerActivity = Math.round(0.05*amount);
+        categoryRequirements.doublePlayerActivity = Math.round(0.1*amount);
+        categoryRequirements.tripplePlayerActivity = Math.round(0.1*amount);
+
+        // Dafür entfallen zwei einfache Trinkkarten. Am Tisch gibt es nur drei davon,
+        // dort bleibt zufällig eine der beiden Arten übrig.
+        categoryRequirements.allDrink = Math.round(0.05*amount);
+        categoryRequirements.single = Math.round(0.05*amount);
+        if (tableMode) categoryRequirements[Math.random() < 0.5 ? 'allDrink' : 'single'] = 0;
     }
 
     const regularCards = [...bombs];
@@ -116,10 +144,11 @@ function addDrinkRules(cards, drinkRules) {
     return round;
 }
 
-// Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt
+// Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt,
+// ein Eintrag je Karte pro Runde
 const TWO_PLAYER_SUBSTITUTES = {
-    imposter: 'sprichwort',
-    tripplePlayerActivity: 'doublePlayerActivity'
+    imposter: ['sprichwort'],
+    tripplePlayerActivity: ['allDrink', 'single']
 };
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
@@ -141,17 +170,24 @@ function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false
     }
 
     // Zu wenige Spieler: unpassende Karten austauschen
+    const replacedCount = {};
     for (let i = nextIndex; i < adapted.length; i++) {
         const { category } = adapted[i];
-        if (!fits(adapted[i])) replaceCard(i, TWO_PLAYER_SUBSTITUTES[category] || category);
+        if (fits(adapted[i])) continue;
+        const substitutes = TWO_PLAYER_SUBSTITUTES[category] || [category];
+        const position = replacedCount[category] || 0;
+        replacedCount[category] = position + 1;
+        replaceCard(i, substitutes[position % substitutes.length]);
     }
 
-    // Ab 3 Spielern: Imposter und Dreieraufgabe nachholen, falls sie in der Runde fehlen
+    // Ab 3 Spielern: Imposter und Dreieraufgaben nachholen, soweit sie in der Runde fehlen
     if (playerCount >= 3) {
-        for (const [category, substitute] of Object.entries(TWO_PLAYER_SUBSTITUTES)) {
-            if (adapted.some(card => card.category === category)) continue;
-            const index = adapted.findIndex((card, i) => i >= nextIndex && card.category === substitute);
-            if (index !== -1) replaceCard(index, category);
+        for (const [category, substitutes] of Object.entries(TWO_PLAYER_SUBSTITUTES)) {
+            for (const substitute of substitutes) {
+                if (adapted.filter(card => card.category === category).length >= substitutes.length) break;
+                const index = adapted.findIndex((card, i) => i >= nextIndex && card.category === substitute);
+                if (index !== -1) replaceCard(index, category);
+            }
         }
     }
 
