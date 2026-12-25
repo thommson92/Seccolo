@@ -6,7 +6,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble0"
     },
     {
@@ -14,11 +13,10 @@
             "X schlürft Sekt/Wein aus X Bauchnabel oder beide trinken 3 Schlücke."
         ],
         "playersNeeded": 2,
+        "needsSpace": true,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesDouble1",
-        "needsSpace": true
+        "id": "activitiesDouble1"
     },
     {
         "text": [
@@ -27,7 +25,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble2"
     },
     {
@@ -37,7 +34,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble3"
     },
     {
@@ -45,11 +41,10 @@
             "X gib X einen Kuss auf die Arschbacke oder trinkt beide 3 Schlücke."
         ],
         "playersNeeded": 2,
+        "needsSpace": true,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesDouble4",
-        "needsSpace": true
+        "id": "activitiesDouble4"
     },
     {
         "text": [
@@ -58,7 +53,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble5"
     },
     {
@@ -69,7 +63,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble6"
     },
     {
@@ -79,7 +72,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble7"
     },
     {
@@ -87,11 +79,10 @@
             "Tanzen auf Kommando: X leg einen Song auf. X muss 10 Sekunden improvisiert dazu tanzen oder beide trinken 4 Schlücke."
         ],
         "playersNeeded": 2,
+        "needsSpace": true,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesDouble8",
-        "needsSpace": true
+        "id": "activitiesDouble8"
     },
     {
         "text": [
@@ -100,7 +91,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble9"
     },
     {
@@ -110,7 +100,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble10"
     },
     {
@@ -120,7 +109,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble11"
     },
     {
@@ -130,7 +118,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble12"
     },
     {
@@ -140,7 +127,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble13"
     },
     {
@@ -150,7 +136,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble14"
     },
     {
@@ -160,7 +145,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble15"
     },
     {
@@ -170,7 +154,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble16"
     },
     {
@@ -180,7 +163,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble17"
     },
     {
@@ -190,7 +172,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble18"
     },
     {
@@ -200,7 +181,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble19"
     },
     {
@@ -210,7 +190,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble20"
     },
     {
@@ -218,11 +197,10 @@
             "X und X! Gebt euch ein High-Five mit den Füßen oder trinkt 2 Schlücke."
         ],
         "playersNeeded": 2,
+        "needsSpace": true,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesDouble21",
-        "needsSpace": true
+        "id": "activitiesDouble21"
     },
     {
         "text": [
@@ -231,7 +209,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble22"
     },
     {
@@ -241,7 +218,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble23"
     },
     {
@@ -251,7 +227,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble24"
     },
     {
@@ -261,7 +236,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble25"
     },
     {
@@ -271,7 +245,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble26"
     },
     {
@@ -281,7 +254,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble27"
     },
     {
@@ -294,7 +266,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble28"
     },
     {
@@ -304,7 +275,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble29"
     },
     {
@@ -314,7 +284,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble30"
     },
     {
@@ -324,7 +293,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble31"
     },
     {
@@ -335,7 +303,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble32"
     },
     {
@@ -346,7 +313,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble33"
     },
     {
@@ -357,7 +323,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble34"
     },
     {
@@ -368,7 +333,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble35"
     },
     {
@@ -378,7 +342,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble36"
     },
     {
@@ -388,7 +351,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble37"
     },
     {
@@ -398,7 +360,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble38"
     },
     {
@@ -408,7 +369,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble39"
     },
     {
@@ -416,10 +376,9 @@
             "X lies X aus der Hand und sage die nächsten 5 Jahre voraus. Ist die Runde nicht überzeugt, trinkst du 2 Schlücke."
         ],
         "playersNeeded": 2,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesDouble40"
     },
     {
@@ -429,7 +388,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble41"
     },
     {
@@ -439,7 +397,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble42"
     },
     {
@@ -449,7 +406,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble43"
     },
     {
@@ -457,10 +413,9 @@
             "X und X. Stellt euch Rücken an Rücken, geht gemeinsam in die Hocke und steht wieder auf. Klappt es nicht, trinkt ihr beide 2 Schlücke."
         ],
         "playersNeeded": 2,
+        "needsSpace": true,
         "multiStep": false,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
-        "needsSpace": true,
         "id": "activitiesDouble44"
     },
     {
@@ -471,7 +426,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble45"
     },
     {
@@ -482,7 +436,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble46"
     },
     {
@@ -493,7 +446,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble47"
     },
     {
@@ -504,7 +456,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble48"
     },
     {
@@ -515,7 +466,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble49"
     },
     {
@@ -526,7 +476,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble50"
     },
     {
@@ -537,7 +486,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "doublePlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesDouble51"
     }
 ]

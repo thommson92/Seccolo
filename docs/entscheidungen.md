@@ -4,6 +4,10 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 25.12.2026 | Wortkette als Karte in `activitiesAll.json` mit wechselndem Thema statt eigener Kategorie | Die einzige Karte in `kettenBildung.json` wurde nie geladen. Als eigene Kategorie käme sie in jeder Runde vor |
+| 25.12.2026 | Alle Karten haben dieselben Angaben, `endAfterRows` entfällt | Angaben hingen vorher vom Dateinamen ab, `endAfterRows` hatte keine Wirkung |
+| 25.12.2026 | Gespielte Karten in `sessionStorage` statt in der URL | Mit 786 Karten wäre der Link nach vielen Runden zu lang geworden |
+| 25.12.2026 | Bootstrap als Kopie im Repo, JavaScript als ES-Module | Kein fremder Server nötig, Abhängigkeiten zwischen den Dateien sind sichtbar |
 | 25.12.2026 | 14 weitere Schätzfragen, 6 Karten zum gegenseitigen Einschätzen und 3 weitere Maschinen, von Thomson einzeln ausgewählt | Mehr Abwechslung bei den Schätzspielen |
 | 25.12.2026 | 203 weitere Karten in fünfzehn vorhandenen Kategorien, von Thomson einzeln durchgesehen. Hilfsmittel wie Münzen nur mit Alternative, Einzelheiten wechseln über `{variante}` | Karten wiederholen sich seltener und funktionieren auch in einer Bar |
 | 25.12.2026 | 19 Spiele und 7 Schätzfragen für zwei und drei Spieler, von Thomson einzeln ausgewählt. Ab drei Spielern je zwei Aufgaben für zwei und für drei pro Runde, dafür zwei einfache Trinkkarten weniger | Mehr Spiele gegeneinander und miteinander |
@@ -16,7 +20,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | 24.12.2026 | Neue Spielarten werden erst mit Thomson geplant, dann gebaut | Umfang gemeinsam festlegen |
 | 24.12.2026 | Spielernamen nur als reinen Text anzeigen (PR 7) | Ein präparierter Link konnte fremden Code ausführen |
 | 24.12.2026 | Hosting über GitHub Pages, seccolo.com wird nicht mehr genutzt. Der S3-Workflow ist entfernt (PR 7) | Pages veröffentlicht `main` direkt, ein eigenes Deployment entfällt |
-| Dezember 2025 | Gespielte Karten-IDs per URL an die nächste Runde geben (PR 5, 6) | Keine Wiederholungen in Folgerunden |
+| Dezember 2025 | Gespielte Karten-IDs per URL an die nächste Runde geben (PR 5, 6). **Überholt** seit 25.12.2026 | Keine Wiederholungen in Folgerunden |
 | Dezember 2025 | Karten-IDs aus Dateiname plus Nummer | Eindeutig ohne zentrale Liste |
 | April 2025 | Karten nach Art auf einzelne Dateien verteilen | Nicht überliefert |
 | April 2025 | Automatisch nach AWS S3 veröffentlichen. **Überholt** seit 24.12.2026 | Nicht überliefert |

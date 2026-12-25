@@ -2,7 +2,7 @@
 
 Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
 
-Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Build, keine Abhängigkeiten. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
+Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
 
 ## Vor der Arbeit lesen
 
@@ -13,7 +13,7 @@ Reines HTML, CSS und JavaScript mit Bootstrap 5.3 vom CDN. Kein Backend, kein Bu
 ## Regeln
 
 - **`main` ist live.** GitHub Pages veröffentlicht jeden Merge sofort. Änderungen laufen über einen Branch und einen Pull Request.
-- **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder `showText()` in `js/game.js` verwenden, in `js/minigames.js` auch `addParagraph()` und `addButton()`.
+- **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder die Bausteine in `js/view.js` verwenden.
 - **Das Repo ist öffentlich.** Keine Zugangsdaten und keine privaten Angaben committen.
 - **Neue Spielarten zuerst mit Thomson planen,** dann bauen.
 - **Sprache:** Oberfläche, Karten, Kommentare und Dokumentation sind deutsch.
@@ -29,4 +29,4 @@ python3 -m http.server 5500   # Seite lokal starten
 
 http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Dabei auch einmal über „Spieler ändern“ von 3 auf 2 Spieler und zurück wechseln. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
 
-Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`, der Dialog „Spieler ändern“ nach `js/playerlist.js`.
+Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf nach `js/minigames.js`, der Dialog „Spieler ändern“ nach `js/playerlist.js`, was über eine Runde hinaus gemerkt wird nach `js/session.js`.

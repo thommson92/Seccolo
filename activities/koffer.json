@@ -6,7 +6,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer0"
     },
     {
@@ -16,7 +15,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer1"
     },
     {
@@ -26,7 +24,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer2"
     },
     {
@@ -36,7 +33,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer3"
     },
     {
@@ -46,7 +42,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer4"
     },
     {
@@ -56,7 +51,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer5"
     },
     {
@@ -66,7 +60,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer6"
     },
     {
@@ -76,7 +69,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer7"
     },
     {
@@ -86,7 +78,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer8"
     },
     {
@@ -96,7 +87,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer9"
     },
     {
@@ -106,7 +96,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer10"
     },
     {
@@ -116,7 +105,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer11"
     },
     {
@@ -126,7 +114,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer12"
     },
     {
@@ -136,7 +123,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer13"
     },
     {
@@ -146,7 +132,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer14"
     },
     {
@@ -156,7 +141,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer15"
     },
     {
@@ -166,7 +150,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer16"
     },
     {
@@ -176,7 +159,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer17"
     },
     {
@@ -186,7 +168,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer18"
     },
     {
@@ -196,7 +177,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer19"
     },
     {
@@ -206,7 +186,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer20"
     },
     {
@@ -216,7 +195,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer21"
     },
     {
@@ -226,7 +204,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer22"
     },
     {
@@ -236,7 +213,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer23"
     },
     {
@@ -246,7 +222,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "koffer",
-        "endAfterRows": 0,
         "id": "koffer24"
     }
 ]

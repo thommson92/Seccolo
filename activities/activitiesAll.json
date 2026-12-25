@@ -7,7 +7,6 @@
         "playersNeeded": 2,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll0"
     },
     {
@@ -17,7 +16,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll1"
     },
     {
@@ -27,7 +25,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll2"
     },
     {
@@ -37,7 +34,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll3"
     },
     {
@@ -47,7 +43,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll4"
     },
     {
@@ -57,7 +52,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll5"
     },
     {
@@ -67,7 +61,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll6"
     },
     {
@@ -77,7 +70,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll7"
     },
     {
@@ -87,30 +79,27 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll8"
     },
     {
         "text": [
-            "Die erste Person, die etwas dreieckiges im Raum berührt, verteilt 3 Schlücke."
+            "Die erste Person, die etwas Dreieckiges im Raum berührt, verteilt 3 Schlücke."
         ],
         "playersNeeded": 0,
+        "needsSpace": true,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesAll9",
-        "needsSpace": true
+        "id": "activitiesAll9"
     },
     {
         "text": [
-            "Die erste Person, die etwas gelbes im Raum berührt, verteilt 3 Schlücke."
+            "Die erste Person, die etwas Gelbes im Raum berührt, verteilt 3 Schlücke."
         ],
         "playersNeeded": 0,
+        "needsSpace": true,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "id": "activitiesAll10",
-        "needsSpace": true
+        "id": "activitiesAll10"
     },
     {
         "text": [
@@ -119,7 +108,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll11"
     },
     {
@@ -129,7 +117,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll12"
     },
     {
@@ -139,7 +126,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll13"
     },
     {
@@ -149,7 +135,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll14"
     },
     {
@@ -159,7 +144,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll15"
     },
     {
@@ -169,7 +153,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll16"
     },
     {
@@ -180,27 +163,24 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll17"
     },
     {
         "text": [
-            "X nennen deinen Lieblingsmusiker oder Band. Reihum müssen die Spieler Songtitel nennen. Wem nichts mehr einfällt oder etwas doppelt nennt, trinkt 2 Schlücke,"
+            "X nenne deinen Lieblingsmusiker oder Band. Reihum müssen die Spieler Songtitel nennen. Wem nichts mehr einfällt oder etwas doppelt nennt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll18"
     },
     {
         "text": [
-            "Pantomime. X stelle einen Film nach. Wer diesen zuerst erkennt verteilt 2 Schlücke. Erkennt ihn keiner trinkst du selbst"
+            "Pantomime. X stelle einen Film nach. Wer diesen zuerst erkennt verteilt 2 Schlücke. Erkennt ihn keiner trinkst du selbst."
         ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll19"
     },
     {
@@ -210,7 +190,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll20"
     },
     {
@@ -220,7 +199,6 @@
         "playersNeeded": 2,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll21"
     },
     {
@@ -231,7 +209,6 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll22"
     },
     {
@@ -242,7 +219,6 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll23"
     },
     {
@@ -253,7 +229,6 @@
         "playersNeeded": 1,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll24"
     },
     {
@@ -264,7 +239,6 @@
         "playersNeeded": 1,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll25"
     },
     {
@@ -272,10 +246,9 @@
             "Alle zeigen auf 3 auf die Person, die am ehesten im Gefängnis landet. Jeder trinkt so viele Schlücke, wie Finger auf ihn zeigen."
         ],
         "playersNeeded": 0,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesAll26"
     },
     {
@@ -283,10 +256,9 @@
             "Alle zeigen auf 3 auf die Person, die zuletzt nach Hause geht. Jeder trinkt so viele Schlücke, wie Finger auf ihn zeigen."
         ],
         "playersNeeded": 0,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesAll27"
     },
     {
@@ -296,7 +268,6 @@
         "playersNeeded": 0,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll28"
     },
     {
@@ -306,7 +277,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll29"
     },
     {
@@ -314,10 +284,9 @@
             "X gegen alle! Denke an eine Zahl zwischen 1 und 20. Reihum rät jeder genau einmal, du sagst nur 'höher' oder 'niedriger'. Trifft jemand die Zahl, trinkst du 3 Schlücke. Sonst trinken alle anderen 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesAll30"
     },
     {
@@ -325,10 +294,9 @@
             "Alle summen 30 Sekunden lang gleichzeitig ein Lied ihrer Wahl. X nenne danach zwei davon. Gelingt es dir, verteilst du 3 Schlücke, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesAll31"
     },
     {
@@ -338,7 +306,6 @@
         "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll32"
     },
     {
@@ -346,10 +313,9 @@
             "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
-        "minPlayers": 3,
         "id": "activitiesAll33"
     },
     {
@@ -360,7 +326,6 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll34"
     },
     {
@@ -371,7 +336,6 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll35"
     },
     {
@@ -382,7 +346,22 @@
         "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
-        "endAfterRows": 0,
         "id": "activitiesAll36"
+    },
+    {
+        "text": [
+            "Wortkette zum Thema {variante}! X beginnt. Reihum nennt jeder ein Wort, das mit dem letzten Buchstaben des vorherigen anfängt. Wer scheitert oder etwas wiederholt, trinkt 2 Schlücke."
+        ],
+        "variants": [
+            "Tiere",
+            "Städte",
+            "Länder",
+            "Vornamen",
+            "Essen und Trinken"
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll37"
     }
 ]

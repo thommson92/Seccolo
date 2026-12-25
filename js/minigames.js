@@ -1,21 +1,7 @@
 // Spielarten mit eigenem Ablauf statt nur einem Kartentext.
 // Jede Funktion bekommt den Container und ruft onDone auf, sobald es normal weitergehen darf.
 
-function addParagraph(container, text, className = '') {
-    const paragraph = document.createElement('p');
-    paragraph.textContent = text;
-    paragraph.className = className;
-    container.appendChild(paragraph);
-}
-
-function addButton(container, label, onClick) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = label;
-    button.className = 'btn btn-primary w-100 mt-3';
-    button.addEventListener('click', onClick, { once: true });
-    container.appendChild(button);
-}
+import { addButton, addParagraph, showText } from './view.js';
 
 // --- Bombe ---
 
@@ -48,7 +34,7 @@ function playExplosion(audio) {
     source.start();
 }
 
-function startBomb(container, activity, starter, onDone) {
+export function startBomb(container, activity, starter, onDone) {
     showText(container, `Bombe! Kategorie: ${activity.bombText}`);
     addParagraph(container, `${starter} beginnt. Nenne etwas Passendes und gib das Handy schnell weiter. ` +
         'Nichts darf doppelt genannt werden. Wer das Handy hält, wenn es knallt, trinkt 3 Schlücke.', 'mt-3 mb-0');
@@ -98,7 +84,7 @@ function startBomb(container, activity, starter, onDone) {
 
 // --- Imposter ---
 
-function startImposter(container, activity, playersInOrder, onDone) {
+export function startImposter(container, activity, playersInOrder, onDone) {
     const imposter = playersInOrder[Math.floor(Math.random() * playersInOrder.length)];
     const starter = playersInOrder[Math.floor(Math.random() * playersInOrder.length)];
 
