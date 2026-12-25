@@ -331,5 +331,165 @@
         ],
         "multiStep": true,
         "id": "vote43"
+    },
+    {
+        "text": [
+            "Abstimmung! Kaffee oder Tee? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote44",
+        "duoText": "Kaffee oder Tee?"
+    },
+    {
+        "text": [
+            "Abstimmung! Hund oder Katze? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote45",
+        "duoText": "Hund oder Katze?"
+    },
+    {
+        "text": [
+            "Abstimmung! Bier oder Wein? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote46",
+        "duoText": "Bier oder Wein?"
+    },
+    {
+        "text": [
+            "Abstimmung! Netflix-Abend oder Clubnacht? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote47",
+        "duoText": "Netflix-Abend oder Clubnacht?"
+    },
+    {
+        "text": [
+            "Abstimmung! Süß oder salzig? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote48",
+        "duoText": "Süß oder salzig?"
+    },
+    {
+        "text": [
+            "Abstimmung! Döner oder Burger? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote49",
+        "duoText": "Döner oder Burger?"
+    },
+    {
+        "text": [
+            "Abstimmung! Android oder iPhone? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote50",
+        "duoText": "Android oder iPhone?"
+    },
+    {
+        "text": [
+            "Abstimmung! Nie wieder Käse oder nie wieder Schokolade? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote51",
+        "duoText": "Nie wieder Käse oder nie wieder Schokolade?"
+    },
+    {
+        "text": [
+            "Abstimmung! Immer 10 Minuten zu spät oder immer 1 Stunde zu früh? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote52",
+        "duoText": "Immer 10 Minuten zu spät oder immer 1 Stunde zu früh?"
+    },
+    {
+        "text": [
+            "Abstimmung! Lieber jede Nachricht als Sprachnachricht oder nur noch per Brief kommunizieren? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote53",
+        "duoText": "Nur noch Sprachnachrichten oder nur noch Briefe?"
+    },
+    {
+        "text": [
+            "Abstimmung! Unsichtbar sein oder die Zeit anhalten können? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote54",
+        "duoText": "Unsichtbar sein oder die Zeit anhalten können?"
+    },
+    {
+        "text": [
+            "Abstimmung! Nur noch kalt duschen oder nur noch kalt essen? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote55",
+        "duoText": "Nur noch kalt duschen oder nur noch kalt essen?"
+    },
+    {
+        "text": [
+            "Abstimmung! Eine Woche ohne Handy oder eine Woche ohne Bett? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote56",
+        "duoText": "Eine Woche ohne Handy oder eine Woche ohne Bett?"
+    },
+    {
+        "text": [
+            "Abstimmung! Den eigenen Todestag kennen oder die eigene Todesursache? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote57",
+        "duoText": "Todestag oder Todesursache kennen?"
+    },
+    {
+        "text": [
+            "Abstimmung! Lieber berühmt und pleite oder reich und unbekannt? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote58",
+        "duoText": "Berühmt und pleite oder reich und unbekannt?"
+    },
+    {
+        "text": [
+            "Abstimmung! Jeden Tag den gleichen Song hören oder nie wieder Musik? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote59",
+        "duoText": "Jeden Tag der gleiche Song oder nie wieder Musik?"
+    },
+    {
+        "text": [
+            "Abstimmung! Für immer Sommer oder für immer Winter? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote60",
+        "duoText": "Für immer Sommer oder für immer Winter?"
+    },
+    {
+        "text": [
+            "Abstimmung! Lieber mit den Eltern in den Urlaub oder mit dem Chef? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote61",
+        "duoText": "Urlaub mit den Eltern oder mit dem Chef?"
+    },
+    {
+        "text": [
+            "Abstimmung! Lieber beim Singen oder beim Tanzen gefilmt werden? Die Minderheit trinkt 2 Schlücke."
+        ],
+        "multiStep": false,
+        "id": "vote62",
+        "duoText": "Beim Singen oder beim Tanzen gefilmt werden?"
+    },
+    {
+        "text": [
+            "Abstimmung! Wer würde als Erstes im Dschungelcamp landen?",
+            "Holt sie hier raus! Der Star trinkt 2 Schlücke."
+        ],
+        "multiStep": true,
+        "id": "vote63"
     }
 ]

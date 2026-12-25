@@ -283,5 +283,49 @@
             "X zeige der Runde deinen letzten Chat mit ChatGPT oder einer anderen KI-App oder trinke 3 Schlücke."
         ],
         "id": "activitySingle41"
+    },
+    {
+        "text": [
+            "X sage das Einmaleins der 7 fehlerfrei auf oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle42"
+    },
+    {
+        "text": [
+            "X erzähle von deinem schlimmsten Date oder trinke 3 Schlücke."
+        ],
+        "id": "activitySingle43"
+    },
+    {
+        "text": [
+            "X kommentiere 20 Sekunden lang wie ein Sportreporter, was hier gerade passiert, oder trinke 2 Schlücke."
+        ],
+        "id": "activitySingle44"
+    },
+    {
+        "text": [
+            "X berühre mit der Zunge deine Nase. Klappt es, verteile 3 Schlücke, sonst trinke 1."
+        ],
+        "id": "activitySingle45"
+    },
+    {
+        "text": [
+            "X sage einen Satz, ohne die Lippen zu bewegen. Versteht ihn niemand, trinkst du 2 Schlücke."
+        ],
+        "id": "activitySingle46"
+    },
+    {
+        "text": [
+            "X schreibe mit geschlossenen Augen den Namen einer anwesenden Person auf. Errät die Gruppe nicht, wessen Name das ist, trinkst du 2 Schlücke."
+        ],
+        "id": "activitySingle47",
+        "minPlayers": 3
+    },
+    {
+        "text": [
+            "X laufe wie ein Model einmal durch den Raum oder trinke 2 Schlücke."
+        ],
+        "needsSpace": true,
+        "id": "activitySingle48"
     }
 ]
