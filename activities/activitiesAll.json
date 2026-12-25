@@ -4,7 +4,7 @@
             "Jeder Spieler nennt einen deutschen Bundeskanzler (Doppelnennungen erlaub) ...",
             "Merz & Scholz trinken 2 Schlücke, Merkel & Adenauer verteilen 2 Schlücke."
         ],
-        "playersNeeded": 2,
+        "playersNeeded": 0,
         "multiStep": true,
         "category": "allPlayerActivity",
         "id": "activitiesAll0"
@@ -40,7 +40,7 @@
         "text": [
             "Rhyme-Time. X startet mit einem Begriff und reihum müssen passende Reime gefunden werden. Kein Reim? 2 Schlücke!"
         ],
-        "playersNeeded": 2,
+        "playersNeeded": 1,
         "multiStep": false,
         "category": "allPlayerActivity",
         "id": "activitiesAll4"
@@ -106,6 +106,7 @@
             "X spiel das zuletzt gehörte Lied auf deinem Handy ab. Wenn die Mehrheit das Lied nicht mag, trinkst du 2 Schlücke."
         ],
         "playersNeeded": 1,
+        "minPlayers": 3,
         "multiStep": false,
         "category": "allPlayerActivity",
         "id": "activitiesAll11"

@@ -25,11 +25,11 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | Feld | Bedeutung |
 | --- | --- |
 | `text` | Liste mit einem oder zwei Texten. Der zweite ist die Auflösung oder das Ende einer Trinkregel |
-| `playersNeeded` | Wie viele Spieler ausgelost werden. Mindestens so viele wie `X` in einem Text |
+| `playersNeeded` | Wie viele Spieler ausgelost werden. Genau so viele wie `X` im ersten Text, denn jede ausgeloste Person zählt als genannt |
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
-| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote` und `imposter` Pflicht und mindestens 3 |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |

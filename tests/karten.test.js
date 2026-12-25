@@ -70,6 +70,12 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
         if (/\p{L}X|X\p{L}/u.test(text)) return 'ein X innerhalb eines Wortes würde durch einen Namen ersetzt';
         if (countPlaceholders(text) > card.playersNeeded) return `mehr X als playersNeeded (${card.playersNeeded})`;
     }
+    // Sonst gilt jemand als genannt, dessen Name gar nicht erscheint
+    if (card.text && countPlaceholders(card.text[0]) < card.playersNeeded) return 'weniger X als playersNeeded im ersten Text';
+}));
+
+test('Abstimmungen und Imposter gibt es erst ab 3 Spielern', () => checkCards(card => {
+    if (['vote', 'imposter'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {

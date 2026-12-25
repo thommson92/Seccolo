@@ -3,7 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    adaptRound, createRound, drawCards, fillBlanks, hasSameCategoryInARow, mergePlayedIds, replacePlaceholders, shuffle
+    adaptRound, createRound, drawCards, fillBlanks, hasEasyStart, hasSameCategoryWithin, hasThreeWordGamesInARow,
+    mergePlayedIds, pickPlayers, replacePlaceholders, shuffle
 } from '../js/deck.js';
 import { loadAllCards } from './helpers.js';
 
@@ -24,10 +25,6 @@ test('eine Runde hat 21 Karten und keine doppelt', () => forManyRounds(round => 
     assert.equal(round.length, 21);
     const ids = round.filter(card => card.category !== 'drinkRuleFinished').map(card => card.id);
     assert.equal(new Set(ids).size, ids.length);
-}));
-
-test('keine Kategorie kommt zweimal direkt hintereinander', () => forManyRounds(round => {
-    assert.equal(hasSameCategoryInARow(round), false);
 }));
 
 test('alle Karten passen zu Spielerzahl und Spielort', () => forManyRounds((round, { playerCount, tableMode }) => {
@@ -124,16 +121,54 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
                 assert.equal(position(adapted), position(round));
             }
             // Kurz vor Schluss kann es unvermeidbar sein, dass sich eine Kategorie wiederholt
-            if (nextIndex <= 10) assert.equal(hasSameCategoryInARow(adapted), false);
+            if (nextIndex <= 10) assert.equal(hasSameCategoryWithin(adapted, 1), false);
         }));
 }
 
-test('Aufgaben für zwei und drei kommen je zweimal vor, dafür weniger Trinkkarten', () => forManyRounds((round, { playerCount, tableMode }) => {
-    assert.equal(countCategory(round, 'doublePlayerActivity'), 2);
-    assert.equal(countCategory(round, 'tripplePlayerActivity'), playerCount === 2 ? 0 : 2);
-    const drinkCards = countCategory(round, 'allDrink') + countCategory(round, 'single');
-    assert.equal(drinkCards, (tableMode ? 3 : 4) - (playerCount === 2 ? 0 : 2));
+test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRounds((round, { playerCount, tableMode }) => {
+    const pair = playerCount === 2;
+    const expected = {
+        allDrink: (pair ? 3 : 2) - (tableMode ? 1 : 0),
+        single: pair ? 2 : 1,
+        vote: pair ? 0 : 2,
+        doublePlayerActivity: pair ? 3 : 2,
+        tripplePlayerActivity: pair ? 0 : 2,
+        categories: pair ? 2 : 1,
+        singlePlayerActivity: tableMode ? 1 : 2,
+        tableActivity: tableMode ? 2 : 0,
+        sprichwort: 2
+    };
+    for (const [category, count] of Object.entries(expected)) assert.equal(countCategory(round, category), count, category);
+    assert.equal(countCategory(round, 'koffer') + countCategory(round, 'singlePlayerSatzbildung'), 1);
+    assert.equal(countCategory(round, 'bombe') + countCategory(round, 'imposter'), 1);
+    if (pair) assert.equal(countCategory(round, 'bombe'), 1);
 }));
+
+test('eine Runde beginnt leicht, hat Abstand zwischen gleichen Kategorien und nie drei Wortspiele in Folge', () => forManyRounds(round => {
+    assert.ok(hasEasyStart(round), round[0].category);
+    assert.equal(hasSameCategoryWithin(round, 3), false);
+    assert.equal(hasThreeWordGamesInARow(round), false);
+}));
+
+test('jede Person wird in einer Runde mindestens einmal genannt und alle fast gleich oft', () => {
+    for (let playerCount = 2; playerCount <= 12; playerCount++) {
+        const players = Array.from({ length: playerCount }, (_, i) => `P${i}`);
+        for (const tableMode of [false, true]) {
+            for (let i = 0; i < REPEATS; i++) {
+                const mentions = new Map(players.map(player => [player, 0]));
+                for (const card of createRound(cards, { playerCount, tableMode })) {
+                    const count = card.category === 'bombe' ? 1 : card.category === 'drinkRuleFinished' ? 0 : card.playersNeeded;
+                    const drawn = pickPlayers(players, count, mentions);
+                    assert.equal(new Set(drawn).size, count);
+                    drawn.forEach(player => mentions.set(player, mentions.get(player) + 1));
+                }
+                const counts = [...mentions.values()];
+                assert.ok(Math.min(...counts) >= 1, `${playerCount} Spieler: ${counts}`);
+                assert.ok(Math.max(...counts) - Math.min(...counts) <= 1, `${playerCount} Spieler: ${counts}`);
+            }
+        }
+    }
+});
 
 test('Lücken bekommen erst dann wieder denselben Inhalt, wenn alle dran waren', () => {
     const card = { text: ['X baut eine {variante}.'], variants: ['A', 'B', 'C'] };
@@ -158,11 +193,20 @@ test('jede Lücke in den echten Karten wird gefüllt', () => {
     }
 });
 
-test('ab 3 Spielern kommen Imposter und Dreieraufgaben in die laufende Runde', () =>
+test('ab 3 Spielern kommen Dreieraufgaben und Abstimmungen in die laufende Runde', () =>
     forManyChanges(2, 3, ({ round, nextIndex, adapted }) => {
         const upcoming = round.slice(nextIndex);
-        assert.equal(countCategory(adapted, 'imposter'), Math.min(1, countCategory(upcoming, 'sprichwort')));
-        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(1, countCategory(upcoming, 'allDrink')) + Math.min(1, countCategory(upcoming, 'single')));
+        const available = (...categories) => categories.filter(category => countCategory(upcoming, category)).length;
+        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), available('allDrink', 'single'));
+        assert.equal(countCategory(adapted, 'vote'), available('doublePlayerActivity', 'categories'));
+        assert.equal(countCategory(adapted, 'bombe') + countCategory(adapted, 'imposter'), 1);
+    }));
+
+test('sinkt die Zahl auf 2, wird Imposter zur Bombe und es kommen keine Abstimmungen mehr', () =>
+    forManyChanges(3, 2, ({ nextIndex, adapted }) => {
+        const upcoming = adapted.slice(nextIndex);
+        assert.equal(countCategory(upcoming, 'vote') + countCategory(upcoming, 'imposter'), 0);
+        assert.equal(countCategory(adapted, 'bombe') + countCategory(adapted, 'imposter'), 1);
     }));
 
 test('ohne Wechsel zwischen 2 und 3 Spielern bleibt die Runde unverändert', () =>
