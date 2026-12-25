@@ -137,7 +137,10 @@
         "variants": [
             "Kaffeemaschine",
             "Waschmaschine",
-            "Spülmaschine"
+            "Spülmaschine",
+            "Dampflok",
+            "Nähmaschine",
+            "Popcornmaschine"
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -328,5 +331,142 @@
         "endAfterRows": 0,
         "minPlayers": 3,
         "id": "activitiesTripple30"
+    },
+    {
+        "text": [
+            "X und X, schätzt, wie lange X gestern am Handy war. Die Bildschirmzeit verrät es. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple31"
+    },
+    {
+        "text": [
+            "X und X, schätzt, wie viele Schritte X heute gemacht hat. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple32"
+    },
+    {
+        "text": [
+            "X und X, schätzt, wie viele Fotos X auf dem Handy hat. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple33"
+    },
+    {
+        "text": [
+            "X und X, schätzt, wann X gestern ins Bett gegangen ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple34"
+    },
+    {
+        "text": [
+            "X und X, schätzt die Schuhgröße von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple35"
+    },
+    {
+        "text": [
+            "X und X, schätzt die Körpergröße von X in Zentimetern. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple36"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie groß ist eine Frau in Deutschland im Durchschnitt?",
+            "Lösung: 1,66 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple37"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie hoch ist der Berliner Fernsehturm?",
+            "Lösung: 368 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple38"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie hoch ist der Burj Khalifa in Dubai?",
+            "Lösung: 828 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple39"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie hoch ist der Schiefe Turm von Pisa?",
+            "Lösung: Rund 56 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple40"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie lang war der größte vermessene Blauwal?",
+            "Lösung: 33,6 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple41"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie lang ist der Rhein?",
+            "Lösung: Rund 1.233 Kilometer. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple42"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie weit ist der Mond im Mittel von der Erde entfernt?",
+            "Lösung: Rund 384.400 Kilometer. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple43"
     }
 ]

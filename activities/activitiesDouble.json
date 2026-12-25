@@ -462,5 +462,82 @@
         "endAfterRows": 0,
         "needsSpace": true,
         "id": "activitiesDouble44"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie viel wiegt ein Mann in Deutschland im Durchschnitt?",
+            "Lösung: 86,5 kg. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble45"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie viele Stufen hat die Treppe im Berliner Fernsehturm?",
+            "Lösung: 986 Stufen. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble46"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie hoch ist die Freiheitsstatue mit Sockel?",
+            "Lösung: Rund 93 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble47"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie lang war die Titanic?",
+            "Lösung: 269 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble48"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie tief ist der Bodensee an der tiefsten Stelle?",
+            "Lösung: 251 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble49"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie hoch ist der Mount Everest?",
+            "Lösung: 8.849 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble50"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie viele Goldbären stellt Haribo weltweit pro Tag her?",
+            "Lösung: Etwa 160 Millionen. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble51"
     }
 ]
