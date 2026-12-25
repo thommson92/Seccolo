@@ -318,5 +318,110 @@
         "word": "Der Weihnachtsmann",
         "topic": "Figuren",
         "id": "imposter63"
+    },
+    {
+        "word": "Bibliothek",
+        "topic": "Orte",
+        "id": "imposter64"
+    },
+    {
+        "word": "Krankenhaus",
+        "topic": "Orte",
+        "id": "imposter65"
+    },
+    {
+        "word": "Achterbahn",
+        "topic": "Orte",
+        "id": "imposter66"
+    },
+    {
+        "word": "Aufzug",
+        "topic": "Orte",
+        "id": "imposter67"
+    },
+    {
+        "word": "Autobahnraststätte",
+        "topic": "Orte",
+        "id": "imposter68"
+    },
+    {
+        "word": "Ikea",
+        "topic": "Orte",
+        "id": "imposter69"
+    },
+    {
+        "word": "Museum",
+        "topic": "Orte",
+        "id": "imposter70"
+    },
+    {
+        "word": "Känguru",
+        "topic": "Tiere",
+        "id": "imposter71"
+    },
+    {
+        "word": "Schildkröte",
+        "topic": "Tiere",
+        "id": "imposter72"
+    },
+    {
+        "word": "Waschbär",
+        "topic": "Tiere",
+        "id": "imposter73"
+    },
+    {
+        "word": "Delfin",
+        "topic": "Tiere",
+        "id": "imposter74"
+    },
+    {
+        "word": "Chamäleon",
+        "topic": "Tiere",
+        "id": "imposter75"
+    },
+    {
+        "word": "Toaster",
+        "topic": "Gegenstände",
+        "id": "imposter76"
+    },
+    {
+        "word": "Taschenlampe",
+        "topic": "Gegenstände",
+        "id": "imposter77"
+    },
+    {
+        "word": "Korkenzieher",
+        "topic": "Gegenstände",
+        "id": "imposter78"
+    },
+    {
+        "word": "Einkaufswagen",
+        "topic": "Gegenstände",
+        "id": "imposter79"
+    },
+    {
+        "word": "Bügeleisen",
+        "topic": "Gegenstände",
+        "id": "imposter80"
+    },
+    {
+        "word": "Minigolf",
+        "topic": "Freizeit",
+        "id": "imposter81"
+    },
+    {
+        "word": "Schach",
+        "topic": "Freizeit",
+        "id": "imposter82"
+    },
+    {
+        "word": "Puzzeln",
+        "topic": "Freizeit",
+        "id": "imposter83"
+    },
+    {
+        "word": "Flohmarkt",
+        "topic": "Freizeit",
+        "id": "imposter84"
     }
 ]

@@ -4,7 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
-| 25.12.2026 | 182 weitere Karten in vierzehn vorhandenen Kategorien, von Thomson einzeln durchgesehen. Hilfsmittel wie Münzen nur mit Alternative, Einzelheiten wechseln über `{variante}` | Karten wiederholen sich seltener und funktionieren auch in einer Bar |
+| 25.12.2026 | 203 weitere Karten in fünfzehn vorhandenen Kategorien, von Thomson einzeln durchgesehen. Hilfsmittel wie Münzen nur mit Alternative, Einzelheiten wechseln über `{variante}` | Karten wiederholen sich seltener und funktionieren auch in einer Bar |
 | 25.12.2026 | 19 Spiele und 7 Schätzfragen für zwei und drei Spieler, von Thomson einzeln ausgewählt. Ab drei Spielern je zwei Aufgaben für zwei und für drei pro Runde, dafür zwei einfache Trinkkarten weniger | Mehr Spiele gegeneinander und miteinander |
 | 24.12.2026 | Spieler lassen sich während des Spiels hinzufügen und entfernen, die laufende Runde geht weiter | Wunsch von Thomson. Wer später kommt oder früher geht, soll keinen Neustart erzwingen |
 | 24.12.2026 | Durchgespielte Kategorien wiederholen ihre ältesten Karten, statt wegzufallen | Runden wurden ab der neunten in Folge immer kürzer |

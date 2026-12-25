@@ -67,7 +67,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
-| `imposter.json` | `imposter` | Geheime Wörter mit Thema | 64 |
+| `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `kettenBildung.json` | `kettenBildung` | Wortketten, **wird zurzeit nicht geladen** | 1 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
@@ -76,7 +76,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 25.12.2026: 745 Einträge, davon 744 geladen. 21 Karten haben `needsSpace`.
+Stand 25.12.2026: 766 Einträge, davon 765 geladen. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
