@@ -48,3 +48,53 @@ footer {
     border-color: #dc3545;
     color: white;
 }
+
+/* Mattes Grün passend zur Kopfzeile, ersetzt das Blau von Bootstrap */
+:root {
+    --seccolo-green: #8FBC8F;
+    --seccolo-green-dark: #557a55;
+    --seccolo-green-darker: #476747;
+    --seccolo-focus-ring: 0 0 0 0.25rem rgba(143, 188, 143, 0.4);
+}
+.btn-primary {
+    --bs-btn-bg: var(--seccolo-green-dark);
+    --bs-btn-border-color: var(--seccolo-green-dark);
+    --bs-btn-hover-bg: var(--seccolo-green-darker);
+    --bs-btn-hover-border-color: var(--seccolo-green-darker);
+    --bs-btn-active-bg: var(--seccolo-green-darker);
+    --bs-btn-active-border-color: var(--seccolo-green-darker);
+    --bs-btn-disabled-bg: var(--seccolo-green-dark);
+    --bs-btn-disabled-border-color: var(--seccolo-green-dark);
+    --bs-btn-focus-shadow-rgb: 143, 188, 143;
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--seccolo-green);
+    --bs-btn-border-color: var(--seccolo-green-dark);
+    --bs-btn-hover-bg: var(--seccolo-green-darker);
+    --bs-btn-hover-border-color: var(--seccolo-green-dark);
+    --bs-btn-active-bg: var(--seccolo-green-dark);
+    --bs-btn-active-border-color: var(--seccolo-green-dark);
+    --bs-btn-focus-shadow-rgb: 143, 188, 143;
+}
+.btn-close {
+    --bs-btn-close-focus-shadow: var(--seccolo-focus-ring);
+}
+.form-control:focus {
+    border-color: var(--seccolo-green);
+    box-shadow: var(--seccolo-focus-ring);
+}
+/* Die Regeln für Chrome/Safari und Firefox müssen getrennt bleiben, sonst verwirft der Browser beide */
+.form-range::-webkit-slider-thumb,
+.form-range::-webkit-slider-thumb:active {
+    background-color: var(--seccolo-green);
+}
+.form-range::-moz-range-thumb,
+.form-range::-moz-range-thumb:active {
+    background-color: var(--seccolo-green);
+}
+.form-range:focus::-webkit-slider-thumb {
+    box-shadow: 0 0 0 1px #212529, var(--seccolo-focus-ring);
+}
+.form-range:focus::-moz-range-thumb {
+    box-shadow: 0 0 0 1px #212529, var(--seccolo-focus-ring);
+}
