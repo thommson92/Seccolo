@@ -4,6 +4,10 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 25.12.2026 | 19 Spiele und 7 Schätzfragen für zwei und drei Spieler, von Thomson einzeln ausgewählt. Ab drei Spielern je zwei Aufgaben für zwei und für drei pro Runde, dafür zwei einfache Trinkkarten weniger | Mehr Spiele gegeneinander und miteinander |
+| 24.12.2026 | Spieler lassen sich während des Spiels hinzufügen und entfernen, die laufende Runde geht weiter | Wunsch von Thomson. Wer später kommt oder früher geht, soll keinen Neustart erzwingen |
+| 24.12.2026 | Durchgespielte Kategorien wiederholen ihre ältesten Karten, statt wegzufallen | Runden wurden ab der neunten in Folge immer kürzer |
+| 24.12.2026 | Rundenaufbau in `js/deck.js`, Laden der Karten in `js/cards.js` | Beides ist ohne Browser testbar |
 | 24.12.2026 | Karten automatisch prüfen, `js/test.js` und `python/` entfernen (PR 10) | Fehlerhafte Karten vor dem Veröffentlichen finden. Die alten Dateien wurden nicht genutzt, ein Skript hätte alle Karten-IDs neu nummeriert |
 | 24.12.2026 | Karte `allDrink15` entfernt (PR 9) | Kein Partythema, kann jemanden in der Runde ernsthaft treffen |
 | 24.12.2026 | Tischmodus, Bombe und Imposter als erste neue Spielarten (PR 9) | Neue Spielarten statt nur weiterer Textkarten, auch für wenig Platz am Tisch |

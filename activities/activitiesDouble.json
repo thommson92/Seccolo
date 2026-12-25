@@ -223,5 +223,154 @@
         "endAfterRows": 0,
         "id": "activitiesDouble21",
         "needsSpace": true
+    },
+    {
+        "text": [
+            "Auktion! X und X, eure Kategorie: {kategorie}. Wie viele könnt ihr in 20 Sekunden nennen? Überbietet euch abwechselnd. Wer das höchste Gebot abgibt, muss liefern. Geschafft: 3 Schlücke verteilen. Gescheitert: 3 Schlücke trinken."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble22"
+    },
+    {
+        "text": [
+            "X und X, schaut euch 20 Sekunden lang in die Augen. Lacht einer von euch, trinkt ihr beide 2 Schlücke. Bleibt ihr ernst, verteilt jeder von euch 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble23"
+    },
+    {
+        "text": [
+            "Flachwitz-Duell! X und X, erzählt euch abwechselnd Flachwitze. Wer zuerst lacht, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble24"
+    },
+    {
+        "text": [
+            "Reim-Battle! X und X, beleidigt euch gegenseitig in Reimen, jeder einmal. Danach kürt die Runde den Sieger, der andere trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble25"
+    },
+    {
+        "text": [
+            "Lippenlesen! X sagt stumm ein Wort und bewegt dabei nur die Lippen. X muss es erraten. Klappt es, verteilt jeder von euch 2 Schlücke. Sonst trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble26"
+    },
+    {
+        "text": [
+            "X und X, zeichnet mit geschlossenen Augen ein Fahrrad. Die Runde wählt das schönere, der andere trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble27"
+    },
+    {
+        "text": [
+            "Ein Herz und eine Seele! X und X, antwortet jeweils auf 3 gleichzeitig: {fragen} Für jede verschiedene Antwort trinkt ihr beide 1 Schluck."
+        ],
+        "variants": [
+            "Süß oder salzig?",
+            "Hund oder Katze?",
+            "Anrufen oder schreiben?"
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble28"
+    },
+    {
+        "text": [
+            "Pokerface! X hat 20 Sekunden, um X ohne Berührung zum Lachen zu bringen. Wer scheitert, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble29"
+    },
+    {
+        "text": [
+            "X sagt ein Wort rückwärts, X muss es erraten und hat nur einen Versuch. Klappt es, verteilt ihr zusammen 4 Schlücke. Sonst trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble30"
+    },
+    {
+        "text": [
+            "Innere Uhr! X und X, schließt die Augen und hebt die Hand, sobald ihr glaubt, dass 20 Sekunden vorbei sind. Die Runde stoppt die Zeit. Wer näher dran ist, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble31"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie viele Zacken hat ein normaler Kronkorken?",
+            "Lösung: 21 Zacken. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble32"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie viele Maß Bier wurden auf dem Oktoberfest 2026 getrunken?",
+            "Lösung: Rund 6,7 Millionen Maß. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble33"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie hoch ist der Eiffelturm mit Antennen?",
+            "Lösung: 330 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble34"
+    },
+    {
+        "text": [
+            "Schätzfrage! X und X, wie hoch ist die Zugspitze?",
+            "Lösung: 2.962 Meter. Wer näher dran ist, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": true,
+        "category": "doublePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesDouble35"
     }
 ]

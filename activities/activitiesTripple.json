@@ -99,5 +99,133 @@
         "category": "tripplePlayerActivity",
         "endAfterRows": 0,
         "id": "activitiesTripple9"
+    },
+    {
+        "text": [
+            "Dolmetscher! X ist ein Weltstar und spricht nur eine Fantasiesprache. X führt das Interview, X übersetzt. Nach 3 Fragen entscheidet die Runde: Gut übersetzt, dann verteilt ihr zusammen 6 Schlücke. Sonst trinkt jeder von euch 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple10"
+    },
+    {
+        "text": [
+            "Streitgespräch! X nennt ein völlig unwichtiges Thema. X ist dafür, X ist dagegen, jeder hat 15 Sekunden. Wer das Thema gestellt hat, bestimmt den Verlierer. Dieser trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple11"
+    },
+    {
+        "text": [
+            "Schere, Stein, Papier! X, X und X, spielt eine Runde gleichzeitig. Alle verschieden: Jeder von euch verteilt 1 Schluck. Zwei gleich: Der Dritte trinkt 2. Alle gleich: Die ganze Runde trinkt 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple12"
+    },
+    {
+        "text": [
+            "Menschliche Maschine! X, X und X, stellt zusammen 15 Sekunden lang eine {variante} dar, mit Geräuschen. Ist die Runde nicht überzeugt, trinkt jeder von euch 2 Schlücke."
+        ],
+        "variants": [
+            "Kaffeemaschine",
+            "Waschmaschine",
+            "Spülmaschine"
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple13"
+    },
+    {
+        "text": [
+            "Einer lügt! X, X und X, sprecht euch flüsternd ab, wer von euch lügt. Dann erzählt jeder, was er heute gemacht hat. Findet die Runde die Lüge, trinkt ihr alle drei 2 Schlücke. Sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple14"
+    },
+    {
+        "text": [
+            "A-cappella-Band! X macht den Beat, X summt die Melodie, X singt. Errät die Runde euer Lied, verteilt jeder von euch 2 Schlücke. Sonst trinkt ihr sie selbst."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple15"
+    },
+    {
+        "text": [
+            "X, X und X, stellt eure Gläser in die Reihenfolge eurer Geburtstage im Jahr, ohne zu reden. Stimmt sie, verteilt jeder von euch 2 Schlücke. Sonst trinkt ihr sie selbst."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple16"
+    },
+    {
+        "text": [
+            "X und X, schätzt den Akkustand am Handy von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple17"
+    },
+    {
+        "text": [
+            "X und X, schätzt, wann X heute aufgestanden ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple18"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie viele Tasten hat ein modernes Klavier?",
+            "Lösung: 88 Tasten. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple19"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie viele Stufen führen im Eiffelturm bis zur zweiten Etage?",
+            "Lösung: 674 Stufen. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple20"
+    },
+    {
+        "text": [
+            "Schätzfrage! X, X und X, wie hoch ist der Kölner Dom?",
+            "Lösung: Rund 157 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": true,
+        "category": "tripplePlayerActivity",
+        "endAfterRows": 0,
+        "id": "activitiesTripple21"
     }
 ]
