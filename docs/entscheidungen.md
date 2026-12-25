@@ -4,6 +4,11 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 25.12.2026 | Namen werden gleichmäßig ausgelost, höchstens eine Nennung Unterschied pro Runde | Wunsch von Thomson. Bei 8 Spielern wurde vorher in 37 % der Runden jemand nie genannt |
+| 25.12.2026 | Pro Runde Koffer oder Satzbildung und Bombe oder Imposter, dafür mehr „Alle, die …“ und Sprichwörter | Entscheidung von Thomson. Nicht jede Runde ist gleich zusammengesetzt |
+| 25.12.2026 | Abstimmungen erst ab 3 Spielern | Zu zweit gibt es keine Minderheit |
+| 25.12.2026 | Reihenfolge bleibt zufällig, aber mit leichtem Einstieg, Abstand zwischen gleichen Kategorien und nie drei Wortspielen in Folge | Entscheidung von Thomson. Weniger Häufungen |
+| 25.12.2026 | Gespielte Karten sofort beim Anzeigen merken statt erst beim Neustart | Nach einem Abbruch kamen dieselben Karten sonst gleich wieder |
 | 25.12.2026 | Wortkette als Karte in `activitiesAll.json` mit wechselndem Thema statt eigener Kategorie | Die einzige Karte in `kettenBildung.json` wurde nie geladen. Als eigene Kategorie käme sie in jeder Runde vor |
 | 25.12.2026 | Neues Logo: zwinkerndes Glas in den Farben der App, von Thomson aus drei Entwürfen ausgewählt | Das alte Bild wirkte überladen und passte farblich nicht zur App |
 | 25.12.2026 | Alle Karten haben dieselben Angaben, `endAfterRows` entfällt | Angaben hingen vorher vom Dateinamen ab, `endAfterRows` hatte keine Wirkung |

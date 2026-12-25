@@ -1,7 +1,7 @@
 // Ablauf des Spiels: Karten der Reihe nach anzeigen und auf Änderungen der Spieler reagieren
 
 import { getCards } from './cards.js';
-import { adaptRound, createRound, fillBlanks, mergePlayedIds, replacePlaceholders, shuffle } from './deck.js';
+import { adaptRound, createRound, fillBlanks, mergePlayedIds, pickPlayers, replacePlaceholders } from './deck.js';
 import { startBomb, startImposter } from './minigames.js';
 import * as session from './session.js';
 import { showText } from './view.js';
@@ -13,7 +13,7 @@ urlParams.forEach((value, key) => {
     if (key.startsWith('player')) players.push(value);
 });
 const tableMode = urlParams.get('mode') === 'tisch';
-const playedIds = session.playedIds.load();
+let playedIds = session.playedIds.load();
 
 const activityContainer = document.getElementById('activityContainer');
 const nextButton = document.getElementById('nextButton');
@@ -25,9 +25,14 @@ if (players.length === 0) {
     throw new Error('Keine Spieler übergeben');
 }
 
-// Funktion, um Spieler zufällig auszuwählen
-function getRandomPlayers(count) {
-    return shuffle(players).slice(0, count);
+// Wie oft jede Person in dieser Runde schon genannt wurde
+const mentions = new Map(players.map(player => [player, 0]));
+
+// Lost Spieler für eine Karte aus und zählt sie mit, damit alle etwa gleich oft drankommen
+function drawPlayers(count, candidates = players) {
+    const drawn = pickPlayers(candidates, count, mentions);
+    drawn.forEach(player => mentions.set(player, mentions.get(player) + 1));
+    return drawn;
 }
 
 // Karten dieser Runde und wo wir gerade stehen
@@ -81,25 +86,39 @@ function applyPlayerChange() {
 }
 
 export function addPlayer(name) {
+    // Wer später kommt, startet mit der niedrigsten Anzahl, sonst käme die Person ständig dran
+    mentions.set(name, Math.min(...mentions.values()));
     players.push(name);
     applyPlayerChange();
 }
 
 export function removePlayer(name) {
     players.splice(players.indexOf(name), 1);
+    mentions.delete(name);
     applyPlayerChange();
+
+    if (shownText === null) return;
+    const visibleCard = round[currentStep === 1 ? currentIndex : currentIndex - 1];
+    if (players.length < (visibleCard.minPlayers || 0)) {
+        skipVisibleCard();
+        return;
+    }
 
     // Steht die Person auf der sichtbaren Karte, springt jemand anderes ein
     const position = cardPlayers.indexOf(name);
-    if (shownText === null || position === -1) return;
-    const [substitute] = shuffle(players.filter(player => !cardPlayers.includes(player)));
+    if (position === -1) return;
+    const [substitute] = drawPlayers(1, players.filter(player => !cardPlayers.includes(player)));
     if (substitute !== undefined) {
         cardPlayers[position] = substitute;
         showCardText(shownText);
         return;
     }
 
-    // Zu wenige Spieler für diese Karte, also weiter zur nächsten
+    skipVisibleCard();
+}
+
+// Weiter zur nächsten Karte, weil für die sichtbare zu wenige Spieler übrig sind
+function skipVisibleCard() {
     currentIndex += currentStep;
     currentStep = 0;
     showNextCard();
@@ -118,7 +137,7 @@ function showMinigame(card) {
     setButtonsVisible(false);
     const onDone = () => setButtonsVisible(true);
     if (card.category === 'bombe') {
-        startBomb(activityContainer, card, getRandomPlayers(1)[0], onDone);
+        startBomb(activityContainer, card, drawPlayers(1)[0], onDone);
     } else {
         startImposter(activityContainer, card, players, onDone);
     }
@@ -140,6 +159,10 @@ function showNextCard() {
         return;
     }
 
+    // Sofort merken, damit die Karte auch nach einem Abbruch der Runde als gespielt gilt
+    playedIds = mergePlayedIds([card], playedIds);
+    session.playedIds.save(playedIds);
+
     if (card.multiStep) {
         currentStep = 1;
     } else {
@@ -149,13 +172,12 @@ function showNextCard() {
     if (card.category === 'bombe' || card.category === 'imposter') {
         showMinigame(card);
     } else {
-        cardPlayers = getRandomPlayers(card.playersNeeded);
+        cardPlayers = drawPlayers(card.playersNeeded);
         showCardText(fillCardText(card));
     }
 }
 
 function startNextRound() {
-    session.playedIds.save(mergePlayedIds(round, playedIds));
     window.location.href = gameUrl();
 }
 

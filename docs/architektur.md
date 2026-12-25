@@ -8,11 +8,11 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 | --- | --- | --- | --- |
 | 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `activities`, Spielerzahl und Spielort als `?players=4&mode=tisch` (oder `mode=platz`) |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch` |
-| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Beim Neustart die gespielten IDs in `sessionStorage` unter `playedIds` |
+| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `sessionStorage` unter `playedIds` |
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Es gilt, bis der Tab geschlossen wird, auch wenn man zwischendurch zur Startseite zurückkehrt.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Zurück zum Start“ oder einem Neuladen mitten in der Runde.
 
 Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
@@ -22,23 +22,33 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| `vote`, `allPlayerActivity`, `doublePlayerActivity` | je 2 |
+| `allPlayerActivity`, `sprichwort` | je 2 |
+| `aufdieEins`, `drinkRules` | je 1 |
+| `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
+| `bombe` oder `imposter` | 1, zufällig eins von beiden, bei zwei Spielern immer `bombe`. Bomben kommen aus den Karten in `categories.json` mit `bombText` |
+| `vote`, `tripplePlayerActivity` | keine bei zwei Spielern, sonst je 2 |
+| `doublePlayerActivity` | 3 bei zwei Spielern, sonst 2 |
+| `categories` | 2 bei zwei Spielern, sonst 1 |
+| `allDrink` | 3 bei zwei Spielern, sonst 2. Am Tisch jeweils eine weniger |
+| `single` | 2 bei zwei Spielern, sonst 1 |
 | `singlePlayerActivity` | 2, am Tisch 1 |
-| `allDrink`, `single` | bei zwei Spielern je 2, am Tisch nur 1 `allDrink`. Ab drei Spielern je 1, am Tisch zufällig nur eine von beiden |
 | `tableActivity` | 2 am Tisch, sonst keine |
-| `sprichwort` | 2 bei zwei Spielern, sonst 1 |
-| `imposter` | keine bei zwei Spielern, sonst 1 |
-| `tripplePlayerActivity` | keine bei zwei Spielern, sonst 2 |
-| `bombe` | 1, aus den Karten in `categories.json` mit `bombText` |
-| `categories`, `koffer`, `aufdieEins`, `singlePlayerSatzbildung`, `drinkRules` | je 1 |
 
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
 
-Danach mischt `shuffleWithCategoryConstraint()` alle Karten außer der Trinkregel so lange neu, bis keine Kategorie zweimal direkt hintereinander kommt. `addDrinkRules()` setzt die Trinkregel an eine zufällige Stelle, nie an die erste. Fünf Positionen später folgt die Karte, die sie wieder aufhebt. Eine volle Runde hat damit 21 Karten.
+Danach mischt `shuffleUntil()` alle Karten außer der Trinkregel so lange neu, bis die Reihenfolge drei Regeln erfüllt:
+
+- Die erste Karte ist ein leichter Einstieg (`EASY_START`), also keine Bombe, kein Imposter, kein Koffer, keine Satzbildung und keine Aufgabe für einzelne Personen, für zwei, für drei oder für den Tisch.
+- Zwischen zwei Karten derselben Kategorie liegen mindestens drei andere (`MIN_CARDS_BETWEEN`). Bombe und `categories` zählen dabei als dieselbe Kategorie.
+- Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
+
+`addDrinkRules()` setzt die Trinkregel an eine zufällige Stelle, nie an die erste. Fünf Positionen später folgt die Karte, die sie wieder aufhebt. Eine volle Runde hat damit 21 Karten.
 
 ## So wird eine Karte angezeigt
 
-`showNextCard()` in `js/game.js` wählt zufällige Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
+`showNextCard()` in `js/game.js` lost Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
+
+Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in dieser Runde am seltensten genannt wurden, bei Gleichstand zufällig. Dadurch wird jede Person mindestens einmal genannt, und alle liegen höchstens eine Nennung auseinander. Imposter zählt nicht mit, weil dort alle mitspielen.
 
 Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 
@@ -51,9 +61,9 @@ Bombe und Imposter laufen in `js/minigames.js`. `showMinigame()` blendet „Weit
 
 Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während Bombe und Imposter ist der Knopf ausgeblendet.
 
-- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler Imposter gegen Sprichwort und die beiden Dreieraufgaben gegen einfache Trinkkarten. Beim Wechsel auf 3 läuft es umgekehrt, soweit die Karten in der Runde fehlen. Länge der Runde und Position der Trinkregel bleiben gleich.
-- **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler dafür nicht, kommt die nächste Karte.
-- **Reihenfolge:** Neue Spieler kommen ans Ende der Liste, das Handy erreicht sie bei Imposter also zuletzt.
+- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler Imposter gegen eine Bombe, die beiden Dreieraufgaben gegen einfache Trinkkarten und die Abstimmungen gegen eine Zweieraufgabe und eine Kategorie. Beim Wechsel auf 3 kommen Dreieraufgaben und Abstimmungen zurück, soweit sie in der Runde fehlen. Eine Bombe bleibt. Länge der Runde und Position der Trinkregel bleiben gleich.
+- **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.
+- **Reihenfolge:** Neue Spieler kommen ans Ende der Liste, das Handy erreicht sie bei Imposter also zuletzt. Beim Auslosen starten sie mit der niedrigsten Anzahl an Nennungen in der Runde.
 - **Link:** Die Namen in der URL werden mitgeändert. Nach einem Neuladen beginnt eine neue Runde mit den aktuellen Spielern.
 
 ## Bekannte Einschränkungen
