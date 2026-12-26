@@ -11,6 +11,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Zwei Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
+   - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. Vier davon kommen in jeder Runde vor.
 4. Kommt jemand dazu oder geht, über „Spieler ändern“ anpassen. Die Runde läuft weiter.
 5. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist.
 
@@ -35,6 +36,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/cards.js` | Kartendateien laden und merken |
 | `js/deck.js` | Runde zusammenstellen: Karten ziehen und mischen |
 | `js/minigames.js` | Ablauf von Bombe und Imposter |
+| `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich gespielte Karten bis zum Schließen des Tabs |
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |

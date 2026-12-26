@@ -1,0 +1,274 @@
+[
+    {
+        "question": "In welchem Jahr kam das erste iPhone auf den Markt?",
+        "answer": "2007",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr1"
+    },
+    {
+        "question": "In welchem Jahr wurde die erste SMS verschickt?",
+        "answer": "1992",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr2"
+    },
+    {
+        "question": "In welchem Jahr gab es in Deutschland das erste Euro-Bargeld?",
+        "answer": "2002",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr3"
+    },
+    {
+        "question": "In welchem Jahr sank die Titanic?",
+        "answer": "1912",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr4"
+    },
+    {
+        "question": "In welchem Jahr betrat der erste Mensch den Mond?",
+        "answer": "1969",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr5"
+    },
+    {
+        "question": "In welchem Jahr fand das erste Oktoberfest statt?",
+        "answer": "1810",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr6"
+    },
+    {
+        "question": "In welchem Jahr wurde das bayerische Reinheitsgebot für Bier erlassen?",
+        "answer": "1516",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr7"
+    },
+    {
+        "question": "In welchem Jahr wurde die Berliner Mauer gebaut?",
+        "answer": "1961",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr8"
+    },
+    {
+        "question": "In welchem Jahr ging YouTube an den Start?",
+        "answer": "2005",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr9"
+    },
+    {
+        "question": "In welchem Jahr passierte das Reaktorunglück von Tschernobyl?",
+        "answer": "1986",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr10"
+    },
+    {
+        "question": "In welchem Jahr eröffnete der erste McDonald’s in Deutschland?",
+        "answer": "1971",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr11"
+    },
+    {
+        "question": "In welchem Jahr eröffnete das erste Ikea in Deutschland?",
+        "answer": "1974",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr12"
+    },
+    {
+        "question": "In welchem Jahr bekamen Frauen in Deutschland das Wahlrecht?",
+        "answer": "1918",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr13"
+    },
+    {
+        "question": "In welchem Jahr lief der erste „Tatort“?",
+        "answer": "1970",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr14"
+    },
+    {
+        "question": "In welchem Jahr lief „Wetten, dass..?“ zum ersten Mal?",
+        "answer": "1981",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr15"
+    },
+    {
+        "question": "In welchem Jahr erschien der erste Harry-Potter-Band auf Englisch?",
+        "answer": "1997",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr16"
+    },
+    {
+        "question": "In welchem Jahr gewann Lena den Eurovision Song Contest?",
+        "answer": "2010",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr17"
+    },
+    {
+        "question": "In welchem Jahr verlor Pluto den Status als Planet?",
+        "answer": "2006",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr18"
+    },
+    {
+        "question": "In welchem Jahr startete die Fußball-Bundesliga?",
+        "answer": "1963",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr19"
+    },
+    {
+        "question": "In welchem Jahr wurde Coca-Cola erfunden?",
+        "answer": "1886",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr20"
+    },
+    {
+        "question": "In welchem Jahr kam Red Bull in Österreich auf den Markt?",
+        "answer": "1987",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr21"
+    },
+    {
+        "question": "In welchem Jahr kam die erste Barbie auf den Markt?",
+        "answer": "1959",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr22"
+    },
+    {
+        "question": "In welchem Jahr starteten „Die Simpsons“ als eigene Serie in den USA?",
+        "answer": "1989",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr23"
+    },
+    {
+        "question": "In welchem Jahr kam das Tamagotchi in Japan heraus?",
+        "answer": "1996",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr24"
+    },
+    {
+        "question": "In welchem Jahr wurde das Klonschaf Dolly geboren?",
+        "answer": "1996",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr25"
+    },
+    {
+        "question": "In welchem Jahr wurde ChatGPT veröffentlicht?",
+        "answer": "2022",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr26"
+    },
+    {
+        "question": "In welchem Jahr startete Netflix in Deutschland?",
+        "answer": "2014",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr27"
+    },
+    {
+        "question": "In welchem Jahr erreichte Kolumbus Amerika?",
+        "answer": "1492",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr28"
+    },
+    {
+        "question": "In welchem Jahr starb Prinzessin Diana?",
+        "answer": "1997",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr29"
+    },
+    {
+        "question": "In welchem Jahr kam das erste Glas Nutella aus der Fabrik?",
+        "answer": "1964",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr30"
+    },
+    {
+        "question": "In welchem Jahr wurde Angela Merkel Bundeskanzlerin?",
+        "answer": "2005",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr31"
+    },
+    {
+        "question": "In welchem Jahr wurde der Eiffelturm eröffnet?",
+        "answer": "1889",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr32"
+    },
+    {
+        "question": "In welchem Jahr startete in Westdeutschland das Farbfernsehen?",
+        "answer": "1967",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr33"
+    },
+    {
+        "question": "In welchem Jahr meldete Carl Benz sein erstes Auto zum Patent an?",
+        "answer": "1886",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr34"
+    }
+]

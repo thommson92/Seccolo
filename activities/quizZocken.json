@@ -1,0 +1,344 @@
+[
+    {
+        "topic": "Fußball",
+        "question": "Wer schoss im WM-Finale 2014 das Siegtor?",
+        "answer": "Mario Götze",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken1"
+    },
+    {
+        "topic": "Bier",
+        "question": "Welche Pflanze macht das Bier bitter?",
+        "answer": "Hopfen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken2"
+    },
+    {
+        "topic": "Cocktails",
+        "question": "Welche Spirituose gehört in einen Moscow Mule?",
+        "answer": "Wodka",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken3"
+    },
+    {
+        "topic": "Wein",
+        "question": "Aus welchem Land kommt der Rioja?",
+        "answer": "Spanien",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken4"
+    },
+    {
+        "topic": "Erdkunde",
+        "question": "Wie heißt die Hauptstadt von Australien?",
+        "answer": "Canberra",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken5"
+    },
+    {
+        "topic": "Flaggen",
+        "question": "Welches Land hat als einziges eine Flagge, die nicht viereckig ist?",
+        "answer": "Nepal",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken6"
+    },
+    {
+        "topic": "Geld",
+        "question": "Mit welcher Währung bezahlt man in Japan?",
+        "answer": "Yen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken7"
+    },
+    {
+        "topic": "Tiere",
+        "question": "Wie heißt das männliche Schwein?",
+        "answer": "Eber",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken8"
+    },
+    {
+        "topic": "Der menschliche Körper",
+        "question": "Was ist das größte Organ des Menschen?",
+        "answer": "Die Haut",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken9"
+    },
+    {
+        "topic": "Weltraum",
+        "question": "Wie heißt der größte Planet im Sonnensystem?",
+        "answer": "Jupiter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken10"
+    },
+    {
+        "topic": "Deutsche Geschichte",
+        "question": "Wer war der erste Bundeskanzler?",
+        "answer": "Konrad Adenauer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken11"
+    },
+    {
+        "topic": "Politik",
+        "question": "Für wie viele Jahre wird der Bundespräsident gewählt?",
+        "answer": "5",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken12"
+    },
+    {
+        "topic": "Kunst",
+        "question": "Wer malte die „Mona Lisa“?",
+        "answer": "Leonardo da Vinci",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken13"
+    },
+    {
+        "topic": "Bücher",
+        "question": "Wer schrieb „Faust“?",
+        "answer": "Johann Wolfgang von Goethe",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken14"
+    },
+    {
+        "topic": "Religion",
+        "question": "Wie viele Apostel hatte Jesus?",
+        "answer": "12",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken15"
+    },
+    {
+        "topic": "Griechische Götter",
+        "question": "Wie heißt der Gott des Weines?",
+        "answer": "Dionysos",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken16"
+    },
+    {
+        "topic": "Märchen",
+        "question": "Wer spinnt im Märchen Stroh zu Gold?",
+        "answer": "Rumpelstilzchen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken17"
+    },
+    {
+        "topic": "Hollywood",
+        "question": "Wer spielte Jack in „Titanic“?",
+        "answer": "Leonardo DiCaprio",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken18"
+    },
+    {
+        "topic": "Serien",
+        "question": "Welches Fach unterrichtet Walter White in „Breaking Bad“?",
+        "answer": "Chemie",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken19"
+    },
+    {
+        "topic": "Disney",
+        "question": "Wie heißt der böse Onkel in „Der König der Löwen“?",
+        "answer": "Scar",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken20"
+    },
+    {
+        "topic": "Harry Potter",
+        "question": "Wie heißt der Hauself der Familie Malfoy?",
+        "answer": "Dobby",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken21"
+    },
+    {
+        "topic": "Rockmusik",
+        "question": "Von welcher Band ist „Bohemian Rhapsody“?",
+        "answer": "Queen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken22"
+    },
+    {
+        "topic": "Schlager",
+        "question": "Wer singt „Atemlos durch die Nacht“?",
+        "answer": "Helene Fischer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken23"
+    },
+    {
+        "topic": "Deutsches Fernsehen",
+        "question": "Wer moderierte 1999 die erste Folge von „Wer wird Millionär?“?",
+        "answer": "Günther Jauch",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken24"
+    },
+    {
+        "topic": "Autos",
+        "question": "Aus welchem Land kommt die Marke Škoda?",
+        "answer": "Tschechien",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken25"
+    },
+    {
+        "topic": "Olympia",
+        "question": "In welcher Stadt fanden die Sommerspiele 2016 statt?",
+        "answer": "Rio de Janeiro",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken26"
+    },
+    {
+        "topic": "Essen",
+        "question": "Aus welcher Bohne wird Tofu gemacht?",
+        "answer": "Sojabohne",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken27"
+    },
+    {
+        "topic": "Sprachen",
+        "question": "Welche Sprache hat weltweit die meisten Muttersprachler?",
+        "answer": "Mandarin (Chinesisch)",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken28"
+    },
+    {
+        "topic": "Internet",
+        "question": "Welchem Konzern gehören Instagram und WhatsApp?",
+        "answer": "Meta",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken29"
+    },
+    {
+        "topic": "Basketball",
+        "question": "Bei welchem NBA-Team spielte Dirk Nowitzki?",
+        "answer": "Dallas Mavericks",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken30"
+    },
+    {
+        "topic": "Hip-Hop",
+        "question": "Welcher Rapper heißt eigentlich Marshall Mathers?",
+        "answer": "Eminem",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken31"
+    },
+    {
+        "topic": "Superhelden",
+        "question": "Wie heißt Batman mit bürgerlichem Namen?",
+        "answer": "Bruce Wayne",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken32"
+    },
+    {
+        "topic": "Berge",
+        "question": "Wie heißt der höchste Berg Afrikas?",
+        "answer": "Kilimandscharo",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken33"
+    },
+    {
+        "topic": "Gesundheit",
+        "question": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?",
+        "answer": "Vitamin D",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken34"
+    },
+    {
+        "topic": "Gewürze",
+        "question": "Was ist das teuerste Gewürz der Welt?",
+        "answer": "Safran",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken35"
+    },
+    {
+        "topic": "Leichtathletik",
+        "question": "Wer hält den Weltrekord der Männer über 100 Meter?",
+        "answer": "Usain Bolt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken36"
+    },
+    {
+        "topic": "Musikinstrumente",
+        "question": "Wie viele Tasten hat ein normales Klavier?",
+        "answer": "88",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken37"
+    },
+    {
+        "topic": "Karneval",
+        "question": "In welcher Stadt ruft man „Alaaf“?",
+        "answer": "Köln",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken38"
+    }
+]

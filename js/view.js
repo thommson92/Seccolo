@@ -15,6 +15,17 @@ export function addParagraph(container, text, className = '') {
     container.appendChild(paragraph);
 }
 
+export function addList(container, items, ordered = false) {
+    const list = document.createElement(ordered ? 'ol' : 'ul');
+    list.className = 'quiz-list fs-5 mt-3 mb-0';
+    list.append(...items.map(item => {
+        const entry = document.createElement('li');
+        entry.textContent = item;
+        return entry;
+    }));
+    container.appendChild(list);
+}
+
 export function addButton(container, label, onClick) {
     const button = document.createElement('button');
     button.type = 'button';

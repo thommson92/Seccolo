@@ -3,6 +3,7 @@
 import { getCards } from './cards.js';
 import { adaptRound, createRound, fillBlanks, mergePlayedIds, pickPlayers, replacePlaceholders } from './deck.js';
 import { startBomb, startImposter } from './minigames.js';
+import { isQuiz, startQuiz } from './quiz.js';
 import * as session from './session.js';
 import { showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
@@ -43,7 +44,7 @@ let currentIndex = 0;
 let currentStep = 0; // 1, solange der zweite Text der sichtbaren Karte noch fehlt
 let cardPlayers = []; // Spieler auf der sichtbaren Karte
 let finished = false;
-let shownText = null; // Vorlage der sichtbaren Karte, null bei Bombe, Imposter und Spielende
+let shownText = null; // Vorlage der sichtbaren Karte, null bei Bombe, Imposter, Quiz und Spielende
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -132,13 +133,15 @@ function showEnd() {
     nextButton.textContent = 'Neues Spiel starten';
 }
 
-// Bombe und Imposter haben einen eigenen Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
+// Bombe, Imposter und Quizspiele haben einen eigenen Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
 function showMinigame(card) {
     shownText = null;
     setButtonsVisible(false);
     const onDone = () => setButtonsVisible(true);
     if (card.category === 'bombe') {
         startBomb(activityContainer, card, drawPlayers(1)[0], onDone);
+    } else if (isQuiz(card)) {
+        startQuiz(activityContainer, card, drawPlayers(card.playersNeeded), onDone);
     } else {
         startImposter(activityContainer, card, players, onDone);
     }
@@ -170,7 +173,7 @@ function showNextCard() {
         currentIndex++;
     }
 
-    if (card.category === 'bombe' || card.category === 'imposter') {
+    if (card.category === 'bombe' || card.category === 'imposter' || isQuiz(card)) {
         showMinigame(card);
     } else {
         cardPlayers = drawPlayers(card.playersNeeded);

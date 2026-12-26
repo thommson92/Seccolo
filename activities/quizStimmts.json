@@ -1,0 +1,234 @@
+[
+    {
+        "question": "Die Chinesische Mauer sieht man mit bloßem Auge vom Mond aus.",
+        "answer": "Falsch.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts1"
+    },
+    {
+        "question": "Stiere werden wütend, wenn sie Rot sehen.",
+        "answer": "Falsch. Die Bewegung des Tuchs reizt sie.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts2"
+    },
+    {
+        "question": "Wikinger trugen im Kampf Helme mit Hörnern.",
+        "answer": "Falsch. Das Bild stammt aus dem 19. Jahrhundert.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts3"
+    },
+    {
+        "question": "Goldfische vergessen alles nach drei Sekunden.",
+        "answer": "Falsch. Sie erinnern sich mindestens drei Monate.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts4"
+    },
+    {
+        "question": "Strauße stecken bei Gefahr den Kopf in den Sand.",
+        "answer": "Falsch. Sie legen sich flach auf den Boden.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts5"
+    },
+    {
+        "question": "Der Mensch nutzt nur 10 Prozent seines Gehirns.",
+        "answer": "Falsch.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts6"
+    },
+    {
+        "question": "Glückskekse kommen aus China.",
+        "answer": "Falsch. Sie stammen wohl von japanischen Einwanderern in den USA.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts7"
+    },
+    {
+        "question": "Fledermäuse sind blind.",
+        "answer": "Falsch.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts8"
+    },
+    {
+        "question": "Kamele speichern Wasser in ihren Höckern.",
+        "answer": "Falsch. Es ist Fett.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts9"
+    },
+    {
+        "question": "Wer erst Wein und dann Bier trinkt, bekommt einen schlimmeren Kater als umgekehrt.",
+        "answer": "Falsch. Die Reihenfolge ist egal.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts10"
+    },
+    {
+        "question": "Merkur ist der heißeste Planet, weil er der Sonne am nächsten ist.",
+        "answer": "Falsch. Es ist die Venus.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts11"
+    },
+    {
+        "question": "Die Erdnuss ist eine Nuss.",
+        "answer": "Falsch. Sie ist eine Hülsenfrucht.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts12"
+    },
+    {
+        "question": "Ein Oktopus hat drei Herzen.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts13"
+    },
+    {
+        "question": "Die Venus dreht sich langsamer um sich selbst als um die Sonne.",
+        "answer": "Stimmt. 243 Tage gegen 225 Tage.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts14"
+    },
+    {
+        "question": "Eisbären haben unter dem Fell schwarze Haut.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts15"
+    },
+    {
+        "question": "Flamingos sind rosa, weil ihr Futter sie färbt.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts16"
+    },
+    {
+        "question": "Das Nationaltier von Schottland ist das Einhorn.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts17"
+    },
+    {
+        "question": "An der Uni Oxford wurde schon gelehrt, bevor es das Aztekenreich gab.",
+        "answer": "Stimmt. 1096 gegen 1428.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts18"
+    },
+    {
+        "question": "Nintendo gab es schon im 19. Jahrhundert.",
+        "answer": "Stimmt. Seit 1889, damals mit Spielkarten.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts19"
+    },
+    {
+        "question": "Dänemark und Kanada haben eine gemeinsame Landgrenze.",
+        "answer": "Stimmt. Sie teilen sich die Hans-Insel.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts20"
+    },
+    {
+        "question": "Der Kot von Wombats ist würfelförmig.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts21"
+    },
+    {
+        "question": "In der Schweiz darf man kein einzelnes Meerschweinchen halten.",
+        "answer": "Stimmt. Es braucht Gesellschaft.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts22"
+    },
+    {
+        "question": "Frankreichs längste Landgrenze ist die mit Brasilien.",
+        "answer": "Stimmt. 730 Kilometer, dank Französisch-Guayana.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts23"
+    },
+    {
+        "question": "Nach dem Rasieren wachsen Haare dicker nach.",
+        "answer": "Falsch. Sie fühlen sich nur stoppeliger an.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts24"
+    },
+    {
+        "question": "Delfine schlafen immer nur mit einer Gehirnhälfte.",
+        "answer": "Stimmt. Die andere passt auf und sorgt fürs Atmen.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts25"
+    },
+    {
+        "question": "Faultiere klettern nur etwa einmal pro Woche vom Baum, um aufs Klo zu gehen.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts26"
+    },
+    {
+        "question": "Bei Seepferdchen bringen die Männchen den Nachwuchs zur Welt.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts27"
+    },
+    {
+        "question": "Die Pizza Hawaii wurde in Kanada erfunden.",
+        "answer": "Stimmt. 1962 in Ontario.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts28"
+    },
+    {
+        "question": "Der Eiffelturm sollte nach 20 Jahren wieder abgerissen werden.",
+        "answer": "Stimmt. Als Funkturm wurde er dann doch gebraucht.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts29"
+    }
+]

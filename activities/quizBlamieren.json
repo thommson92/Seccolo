@@ -1,0 +1,332 @@
+[
+    {
+        "story": "April 1912, Hafen von Southampton. Das größte Schiff der Welt legt ab, an Bord sind über 2.000 Menschen, sehr feines Porzellan und vermutlich zu wenig warme Unterwäsche. Den Namen des Schiffs kennt jeder, spätestens seit Leonardo DiCaprio am Bug stand und die Arme ausgebreitet hat. Vier Tage läuft alles wunderbar, das Orchester spielt, die Drinks sind kalt. Dann taucht mitten in der Nacht etwas auf, das noch viel kälter ist als die Drinks. Der Rest ist Geschichte, denn ihr eigentliches Ziel hat die Titanic nie erreicht.",
+        "question": "In welcher Stadt sollte sie ankommen?",
+        "answer": "New York",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren1"
+    },
+    {
+        "story": "Er ist nicht dick, er hat nur einen tiefliegenden Brustkorb. Als Kind ist er in einen Kessel mit Zaubertrank gefallen, seitdem trägt er Hinkelsteine durch die Gegend wie andere ihre Einkaufstüten. Zum Frühstück gibt es Wildschwein, zum Mittagessen gibt es Wildschwein, und dazwischen verprügelt er ein paar Römer. Sein bester Freund ist einen Kopf kleiner, trägt einen Helm mit Flügeln und muss ständig auf ihn aufpassen. Auf Reisen kommt immer noch jemand mit, der sehr klein und sehr weiß ist und bei jedem gefällten Baum heult.",
+        "question": "Wie heißt der Hund von Obelix?",
+        "answer": "Idefix",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren2"
+    },
+    {
+        "story": "Juli 1969. Millionen Menschen sitzen nachts vor winzigen Fernsehern und starren auf ein Bild, das aussieht wie ein Schneesturm. Ein Mann klettert eine Leiter hinunter, setzt den Fuß in den Staub und sagt einen Satz über einen kleinen Schritt, den er garantiert vorher geübt hat. Seinen Namen lernt jedes Kind in der Schule, und bei jedem Kneipenquiz kommt er dran. Kurz danach steht dort oben eine amerikanische Flagge, obwohl gar kein Wind weht. Bezahlt hat den ganzen Ausflug eine Behörde, deren Logo heute auf T-Shirts gedruckt wird, die man beim Discounter kaufen kann.",
+        "question": "Wie heißt diese Behörde?",
+        "answer": "NASA",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren3"
+    },
+    {
+        "story": "Er arbeitet im Atomkraftwerk, ausgerechnet als Sicherheitsinspektor, und das merkt man dem Kraftwerk auch an. Nach Feierabend sitzt er in seiner Stammkneipe, statt nach Hause zu gehen. Dort wartet seine Frau mit einer blauen Frisur, die durch keine normale Tür passt. Sein Sohn fährt Skateboard, treibt seine Lehrer in den Wahnsinn und ist seit Jahrzehnten zehn Jahre alt. Die ältere Tochter ist klüger als alle anderen zusammen und spielt dazu noch Saxofon. Und dann gibt es im Haus noch jemanden, der fast nie etwas sagt, weil der Schnuller im Weg ist.",
+        "question": "Wie heißt das Baby der Simpsons?",
+        "answer": "Maggie",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren4"
+    },
+    {
+        "story": "Sie ist grün, sie ist aus Kupfer und sie steht seit 1886 bei jedem Wetter draußen, ohne sich zu beschweren. In der einen Hand hält sie eine Fackel, auf dem Kopf trägt sie eine Krone, mit der man durch keine Clubtür kommt. Jedes Jahr fahren Millionen Touristen mit der Fähre zu ihr, recken einen Arm in die Luft und machen alle dasselbe Foto. In Filmen ist sie immer das Erste, was kaputtgeht, wenn die Außerirdischen kommen. Dabei stammt sie gar nicht aus Amerika, denn die Freiheitsstatue war ein Geschenk.",
+        "question": "Aus welchem Land kam dieses Geschenk?",
+        "answer": "Frankreich",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren5"
+    },
+    {
+        "story": "Jedes Jahr ziehen Millionen Menschen karierte Hemden an, die sie sonst nie tragen würden. Sie zahlen für ein Bier so viel wie andere für ein Abendessen und stehen um 14 Uhr singend auf der Bank. In München ist dann kein Hotelzimmer mehr zu bekommen, jedenfalls keines ohne Kredit. Los geht es damit, dass der Oberbürgermeister mit einem Hammer auf ein Fass haut und dabei einen Satz ruft, den man außerhalb von Bayern üben muss. Der Name dieses Volksfests verrät eigentlich schon alles, nur in einem Punkt führt er in die Irre.",
+        "question": "In welchem Monat beginnt das Oktoberfest?",
+        "answer": "September",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren6"
+    },
+    {
+        "story": "Er schläft bis zu 20 Stunden am Tag. Er bewegt sich kaum, isst jeden Tag dasselbe und wird trotzdem von allen geliebt. Nein, es geht nicht um deinen Mitbewohner, obwohl der auch ganz schön haarig ist. Unser Langschläfer sitzt im Baum, hat große runde Ohren und kaut Eukalyptusblätter, weshalb er vermutlich als einziges Tier nach Hustenbonbon riecht. Viele halten ihn für einen Bären, das ist er aber gar nicht. Wer einen Koala in freier Wildbahn sehen will, muss jedenfalls sehr lange im Flugzeug sitzen.",
+        "question": "In welchem Land leben die Koalas?",
+        "answer": "Australien",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren7"
+    },
+    {
+        "story": "Sie hat keine Augenbrauen, sie ist über 500 Jahre alt, und trotzdem wollen jeden Tag Tausende ein Foto mit ihr. Seit Jahrhunderten wird gerätselt, warum sie so komisch lächelt. Vielleicht hat ihr einfach jemand einen Witz erzählt, den sie nicht verstanden hat. Gemalt hat sie ein Italiener, der nebenbei noch Flugmaschinen erfunden und Leichen aufgeschnitten hat. Wer sie zum ersten Mal sieht, ist meistens enttäuscht, weil sie so klein ist und hinter dickem Glas hängt. Trotzdem steht man für die Mona Lisa gern zwei Stunden an, und zwar nicht in Italien.",
+        "question": "In welcher Stadt hängt sie?",
+        "answer": "Paris, im Louvre",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren8"
+    },
+    {
+        "story": "Es ist der 9. November 1989, Pressekonferenz in Ost-Berlin. Ein Politiker mit müden Augen liest einen Zettel vor, den er selbst noch nie richtig gelesen hat. Es geht um neue Reiseregeln, und ein Journalist will wissen, ab wann die gelten. Der Mann blättert, kratzt sich am Kopf und sagt sinngemäß: ab sofort. Das war so nicht geplant, aber da sind schon Tausende auf dem Weg zur Grenze. In dieser Nacht liegen sich wildfremde Menschen in den Armen, Sekt spritzt auf Motorhauben, und durch die offene Berliner Mauer knattern kleine Autos, die nach Zweitakter riechen.",
+        "question": "Welches Auto fuhren die meisten Menschen in der DDR?",
+        "answer": "Trabant, kurz Trabi",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren9"
+    },
+    {
+        "story": "Im Jahr 1492 überredet ein Seefahrer das spanische Königspaar, ihm drei Schiffe zu bezahlen. Sein Plan klingt gut, seine Berechnungen sind es nicht. Wochenlang sieht die Mannschaft nur Wasser, das Essen wird schlecht und die Stimmung auch. Dann ruft endlich jemand, dass Land in Sicht ist, und alle jubeln. Der Chef ist sicher, dass er alles richtig gemacht hat, und bleibt auch später dabei. Heute kennt ihn jeder als den Mann, der Amerika entdeckt hat, obwohl dort längst Menschen wohnten und er eigentlich ganz woanders hinwollte.",
+        "question": "Wohin wollte Christoph Kolumbus?",
+        "answer": "Nach Indien, auch Asien zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren10"
+    },
+    {
+        "story": "Er hat halb Europa erobert und sich in Paris einfach selbst zum Kaiser gekrönt, weil ihm das offenbar sonst keiner gut genug konnte. Auf Gemälden steckt seine Hand immer in der Weste, als würde er sein Handy suchen. In Russland wurde es ihm dann zu kalt, und seine Gegner schickten ihn auf die Insel Elba. Dort hielt er es nicht einmal ein Jahr aus, kam zurück und verlor bei Waterloo endgültig. Danach ging es wieder auf eine Insel, diesmal sehr weit weg. Mit Inseln kannte sich Napoleon aber aus, denn auf einer war er auch geboren.",
+        "question": "Wie heißt seine Geburtsinsel?",
+        "answer": "Korsika",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren11"
+    },
+    {
+        "story": "Er war Feldherr, er war der mächtigste Mann in Rom, und er hatte eine Affäre mit Kleopatra. Nur mit seinen Haaren hatte er kein Glück. Einen Lorbeerkranz trug er angeblich auch deshalb so gern, weil man darunter die kahle Stelle nicht sah. Im März 44 vor Christus lief dann eine Sitzung im Senat gründlich aus dem Ruder, und er bekam 23 Messerstiche. Berühmt blieb er trotzdem: Ein Salat heißt so ähnlich, das Wort Kaiser kommt von seinem Namen, und auch in jedem Kalender hängt er bis heute.",
+        "question": "Welcher Monat ist nach Julius Cäsar benannt?",
+        "answer": "Juli",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren12"
+    },
+    {
+        "story": "Seine Haare sahen aus, als hätte er in die Steckdose gefasst, und auf seinem berühmtesten Foto streckt er die Zunge heraus. Bevor er weltberühmt wurde, saß er in Bern in einem Büro und prüfte die Erfindungen anderer Leute. Nebenbei stellte er die gesamte Physik auf den Kopf, was andere nicht einmal in Vollzeit schaffen. Seine bekannteste Formel passt auf jedes T-Shirt, und trotzdem kann sie auf Partys niemand erklären. Dabei besteht E = mc² nur aus drei Buchstaben und einer kleinen Zwei. Komplett verstehen muss man Albert Einstein heute Abend zum Glück nicht, ein einziger Buchstabe reicht.",
+        "question": "Wofür steht in dieser Formel das E?",
+        "answer": "Energie",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren13"
+    },
+    {
+        "story": "Ein Mönch hat 1517 die Nase voll. Die Kirche verkauft den Leuten Zettel, mit denen man seine Sünden loswird, was für manche hier am Tisch ein teurer Abend wäre. Also schreibt er eine Beschwerde, und zwar keine kurze, sondern gleich 95 Punkte. Die soll er dann an eine Kirchentür genagelt haben, sozusagen als erste Ein-Stern-Bewertung der Geschichte. Der Papst ist wenig begeistert, die Kirche spaltet sich, und wir haben bis heute den Reformationstag, an dem nicht alle in Deutschland frei haben.",
+        "question": "In welcher Stadt steht die Kirche mit dieser berühmten Tür?",
+        "answer": "Wittenberg",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren14"
+    },
+    {
+        "story": "Juli 1954, es regnet in Strömen. Elf Männer in schweren Lederschuhen stehen im Finale, und keiner gibt einen Pfennig auf sie. Schon nach acht Minuten liegen sie mit zwei Toren hinten, und in der Vorrunde haben sie gegen denselben Gegner sogar acht Stück kassiert. Zu Hause drängeln sich ganze Straßenzüge vor einem einzigen Radio. Dann schießt Helmut Rahn kurz vor Schluss aus dem Hintergrund, der Reporter verliert die Fassung, und Deutschland ist zum ersten Mal Weltmeister. Vom Wunder von Bern reden alle, vom Verlierer fast niemand.",
+        "question": "Gegen welches Land hat Deutschland dieses Finale gewonnen?",
+        "answer": "Ungarn",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren15"
+    },
+    {
+        "story": "Sie wächst in Wien auf, wird als Teenager nach Frankreich verheiratet und wohnt danach in einem Schloss mit mehr Zimmern als jedes Hotel hier in der Gegend. Sie liebt Partys, Mode und Frisuren, für die man heute ein Baugerüst bräuchte. Als das Volk kein Brot mehr hat, soll sie gesagt haben, dann sollten die Leute eben Kuchen essen. Den Satz hat sie wahrscheinlich nie gesagt, geholfen hat ihr das aber nicht. 1793 endet die Party für Marie Antoinette in Paris, und zwar sehr plötzlich und einen Kopf kürzer.",
+        "question": "Wie heißt das Gerät, mit dem sie hingerichtet wurde?",
+        "answer": "Guillotine, auch Fallbeil zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren16"
+    },
+    {
+        "story": "Eine Stadt in Italien vor knapp 2.000 Jahren. Es gibt fast hundert Imbisse, ein Bordell und jede Menge Schmierereien an den Wänden, also im Grunde ein ganz normales Kneipenviertel. Die Leute trinken Wein, streiten über Politik und haben keine Ahnung, was gleich passiert. Dann wird es mitten am Tag dunkel, und Asche fällt vom Himmel. Die Stadt verschwindet für viele Jahrhunderte und wird erst viel später wieder ausgegraben. Heute laufen jedes Jahr Millionen Touristen durch die Ruinen von Pompeji und schauen dabei nervös zu dem Berg hinauf, der an allem schuld war.",
+        "question": "Wie heißt dieser Vulkan?",
+        "answer": "Vesuv",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren17"
+    },
+    {
+        "story": "Er hat in gut zehn Jahren mehr als 800 Ölbilder gemalt und war zu Lebzeiten trotzdem völlig erfolglos. Heute kostet eines davon so viel wie ein ganzer Straßenzug. Er malte Sonnenblumen, Sternenhimmel und immer wieder sich selbst, weil er sich andere Modelle nicht leisten konnte. Eines Abends im Jahr 1888 stritt er sich in Südfrankreich so heftig mit einem Kollegen, dass danach ein Ohr fehlte, und zwar sein eigenes. Die Franzosen tun gern so, als wäre Vincent van Gogh einer von ihnen gewesen. Das stimmt aber nicht, und sein Name verrät es eigentlich.",
+        "question": "Aus welchem Land kam er?",
+        "answer": "Niederlande",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren18"
+    },
+    {
+        "story": "Jeder kennt seine Musik, und wenn es nur aus der Telefonwarteschleife ist. Sein bekanntestes Klavierstück hat er für eine gewisse Elise geschrieben, und bis heute weiß niemand genau, wer das war. Er hatte wilde Haare und schlechte Laune, was auch daran lag, dass er immer weniger hörte. Seine neunte Sinfonie komponierte er trotzdem, und eine Melodie daraus ist heute die Europahymne. Die Österreicher tun gern so, als wäre Ludwig van Beethoven ein echter Wiener gewesen. Geboren wurde er aber am Rhein, und zwar in einer Stadt, die später sogar einmal Regierungssitz war.",
+        "question": "Wie heißt diese Stadt?",
+        "answer": "Bonn",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren19"
+    },
+    {
+        "story": "Vor rund 2.500 Jahren gewinnen die Griechen eine Schlacht gegen die Perser. Weil es noch keine Gruppenchats gibt, muss einer die gute Nachricht zu Fuß nach Athen bringen. Er rennt los, kommt an, ruft, dass sie gewonnen haben, und fällt tot um. So erzählt es zumindest die Legende. Man könnte daraus lernen, dass Laufen ungesund ist. Stattdessen bezahlen heute Zehntausende Menschen Startgeld dafür, kleben sich die Brustwarzen ab und rennen freiwillig einen Marathon, an dessen Ende es immerhin eine Banane gibt.",
+        "question": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+        "answer": "42, genau sind es 42,195",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren20"
+    },
+    {
+        "story": "Atlanta, 1886. Ein Apotheker rührt einen dunklen Sirup zusammen, der gegen Kopfschmerzen und allerlei andere Leiden helfen soll. Geholfen hat er vor allem dem Umsatz. Das Rezept ist bis heute streng geheim, und angeblich kennen es nur wenige Menschen auf der Welt. Inzwischen gibt es das Zeug an fast jeder Tankstelle, im Kino und sehr oft zusammen mit Rum. Im Advent fährt sogar ein roter Lastwagen dafür durchs Fernsehen. Nur ein anderes Getränk versucht seit über hundert Jahren, Coca-Cola vom Thron zu stoßen, sieht genauso aus und steckt in einer blauen Dose.",
+        "question": "Wie heißt dieser ewige Konkurrent?",
+        "answer": "Pepsi",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren21"
+    },
+    {
+        "story": "Eine kleine Stadt in Franken, kurz nach dem Ersten Weltkrieg. In der Waschküche der Mutter fängt ein junger Mann an, Sportschuhe zu basteln, und bald steigt sein Bruder mit ein. Das Geschäft läuft, 1936 gewinnt sogar Jesse Owens in ihren Schuhen olympisches Gold. Dann zerstreiten sich die beiden so gründlich, dass sie nie wieder zueinanderfinden. Die ganze Stadt spaltet sich, und man schaut den Leuten erst einmal auf die Schuhe, bevor man sie grüßt. Der eine Bruder heißt Adolf Dassler, genannt Adi, und macht aus seinem Namen die Marke Adidas. Der andere gründet in derselben Stadt seine eigene.",
+        "question": "Wie heißt die Marke des Bruders?",
+        "answer": "Puma",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren22"
+    },
+    {
+        "story": "1959 kommt in New York eine Dame auf den Markt, die von Anfang an erwachsen ist. Sie trägt einen gestreiften Badeanzug, hat eine unmögliche Taille und nie schlechte Laune. In den folgenden Jahren wird sie Astronautin, Ärztin und Rennfahrerin, während andere noch über ihre erste Bewerbung nachdenken. Sie besitzt ein Traumhaus und ein Cabrio, und niemand weiß, wie sie das alles bezahlt. 2004 gibt die Herstellerfirma dann ganz offiziell eine Trennung bekannt, als ginge es um echte Promis. Barbie ist plötzlich Single, nach über 40 Jahren Beziehung.",
+        "question": "Wie heißt der Mann, von dem sie sich getrennt hat?",
+        "answer": "Ken",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren23"
+    },
+    {
+        "story": "Kalifornien, 1976. Zwei junge Männer schrauben im Elternhaus an Computern, erst im Schlafzimmer, dann in der Garage. Einer von ihnen läuft gern barfuß herum und trägt später fast immer den gleichen schwarzen Rollkragenpullover. Ihre Firma benennen sie nach einem Stück Obst, was erst einmal wie ein Witz klingt. Jahre später ist der Barfußmann raus aus seiner eigenen Firma, kommt zurück und verkauft der Welt ein Telefon fast ohne Tasten. Bei Apple und Steve Jobs denkt aber jeder auch an den ewigen Rivalen, den Mann mit der Brille, dessen Programme ständig neu gestartet werden mussten.",
+        "question": "Wer ist dieser Gründer von Microsoft?",
+        "answer": "Bill Gates",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren24"
+    },
+    {
+        "story": "London, 1928. Ein Forscher fährt in den Urlaub und lässt sein Labor so zurück, wie manche von euch ihre Küche. Als er Anfang September wiederkommt, stehen die Schalen mit Bakterien noch auf dem Tisch, und eine davon sieht richtig eklig aus. Jeder andere hätte sie weggeworfen. Er aber schaut genauer hin und merkt, dass die Bakterien rund um die eklige Stelle alle tot sind. So entdeckt Alexander Fleming aus reiner Schlamperei das Penicillin, das später Millionen Menschen das Leben rettet, und bekommt den Nobelpreis. Ordentliche Leute haben das nicht geschafft.",
+        "question": "Was war da in seiner Schale gewachsen?",
+        "answer": "Schimmel, auch Pilz zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren25"
+    },
+    {
+        "story": "Würzburg, November 1895. Ein Professor experimentiert im Labor und bemerkt ein seltsames Leuchten, das dort nicht sein dürfte. Er hat unsichtbare Strahlen entdeckt, die durch fast alles hindurchgehen. Weil er nicht weiß, was das ist, nennt er sie einfach X-Strahlen. Ein paar Wochen später holt er seine Frau dazu und macht das wohl unromantischste Foto der Geschichte. Sie sieht ihre eigenen Knochen und ruft, sie habe ihren Tod gesehen. Wilhelm Conrad Röntgen bekommt dafür später den allerersten Nobelpreis für Physik, seine Frau bekommt immerhin das Bild.",
+        "question": "Welches Körperteil von ihr war darauf zu sehen?",
+        "answer": "Ihre Hand",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren26"
+    },
+    {
+        "story": "Zehn Jahre lang belagern die Griechen eine Stadt und kommen einfach nicht hinein. Dann hat einer von ihnen eine Idee, die nach sehr viel Wein klingt. Sie bauen ein riesiges Tier aus Holz, lassen es stehen und tun so, als würden sie nach Hause fahren. Die Leute in der Stadt freuen sich und rollen das Ding hinein. Nachts klettern dann die Soldaten heraus, und die Party ist vorbei. Bis heute heißt Schadsoftware auf dem Computer nach dem Trojanischen Pferd. Angefangen hatte der ganze Krieg der Sage nach aber wegen einer Frau, der schönsten der Welt.",
+        "question": "Wie hieß diese Frau?",
+        "answer": "Helena",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren27"
+    },
+    {
+        "story": "1928 hat ein junger Zeichner richtig Pech. Er verliert die Rechte an seiner erfolgreichsten Figur, einem Hasen, und mehrere seiner Mitarbeiter gleich mit. Also muss schnell etwas Neues her. Er denkt an eine Maus und will sie Mortimer nennen, aber seine Frau hat eine bessere Idee. Zum Glück hört er auf sie. Die Maus bekommt große runde Ohren, wenig später weiße Handschuhe und wird berühmter als die meisten Schauspieler. Heute gehört Walt Disneys Firma gefühlt halb Hollywood, und angefangen hat das mit Micky Maus. Allein war Micky dabei aber nie, denn seine Freundin ist genauso alt.",
+        "question": "Wie heißt Mickys Freundin?",
+        "answer": "Minnie, auch Minni Maus zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren28"
+    },
+    {
+        "story": "Mainz, um 1450. Bücher werden noch von Hand abgeschrieben, und wer sich verschreibt, hat einen sehr schlechten Tag. Dann kommt ein Mann auf die Idee, einzelne Buchstaben aus Metall zu gießen und immer wieder neu zusammenzusetzen. Dafür leiht er sich viel Geld, und zwar deutlich mehr, als er zurückzahlen kann. Sein Geldgeber zieht vor Gericht, und am Ende ist der Erfinder so gut wie pleite. Die Welt verändert er trotzdem, denn ohne Johannes Gutenberg und seinen Buchdruck gäbe es wohl keine Zeitungen und keine Bierdeckel mit Werbung. Berühmt wurde er mit einem ganz bestimmten Buch, das er etwa 180-mal druckte.",
+        "question": "Welches Buch war das?",
+        "answer": "Die Bibel",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren29"
+    },
+    {
+        "story": "1897 erscheint ein Roman über einen Mann mit sehr eigenwilligem Lebensstil. Er wohnt in einem alten Schloss in Transsilvanien, hat eine ungesunde Gesichtsfarbe und geht am liebsten raus, wenn es dunkel ist. Statt in einem Bett schläft er lieber in einer Kiste, und im Spiegel kann er sich nicht sehen, was seine Frisur erklärt. Er trinkt gern, aber nichts, was hier auf der Karte steht. Bram Stoker hat mit Graf Dracula den berühmtesten Vampir aller Zeiten erfunden. Fernhalten kann man ihn zum Glück recht einfach, nämlich mit einem Kreuz oder mit etwas aus der Küche, das auch bei normalen Dates für Abstand sorgt.",
+        "question": "Was ist das?",
+        "answer": "Knoblauch",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren30"
+    },
+    {
+        "story": "1981 steht in den Spielhallen ein neuer Automat. Ein riesiger Affe wirft mit Fässern, und ein kleiner Mann muss darüberspringen. Weil die Grafik damals so schlecht ist, bekommt er eine Mütze, damit man keine Haare zeichnen muss, und einen Schnurrbart, damit man keinen Mund braucht. Einen richtigen Namen hat er am Anfang auch nicht, in der englischen Anleitung heißt er nur Jumpman. Heute kennt ihn jedes Kind, er hat Prinzessinnen gerettet, ist Kart gefahren und hat vermutlich mehr Pilze gegessen, als gesund ist. Dabei hat Super Mario eigentlich einen ganz normalen Handwerksberuf, zu dem auch die vielen Rohre passen.",
+        "question": "Was ist Mario von Beruf?",
+        "answer": "Klempner. Ganz am Anfang war er Zimmermann, das zählt auch",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren31"
+    },
+    {
+        "story": "Mit fünf Jahren schreibt er seine ersten Musikstücke, während andere in dem Alter noch Sand essen. Schon als Kind spielt er vor Königen und wird durch halb Europa gefahren. Später verdient er gut, gibt es aber noch besser aus und leistet sich zum Beispiel einen eigenen Billardtisch. Seine Briefe sind voller Fäkalhumor, was im Musikunterricht gern verschwiegen wird. Er stirbt mit nur 35 Jahren und hinterlässt mehr als 800 Werke und einen Haufen Schulden. Rund hundert Jahre nach dem Tod von Wolfgang Amadeus Mozart hat ein Konditor dann eine Idee, und seitdem gibt es ihn auch zum Essen.",
+        "question": "Wie heißt diese Süßigkeit?",
+        "answer": "Mozartkugel",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren32"
+    },
+    {
+        "story": "Es ist das erste Date der Geschichte, und die Voraussetzungen sind perfekt. Die Sonne scheint, das Essen ist umsonst, und Konkurrenz gibt es keine, weil sonst niemand da ist. Beide haben nichts an, finden das aber völlig normal. Es gibt im ganzen Garten nur eine einzige Regel, und die lautet: Finger weg von diesem einen Baum. Natürlich hält sich niemand daran. Kurz darauf tragen Adam und Eva Feigenblätter und fliegen aus dem Paradies. Schuld war angeblich die Frucht, aber eigentlich war es jemand, der Eva dazu überredet hat, und der war kein Mensch.",
+        "question": "Welches Tier hat sie überredet?",
+        "answer": "Die Schlange",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren33"
+    }
+]
