@@ -120,6 +120,6 @@ Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
-- **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
+- **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`.

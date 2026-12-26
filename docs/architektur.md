@@ -18,20 +18,22 @@ Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswür
 
 ## So entsteht eine Runde
 
-Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen (`minPlayers`) oder am Tisch zu viel Platz brauchen (`needsSpace`). Danach zieht `createRound()` aus jeder Kategorie eine feste Anzahl zufälliger Karten, zusammen 20. Die Anzahlen stehen in `categoryCounts()`:
+Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen (`minPlayers`) oder am Tisch zu viel Platz brauchen (`needsSpace`). Danach zieht `createRound()` aus jeder Kategorie eine feste Anzahl zufälliger Karten, zusammen 30. Die Anzahlen stehen in `categoryCounts()`:
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| Quizspiele (`QUIZ_CATEGORIES`) | 4 verschiedene (`QUIZ_COUNT`) |
-| Handyspiele (`PHONE_CATEGORIES`) | 4 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`. Bomben kommen aus den Karten in `categories.json` mit `bombText` |
+| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor |
+| Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
-| `koffer`, `singlePlayerSatzbildung`, `sprichwort`, `categories` | 2 verschiedene davon, je 1 Karte |
-| `singlePlayerActivity` | 2, am Tisch 1. In jeder zweiten Runde ist eine davon `falscheAntwort` |
-| `allDrink`, `allPlayerActivity`, `aufdieEins` | je 1 |
-| `single` | 2 bei zwei Spielern, sonst 1. Am Tisch jeweils eine weniger |
-| `doublePlayerActivity` | 2 bei zwei Spielern, sonst 1 |
-| `vote`, `tripplePlayerActivity` | keine bei zwei Spielern, sonst je 1 |
-| `tableActivity` | 2 am Tisch, sonst keine |
+| `sprichwort`, `categories`, `aufdieEins` | je 1 |
+| `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
+| `singlePlayerActivity` | 3, am Tisch 1. In jeder zweiten Runde ist eine davon `falscheAntwort` |
+| `allDrink`, `allPlayerActivity` | je 2 |
+| `single` | 3 bei zwei Spielern, sonst 1. Am Tisch jeweils eine weniger |
+| `doublePlayerActivity` | 3 bei zwei Spielern, sonst 2 |
+| `vote` | keine bei zwei Spielern, sonst 1 |
+| `tripplePlayerActivity` | keine bei zwei Spielern, sonst 2 |
+| `tableActivity` | 3 am Tisch, sonst keine |
 
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
 
@@ -41,7 +43,7 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 - Zwischen zwei Karten derselben Kategorie liegen mindestens drei andere (`MIN_CARDS_BETWEEN`). Bombe und `categories` zählen dabei als dieselbe Kategorie.
 - Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
 
-`addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 21 Karten.
+`addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 31 Karten.
 
 ## So wird eine Karte angezeigt
 
@@ -55,7 +57,7 @@ Am Ende einer Trinkregel erscheinen dieselben Namen wie am Anfang (`rulePlayers`
 
 Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. `showMinigame()` in `js/game.js` lost die Spieler aus, blendet „Weiter“ aus und startet das passende Spiel. Es meldet sich über `onDone`, sobald es weitergehen darf.
 
-- **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
+- **Bombe:** Sie explodiert nach zufälligen 10 bis 30 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
 
 - **Tabu, Geheime Zahl, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Geheime Zahl“ (Kategorie `handySkala`) wird die Zahl jedes Mal neu ausgelost. Liegt der Tipp mehr als 1 daneben, trinken alle, auch die Person mit der Zahl.
