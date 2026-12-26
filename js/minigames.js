@@ -12,8 +12,8 @@ import { addButton, addList, addParagraph, passPhoneTo, showText } from './view.
 
 // --- Bombe ---
 
-const BOMB_MIN_SECONDS = 15;
-const BOMB_MAX_SECONDS = 45;
+const BOMB_MIN_SECONDS = 10;
+const BOMB_MAX_SECONDS = 30;
 
 function startBomb(container, activity, { drawn: [starter] }, onDone) {
     showText(container, `Bombe! Kategorie: ${activity.bombText}`);

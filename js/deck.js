@@ -10,15 +10,18 @@ const EASY_START = ['allDrink', 'single', 'vote', 'allPlayerActivity', 'aufdieEi
 // Davon kommen nie drei direkt hintereinander
 const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 'sprichwort'];
 
-// Von den Quizspielen und den Handyspielen kommen in jeder Runde je so viele verschiedene vor
-const QUIZ_COUNT = 4;
-const PHONE_COUNT = 4;
+// So viele Quizspiele und Handyspiele kommen in jeder Runde vor
+const QUIZ_COUNT = 6;
+const PHONE_COUNT = 6;
 export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
     'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
 ];
+
+// Davon kommt pro Runde höchstens eins vor
+const RIVALS = ['bombe', 'imposter'];
 
 // Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
 const FOLLOW_UPS = { drinkRules: 'drinkRuleFinished', geheimauftrag: 'geheimauftragEnde' };
@@ -123,12 +126,16 @@ function pickBombs(cards, count, playedIds) {
         .map(card => ({ ...card, category: 'bombe' }));
 }
 
-// Lost verschiedene Spiele aus, für die es passende Karten gibt
+// Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
+// zu wenige verschiedene gibt: Zu zweit passen nur fünf der sieben Quizspiele.
 function drawGames(categories, cards, count) {
     const available = categories.filter(category =>
         cards.some(card => (category === 'bombe' ? card.bombText : card.category === category))
     );
-    return shuffle(available).slice(0, count);
+    const shuffled = shuffle(available);
+    const [, surplusRival] = shuffled.filter(category => RIVALS.includes(category));
+    const games = shuffled.filter(category => category !== surplusRival);
+    return games.length === 0 ? [] : Array.from({ length: count }, (_, i) => games[i % games.length]);
 }
 
 // Manche Spiele losen in größeren Gruppen eine Person mehr aus
@@ -159,25 +166,28 @@ export function fillBlanks(card, cards, usedOptions) {
 
 const randomOf = (...options) => options[Math.floor(Math.random() * options.length)];
 
-// Wie viele Karten jeder Kategorie eine Runde enthält. Zusammen sind es immer 20,
+// Wie viele Karten jeder Kategorie eine Runde enthält. Zusammen sind es immer 30,
 // dazu kommt die Karte, die die Trinkregel oder den Geheimauftrag beendet.
 // games sind die ausgelosten Quiz- und Handyspiele.
 function categoryCounts({ playerCount, tableMode, games }) {
     const counts = {
-        allDrink: 1,
-        single: 2,
-        singlePlayerActivity: 2,
+        allDrink: 2,
+        single: 3,
+        singlePlayerActivity: 3,
         aufdieEins: 1,
-        allPlayerActivity: 1,
-        doublePlayerActivity: 2
+        allPlayerActivity: 2,
+        doublePlayerActivity: 3,
+        sprichwort: 1,
+        categories: 1,
+        [randomOf('koffer', 'singlePlayerSatzbildung')]: 1,
+        [randomOf(...Object.keys(FOLLOW_UPS))]: 1
     };
-    const wordGames = shuffle(['koffer', 'singlePlayerSatzbildung', 'sprichwort', 'categories']).slice(0, 2);
-    for (const category of [...games, ...wordGames, randomOf(...Object.keys(FOLLOW_UPS))]) counts[category] = 1;
+    for (const category of games) counts[category] = (counts[category] || 0) + 1;
 
-    // Am Tisch ersetzen Tischkarten eine Einzelaufgabe und eine Trinkkarte
+    // Am Tisch ersetzen Tischkarten zwei Einzelaufgaben und eine Trinkkarte
     if (tableMode) {
-        counts.tableActivity = 2;
-        counts.singlePlayerActivity--;
+        counts.tableActivity = 3;
+        counts.singlePlayerActivity -= 2;
         counts.single--;
     }
 
@@ -187,13 +197,13 @@ function categoryCounts({ playerCount, tableMode, games }) {
         counts.singlePlayerActivity--;
     }
 
-    // Ab 3 Spielern ersetzen eine Aufgabe für drei und eine Abstimmung, für die es zu zweit
-    // keine Minderheit gäbe, eine einfache Trinkkarte und eine Zweieraufgabe
+    // Ab 3 Spielern ersetzen zwei Aufgaben für drei zwei einfache Trinkkarten, und eine Abstimmung,
+    // für die es zu zweit keine Minderheit gäbe, ersetzt eine Zweieraufgabe
     if (playerCount >= 3) {
         counts.vote = 1;
         counts.doublePlayerActivity--;
-        counts.tripplePlayerActivity = 1;
-        counts.single--;
+        counts.tripplePlayerActivity = 2;
+        counts.single -= 2;
     }
 
     return counts;
@@ -243,7 +253,7 @@ function addFollowUps(cards, starts) {
 // Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt,
 // ein Eintrag je Karte pro Runde
 const TWO_PLAYER_SUBSTITUTES = {
-    tripplePlayerActivity: ['single'],
+    tripplePlayerActivity: ['single', 'single'],
     vote: ['doublePlayerActivity']
 };
 
@@ -265,10 +275,14 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         changed = true;
     }
 
-    // Ein Quiz- oder Handyspiel durch ein anderes ersetzen, das in dieser Runde noch nicht vorkommt
+    // Ein Quiz- oder Handyspiel durch ein anderes ersetzen, möglichst eins, das in dieser Runde noch nicht vorkommt
     function replaceGame(index, games) {
-        const unused = games.filter(category => !adapted.some(card => card.category === category));
-        const [category] = drawGames(unused, allCards.filter(fits), 1);
+        const others = adapted.filter((_, i) => i !== index).map(card => card.category);
+        const hasRival = category => RIVALS.includes(category) && others.some(other => RIVALS.includes(other));
+        const allowed = games.filter(category => !hasRival(category));
+        const unused = allowed.filter(category => !others.includes(category));
+        const fitting = allCards.filter(fits);
+        const [category] = [...drawGames(unused, fitting, 1), ...drawGames(allowed, fitting, 1)];
         if (category) replaceCard(index, category);
     }
 

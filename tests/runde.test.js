@@ -25,8 +25,8 @@ function forManyRounds(check) {
     }
 }
 
-test('eine Runde hat 21 Karten und keine doppelt', () => forManyRounds(round => {
-    assert.equal(round.length, 21);
+test('eine Runde hat 31 Karten und keine doppelt', () => forManyRounds(round => {
+    assert.equal(round.length, 31);
     const ids = round.filter(card => !isEnd(card)).map(card => card.id);
     assert.equal(new Set(ids).size, ids.length);
 }));
@@ -54,7 +54,7 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
         let playedIds = [];
         for (let i = 0; i < 40; i++) {
             const round = createRound(cards, { ...settings, playedIds });
-            assert.equal(round.length, 21, `Runde ${i + 1}`);
+            assert.equal(round.length, 31, `Runde ${i + 1}`);
             playedIds = mergePlayedIds(round, playedIds);
         }
         assert.equal(new Set(playedIds).size, playedIds.length);
@@ -126,41 +126,45 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
                 const position = cards => cards.findIndex(card => card.category === category);
                 assert.equal(position(adapted), position(round));
             }
-            assertGames(adapted);
+            assertGames(adapted, Math.min(from, to));
             assert.equal(hasLongCardsInARow(adapted), false);
             // Kurz vor Schluss kann es unvermeidbar sein, dass sich eine Kategorie wiederholt
             if (nextIndex <= 10) assert.equal(hasSameCategoryWithin(adapted, 1), false);
         }));
 }
 
-// Vier verschiedene Quizspiele und vier verschiedene Handyspiele
-function assertGames(round) {
+// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf der Quizspiele,
+// deshalb darf dort eins doppelt vorkommen
+function assertGames(round, playerCount) {
     for (const games of [QUIZ_CATEGORIES, PHONE_CATEGORIES]) {
         const categories = round.map(card => card.category).filter(category => games.includes(category));
-        assert.equal(categories.length, 4);
-        assert.equal(new Set(categories).size, 4);
+        assert.equal(categories.length, 6);
+        const minimum = games === QUIZ_CATEGORIES && playerCount === 2 ? 5 : 6;
+        assert.ok(new Set(categories).size >= minimum, categories.join());
     }
+    assert.ok(countCategory(round, 'bombe') + countCategory(round, 'imposter') <= 1, 'Bombe und Imposter in einer Runde');
 }
 
 test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRounds((round, { playerCount, tableMode }) => {
     const pair = playerCount === 2;
     const expected = {
-        allDrink: 1,
-        single: (pair ? 2 : 1) - (tableMode ? 1 : 0),
+        allDrink: 2,
+        single: (pair ? 3 : 1) - (tableMode ? 1 : 0),
         vote: pair ? 0 : 1,
-        doublePlayerActivity: pair ? 2 : 1,
-        tripplePlayerActivity: pair ? 0 : 1,
-        allPlayerActivity: 1,
+        doublePlayerActivity: pair ? 3 : 2,
+        tripplePlayerActivity: pair ? 0 : 2,
+        allPlayerActivity: 2,
         aufdieEins: 1,
-        tableActivity: tableMode ? 2 : 0
+        sprichwort: 1,
+        categories: 1,
+        tableActivity: tableMode ? 3 : 0
     };
     for (const [category, count] of Object.entries(expected)) assert.equal(countCategory(round, category), count, category);
-    const wordGames = ['koffer', 'singlePlayerSatzbildung', 'sprichwort', 'categories'].filter(category => countCategory(round, category));
-    assert.equal(wordGames.length, 2);
+    assert.equal(countCategory(round, 'koffer') + countCategory(round, 'singlePlayerSatzbildung'), 1);
     assert.ok(countCategory(round, 'falscheAntwort') <= 1);
-    assert.equal(countCategory(round, 'singlePlayerActivity') + countCategory(round, 'falscheAntwort'), tableMode ? 1 : 2);
+    assert.equal(countCategory(round, 'singlePlayerActivity') + countCategory(round, 'falscheAntwort'), tableMode ? 1 : 3);
     assert.equal(countCategory(round, 'drinkRules') + countCategory(round, 'geheimauftrag'), 1);
-    assertGames(round);
+    assertGames(round, playerCount);
 }));
 
 test('eine Runde beginnt leicht, hat Abstand zwischen gleichen Kategorien und kurze Karten zwischen langen Spielen', () => forManyRounds(round => {
@@ -216,9 +220,8 @@ test('jede Lücke in den echten Karten wird gefüllt', () => {
 test('ab 3 Spielern kommen Dreieraufgaben und Abstimmungen in die laufende Runde', () =>
     forManyChanges(2, 3, ({ round, nextIndex, adapted }) => {
         const upcoming = round.slice(nextIndex);
-        const available = (...categories) => categories.filter(category => countCategory(upcoming, category)).length;
-        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), available('single'));
-        assert.equal(countCategory(adapted, 'vote'), available('doublePlayerActivity'));
+        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(2, countCategory(upcoming, 'single')));
+        assert.equal(countCategory(adapted, 'vote'), Math.min(1, countCategory(upcoming, 'doublePlayerActivity')));
     }));
 
 test('sinkt die Zahl auf 2, kommen keine Spiele mehr, die eine dritte Person brauchen', () =>

@@ -4,6 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten | Wunsch von Thomson |
+| 27.12.2026 | Bombe oder Imposter und Koffer oder Satzbildung kommen wieder nie zusammen in einer Runde vor | Entscheidung vom 25.12.2026, galt seit den Quiz- und Handyspielen nicht mehr |
+| 27.12.2026 | Die Bombe explodiert nach 10 bis 30 statt 15 bis 45 Sekunden | Rückmeldung von Thomson, sie dauerte zu lang |
 | 26.12.2026 | Beim Geheimauftrag darf die Runde den Auftrag jederzeit erraten. Richtig: Die Person trinkt 2 Schlücke. Falsch: Wer geraten hat, trinkt 2 | Wunsch von Thomson. Vorher stand nirgends, dass die anderen aufpassen sollen |
 | 26.12.2026 | Knopf „Entwickler unterstützen“ mit PayPal.Me-Link statt E-Mail-Adresse | Wunsch von Thomson. Eine Adresse auf der Seite zieht Spam an |
 | 26.12.2026 | Kein Fortschritt („Karte 2 von 21“) auf der Spielseite und kein Spruch auf der Startseite | Wunsch von Thomson |
@@ -16,7 +19,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | 26.12.2026 | Jede Anleitung muss reichen, um das Spiel zum ersten Mal zu spielen | Rückmeldung von Thomson nach dem Testen |
 | 26.12.2026 | Wer vorliest, sieht bei „Finde den Fehler“ und „Blamieren oder Kassieren“ die Lösung | Beide Spiele gehen nach einer falschen Antwort weiter, das muss jemand beurteilen können |
 | 26.12.2026 | Sieben Quizspiele mit 236 Karten, von Thomson einzeln ausgewählt, eigener Ablauf in `js/quiz.js` | Wunsch von Thomson. Quiz als eigene Kategorie neben den Trinkkarten |
-| 26.12.2026 | Pro Runde vier Quizspiele und vier Handyspiele, dafür weniger alte Karten. Die Runde bleibt bei 20 Karten und darf länger dauern | Entscheidung von Thomson. Mit der alten Verteilung wären nur etwa 3 von 20 Karten neu gewesen |
+| 26.12.2026 | Pro Runde vier Quizspiele und vier Handyspiele, dafür weniger alte Karten. Die Runde bleibt bei 20 Karten und darf länger dauern. **Überholt** seit 27.12.2026 | Entscheidung von Thomson. Mit der alten Verteilung wären nur etwa 3 von 20 Karten neu gewesen |
 | 26.12.2026 | Zwischen zwei Quiz- oder Handyspielen liegt immer eine kurze Karte | Lange Spiele direkt hintereinander bremsen die Runde |
 | 26.12.2026 | Sechs Handyspiele, Geheimauftrag und Falsche Antwort, Inhalte von Thomson einzeln ausgewählt | Wunsch von Thomson. Spiele, die ohne das Handy nicht gehen |
 | 25.12.2026 | Der Bildschirm bleibt während des ganzen Spiels an, nicht nur bei der Bombe | Wunsch von Thomson. Das Handy soll sich nicht sperren, während es herumgeht oder jemand es hochhält |
