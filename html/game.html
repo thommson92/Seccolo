@@ -2,22 +2,35 @@
 <html lang="de" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Seccolo</title>
     <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
     <link rel="icon" type="image/svg+xml" href="../img/logo.svg">
     <link href="../vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
     <link href="../css/style.css" rel="stylesheet">
 </head>
-<body>
-    <div class="container mt-5">
-        <h1 class="text-center mb-4 header-bar">Seccolo</h1>
-        <div id="activityContainer" class="text-center mb-4">
-            <!-- Aktuelle Aktivität wird hier angezeigt -->
-        </div>
-        <button id="nextButton" class="btn btn-primary w-100 mb-3">Weiter</button>
-        <button id="playersButton" type="button" class="btn btn-outline-light w-100 mb-3" data-bs-toggle="modal" data-bs-target="#playersModal" disabled>Spieler ändern</button>
-        <a id="backButton" href="../index.html" class="btn btn-secondary w-100">Zurück zum Start</a>
+<body class="page game">
+    <!-- "Spieler" und "Beenden" liegen oben, weit weg von "Weiter", damit niemand sie aus Versehen trifft -->
+    <header class="game-header">
+        <h1 class="mb-0 me-auto"><svg class="wordmark" viewBox="0 -800 4048 1000" role="img" aria-label="Seccolo"><use href="../img/schriftzug.svg#wordmark"/></svg></h1>
+        <button id="playersButton" type="button" class="btn btn-quiet" aria-label="Spieler ändern" data-bs-toggle="modal" data-bs-target="#playersModal" disabled>Spieler</button>
+        <a id="quitButton" href="../index.html" class="btn btn-quiet">Beenden</a>
+    </header>
+
+    <div id="progress" class="game-progress invisible">
+        <span id="progressLabel"></span>
+        <div class="game-progress-track"><div id="progressBar" class="game-progress-bar"></div></div>
+    </div>
+
+    <main id="activityContainer">
+        <!-- Aktuelle Aktivität wird hier angezeigt -->
+    </main>
+
+    <div class="game-controls">
+        <button id="previousButton" type="button" class="btn btn-quiet" aria-label="Letzte Karte noch einmal ansehen" disabled>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="nextButton" type="button" class="btn btn-main">Weiter</button>
     </div>
 
     <div id="playersModal" class="modal fade" tabindex="-1" aria-labelledby="playersModalTitle" aria-hidden="true">

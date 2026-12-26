@@ -20,6 +20,7 @@ let playedIds = session.playedIds.load();
 
 const activityContainer = document.getElementById('activityContainer');
 const nextButton = document.getElementById('nextButton');
+const previousButton = document.getElementById('previousButton');
 const playersButton = document.getElementById('playersButton');
 
 // Falls keine Spieler verfügbar, breche sofort ab
@@ -47,6 +48,13 @@ let cardPlayers = []; // Spieler auf der sichtbaren Karte
 let finished = false;
 let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf und am Ende
 let missionPlayer = null; // Wer den Geheimauftrag dieser Runde hat
+let minigame = null; // Spiel mit eigenem Ablauf: 'ready' bis zum ersten Tippen, dann 'running', danach null
+
+// Zurückblättern: schon gezeigte Karten in ihrem letzten Zustand
+const pastCards = [];
+let pastIndex = null; // Welche davon gerade zu sehen ist, null bei der aktuellen Karte
+let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
+let cardNumber = 0; // Für "Karte 3 von 21"
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -64,9 +72,67 @@ function fillCardText(card) {
     return text;
 }
 
-function setButtonsVisible(visible) {
-    nextButton.classList.toggle('d-none', !visible);
-    playersButton.classList.toggle('d-none', !visible);
+// Knöpfe und Fortschritt an die sichtbare Karte anpassen. "Weiter" und "Zurück" behalten ihren Platz auch
+// unsichtbar, damit nichts springt und niemand daneben tippt.
+function updateControls() {
+    const lookingBack = pastIndex !== null;
+    nextButton.classList.toggle('invisible', !lookingBack && minigame !== null);
+    nextButton.textContent = finished && !lookingBack ? 'Neues Spiel starten' : 'Weiter';
+    previousButton.classList.toggle('invisible', !lookingBack && minigame === 'running');
+    previousButton.disabled = lookingBack ? pastIndex === 0 : pastCards.length === 0;
+    playersButton.classList.toggle('d-none', lookingBack || minigame !== null);
+
+    document.getElementById('progress').classList.remove('invisible');
+    document.getElementById('progressLabel').textContent =
+        `${lookingBack ? 'Rückblick: ' : ''}Karte ${cardNumber} von ${round.length}`;
+    document.getElementById('progressBar').style.width = `${cardNumber / round.length * 100}%`;
+}
+
+function setMinigame(state) {
+    minigame = state;
+    updateControls();
+}
+
+// Die Elemente selbst aufheben statt einer Kopie: So bleiben Zeichnungen erhalten,
+// und die Knöpfe eines noch nicht begonnenen Spiels funktionieren weiter.
+const captureCard = () => ({
+    elements: [...activityContainer.childNodes],
+    exploded: activityContainer.classList.contains('bomb-exploded'),
+    number: cardNumber
+});
+
+function restoreCard({ elements, exploded, number }) {
+    activityContainer.replaceChildren(...elements);
+    activityContainer.classList.toggle('bomb-exploded', exploded);
+    cardNumber = number;
+}
+
+function goBack() {
+    if (pastIndex === null) {
+        currentCard = captureCard();
+        pastIndex = pastCards.length;
+    }
+    pastIndex--;
+    restoreCard(pastCards[pastIndex]);
+    updateControls();
+    window.scrollTo(0, 0);
+}
+
+function goForward() {
+    if (pastIndex !== null) {
+        pastIndex++;
+        const isCurrent = pastIndex === pastCards.length;
+        restoreCard(isCurrent ? currentCard : pastCards[pastIndex]);
+        if (isCurrent) pastIndex = null;
+        updateControls();
+    } else if (finished) {
+        startNextRound();
+        return;
+    } else {
+        pastCards.push(captureCard());
+        showNextCard();
+    }
+    window.scrollTo(0, 0);
 }
 
 // Link zu einem Spiel mit den aktuellen Spielern
@@ -132,7 +198,7 @@ function showEnd() {
     finished = true;
     shownText = null;
     showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
-    nextButton.textContent = 'Neues Spiel starten';
+    updateControls();
 }
 
 // Karten, die bei jedem Mal andere Einträge aus ihrer Liste zeigen, zum Beispiel "Falsche Antwort"
@@ -145,13 +211,13 @@ function drawItems(card) {
 // Spiele mit eigenem Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
 function showMinigame(card) {
     shownText = null;
-    setButtonsVisible(false);
+    setMinigame('ready');
     const isMissionEnd = card.category === 'geheimauftragEnde';
     const drawn = isMissionEnd ? [missionPlayer] : drawPlayers(playersOnCard(card, players.length));
     if (card.category === 'geheimauftrag') [missionPlayer] = drawn;
 
     const shownCard = card.itemsShown ? { ...card, items: drawItems(card) } : card;
-    startMinigame(activityContainer, shownCard, { drawn, players }, () => setButtonsVisible(true));
+    startMinigame(activityContainer, shownCard, { drawn, players }, () => setMinigame(null));
 }
 
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
@@ -163,6 +229,7 @@ function showNextCard() {
     }
 
     const card = round[currentIndex];
+    cardNumber = currentIndex + 1;
     if (card.category === 'geheimauftragEnde' && !players.includes(missionPlayer)) {
         currentIndex++; // Die Person mit dem Auftrag spielt nicht mehr mit
         showNextCard();
@@ -172,6 +239,7 @@ function showNextCard() {
         currentStep = 0;
         currentIndex++;
         showCardText(card.text[1]);
+        updateControls();
         return;
     }
 
@@ -190,6 +258,7 @@ function showNextCard() {
     } else {
         cardPlayers = drawPlayers(card.playersNeeded);
         showCardText(fillCardText(card));
+        updateControls();
     }
 }
 
@@ -212,16 +281,23 @@ async function startGame() {
     }
 
     round = createRound(allCards, { playerCount: players.length, tableMode, playedIds });
-    nextButton.addEventListener('click', () => (finished ? startNextRound() : showNextCard()));
+    nextButton.addEventListener('click', goForward);
+    previousButton.addEventListener('click', goBack);
     playersButton.disabled = false;
     showNextCard();
 }
 
+// Ab dem ersten Tippen in einem Spiel laufen Zeiten und Geheimnisse, dann gibt es kein Zurückblättern mehr.
+// In der Capture-Phase, damit ein Spiel sich danach noch selbst beenden kann.
+activityContainer.addEventListener('click', event => {
+    if (minigame === 'ready' && event.target.closest('button')) setMinigame('running');
+}, true);
+
 keepScreenOn();
 startGame();
 
-// Bestätigung für "Zurück zum Start"
-document.getElementById('backButton').addEventListener('click', event => {
+// Bestätigung für "Beenden"
+document.getElementById('quitButton').addEventListener('click', event => {
     event.preventDefault();
     if (confirm('Möchtest du wirklich zum Start zurückkehren? Das Spiel wird beendet.')) {
         window.location.href = '../index.html';

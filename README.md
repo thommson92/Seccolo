@@ -14,8 +14,9 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
    - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. Vier davon kommen in jeder Runde vor.
    - **Handyspiele:** Neben Bombe und Imposter sind das Verbotene Wörter, Skala, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen vier in jeder Runde vor.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe, dann wird aufgelöst.
-4. Kommt jemand dazu oder geht, über „Spieler ändern“ anpassen. Die Runde läuft weiter.
-5. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist.
+4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
+5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
+6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist.
 
 ## Lokal starten
 
@@ -48,7 +49,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
-| `css/style.css`, `img/` | Eigenes Styling, Logo und Icon für den iPhone-Home-Bildschirm |
+| `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten und Rundenaufbau |
 
 ## Tests

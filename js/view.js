@@ -40,7 +40,7 @@ export function addList(container, items, ordered = false) {
 // Mehrere Knöpfe nebeneinander, von denen einer gewählt wird
 export function addChoices(container, choices, onChoose) {
     const grid = document.createElement('div');
-    grid.className = 'choices mt-3';
+    grid.className = 'card-action choices';
     for (const { label, value } of choices) {
         const button = document.createElement('button');
         button.type = 'button';
@@ -53,10 +53,13 @@ export function addChoices(container, choices, onChoose) {
 }
 
 export function addButton(container, label, onClick) {
+    const action = document.createElement('div');
+    action.className = 'card-action';
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = label;
-    button.className = 'btn btn-primary w-100 mt-3';
+    button.className = 'btn btn-primary w-100';
     button.addEventListener('click', onClick, { once: true });
-    container.appendChild(button);
+    action.appendChild(button);
+    container.appendChild(action);
 }

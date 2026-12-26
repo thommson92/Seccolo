@@ -1,35 +1,222 @@
+/* Abstand zum Rand. Vom iPhone-Home-Bildschirm geöffnet läuft die App im Vollbild, dann liegen
+   Uhrzeit, Home-Strich und runde Ecken über der Seite. Voraussetzung ist viewport-fit=cover im HTML. */
+:root {
+    --edge-top: calc(env(safe-area-inset-top, 0px) + 0.75rem);
+    --edge-bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem);
+    --edge-left: max(1rem, env(safe-area-inset-left, 0px));
+    --edge-right: max(1rem, env(safe-area-inset-right, 0px));
+}
+@media (display-mode: standalone) {
+    :root {
+        --edge-bottom: max(2.75rem, calc(env(safe-area-inset-bottom, 0px) + 0.75rem));
+    }
+}
+
+/* Seitenaufbau: füllt immer den ganzen Bildschirm */
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+.page-content {
+    flex: 1;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 1.5rem var(--edge-right) 1.5rem var(--edge-left);
+}
+.page-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem 1.5rem;
+    padding: 0 var(--edge-right) var(--edge-bottom) var(--edge-left);
+    color: #adb5bd;
+    font-size: 0.9rem;
+}
+.page-footer a {
+    color: inherit;
+}
+
+/* Schriftzug, die beiden o zwinkern wie das Glas im Logo */
+.wordmark {
+    display: block;
+    width: 100%;
+    color: #212529;
+    --eye-color: #f8f9fa;
+}
+
+/* Kopfbereich mit welliger Kante, wie ein volles Glas */
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: var(--edge-top) var(--edge-right) 0.5rem var(--edge-left);
+    margin-bottom: 2.5rem;
+    background-color: var(--seccolo-green);
+    color: #212529;
+    font-weight: 600;
+    text-align: center;
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    top: calc(100% - 1px);
+    left: 0;
+    right: 0;
+    height: 2.5rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H400V14C340 44 290 40 220 22S80 4 0 30Z' fill='%238FBC8F'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.hero-logo {
+    width: clamp(7rem, 24vh, 12rem);
+}
+.hero .wordmark {
+    width: min(72vw, 20rem);
+}
+.hero-small {
+    padding-top: calc(var(--edge-top) + 0.75rem);
+}
+.hero-small .wordmark {
+    width: min(46vw, 12rem);
+}
+.player-count {
+    margin: 0;
+    color: var(--seccolo-green);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* Spielseite */
+.game {
+    width: 100%;
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);
+}
+.game-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.game-header .wordmark {
+    width: 6.5rem;
+    color: var(--seccolo-green);
+    --eye-color: #212529;
+}
+.game-progress {
+    margin: 0.75rem 0;
+    color: #adb5bd;
+    font-size: 0.85rem;
+}
+.game-progress-track {
+    height: 0.3rem;
+    margin-top: 0.25rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: #495057;
+}
+.game-progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background-color: var(--seccolo-green);
+    transition: width 0.3s;
+}
+.game-controls {
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    gap: 1rem;
+    margin-top: 2.25rem;
+}
+.game-controls .btn {
+    min-height: 4.5rem;
+}
+
+/* Die Karte liegt auf einem Stapel. Der Text steht in der Mitte, Knöpfe unten */
 #activityContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1.25rem;
+    border-radius: 1.25rem;
     background-color: #f8f9fa;
-    border: 2px solid #6c757d;
-    border-radius: 8px;
-    padding: 20px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    color: #495057;
+    box-shadow: 0 0.6rem 0 -0.25rem #adb5bd, 0 1.2rem 0 -0.5rem #6c757d;
+    color: #343a40;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+#activityContainer::before {
+    content: '';
+    margin-bottom: auto;
+}
+#activityContainer:not(:has(> .card-action))::after {
+    content: '';
+    margin-top: auto;
 }
 #activityContainer h3 {
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.card-action {
+    margin-top: auto;
+    padding-top: 1.25rem;
+}
+.card-action .btn {
+    min-height: 3.25rem;
 }
 
-.header-bar {
-    background-color: #8FBC8F;
-    color: white;
-    padding: 10px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-footer {
-    background-color: #343a40;
-    color: white;
-    text-align: center;
-    display: flex;
+/* Knöpfe */
+.btn {
+    --bs-btn-border-radius: 0.9rem;
+    display: inline-flex;
     justify-content: center;
     align-items: center;
-    height: 60px;
-    margin-top: 20px;
-    border-radius: 8px;
-    flex-shrink: 0;
-    width: 100%;
+}
+.btn-main {
+    --bs-btn-color: #212529;
+    --bs-btn-bg: var(--seccolo-green);
+    --bs-btn-hover-color: #212529;
+    --bs-btn-hover-bg: #a3caa3;
+    --bs-btn-active-color: #212529;
+    --bs-btn-active-bg: #7dab7d;
+    --bs-btn-disabled-color: #212529;
+    --bs-btn-disabled-bg: var(--seccolo-green);
+    --bs-btn-disabled-border-color: transparent;
+    --bs-btn-focus-shadow-rgb: 143, 188, 143;
+    min-height: 3.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+.btn-quiet {
+    --bs-btn-color: #dee2e6;
+    --bs-btn-bg: #343a40;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #495057;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #495057;
+    --bs-btn-disabled-color: #dee2e6;
+    --bs-btn-disabled-bg: #343a40;
+    --bs-btn-disabled-border-color: transparent;
+    --bs-btn-focus-shadow-rgb: 143, 188, 143;
+    min-height: 2.75rem;
+}
+.btn-group .btn {
+    min-height: 3.25rem;
+}
+.form-control {
+    min-height: 3rem;
+}
+
+/* Dialog "Spieler ändern" */
+.modal {
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: var(--edge-bottom);
 }
 
 /* Bombe */
@@ -45,13 +232,12 @@ footer {
 }
 #activityContainer.bomb-exploded {
     background-color: #dc3545;
-    border-color: #dc3545;
     color: white;
 }
 
 /* Quiz */
 .quiz-list {
-    display: inline-block;
+    align-self: center;
     text-align: left;
 }
 .quiz-story {
@@ -93,6 +279,7 @@ footer {
     z-index: 1080;
     display: flex;
     flex-direction: column;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) var(--edge-bottom) env(safe-area-inset-left, 0px);
     background-color: #343a40;
     color: white;
     touch-action: none;
@@ -170,6 +357,19 @@ footer {
 }
 .btn-close {
     --bs-btn-close-focus-shadow: var(--seccolo-focus-ring);
+}
+/* Größerer Griff, damit der Regler mit dem Finger gut zu treffen ist */
+.form-range {
+    height: 2rem;
+}
+.form-range::-webkit-slider-thumb {
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-top: -0.625rem;
+}
+.form-range::-moz-range-thumb {
+    width: 1.75rem;
+    height: 1.75rem;
 }
 .form-control:focus {
     border-color: var(--seccolo-green);
