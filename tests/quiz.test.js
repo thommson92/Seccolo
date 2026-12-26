@@ -2,12 +2,17 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { QUIZ_CATEGORIES } from '../js/deck.js';
 import { countLetters, isQuiz, quizSteps } from '../js/quiz.js';
 import { loadAllCards } from './helpers.js';
 
 const quizCards = (await loadAllCards()).filter(isQuiz);
 const stepsOf = card => quizSteps(card, ['Mia', 'Tom'].slice(0, card.playersNeeded));
 const textOf = step => JSON.stringify(step);
+
+test('die Kategorien in js/deck.js und js/quiz.js stimmen überein', () => {
+    assert.deepEqual([...new Set(quizCards.map(card => card.category))].sort(), [...QUIZ_CATEGORIES].sort());
+});
 
 test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', () => {
     for (const card of quizCards) {

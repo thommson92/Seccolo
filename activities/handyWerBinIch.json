@@ -1,0 +1,740 @@
+[
+    {
+        "word": "Cristiano Ronaldo",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch1"
+    },
+    {
+        "word": "Dirk Nowitzki",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch2"
+    },
+    {
+        "word": "Boris Becker",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch3"
+    },
+    {
+        "word": "Jürgen Klopp",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch4"
+    },
+    {
+        "word": "Usain Bolt",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch5"
+    },
+    {
+        "word": "Helene Fischer",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch6"
+    },
+    {
+        "word": "Taylor Swift",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch7"
+    },
+    {
+        "word": "Michael Jackson",
+        "topic": "Musik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch8"
+    },
+    {
+        "word": "Freddie Mercury",
+        "topic": "Musik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch9"
+    },
+    {
+        "word": "Lady Gaga",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch10"
+    },
+    {
+        "word": "Arnold Schwarzenegger",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch11"
+    },
+    {
+        "word": "Leonardo DiCaprio",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch12"
+    },
+    {
+        "word": "Til Schweiger",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch13"
+    },
+    {
+        "word": "Tom Cruise",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch14"
+    },
+    {
+        "word": "Thomas Gottschalk",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch15"
+    },
+    {
+        "word": "Heidi Klum",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch16"
+    },
+    {
+        "word": "Stefan Raab",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch17"
+    },
+    {
+        "word": "Günther Jauch",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch18"
+    },
+    {
+        "word": "Dieter Bohlen",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch19"
+    },
+    {
+        "word": "Kleopatra",
+        "topic": "Geschichte und Politik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch20"
+    },
+    {
+        "word": "Napoleon",
+        "topic": "Geschichte und Politik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch21"
+    },
+    {
+        "word": "Angela Merkel",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch22"
+    },
+    {
+        "word": "Barack Obama",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch23"
+    },
+    {
+        "word": "Julius Cäsar",
+        "topic": "Geschichte und Politik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch24"
+    },
+    {
+        "word": "Albert Einstein",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch25"
+    },
+    {
+        "word": "Leonardo da Vinci",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch26"
+    },
+    {
+        "word": "Wolfgang Amadeus Mozart",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch27"
+    },
+    {
+        "word": "Johann Wolfgang von Goethe",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch28"
+    },
+    {
+        "word": "Harry Potter",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch29"
+    },
+    {
+        "word": "Super Mario",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch30"
+    },
+    {
+        "word": "James Bond",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch31"
+    },
+    {
+        "word": "Pippi Langstrumpf",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch32"
+    },
+    {
+        "word": "Homer Simpson",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch33"
+    },
+    {
+        "word": "Darth Vader",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch34"
+    },
+    {
+        "word": "Lewis Hamilton",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch35"
+    },
+    {
+        "word": "Mike Tyson",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch36"
+    },
+    {
+        "word": "Justin Bieber",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch37"
+    },
+    {
+        "word": "Rihanna",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch38"
+    },
+    {
+        "word": "Beyoncé",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch39"
+    },
+    {
+        "word": "Eminem",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch40"
+    },
+    {
+        "word": "Ed Sheeran",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch41"
+    },
+    {
+        "word": "Shirin David",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch42"
+    },
+    {
+        "word": "Apache 207",
+        "topic": "Musik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch43"
+    },
+    {
+        "word": "Dwayne Johnson",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch44"
+    },
+    {
+        "word": "Elyas M’Barek",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch45"
+    },
+    {
+        "word": "Joko Winterscheidt",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch46"
+    },
+    {
+        "word": "Klaas Heufer-Umlauf",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch47"
+    },
+    {
+        "word": "Adolf Hitler",
+        "topic": "Geschichte und Politik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch48"
+    },
+    {
+        "word": "Donald Trump",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch49"
+    },
+    {
+        "word": "Wladimir Putin",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch50"
+    },
+    {
+        "word": "Friedrich Merz",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch51"
+    },
+    {
+        "word": "Olaf Scholz",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch52"
+    },
+    {
+        "word": "John F. Kennedy",
+        "topic": "Geschichte und Politik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch53"
+    },
+    {
+        "word": "Greta Thunberg",
+        "topic": "Geschichte und Politik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch54"
+    },
+    {
+        "word": "Stephen Hawking",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch55"
+    },
+    {
+        "word": "Isaac Newton",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch56"
+    },
+    {
+        "word": "Marie Curie",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch57"
+    },
+    {
+        "word": "Charles Darwin",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch58"
+    },
+    {
+        "word": "Steve Jobs",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch59"
+    },
+    {
+        "word": "Elon Musk",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch60"
+    },
+    {
+        "word": "Mark Zuckerberg",
+        "topic": "Wissenschaft und Technik",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch61"
+    },
+    {
+        "word": "Pablo Picasso",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch62"
+    },
+    {
+        "word": "Vincent van Gogh",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch63"
+    },
+    {
+        "word": "J. K. Rowling",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch64"
+    },
+    {
+        "word": "Stephen King",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch65"
+    },
+    {
+        "word": "SpongeBob",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch66"
+    },
+    {
+        "word": "Shrek",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch67"
+    },
+    {
+        "word": "Spider-Man",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch68"
+    },
+    {
+        "word": "Jack Sparrow",
+        "topic": "Film, Serie, Buch oder Spiel",
+        "status": "erfunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch69"
+    },
+    {
+        "word": "Sebastian Vettel",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch70"
+    },
+    {
+        "word": "Michael Phelps",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch71"
+    },
+    {
+        "word": "Thomas Müller",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch72"
+    },
+    {
+        "word": "Tiger Woods",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch73"
+    },
+    {
+        "word": "Jan Ullrich",
+        "topic": "Sport",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch74"
+    },
+    {
+        "word": "Will Smith",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch75"
+    },
+    {
+        "word": "Angelina Jolie",
+        "topic": "Film",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch76"
+    },
+    {
+        "word": "Kim Kardashian",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch77"
+    },
+    {
+        "word": "Otto Waalkes",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch78"
+    },
+    {
+        "word": "Hape Kerkeling",
+        "topic": "Fernsehen",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch79"
+    },
+    {
+        "word": "Sebastian Fitzek",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch80"
+    },
+    {
+        "word": "Frank Schätzing",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch81"
+    },
+    {
+        "word": "Karl Lagerfeld",
+        "topic": "Kunst, Bücher und Mode",
+        "status": "lebt nicht mehr",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWerBinIch",
+        "id": "handyWerBinIch82"
+    }
+]

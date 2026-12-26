@@ -2,10 +2,9 @@
 // quizSteps() greift nicht auf die Seite zu und ist deshalb testbar. Der letzte Schritt ist immer die Auflösung.
 
 import { shuffle } from './deck.js';
-import { addButton, addList, addParagraph, showText } from './view.js';
+import { addButton, addList, addParagraph, READER_HINT, showText } from './view.js';
 
 const SHOW_SOLUTION = 'Lösung zeigen';
-const READER_HINT = 'Eine andere Person liest vor, nur sie schaut aufs Handy.';
 
 export const countLetters = word => [...word].length;
 
@@ -119,8 +118,8 @@ export const isQuiz = card => card.category in QUIZ_GAMES;
 
 export const quizSteps = (card, players) => QUIZ_GAMES[card.category](card, players);
 
-export function startQuiz(container, card, players, onDone) {
-    const steps = quizSteps(card, players);
+export function startQuiz(container, card, { drawn }, onDone) {
+    const steps = quizSteps(card, drawn);
 
     function showStep(index) {
         const { title, main, story, question, list, ordered, rules, button } = steps[index];

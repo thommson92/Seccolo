@@ -1,0 +1,272 @@
+[
+    {
+        "word": "Kater",
+        "items": ["Alkohol", "Kopfschmerzen", "Katze", "Morgen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten1"
+    },
+    {
+        "word": "Türsteher",
+        "items": ["Club", "Eingang", "Disco", "reinlassen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten2"
+    },
+    {
+        "word": "Döner",
+        "items": ["Fleisch", "Türkei", "Brot", "Spieß"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten3"
+    },
+    {
+        "word": "Oktoberfest",
+        "items": ["Bier", "München", "Wiesn", "Dirndl"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten4"
+    },
+    {
+        "word": "Selfie",
+        "items": ["Foto", "Handy", "Kamera", "selbst"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten5"
+    },
+    {
+        "word": "Schwiegermutter",
+        "items": ["Frau", "Mann", "Hochzeit", "Familie"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten6"
+    },
+    {
+        "word": "Blitzer",
+        "items": ["Auto", "Foto", "schnell", "Polizei"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten7"
+    },
+    {
+        "word": "Karaoke",
+        "items": ["Singen", "Lied", "Mikrofon", "Text"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten8"
+    },
+    {
+        "word": "Muskelkater",
+        "items": ["Sport", "Schmerzen", "Training", "Katze"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten9"
+    },
+    {
+        "word": "Sonnenbrand",
+        "items": ["Rot", "Haut", "Creme", "Strand"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten10"
+    },
+    {
+        "word": "FKK",
+        "items": ["Nackt", "Strand", "baden", "ausziehen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten11"
+    },
+    {
+        "word": "Kreuzfahrt",
+        "items": ["Schiff", "Meer", "Urlaub", "Kabine"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten12"
+    },
+    {
+        "word": "Tinder",
+        "items": ["Date", "App", "wischen", "Match"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten13"
+    },
+    {
+        "word": "Schnarchen",
+        "items": ["Schlafen", "Nacht", "laut", "Nase"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten14"
+    },
+    {
+        "word": "Bademeister",
+        "items": ["Schwimmbad", "Wasser", "Pfeife", "retten"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten15"
+    },
+    {
+        "word": "Junggesellenabschied",
+        "items": ["Hochzeit", "Party", "Bräutigam", "heiraten"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten16"
+    },
+    {
+        "word": "Stau",
+        "items": ["Auto", "Autobahn", "stehen", "warten"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten17"
+    },
+    {
+        "word": "Pfand",
+        "items": ["Flasche", "Geld", "Automat", "zurück"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten18"
+    },
+    {
+        "word": "Fahrschule",
+        "items": ["Auto", "lernen", "Führerschein", "Prüfung"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten19"
+    },
+    {
+        "word": "Glatze",
+        "items": ["Haare", "Kopf", "Friseur", "rasieren"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten20"
+    },
+    {
+        "word": "Trinkgeld",
+        "items": ["Kellner", "bezahlen", "Restaurant", "Rechnung"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten21"
+    },
+    {
+        "word": "Horoskop",
+        "items": ["Sterne", "Sternzeichen", "Zukunft", "Zeitung"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten22"
+    },
+    {
+        "word": "Klassentreffen",
+        "items": ["Schule", "früher", "wiedersehen", "Jahre"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten23"
+    },
+    {
+        "word": "Aufzug",
+        "items": ["Hoch", "runter", "Etage", "Treppe"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten24"
+    },
+    {
+        "word": "Influencer",
+        "items": ["Instagram", "Werbung", "Follower", "Internet"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten25"
+    },
+    {
+        "word": "Tattoo",
+        "items": ["Haut", "Nadel", "stechen", "Farbe"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten26"
+    },
+    {
+        "word": "Sauna",
+        "items": ["Schwitzen", "heiß", "Handtuch", "Finnland"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten27"
+    },
+    {
+        "word": "Ballermann",
+        "items": ["Mallorca", "Party", "Strand", "Schlager"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten28"
+    },
+    {
+        "word": "Wecker",
+        "items": ["Aufstehen", "morgens", "klingeln", "Uhr"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten29"
+    },
+    {
+        "word": "Campingplatz",
+        "items": ["Zelt", "Wohnwagen", "Urlaub", "draußen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten30"
+    }
+]

@@ -1,0 +1,149 @@
+[
+    {
+        "mission": "Bring jemanden dazu, dir ein Glas oder eine Flasche zu reichen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag1"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir ein Kompliment zu machen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag2"
+    },
+    {
+        "mission": "Sag dreimal das Wort „Gurke“, ohne dass es jemand anspricht.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag3"
+    },
+    {
+        "mission": "Bring jemanden dazu, ein Lied zu summen oder zu singen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag4"
+    },
+    {
+        "mission": "Bring jemanden dazu, auf die Uhr zu schauen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag5"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir ein Foto auf dem Handy zu zeigen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag6"
+    },
+    {
+        "mission": "Bring zwei Personen dazu, über das Wetter zu reden.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag7"
+    },
+    {
+        "mission": "Nenne eine Person zweimal beim falschen Namen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag8"
+    },
+    {
+        "mission": "Lach zweimal laut über etwas, das gar nicht lustig war.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag9"
+    },
+    {
+        "mission": "Bring jemanden dazu, von der eigenen Schulzeit zu erzählen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag10"
+    },
+    {
+        "mission": "Verschieb nach und nach drei Dinge auf dem Tisch zu dir.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag11"
+    },
+    {
+        "mission": "Bring jemanden dazu, mit dir auf etwas zu wetten.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag12"
+    },
+    {
+        "mission": "Bau einen Filmtitel in ein normales Gespräch ein.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag13"
+    },
+    {
+        "mission": "Bring jemanden dazu, ein Tiergeräusch zu machen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag14"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir ein High Five zu geben.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag15"
+    },
+    {
+        "mission": "Bring jemanden dazu, unter den Tisch zu schauen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag16"
+    },
+    {
+        "mission": "Bring jemanden dazu, vom letzten Urlaub zu erzählen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag17"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir die Hand zu schütteln.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag18"
+    },
+    {
+        "mission": "Bring jemanden dazu, sich an die Nase zu fassen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag19"
+    },
+    {
+        "mission": "Bau das Wort „Einhorn“ in ein normales Gespräch ein.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag20"
+    },
+    {
+        "mission": "Lass einen Bierdeckel oder einen anderen kleinen Gegenstand vom Tisch verschwinden.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag21"
+    }
+]

@@ -12,7 +12,8 @@ const cards = await loadAllCards();
 
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
-    'text', 'word', 'topic', 'question', 'answer', 'story', 'items', 'wrong', 'variants', 'bombText', 'duoText', 'playersNeeded',
+    'text', 'word', 'topic', 'question', 'answer', 'story', 'items', 'wrong', 'variants',
+    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
 
@@ -31,6 +32,14 @@ function findDuplicates(values) {
 
 // Welche Angaben eine Karte statt text braucht
 const CONTENT_FIELDS = {
+    falscheAntwort: ['items'],
+    geheimauftrag: ['mission'],
+    handyBoeseSechs: [],
+    handyMaexchen: [],
+    handyMalen: ['word'],
+    handySkala: ['low', 'high', 'example'],
+    handyVerboten: ['word', 'items'],
+    handyWerBinIch: ['word', 'topic', 'status'],
     imposter: ['word', 'topic'],
     quizBlamieren: ['story', 'question', 'answer'],
     quizBuchstaben: ['word'],
@@ -88,8 +97,8 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
     if (card.text && countPlaceholders(card.text[0]) < card.playersNeeded) return 'weniger X als playersNeeded im ersten Text';
 }));
 
-test('Spiele mit Minderheit, Imposter oder Vorleser gibt es erst ab 3 Spielern', () => checkCards(card => {
-    if (['vote', 'imposter', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
+test('Spiele, die eine dritte Person brauchen, gibt es erst ab 3 Spielern', () => checkCards(card => {
+    if (['vote', 'imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {
@@ -108,7 +117,7 @@ test('jede ID ist eindeutig', () => {
 
 test('jeder Karteninhalt kommt nur einmal vor', () => {
     // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
-    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.items]);
+    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.items, card.mission, card.low, card.high]);
     assert.deepEqual(findDuplicates(cards.map(content)), []);
 });
 
@@ -121,6 +130,14 @@ test('Quizkarten sind eindeutig lösbar', () => checkCards(card => {
     if (card.category === 'quizStimmts' && !/^(Stimmt|Falsch)\./.test(card.answer)) return 'answer muss mit "Stimmt." oder "Falsch." beginnen';
     if (card.category === 'quizJahr' && !/^\d{4}$/.test(card.answer)) return 'answer muss ein Jahr sein';
     if (card.category === 'quizBuchstaben' && countLetters(card.word) >= 30) return 'das Wort hat 30 oder mehr Buchstaben';
+}));
+
+test('Handyspiele haben gültige Angaben', () => checkCards(card => {
+    if (card.category === 'handySkala' && !(card.exampleNumber >= 1 && card.exampleNumber <= 10)) return 'exampleNumber muss von 1 bis 10 gehen';
+    if (card.category === 'handyWerBinIch' && !['lebt', 'lebt nicht mehr', 'erfunden'].includes(card.status)) return 'status ist ungültig';
+    if (card.category === 'handyVerboten' && card.items.length !== 4) return 'es müssen vier verbotene Wörter sein';
+    if (card.itemsShown && !(card.items?.length >= card.itemsShown)) return 'weniger items als itemsShown';
+    if (card.morePlayersFrom && card.morePlayersFrom <= card.playersNeeded) return 'morePlayersFrom ist zu klein';
 }));
 
 test('in einer Geschichte steht nur eine Frage, und zwar am Ende', () => checkCards(card => {

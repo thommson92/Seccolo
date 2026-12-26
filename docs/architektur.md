@@ -22,27 +22,26 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| Quizspiele (`quiz…`) | 4 aus verschiedenen Quizspielen (`QUIZ_COUNT`), bei jeder Runde neu ausgelost |
-| `sprichwort` | 2 |
-| `allPlayerActivity`, `aufdieEins`, `categories`, `drinkRules` | je 1 |
-| `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
-| `bombe` oder `imposter` | 1, zufällig eins von beiden, bei zwei Spielern immer `bombe`. Bomben kommen aus den Karten in `categories.json` mit `bombText` |
-| `vote`, `tripplePlayerActivity` | keine bei zwei Spielern, sonst je 1 |
+| Quizspiele (`QUIZ_CATEGORIES`) | 4 verschiedene (`QUIZ_COUNT`) |
+| Handyspiele (`PHONE_CATEGORIES`) | 4 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`. Bomben kommen aus den Karten in `categories.json` mit `bombText` |
+| `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
+| `koffer`, `singlePlayerSatzbildung`, `sprichwort`, `categories` | 2 verschiedene davon, je 1 Karte |
+| `singlePlayerActivity` | 2, am Tisch 1. In jeder zweiten Runde ist eine davon `falscheAntwort` |
+| `allDrink`, `allPlayerActivity`, `aufdieEins` | je 1 |
+| `single` | 2 bei zwei Spielern, sonst 1. Am Tisch jeweils eine weniger |
 | `doublePlayerActivity` | 2 bei zwei Spielern, sonst 1 |
-| `allDrink` | 2, am Tisch 1 |
-| `single` | 2 bei zwei Spielern, sonst 1 |
-| `singlePlayerActivity` | 2, am Tisch 1 |
+| `vote`, `tripplePlayerActivity` | keine bei zwei Spielern, sonst je 1 |
 | `tableActivity` | 2 am Tisch, sonst keine |
 
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
 
-Danach mischt `shuffleUntil()` alle Karten außer der Trinkregel so lange neu, bis die Reihenfolge drei Regeln erfüllt:
+Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handyspiele wechseln sich ab, und zwischen zwei langen Spielen liegt immer mindestens eine kurze Karte. `shuffleUntil()` mischt alle Karten außer Trinkregel und Geheimauftrag so lange neu, bis die Reihenfolge drei weitere Regeln erfüllt:
 
-- Die erste Karte ist ein leichter Einstieg (`EASY_START`), also keine Bombe, kein Imposter, kein Quiz, kein Koffer, keine Satzbildung und keine Aufgabe für einzelne Personen, für zwei, für drei oder für den Tisch.
-- Zwischen zwei Karten derselben Kategorie liegen mindestens drei andere (`MIN_CARDS_BETWEEN`). Bombe und `categories` zählen dabei als dieselbe Kategorie, alle Quizspiele ebenso.
+- Die erste Karte ist ein leichter Einstieg (`EASY_START`), also kein Quiz, kein Handyspiel, kein Koffer, keine Satzbildung und keine Aufgabe für einzelne Personen, für zwei, für drei oder für den Tisch.
+- Zwischen zwei Karten derselben Kategorie liegen mindestens drei andere (`MIN_CARDS_BETWEEN`). Bombe und `categories` zählen dabei als dieselbe Kategorie.
 - Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
 
-`addDrinkRules()` setzt die Trinkregel an eine zufällige Stelle, nie an die erste. Fünf Positionen später folgt die Karte, die sie wieder aufhebt. Eine volle Runde hat damit 21 Karten.
+`addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 21 Karten.
 
 ## So wird eine Karte angezeigt
 
@@ -52,10 +51,16 @@ Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in 
 
 Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 
-Bombe und Imposter laufen in `js/minigames.js`. `showMinigame()` blendet „Weiter“ aus und ruft `startBomb()` oder `startImposter()` auf. Beide melden sich über `onDone`, sobald es weitergehen darf.
+Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. `showMinigame()` in `js/game.js` lost die Spieler aus, blendet „Weiter“ aus und startet das passende Spiel. Es meldet sich über `onDone`, sobald es weitergehen darf.
 
 - **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
+
+- **Verbotene Wörter, Skala, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Skala“ wird die Zahl jedes Mal neu ausgelost.
+- **Montagsmaler** (`js/drawing.js`): Zeichenfläche über den ganzen Bildschirm, 45 Sekunden. Bilder werden nicht gespeichert und verlassen das Handy nicht.
+- **Mäxchen, Böse Sechs** (`js/dice.js`): Bei Mäxchen gibt es pro Person nur einen Wurf, die App vergleicht Wurf und Ansage. Nach einem Neuladen beginnt eine neue Runde, ein zweiter Wurf ist also auch so nicht möglich.
+- **Geheimauftrag** (`js/phonegames.js`): Beim Auflösen nennt die App dieselbe Person. Spielt sie nicht mehr mit, entfällt die Auflösung.
+- **Falsche Antwort** (`js/phonegames.js`): Eine einzige Karte, die jedes Mal fünf andere Fragen zeigt (`items`, `itemsShown`).
 
 Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die Schritte, zum Beispiel Regel, Frage und Auflösung, und ist ohne Browser testbar. `startQuiz()` zeigt sie nacheinander an und meldet sich bei der Auflösung über `onDone`. Die Spielregeln stehen dort, nicht in den Karten:
 
@@ -75,9 +80,9 @@ Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen 
 
 ## Spieler während des Spiels ändern
 
-Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während Bombe, Imposter und Quiz ist der Knopf ausgeblendet.
+Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während eines Spiels mit eigenem Ablauf ist der Knopf ausgeblendet.
 
-- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler Imposter gegen eine Bombe, die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe und Quizspiele mit Vorleser gegen andere Quizspiele. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Eine Bombe bleibt. Länge der Runde und Position der Trinkregel bleiben gleich.
+- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
 - **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.
 - **Reihenfolge:** Neue Spieler kommen ans Ende der Liste, das Handy erreicht sie bei Imposter also zuletzt. Beim Auslosen starten sie mit der niedrigsten Anzahl an Nennungen in der Runde.
 - **Link:** Die Namen in der URL werden mitgeändert. Nach einem Neuladen beginnt eine neue Runde mit den aktuellen Spielern.

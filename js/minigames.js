@@ -1,47 +1,26 @@
-// Spielarten mit eigenem Ablauf statt nur einem Kartentext.
-// Jede Funktion bekommt den Container und ruft onDone auf, sobald es normal weitergehen darf.
+// Bombe und Imposter, dazu die Liste aller Spielarten mit eigenem Ablauf statt nur einem Kartentext.
+// Jedes Spiel bekommt den Container, die Karte und { drawn, players }: die ausgelosten Personen und alle in
+// Sitzreihenfolge. Es ruft onDone auf, sobald es normal weitergehen darf.
 
-import { addButton, addParagraph, showText } from './view.js';
+import { QUIZ_CATEGORIES } from './deck.js';
+import { startBoeseSechs, startMaexchen } from './dice.js';
+import { startDrawing } from './drawing.js';
+import { startFalscheAntwort, startMission, startMissionEnd, startScale, startTaboo, startWhoAmI } from './phonegames.js';
+import { startQuiz } from './quiz.js';
+import { createAudio, playExplosion, playTick } from './sound.js';
+import { addButton, addParagraph, passPhoneTo, showText } from './view.js';
 
 // --- Bombe ---
 
 const BOMB_MIN_SECONDS = 15;
 const BOMB_MAX_SECONDS = 45;
 
-function playTick(audio) {
-    if (!audio) return;
-    const oscillator = audio.createOscillator();
-    const gain = audio.createGain();
-    oscillator.frequency.value = 900;
-    gain.gain.setValueAtTime(0.3, audio.currentTime);
-    gain.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.05);
-    oscillator.connect(gain).connect(audio.destination);
-    oscillator.start();
-    oscillator.stop(audio.currentTime + 0.05);
-}
-
-function playExplosion(audio) {
-    if (!audio) return;
-    const seconds = 1.2;
-    const buffer = audio.createBuffer(1, audio.sampleRate * seconds, audio.sampleRate);
-    const samples = buffer.getChannelData(0);
-    for (let i = 0; i < samples.length; i++) {
-        samples[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / samples.length, 3);
-    }
-    const source = audio.createBufferSource();
-    source.buffer = buffer;
-    source.connect(audio.destination);
-    source.start();
-}
-
-export function startBomb(container, activity, starter, onDone) {
+function startBomb(container, activity, { drawn: [starter] }, onDone) {
     showText(container, `Bombe! Kategorie: ${activity.bombText}`);
     addParagraph(container, `${starter} beginnt. Nenne etwas Passendes und gib das Handy schnell weiter. ` +
         'Nichts darf doppelt genannt werden. Wer das Handy hält, wenn es knallt, trinkt 3 Schlücke.', 'mt-3 mb-0');
     addButton(container, 'Bombe zünden', () => {
-        // Ton darf der Browser erst nach einem Tippen abspielen
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        const audio = AudioContextClass ? new AudioContextClass() : null;
+        const audio = createAudio();
 
         showText(container, activity.bombText);
         addParagraph(container, '💣', 'bomb mb-0');
@@ -72,7 +51,7 @@ export function startBomb(container, activity, starter, onDone) {
 
 // --- Imposter ---
 
-export function startImposter(container, activity, playersInOrder, onDone) {
+function startImposter(container, activity, { players: playersInOrder }, onDone) {
     const imposter = playersInOrder[Math.floor(Math.random() * playersInOrder.length)];
     const starter = playersInOrder[Math.floor(Math.random() * playersInOrder.length)];
 
@@ -82,9 +61,7 @@ export function startImposter(container, activity, playersInOrder, onDone) {
             return;
         }
         const player = playersInOrder[index];
-        showText(container, `Gib das Handy an ${player}`);
-        addParagraph(container, 'Alle anderen schauen weg.', 'mt-3 mb-0');
-        addButton(container, `Ich bin ${player}, zeigen`, () => showSecret(index));
+        passPhoneTo(container, player, 'zeigen', () => showSecret(index));
     }
 
     function showSecret(index) {
@@ -118,3 +95,25 @@ export function startImposter(container, activity, playersInOrder, onDone) {
         'Das Handy geht einmal reihum.', 'mt-3 mb-0');
     addButton(container, 'Los geht\'s', () => askForPlayer(0));
 }
+
+// --- Alle Spielarten nach Kategorie ---
+
+const MINIGAMES = {
+    bombe: startBomb,
+    imposter: startImposter,
+    handyBoeseSechs: startBoeseSechs,
+    handyMaexchen: startMaexchen,
+    handyMalen: startDrawing,
+    handySkala: startScale,
+    handyVerboten: startTaboo,
+    handyWerBinIch: startWhoAmI,
+    geheimauftrag: startMission,
+    geheimauftragEnde: startMissionEnd,
+    falscheAntwort: startFalscheAntwort,
+    ...Object.fromEntries(QUIZ_CATEGORIES.map(category => [category, startQuiz]))
+};
+
+export const isMinigame = card => card.category in MINIGAMES;
+
+export const startMinigame = (container, card, people, onDone) =>
+    MINIGAMES[card.category](container, card, people, onDone);

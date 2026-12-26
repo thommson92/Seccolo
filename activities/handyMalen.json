@@ -1,0 +1,426 @@
+[
+    {
+        "word": "Achterbahn",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen1"
+    },
+    {
+        "word": "Schneemann",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen2"
+    },
+    {
+        "word": "Pizza",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen3"
+    },
+    {
+        "word": "Krokodil",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen4"
+    },
+    {
+        "word": "Wasserpistole",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen5"
+    },
+    {
+        "word": "Pinguin",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen6"
+    },
+    {
+        "word": "Regenschirm",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen7"
+    },
+    {
+        "word": "Stau",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen8"
+    },
+    {
+        "word": "Elefant",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen9"
+    },
+    {
+        "word": "Giraffe",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen10"
+    },
+    {
+        "word": "Schildkröte",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen11"
+    },
+    {
+        "word": "Oktopus",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen12"
+    },
+    {
+        "word": "Schnecke",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen13"
+    },
+    {
+        "word": "Spinne",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen14"
+    },
+    {
+        "word": "Fledermaus",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen15"
+    },
+    {
+        "word": "Hai",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen16"
+    },
+    {
+        "word": "Känguru",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen17"
+    },
+    {
+        "word": "Igel",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen18"
+    },
+    {
+        "word": "Schmetterling",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen19"
+    },
+    {
+        "word": "Flamingo",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen20"
+    },
+    {
+        "word": "Kamel",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen21"
+    },
+    {
+        "word": "Dinosaurier",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen22"
+    },
+    {
+        "word": "Fahrrad",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen23"
+    },
+    {
+        "word": "Gitarre",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen24"
+    },
+    {
+        "word": "Kühlschrank",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen25"
+    },
+    {
+        "word": "Toaster",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen26"
+    },
+    {
+        "word": "Brille",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen27"
+    },
+    {
+        "word": "Rakete",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen28"
+    },
+    {
+        "word": "Hubschrauber",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen29"
+    },
+    {
+        "word": "Zahnbürste",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen30"
+    },
+    {
+        "word": "Schere",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen31"
+    },
+    {
+        "word": "Klobürste",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen32"
+    },
+    {
+        "word": "Kettensäge",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen33"
+    },
+    {
+        "word": "Leiter",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen34"
+    },
+    {
+        "word": "Kaktus",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen35"
+    },
+    {
+        "word": "Regenbogen",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen36"
+    },
+    {
+        "word": "Vulkan",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen37"
+    },
+    {
+        "word": "Burg",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen38"
+    },
+    {
+        "word": "Pirat",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen39"
+    },
+    {
+        "word": "Meerjungfrau",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen40"
+    },
+    {
+        "word": "Insel",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen41"
+    },
+    {
+        "word": "Gespenst",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen42"
+    },
+    {
+        "word": "Weihnachtsbaum",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen43"
+    },
+    {
+        "word": "Katze",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen44"
+    },
+    {
+        "word": "Fisch",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen45"
+    },
+    {
+        "word": "Schlange",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen46"
+    },
+    {
+        "word": "Schwein",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen47"
+    },
+    {
+        "word": "Banane",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen48"
+    },
+    {
+        "word": "Kerze",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen49"
+    },
+    {
+        "word": "Luftballon",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen50"
+    },
+    {
+        "word": "Flugzeug",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen51"
+    },
+    {
+        "word": "Würfel",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen52"
+    },
+    {
+        "word": "Sonnenblume",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "handyMalen",
+        "id": "handyMalen53"
+    }
+]

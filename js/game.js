@@ -1,9 +1,10 @@
 // Ablauf des Spiels: Karten der Reihe nach anzeigen und auf Änderungen der Spieler reagieren
 
 import { getCards } from './cards.js';
-import { adaptRound, createRound, fillBlanks, mergePlayedIds, pickPlayers, replacePlaceholders } from './deck.js';
-import { startBomb, startImposter } from './minigames.js';
-import { isQuiz, startQuiz } from './quiz.js';
+import {
+    adaptRound, createRound, drawCards, fillBlanks, mergePlayedIds, pickPlayers, playersOnCard, replacePlaceholders
+} from './deck.js';
+import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
 import { showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
@@ -44,7 +45,8 @@ let currentIndex = 0;
 let currentStep = 0; // 1, solange der zweite Text der sichtbaren Karte noch fehlt
 let cardPlayers = []; // Spieler auf der sichtbaren Karte
 let finished = false;
-let shownText = null; // Vorlage der sichtbaren Karte, null bei Bombe, Imposter, Quiz und Spielende
+let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf und am Ende
+let missionPlayer = null; // Wer den Geheimauftrag dieser Runde hat
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -133,18 +135,23 @@ function showEnd() {
     nextButton.textContent = 'Neues Spiel starten';
 }
 
-// Bombe, Imposter und Quizspiele haben einen eigenen Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
+// Karten, die bei jedem Mal andere Einträge aus ihrer Liste zeigen, zum Beispiel "Falsche Antwort"
+function drawItems(card) {
+    const drawn = drawCards(card.items.map(id => ({ id })), card.itemsShown, session.usedOptions.load());
+    session.usedOptions.save(mergePlayedIds(drawn, session.usedOptions.load()));
+    return drawn.map(item => item.id);
+}
+
+// Spiele mit eigenem Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
 function showMinigame(card) {
     shownText = null;
     setButtonsVisible(false);
-    const onDone = () => setButtonsVisible(true);
-    if (card.category === 'bombe') {
-        startBomb(activityContainer, card, drawPlayers(1)[0], onDone);
-    } else if (isQuiz(card)) {
-        startQuiz(activityContainer, card, drawPlayers(card.playersNeeded), onDone);
-    } else {
-        startImposter(activityContainer, card, players, onDone);
-    }
+    const isMissionEnd = card.category === 'geheimauftragEnde';
+    const drawn = isMissionEnd ? [missionPlayer] : drawPlayers(playersOnCard(card, players.length));
+    if (card.category === 'geheimauftrag') [missionPlayer] = drawn;
+
+    const shownCard = card.itemsShown ? { ...card, items: drawItems(card) } : card;
+    startMinigame(activityContainer, shownCard, { drawn, players }, () => setButtonsVisible(true));
 }
 
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
@@ -156,6 +163,11 @@ function showNextCard() {
     }
 
     const card = round[currentIndex];
+    if (card.category === 'geheimauftragEnde' && !players.includes(missionPlayer)) {
+        currentIndex++; // Die Person mit dem Auftrag spielt nicht mehr mit
+        showNextCard();
+        return;
+    }
     if (currentStep === 1) {
         currentStep = 0;
         currentIndex++;
@@ -173,7 +185,7 @@ function showNextCard() {
         currentIndex++;
     }
 
-    if (card.category === 'bombe' || card.category === 'imposter' || isQuiz(card)) {
+    if (isMinigame(card)) {
         showMinigame(card);
     } else {
         cardPlayers = drawPlayers(card.playersNeeded);

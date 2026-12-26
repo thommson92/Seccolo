@@ -1,0 +1,128 @@
+// Würfelspiele Mäxchen und Böse Sechs. Aufruf und onDone wie in js/minigames.js beschrieben.
+// CLAIMS, toClaim(), higherClaims() und isLie() greifen nicht auf die Seite zu und sind testbar.
+
+import { addButton, addChoices, addParagraph, passPhoneTo, showText } from './view.js';
+
+const rollDie = () => 1 + Math.floor(Math.random() * 6);
+
+const DICE_FACES = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
+const addDice = (container, dice) => addParagraph(container, dice.map(die => DICE_FACES[die - 1]).join(' '), 'dice mb-0');
+
+// --- Mäxchen ---
+
+const MAEXCHEN = 21;
+
+// Alle Werte vom niedrigsten zum höchsten: 31 bis 65, dann die Päsche, dann Mäxchen
+export const CLAIMS = [31, 32, 41, 42, 43, 51, 52, 53, 54, 61, 62, 63, 64, 65, 11, 22, 33, 44, 55, 66, MAEXCHEN];
+
+// Die höhere Augenzahl steht vorn
+export const toClaim = (first, second) => Math.max(first, second) * 10 + Math.min(first, second);
+
+export const higherClaims = lastClaim => CLAIMS.slice(lastClaim === null ? 0 : CLAIMS.indexOf(lastClaim) + 1);
+
+// Gelogen ist nur eine Ansage, die höher ist als der Wurf
+export const isLie = (roll, claim) => CLAIMS.indexOf(roll) < CLAIMS.indexOf(claim);
+
+const claimLabel = claim => (claim === MAEXCHEN ? 'Mäxchen' : claim % 11 === 0 ? `${claim % 10}er-Pasch` : `${claim}`);
+
+export function startMaexchen(container, card, { drawn: [starter], players }, onDone) {
+    let index = players.indexOf(starter);
+    let roll = null;
+    let claim = null;
+    const current = () => players[index];
+    const next = () => players[(index + 1) % players.length];
+
+    // Pro Person gibt es nur einen Wurf, der Knopf verschwindet mit dem Tippen
+    function askForRoll() {
+        showText(container, `${current()} würfelt heimlich`);
+        addParagraph(container, 'Alle anderen schauen weg.' + (claim === null ? '' : ` Du musst mehr als ${claimLabel(claim)} ansagen.`), 'mt-3 mb-0');
+        addButton(container, 'Würfeln', () => {
+            const dice = [rollDie(), rollDie()];
+            roll = toClaim(...dice);
+            showText(container, `Dein Wurf: ${claimLabel(roll)}`);
+            addDice(container, dice);
+            addParagraph(container, `Was sagst du an? Du darfst lügen. Danach geht das Handy an ${next()}.`, 'mt-3 mb-0');
+            addChoices(container, higherClaims(claim).map(value => ({ label: claimLabel(value), value })), value => {
+                claim = value;
+                if (claim === MAEXCHEN) {
+                    showResult(); // Darüber geht nichts, also wird sofort aufgedeckt
+                } else {
+                    askForTrust();
+                }
+            });
+        });
+    }
+
+    function askForTrust() {
+        showText(container, `Gib das Handy an ${next()}`);
+        addParagraph(container, `${current()} sagt: ${claimLabel(claim)}`, 'fs-4 mt-3 mb-0');
+        addParagraph(container, `${next()}, glaubst du das? Wenn ja, musst du selbst würfeln und mehr ansagen.`, 'mt-3 mb-0');
+        addChoices(container, [{ label: 'Glaube ich', value: true }, { label: 'Du lügst!', value: false }], trusts => {
+            if (!trusts) {
+                showResult();
+                return;
+            }
+            index = (index + 1) % players.length;
+            askForRoll();
+        });
+    }
+
+    function showResult() {
+        const lied = isLie(roll, claim);
+        showText(container, lied ? `${current()} hat gelogen!` : `${current()} hat nicht gelogen!`);
+        addParagraph(container, `Angesagt: ${claimLabel(claim)}. Gewürfelt: ${claimLabel(roll)}.`, 'fs-5 mt-3 mb-0');
+        addParagraph(container, `${lied ? current() : next()} trinkt 3 Schlücke.`, 'mt-3 mb-0');
+        onDone();
+    }
+
+    showText(container, 'Mäxchen!');
+    addParagraph(container, 'Reihum würfelt jeder einmal heimlich und sagt einen Wert an, der höher ist als der letzte. ' +
+        'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf.', 'mt-3');
+    addParagraph(container, 'Die höhere Zahl steht vorn. Am wenigsten zählt 31, dann geht es hoch bis 65. ' +
+        'Mehr zählen die Päsche von 1 bis 6, am meisten Mäxchen, also 2 und 1.', 'mb-0');
+    addButton(container, 'Los geht\'s', () => passPhoneTo(container, starter, 'anfangen', askForRoll));
+}
+
+// --- Böse Sechs ---
+
+const MAX_ROLLS = 5;
+
+export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
+    let collected = 0;
+
+    function rollOnce() {
+        const die = rollDie();
+        if (die === 6) {
+            showEnd('Böse Sechs!', die, collected === 0
+                ? `Gleich beim ersten Wurf: ${player} trinkt 1 Schluck.`
+                : `${player} trinkt alles Gesammelte selbst: ${sips(collected)}.`);
+            return;
+        }
+        collected++;
+        if (collected === MAX_ROLLS) {
+            showEnd('Geschafft!', die, `Fünf Würfe ohne 6: ${player} verteilt ${sips(collected)}.`);
+            return;
+        }
+        showText(container, `Gesammelt: ${sips(collected)}`);
+        addDice(container, [die]);
+        addParagraph(container, `${player}, traust du dich noch einmal?`, 'mt-3 mb-0');
+        addChoices(container, [{ label: 'Weiter würfeln', value: true }, { label: 'Aufhören', value: false }], goOn => {
+            if (goOn) rollOnce();
+            else showEnd('Gut gezockt!', die, `${player} verteilt ${sips(collected)}.`);
+        });
+    }
+
+    function showEnd(title, die, text) {
+        showText(container, title);
+        addDice(container, [die]);
+        addParagraph(container, text, 'fs-5 mt-3 mb-0');
+        onDone();
+    }
+
+    showText(container, `Böse Sechs! ${player} ist dran`);
+    addParagraph(container, 'Jeder Wurf ohne 6 bringt 1 Schluck zum Verteilen. Bei einer 6 trinkst du alle gesammelten selbst. ' +
+        `Nach ${MAX_ROLLS} Würfen ist Schluss.`, 'mt-3 mb-0');
+    addButton(container, 'Würfeln', rollOnce);
+}
+
+const sips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
