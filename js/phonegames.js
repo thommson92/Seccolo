@@ -134,22 +134,30 @@ export function startWhoAmI(container, card, { drawn: [player] }, onDone) {
 export function startMission(container, card, { drawn: [player] }, onDone) {
     function showMission() {
         showText(container, card.mission);
-        addParagraph(container, 'Das ist dein Geheimauftrag. Du hast fünf Karten lang Zeit, lass dir nichts anmerken.', 'mt-3 mb-0');
+        addParagraph(container, 'Das ist dein Geheimauftrag. Du hast fünf Karten lang Zeit, lass dir nichts anmerken. ' +
+            'Errät jemand deinen Auftrag, gib es ehrlich zu.', 'mt-3 mb-0');
         addButton(container, 'Gemerkt, verdecken', () => {
             showText(container, 'Der Geheimauftrag läuft!');
-            addParagraph(container, 'Gib das Handy zurück. Das Spiel geht normal weiter, in fünf Karten wird aufgelöst.', 'mt-3 mb-0');
+            addParagraph(container, 'Gib das Handy zurück. Das Spiel geht normal weiter, in fünf Karten wird aufgelöst.', 'mt-3');
+            addParagraph(container, `Alle anderen, bleibt wachsam: Was hat ${player} vor?`, 'mb-0');
             onDone();
         });
     }
 
-    passPhoneTo(container, player, 'Auftrag zeigen', showMission);
+    showText(container, 'Geheimauftrag!');
+    addParagraph(container, `${player} bekommt gleich heimlich eine Aufgabe und hat fünf Karten lang Zeit, sie unauffällig zu erledigen.`, 'mt-3');
+    addParagraph(container, 'Alle anderen passen auf! Wer glaubt, den Auftrag erkannt zu haben, sagt ihn jederzeit laut.');
+    addParagraph(container, `Richtig erraten: ${player} hat verloren und trinkt 2 Schlücke. ` +
+        'Falsch geraten: Wer geraten hat, trinkt 2 Schlücke.', 'mb-0');
+    addButton(container, 'Los geht\'s', () => passPhoneTo(container, player, 'Auftrag zeigen', showMission));
 }
 
 export function startMissionEnd(container, card, { drawn: [player] }, onDone) {
     showText(container, `Der Geheimauftrag von ${player} war:`);
     addParagraph(container, card.mission, 'fs-5 mt-3 mb-0');
-    addParagraph(container, 'Geschafft und nicht aufgefallen: 4 Schlücke verteilen. Sonst: 2 Schlücke trinken. ' +
-        'Im Zweifel entscheidet die Runde.', 'mt-3 mb-0');
+    addParagraph(container, `Geschafft, ohne entlarvt zu werden: ${player} verteilt 4 Schlücke. Nicht geschafft: ${player} trinkt 2. ` +
+        'Im Zweifel entscheidet die Runde.', 'mt-3');
+    addParagraph(container, 'Wurde der Auftrag schon erraten, ist die Strafe bereits getrunken.', 'mb-0');
     onDone();
 }
 
