@@ -4,6 +4,10 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 26.12.2026 | Kein Fortschritt („Karte 2 von 21“) auf der Spielseite und kein Spruch auf der Startseite | Wunsch von Thomson |
+| 26.12.2026 | Neuer Aufbau der Seiten: grüner Kopfbereich mit Wellenkante, Schriftzug mit zwinkernden o statt Titelbox, die Karte füllt den Bildschirm | Wunsch von Thomson. Der alte Titel sah aus wie ein Knopf |
+| 26.12.2026 | „Weiter“ groß unten, „Spieler“ und „Beenden“ oben in der Kopfzeile | Wunsch von Thomson. „Spieler ändern“ lag direkt unter „Weiter“ und wurde versehentlich getroffen |
+| 26.12.2026 | Frühere Karten lassen sich ansehen, aber nicht neu spielen. Während eines laufenden Spiels geht es nicht | Wunsch von Thomson. In laufenden Spielen gibt es Zeiten und geheime Inhalte |
 | 26.12.2026 | Vier Karten entfernt, für die jemand aufs eigene Handy schauen muss: Schritte, Kontakte, letzte Nachricht, Geheimauftrag mit Foto. Ihre Nummern bleiben frei | Entscheidung von Thomson. Die übrigen Handy-Karten machen Spaß und bleiben |
 | 26.12.2026 | Die Reihenfolge der Namen gilt als Sitzreihenfolge, beim Weitergeben wandert das Handy darin. Bei Schätzfragen wird in der Reihenfolge der Namen auf der Karte geantwortet | Wunsch von Thomson. Das Handy soll nicht quer über den Tisch gehen |
 | 26.12.2026 | „Wer lügt?“ heißt „Finde den Fehler“, „Verbotene Wörter“ heißt „Tabu“. Kategorien und Dateinamen bleiben, weil die Karten-IDs daran hängen | Wunsch von Thomson. Der alte Name führte in die Irre |

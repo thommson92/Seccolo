@@ -20,6 +20,7 @@ let playedIds = session.playedIds.load();
 
 const activityContainer = document.getElementById('activityContainer');
 const nextButton = document.getElementById('nextButton');
+const previousButton = document.getElementById('previousButton');
 const playersButton = document.getElementById('playersButton');
 
 // Falls keine Spieler verfügbar, breche sofort ab
@@ -48,6 +49,12 @@ let finished = false;
 let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf, am Ende einer Trinkregel und am Spielende
 let missionPlayer = null; // Wer den Geheimauftrag dieser Runde hat
 let rulePlayers = []; // Wer in der Trinkregel dieser Runde steht, wird an ihrem Ende noch einmal genannt
+let minigame = null; // Spiel mit eigenem Ablauf: 'ready' bis zum ersten Tippen, dann 'running', danach null
+
+// Zurückblättern: schon gezeigte Karten in ihrem letzten Zustand
+const pastCards = [];
+let pastIndex = null; // Welche davon gerade zu sehen ist, null bei der aktuellen Karte
+let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -65,9 +72,60 @@ function fillCardText(card) {
     return text;
 }
 
-function setButtonsVisible(visible) {
-    nextButton.classList.toggle('d-none', !visible);
-    playersButton.classList.toggle('d-none', !visible);
+// Knöpfe an die sichtbare Karte anpassen. "Weiter" und "Zurück" behalten ihren Platz auch
+// unsichtbar, damit nichts springt und niemand daneben tippt.
+function updateControls() {
+    const lookingBack = pastIndex !== null;
+    nextButton.classList.toggle('invisible', !lookingBack && minigame !== null);
+    nextButton.textContent = finished && !lookingBack ? 'Neues Spiel starten' : 'Weiter';
+    previousButton.classList.toggle('invisible', !lookingBack && minigame === 'running');
+    previousButton.disabled = lookingBack ? pastIndex === 0 : pastCards.length === 0;
+    playersButton.classList.toggle('d-none', lookingBack || minigame !== null);
+}
+
+function setMinigame(state) {
+    minigame = state;
+    updateControls();
+}
+
+// Die Elemente selbst aufheben statt einer Kopie: So bleiben Zeichnungen erhalten,
+// und die Knöpfe eines noch nicht begonnenen Spiels funktionieren weiter.
+const captureCard = () => ({
+    elements: [...activityContainer.childNodes],
+    exploded: activityContainer.classList.contains('bomb-exploded')
+});
+
+function restoreCard({ elements, exploded }) {
+    activityContainer.replaceChildren(...elements);
+    activityContainer.classList.toggle('bomb-exploded', exploded);
+}
+
+function goBack() {
+    if (pastIndex === null) {
+        currentCard = captureCard();
+        pastIndex = pastCards.length;
+    }
+    pastIndex--;
+    restoreCard(pastCards[pastIndex]);
+    updateControls();
+    window.scrollTo(0, 0);
+}
+
+function goForward() {
+    if (pastIndex !== null) {
+        pastIndex++;
+        const isCurrent = pastIndex === pastCards.length;
+        restoreCard(isCurrent ? currentCard : pastCards[pastIndex]);
+        if (isCurrent) pastIndex = null;
+        updateControls();
+    } else if (finished) {
+        startNextRound();
+        return;
+    } else {
+        pastCards.push(captureCard());
+        showNextCard();
+    }
+    window.scrollTo(0, 0);
 }
 
 // Link zu einem Spiel mit den aktuellen Spielern
@@ -133,7 +191,7 @@ function showEnd() {
     finished = true;
     shownText = null;
     showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
-    nextButton.textContent = 'Neues Spiel starten';
+    updateControls();
 }
 
 // Karten, die bei jedem Mal andere Einträge aus ihrer Liste zeigen, zum Beispiel "Falsche Antwort"
@@ -146,13 +204,13 @@ function drawItems(card) {
 // Spiele mit eigenem Ablauf. "Weiter" und "Spieler ändern" erscheinen erst danach
 function showMinigame(card) {
     shownText = null;
-    setButtonsVisible(false);
+    setMinigame('ready');
     const isMissionEnd = card.category === 'geheimauftragEnde';
     const drawn = isMissionEnd ? [missionPlayer] : drawPlayers(playersOnCard(card, players.length));
     if (card.category === 'geheimauftrag') [missionPlayer] = drawn;
 
     const shownCard = card.itemsShown ? { ...card, items: drawItems(card) } : card;
-    startMinigame(activityContainer, shownCard, { drawn, players }, () => setButtonsVisible(true));
+    startMinigame(activityContainer, shownCard, { drawn, players }, () => setMinigame(null));
 }
 
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
@@ -178,6 +236,7 @@ function showNextCard() {
         currentStep = 0;
         currentIndex++;
         showCardText(card.text[1]);
+        updateControls();
         return;
     }
 
@@ -203,6 +262,7 @@ function showNextCard() {
         showCardText(fillCardText(card));
         if (card.thumbs) addThumbs(activityContainer, card.thumbs);
     }
+    updateControls();
 }
 
 function startNextRound() {
@@ -224,16 +284,23 @@ async function startGame() {
     }
 
     round = createRound(allCards, { playerCount: players.length, tableMode, playedIds });
-    nextButton.addEventListener('click', () => (finished ? startNextRound() : showNextCard()));
+    nextButton.addEventListener('click', goForward);
+    previousButton.addEventListener('click', goBack);
     playersButton.disabled = false;
     showNextCard();
 }
 
+// Ab dem ersten Tippen in einem Spiel laufen Zeiten und Geheimnisse, dann gibt es kein Zurückblättern mehr.
+// In der Capture-Phase, damit ein Spiel sich danach noch selbst beenden kann.
+activityContainer.addEventListener('click', event => {
+    if (minigame === 'ready' && event.target.closest('button')) setMinigame('running');
+}, true);
+
 keepScreenOn();
 startGame();
 
-// Bestätigung für "Zurück zum Start"
-document.getElementById('backButton').addEventListener('click', event => {
+// Bestätigung für "Beenden"
+document.getElementById('quitButton').addEventListener('click', event => {
     event.preventDefault();
     if (confirm('Möchtest du wirklich zum Start zurückkehren? Das Spiel wird beendet.')) {
         window.location.href = '../index.html';
