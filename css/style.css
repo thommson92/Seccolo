@@ -1,13 +1,16 @@
 /* Abstand zum Rand. Vom iPhone-Home-Bildschirm geöffnet läuft die App im Vollbild, dann liegen
    Uhrzeit, Home-Strich und runde Ecken über der Seite. Voraussetzung ist viewport-fit=cover im HTML. */
 :root {
-    --edge-top: calc(env(safe-area-inset-top, 0px) + 0.75rem);
+    --top-inset: env(safe-area-inset-top, 0px);
+    --edge-top: calc(var(--top-inset) + 0.75rem);
     --edge-bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem);
     --edge-left: max(1rem, env(safe-area-inset-left, 0px));
     --edge-right: max(1rem, env(safe-area-inset-right, 0px));
 }
 @media (display-mode: standalone) {
     :root {
+        /* iOS zeichnet unter der Uhrzeit einen unscharfen Streifen, der etwa 20px über den gemeldeten Rand hinausreicht */
+        --top-inset: calc(env(safe-area-inset-top, 0px) + 1.25rem);
         --edge-bottom: max(2.75rem, calc(env(safe-area-inset-bottom, 0px) + 0.75rem));
     }
 }
@@ -46,7 +49,7 @@
     gap: 0.75rem;
     width: 100%;
     max-width: 32rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.25rem;
 }
 .footer-actions .btn {
     flex-direction: column;
@@ -91,6 +94,12 @@
 }
 .hero-logo {
     width: clamp(7rem, 24vh, 12rem);
+}
+/* Im Vollbild braucht der obere Rand mehr Platz, die Startseite soll trotzdem ohne Scrollen passen */
+@media (display-mode: standalone) {
+    .hero-logo {
+        width: clamp(6rem, 17vh, 9rem);
+    }
 }
 .hero .wordmark {
     width: min(72vw, 20rem);
@@ -216,7 +225,7 @@
 
 /* Dialog "Spieler ändern" */
 .modal {
-    padding-top: env(safe-area-inset-top, 0px);
+    padding-top: var(--top-inset);
     padding-bottom: var(--edge-bottom);
 }
 
@@ -280,7 +289,7 @@
     z-index: 1080;
     display: flex;
     flex-direction: column;
-    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) var(--edge-bottom) env(safe-area-inset-left, 0px);
+    padding: var(--top-inset) env(safe-area-inset-right, 0px) var(--edge-bottom) env(safe-area-inset-left, 0px);
     background-color: #343a40;
     color: white;
     touch-action: none;
