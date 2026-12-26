@@ -3,7 +3,7 @@
 
 import { startCountdown } from './timer.js';
 import {
-    addButton, addChoices, addList, addParagraph, passPhoneTo, READER_HINT, showText
+    addButton, addChoices, addList, addParagraph, passPhoneTo, showText
 } from './view.js';
 
 const joinNames = names => names.join(' und ');
@@ -165,7 +165,7 @@ export function startMissionEnd(container, card, { drawn: [player] }, onDone) {
 
 export function startFalscheAntwort(container, card, { drawn: [player] }, onDone) {
     showText(container, `Falsche Antwort! ${player} ist dran`);
-    addParagraph(container, `${READER_HINT} Sie stellt schnell fünf Fragen. Jede Antwort muss sofort kommen und falsch sein.`, 'mt-3 mb-0');
+    addParagraph(container, `${player} bekommt gleich schnell fünf Fragen gestellt. Jede Antwort muss sofort kommen und falsch sein.`, 'mt-3 mb-0');
     addButton(container, 'Fragen zeigen', () => {
         showText(container, `Fragen an ${player}`);
         addList(container, card.items, true);

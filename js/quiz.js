@@ -2,7 +2,7 @@
 // quizSteps() greift nicht auf die Seite zu und ist deshalb testbar. Der letzte Schritt ist immer die Auflösung.
 
 import { shuffle } from './deck.js';
-import { addButton, addList, addParagraph, READER_HINT, showText } from './view.js';
+import { addButton, addList, addParagraph, showText } from './view.js';
 
 const SHOW_SOLUTION = 'Lösung zeigen';
 
@@ -104,7 +104,7 @@ const QUIZ_GAMES = {
     quizBlamieren: (card, [first, second]) => [{
         title: 'Blamieren oder Kassieren!',
         main: `${first} gegen ${second}`,
-        rules: `${READER_HINT} Beide dürfen ihre Lösung jederzeit reinrufen, auch mitten in der Geschichte. ` +
+        rules: 'Gleich wird eine Geschichte vorgelesen. Beide dürfen ihre Lösung jederzeit reinrufen, auch mittendrin. ' +
             'Aber jeder hat nur einen Versuch, und der ist entweder richtig oder falsch.',
         button: 'Geschichte zeigen'
     }, {
