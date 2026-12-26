@@ -16,7 +16,8 @@ function shuffleOutOfOrder(items) {
 }
 
 // Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main (groß),
-// list (mit ordered nummeriert) und rules (Spielregel). button führt zum nächsten Schritt.
+// list (mit ordered nummeriert), rules (Spielregel), readerNote (Lösung nur für die Person, die vorliest)
+// und word (ganz unten, damit es niemand zu früh vorliest). button führt zum nächsten Schritt.
 const QUIZ_GAMES = {
     quizStimmts: card => [{
         title: 'Stimmt’s?',
@@ -29,20 +30,22 @@ const QUIZ_GAMES = {
     }],
 
     quizWerLuegt: (card, [first, second]) => [{
-        title: `Wer lügt? ${first} gegen ${second}`,
+        title: `Finde den Fehler! ${first} gegen ${second}`,
         main: `Thema: ${card.topic}`,
-        rules: `${READER_HINT} Sie liest die Antworten langsam vor. Eine davon ist falsch. ` +
-            'Wer sie erkennt, klopft sofort auf den Tisch.',
+        rules: `${READER_HINT} Sie liest gleich langsam mehrere Antworten zum Thema vor. Genau eine davon ist falsch. ` +
+            'Wer glaubt, sie gerade gehört zu haben, klopft sofort auf den Tisch oder macht ein Buzzer-Geräusch.',
         button: 'Antworten zeigen'
     }, {
         title: card.topic,
         list: shuffle(card.items),
-        rules: 'Langsam vorlesen. Nach dem ersten Klopfen wird aufgelöst.',
+        readerNote: `Falsch ist ${card.wrong}`,
+        rules: 'Lies langsam vor, bis jemand klopft oder buzzert. War die Antwort doch richtig, trinkt die Person 3 Schlücke ' +
+            'und ist gesperrt. Für die andere liest du weiter.',
         button: SHOW_SOLUTION
     }, {
         title: `Falsch ist: ${card.answer}`,
-        rules: 'Zu Recht geklopft: 3 Schlücke verteilen. Zu früh geklopft: 3 Schlücke trinken. ' +
-            'Hat niemand geklopft, trinken beide 1 Schluck.'
+        rules: 'Wer den Fehler gefunden hat, verteilt 3 Schlücke. Wer gesperrt wurde, trinkt 3. ' +
+            'Hat niemand geklopft oder gebuzzert, trinken beide 1.'
     }],
 
     quizSortieren: (card, [first, second]) => [{
@@ -62,7 +65,7 @@ const QUIZ_GAMES = {
     quizJahr: (card, [first, second]) => [{
         title: `Wann war das? ${first} gegen ${second}`,
         main: card.question,
-        rules: 'Nennt nacheinander ein Jahr.',
+        rules: `${first} fängt an und nennt zuerst ein Jahr, danach ist ${second} dran.`,
         button: SHOW_SOLUTION
     }, {
         title: card.answer,
@@ -72,8 +75,9 @@ const QUIZ_GAMES = {
 
     quizBuchstaben: (card, [first, second]) => [{
         title: `Buchstaben zählen! ${first} gegen ${second}`,
-        main: `„${card.word}“`,
-        rules: 'Lies das Wort vor und dreh das Handy um. Nach 5 Sekunden nennen beide auf 3 gleichzeitig ihre Zahl.',
+        rules: 'Erkläre zuerst die Regeln: Ich lese gleich ein Wort vor. Ihr habt dann 5 Sekunden, um im Kopf die Buchstaben zu zählen. ' +
+            'Auf 3 nennt ihr gleichzeitig eure Zahl. Erst danach das Wort vorlesen und das Handy umdrehen:',
+        word: `„${card.word}“`,
         button: SHOW_SOLUTION
     }, {
         title: `${countLetters(card.word)} Buchstaben`,
@@ -84,7 +88,8 @@ const QUIZ_GAMES = {
     quizZocken: (card, [player]) => [{
         title: `${player}, zock mit!`,
         main: `Thema: ${card.topic}`,
-        rules: 'Setze 1 bis 5 Schlücke, bevor du die Frage hörst.',
+        rules: 'Setze 1 bis 5 Schlücke, bevor du die Frage hörst. Antwortest du richtig, verteilst du so viele Schlücke, ' +
+            'wie du gesetzt hast. Liegst du falsch, trinkst du sie selbst.',
         button: 'Frage zeigen'
     }, {
         title: card.topic,
@@ -99,13 +104,14 @@ const QUIZ_GAMES = {
     quizBlamieren: (card, [first, second]) => [{
         title: 'Blamieren oder Kassieren!',
         main: `${first} gegen ${second}`,
-        rules: `${READER_HINT} Die Frage kommt erst ganz am Ende der Geschichte. Wer die Antwort zu kennen glaubt, ` +
-            'haut auf den Tisch, auch mitten im Satz, und antwortet innerhalb von 3 Sekunden.',
+        rules: `${READER_HINT} Beide dürfen ihre Lösung jederzeit reinrufen, auch mitten in der Geschichte. ` +
+            'Aber jeder hat nur einen Versuch, und der ist entweder richtig oder falsch.',
         button: 'Geschichte zeigen'
     }, {
         story: card.story,
         question: card.question,
-        rules: 'War die erste Antwort falsch, lies zu Ende. Dann darf die andere Person antworten.',
+        readerNote: `Lösung: ${card.answer}`,
+        rules: 'Ruft jemand eine falsche Lösung rein, lies für die andere Person weiter.',
         button: SHOW_SOLUTION
     }, {
         title: card.answer,
@@ -121,17 +127,26 @@ export const quizSteps = (card, players) => QUIZ_GAMES[card.category](card, play
 export function startQuiz(container, card, { drawn }, onDone) {
     const steps = quizSteps(card, drawn);
 
+    function addReaderNote(note, className) {
+        addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `fst-italic ${className}`);
+    }
+
     function showStep(index) {
-        const { title, main, story, question, list, ordered, rules, button } = steps[index];
+        const { title, main, story, question, list, ordered, rules, readerNote, word, button } = steps[index];
         container.replaceChildren();
         if (title) showText(container, title);
         if (story) {
+            // Über der Geschichte, weil schon beim Vorlesen jemand reinrufen kann
+            addParagraph(container, rules);
+            addReaderNote(readerNote, 'mb-3');
             addParagraph(container, story, 'quiz-story');
             addParagraph(container, question, 'quiz-story fw-bold mb-0');
         }
         if (main) addParagraph(container, main, 'fs-5 mt-3 mb-0');
         if (list) addList(container, list, ordered);
-        if (rules) addParagraph(container, rules, 'mt-3 mb-0');
+        if (rules && !story) addParagraph(container, rules, 'mt-3 mb-0');
+        if (readerNote && !story) addReaderNote(readerNote, 'mt-3 mb-0');
+        if (word) addParagraph(container, word, 'fs-3 mt-3 mb-0');
         if (button) {
             addButton(container, button, () => showStep(index + 1));
         } else {

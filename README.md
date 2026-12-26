@@ -12,7 +12,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. Vier davon kommen in jeder Runde vor.
-   - **Handyspiele:** Neben Bombe und Imposter sind das Verbotene Wörter, Skala, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen vier in jeder Runde vor.
+   - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen vier in jeder Runde vor.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe, dann wird aufgelöst.
 4. Kommt jemand dazu oder geht, über „Spieler ändern“ anpassen. Die Runde läuft weiter.
 5. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist.
@@ -38,7 +38,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/cards.js` | Kartendateien laden und merken |
 | `js/deck.js` | Runde zusammenstellen: Karten ziehen und mischen |
 | `js/minigames.js` | Bombe, Imposter und die Liste aller Spielarten mit eigenem Ablauf |
-| `js/phonegames.js` | Verbotene Wörter, Skala, Wer bin ich?, Geheimauftrag und Falsche Antwort |
+| `js/phonegames.js` | Tabu, Geheime Zahl, Wer bin ich?, Geheimauftrag und Falsche Antwort |
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
 | `js/dice.js` | Mäxchen und Böse Sechs |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |

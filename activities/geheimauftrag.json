@@ -35,13 +35,6 @@
         "id": "geheimauftrag5"
     },
     {
-        "mission": "Bring jemanden dazu, dir ein Foto auf dem Handy zu zeigen.",
-        "playersNeeded": 1,
-        "multiStep": false,
-        "category": "geheimauftrag",
-        "id": "geheimauftrag6"
-    },
-    {
         "mission": "Bring zwei Personen dazu, über das Wetter zu reden.",
         "playersNeeded": 1,
         "multiStep": false,

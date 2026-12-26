@@ -167,7 +167,7 @@
     },
     {
         "text": [
-            "X und X! Schätzt die Uhrzeit! Wer näher dran ist, verteilt 2 Schlücke."
+            "X und X! Schätzt in dieser Reihenfolge die Uhrzeit! Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
         "multiStep": false,
@@ -176,7 +176,7 @@
     },
     {
         "text": [
-            "X steckt X etwas in den Mund! Wird es korrekt erraten, verteilen beide 2 Schlücke."
+            "X steckt X etwas in den Mund! Wer es in den Mund bekommt, schließt vorher die Augen und muss erraten, was es ist. Klappt es, verteilt ihr beide 2 Schlücke."
         ],
         "playersNeeded": 2,
         "multiStep": false,
@@ -297,7 +297,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie viele Zacken hat ein normaler Kronkorken?",
+            "Schätzfrage! X und X, wie viele Zacken hat ein normaler Kronkorken? Schätzt in dieser Reihenfolge.",
             "Lösung: 21 Zacken. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -307,7 +307,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie viele Maß Bier wurden auf dem Oktoberfest 2026 getrunken?",
+            "Schätzfrage! X und X, wie viele Maß Bier wurden auf dem Oktoberfest 2026 getrunken? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 6,7 Millionen Maß. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -317,7 +317,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie hoch ist der Eiffelturm mit Antennen?",
+            "Schätzfrage! X und X, wie hoch ist der Eiffelturm mit Antennen? Schätzt in dieser Reihenfolge.",
             "Lösung: 330 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -327,7 +327,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie hoch ist die Zugspitze?",
+            "Schätzfrage! X und X, wie hoch ist die Zugspitze? Schätzt in dieser Reihenfolge.",
             "Lösung: 2.962 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -420,7 +420,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie viel wiegt ein Mann in Deutschland im Durchschnitt?",
+            "Schätzfrage! X und X, wie viel wiegt ein Mann in Deutschland im Durchschnitt? Schätzt in dieser Reihenfolge.",
             "Lösung: 86,5 kg. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -430,7 +430,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie viele Stufen hat die Treppe im Berliner Fernsehturm?",
+            "Schätzfrage! X und X, wie viele Stufen hat die Treppe im Berliner Fernsehturm? Schätzt in dieser Reihenfolge.",
             "Lösung: 986 Stufen. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -440,7 +440,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie hoch ist die Freiheitsstatue mit Sockel?",
+            "Schätzfrage! X und X, wie hoch ist die Freiheitsstatue mit Sockel? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 93 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -450,7 +450,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie lang war die Titanic?",
+            "Schätzfrage! X und X, wie lang war die Titanic? Schätzt in dieser Reihenfolge.",
             "Lösung: 269 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -460,7 +460,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie tief ist der Bodensee an der tiefsten Stelle?",
+            "Schätzfrage! X und X, wie tief ist der Bodensee an der tiefsten Stelle? Schätzt in dieser Reihenfolge.",
             "Lösung: 251 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -470,7 +470,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie hoch ist der Mount Everest?",
+            "Schätzfrage! X und X, wie hoch ist der Mount Everest? Schätzt in dieser Reihenfolge.",
             "Lösung: 8.849 Meter. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,
@@ -480,7 +480,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X und X, wie viele Goldbären stellt Haribo weltweit pro Tag her?",
+            "Schätzfrage! X und X, wie viele Goldbären stellt Haribo weltweit pro Tag her? Schätzt in dieser Reihenfolge.",
             "Lösung: Etwa 160 Millionen. Wer näher dran ist, verteilt 2 Schlücke."
         ],
         "playersNeeded": 2,

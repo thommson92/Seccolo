@@ -51,12 +51,14 @@ Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in 
 
 Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 
+Am Ende einer Trinkregel erscheinen dieselben Namen wie am Anfang (`rulePlayers` in `js/game.js`). Spielt niemand davon mehr mit, entfällt die Karte.
+
 Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. `showMinigame()` in `js/game.js` lost die Spieler aus, blendet „Weiter“ aus und startet das passende Spiel. Es meldet sich über `onDone`, sobald es weitergehen darf.
 
 - **Bombe:** Sie explodiert nach zufälligen 15 bis 45 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
 - **Imposter:** Das Handy geht in der Reihenfolge der eingegebenen Namen herum. Beim Auslosen darf `players` deshalb nicht umsortiert werden, `shuffle()` arbeitet mit einer Kopie.
 
-- **Verbotene Wörter, Skala, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Skala“ wird die Zahl jedes Mal neu ausgelost.
+- **Tabu, Geheime Zahl, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Geheime Zahl“ (Kategorie `handySkala`) wird die Zahl jedes Mal neu ausgelost. Liegt der Tipp mehr als 1 daneben, trinken alle, auch die Person mit der Zahl.
 - **Montagsmaler** (`js/drawing.js`): Zeichenfläche über den ganzen Bildschirm, 45 Sekunden. Bilder werden nicht gespeichert und verlassen das Handy nicht.
 - **Mäxchen, Böse Sechs** (`js/dice.js`): Bei Mäxchen gibt es pro Person nur einen Wurf, die App vergleicht Wurf und Ansage. Nach einem Neuladen beginnt eine neue Runde, ein zweiter Wurf ist also auch so nicht möglich.
 - **Geheimauftrag** (`js/phonegames.js`): Beim Auflösen nennt die App dieselbe Person. Spielt sie nicht mehr mit, entfällt die Auflösung.
@@ -67,14 +69,14 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | Kategorie | Spiel | Ablauf |
 | --- | --- | --- |
 | `quizStimmts` | Stimmt’s? | Alle zeigen auf 3 Daumen hoch oder runter |
-| `quizWerLuegt` | Wer lügt? | Zwei gegeneinander, eine dritte Person liest vor. Wer die falsche Antwort hört, klopft |
+| `quizWerLuegt` | Finde den Fehler | Zwei gegeneinander, eine dritte Person liest vor und sieht die Lösung. Wer die falsche Antwort hört, klopft oder buzzert. Wer sich irrt, trinkt und ist gesperrt |
 | `quizSortieren` | Sortieren | Zwei bringen vier Dinge gemeinsam in die richtige Reihenfolge |
-| `quizJahr` | Wann war das? | Zwei schätzen ein Jahr |
-| `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes |
+| `quizJahr` | Wann war das? | Zwei schätzen nacheinander ein Jahr, die zuerst ausgeloste Person beginnt |
+| `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes. Es steht ganz unten, damit niemand es vor den Regeln vorliest |
 | `quizZocken` | Zocken | Eine Person setzt Schlücke, bevor sie die Frage zum Thema hört |
-| `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor. Die Frage kommt erst am Ende |
+| `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch |
 
-„Wer lügt?“ und „Blamieren oder Kassieren“ gibt es wegen des Vorlesens erst ab 3 Spielern.
+„Finde den Fehler“ und „Blamieren oder Kassieren“ gibt es wegen des Vorlesens erst ab 3 Spielern.
 
 Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen Spiels einen eingeschalteten Bildschirm an, auch wieder nach einem Wechsel in eine andere App. Der Browser darf das ablehnen, etwa im Energiesparmodus. Ein Test auf dem Handy geht nur über HTTPS, also nicht über die lokale Adresse des Rechners.
 
