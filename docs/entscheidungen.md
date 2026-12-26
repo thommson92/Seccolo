@@ -4,6 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 26.12.2026 | „Wer lügt?“ heißt „Finde den Fehler“, „Verbotene Wörter“ heißt „Tabu“. Kategorien und Dateinamen bleiben, weil die Karten-IDs daran hängen | Wunsch von Thomson. Der alte Name führte in die Irre |
+| 26.12.2026 | Jede Anleitung muss reichen, um das Spiel zum ersten Mal zu spielen | Rückmeldung von Thomson nach dem Testen |
+| 26.12.2026 | Wer vorliest, sieht bei „Finde den Fehler“ und „Blamieren oder Kassieren“ die Lösung | Beide Spiele gehen nach einer falschen Antwort weiter, das muss jemand beurteilen können |
 | 26.12.2026 | Sieben Quizspiele mit 236 Karten, von Thomson einzeln ausgewählt, eigener Ablauf in `js/quiz.js` | Wunsch von Thomson. Quiz als eigene Kategorie neben den Trinkkarten |
 | 26.12.2026 | Pro Runde vier Quizspiele und vier Handyspiele, dafür weniger alte Karten. Die Runde bleibt bei 20 Karten und darf länger dauern | Entscheidung von Thomson. Mit der alten Verteilung wären nur etwa 3 von 20 Karten neu gewesen |
 | 26.12.2026 | Zwischen zwei Quiz- oder Handyspielen liegt immer eine kurze Karte | Lange Spiele direkt hintereinander bremsen die Runde |

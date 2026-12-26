@@ -1,5 +1,5 @@
-// Handyspiele, bei denen eine Person etwas sieht, das andere nicht sehen: Verbotene Wörter, Skala, Wer bin ich?,
-// Geheimauftrag. Dazu "Falsche Antwort". Aufruf und onDone wie in js/minigames.js beschrieben.
+// Handyspiele, bei denen eine Person etwas sieht, das andere nicht sehen: Tabu, Geheime Zahl,
+// Wer bin ich?, Geheimauftrag. Dazu "Falsche Antwort". Aufruf und onDone wie in js/minigames.js beschrieben.
 
 import { startCountdown } from './timer.js';
 import {
@@ -8,7 +8,7 @@ import {
 
 const joinNames = names => names.join(' und ');
 
-// --- Verbotene Wörter ---
+// --- Tabu ---
 
 const TABOO_SECONDS = 30;
 
@@ -17,7 +17,7 @@ export function startTaboo(container, card, { drawn }, onDone) {
 
     function showWord() {
         showText(container, card.word);
-        addParagraph(container, 'Verboten sind:', 'mt-3 mb-0');
+        addParagraph(container, 'Diese Wörter sind tabu:', 'mt-3 mb-0');
         addList(container, card.items);
         addButton(container, `Los, ${TABOO_SECONDS} Sekunden!`, explain);
     }
@@ -27,9 +27,9 @@ export function startTaboo(container, card, { drawn }, onDone) {
         const time = addParagraph(container, '', 'countdown mb-0');
         addList(container, card.items);
         const stop = startCountdown(time, TABOO_SECONDS, () => showResult('Die Zeit ist um!', false));
-        addChoices(container, [{ label: 'Erraten!', value: true }, { label: 'Verbotenes Wort', value: false }], guessed => {
+        addChoices(container, [{ label: 'Erraten!', value: true }, { label: 'Tabuwort gesagt', value: false }], guessed => {
             stop();
-            showResult(guessed ? 'Erraten!' : 'Verbotenes Wort gesagt!', guessed);
+            showResult(guessed ? 'Erraten!' : 'Tabuwort gesagt!', guessed);
         });
     }
 
@@ -41,14 +41,15 @@ export function startTaboo(container, card, { drawn }, onDone) {
         onDone();
     }
 
-    showText(container, 'Verbotene Wörter!');
+    showText(container, 'Tabu!');
     addParagraph(container, `${explainer} erklärt, ${joinNames(guessers)} ${guessers.length > 1 ? 'raten' : 'rät'}.`, 'fs-5 mt-3 mb-0');
+    addParagraph(container, `${explainer} muss einen Begriff erklären, ohne den Begriff selbst oder eines der vier Tabuwörter zu sagen.`, 'mt-3 mb-0');
     addParagraph(container, 'Wer rät, schaut weg. Alle anderen schauen mit aufs Handy und passen auf, ' +
-        'dass kein verbotenes Wort fällt.', 'mt-3 mb-0');
+        'dass kein Tabuwort fällt.', 'mt-3 mb-0');
     addButton(container, 'Begriff zeigen', showWord);
 }
 
-// --- Skala ---
+// --- Geheime Zahl ---
 
 const SCALE_MAX = 10;
 const scaleNumbers = Array.from({ length: SCALE_MAX }, (_, i) => i + 1);
@@ -66,15 +67,16 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
     function showSecret() {
         showText(container, `Deine geheime Zahl: ${secret}`);
         addScale();
-        addParagraph(container, 'Denk dir ein Beispiel aus, das genau zu deiner Zahl passt. ' +
-            `So könnte es klingen: „${card.example.replace(/[„“]/g, '')}“ wäre etwa eine ${card.exampleNumber}.`, 'mt-3 mb-0');
+        addParagraph(container, `Nenne den anderen gleich ein Beispiel, das für dich auf dieser Skala genau bei ${secret} liegt. ` +
+            'Daraus müssen sie deine Zahl erraten. Die Zahl selbst verrätst du nicht.', 'mt-3');
+        addParagraph(container, `So könnte es klingen: „${card.example.replace(/[„“]/g, '')}“ läge etwa bei ${card.exampleNumber}.`, 'mb-0');
         addButton(container, 'Gemerkt, verdecken', showGuess);
     }
 
     function showGuess() {
-        showText(container, `${player} nennt ein Beispiel`);
+        showText(container, `${player}, nenne jetzt dein Beispiel!`);
         addScale();
-        addParagraph(container, 'Alle anderen einigen sich: Welche Zahl ist gemeint?', 'mt-3 mb-0');
+        addParagraph(container, `Alle anderen: Wo liegt dieses Beispiel auf der Skala? Einigt euch und tippt auf die Zahl, die ${player} wohl hat.`, 'mt-3 mb-0');
         addChoices(container, scaleNumbers.map(number => ({ label: number, value: number })), showResult);
     }
 
@@ -84,11 +86,15 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
         addParagraph(container, `Ihr habt ${guess} getippt.`, 'fs-5 mt-3 mb-0');
         addParagraph(container, distance <= 1
             ? `${distance === 0 ? 'Genau richtig' : 'Nur 1 daneben'}: ${player} verteilt 3 Schlücke.`
-            : `${distance} daneben: Alle trinken 1 Schluck.`, 'mt-3 mb-0');
+            : `${distance} daneben: Ihr spielt zusammen, also trinken alle 1 Schluck, auch ${player}.`, 'mt-3 mb-0');
         onDone();
     }
 
-    passPhoneTo(container, player, 'Skala zeigen', showSecret);
+    showText(container, 'Geheime Zahl!');
+    addParagraph(container, `${player} sieht gleich heimlich eine Zahl von 1 bis 10 und eine Skala, zum Beispiel von „harmlos“ bis „gefährlich“.`, 'mt-3');
+    addParagraph(container, `${player} nennt euch dann ein Beispiel, das auf der Skala genau bei dieser Zahl liegt. ` +
+        'Alle anderen erraten daraus gemeinsam die Zahl. Höchstens 1 daneben zählt als richtig.', 'mb-0');
+    addButton(container, 'Los geht\'s', () => passPhoneTo(container, player, 'Zahl zeigen', showSecret));
 }
 
 // --- Wer bin ich? ---

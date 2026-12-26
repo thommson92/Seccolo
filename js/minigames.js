@@ -8,7 +8,7 @@ import { startDrawing } from './drawing.js';
 import { startFalscheAntwort, startMission, startMissionEnd, startScale, startTaboo, startWhoAmI } from './phonegames.js';
 import { startQuiz } from './quiz.js';
 import { createAudio, playExplosion, playTick } from './sound.js';
-import { addButton, addParagraph, passPhoneTo, showText } from './view.js';
+import { addButton, addList, addParagraph, passPhoneTo, showText } from './view.js';
 
 // --- Bombe ---
 
@@ -18,7 +18,9 @@ const BOMB_MAX_SECONDS = 45;
 function startBomb(container, activity, { drawn: [starter] }, onDone) {
     showText(container, `Bombe! Kategorie: ${activity.bombText}`);
     addParagraph(container, `${starter} beginnt. Nenne etwas Passendes und gib das Handy schnell weiter. ` +
-        'Nichts darf doppelt genannt werden. Wer das Handy hält, wenn es knallt, trinkt 3 Schlücke.', 'mt-3 mb-0');
+        'Nichts darf doppelt genannt werden. Wer das Handy hält, wenn es knallt, trinkt 3 Schlücke.', 'mt-3');
+    addParagraph(container, '🔊 Spielleiter: Schalte den Stummmodus aus und dreh die Lautstärke auf, ' +
+        'damit alle das Ticken hören.', 'mb-0');
     addButton(container, 'Bombe zünden', () => {
         const audio = createAudio();
 
@@ -67,7 +69,8 @@ function startImposter(container, activity, { players: playersInOrder }, onDone)
     function showSecret(index) {
         if (playersInOrder[index] === imposter) {
             showText(container, 'Du bist der Imposter!');
-            addParagraph(container, `Thema: ${activity.topic}. Das Wort kennst du nicht. Lass dir nichts anmerken.`, 'mt-3 mb-0');
+            addParagraph(container, `Thema: ${activity.topic}. Das geheime Wort kennst du nicht. ` +
+                'Hör den anderen gut zu, sag etwas, das passen könnte, und lass dir nichts anmerken.', 'mt-3 mb-0');
         } else {
             showText(container, activity.word);
             addParagraph(container, `Thema: ${activity.topic}. Merk dir das Wort und verrate es nicht.`, 'mt-3 mb-0');
@@ -77,8 +80,12 @@ function startImposter(container, activity, { players: playersInOrder }, onDone)
 
     function showDiscussion() {
         showText(container, 'Findet den Imposter!');
-        addParagraph(container, `Das Handy geht zurück an den Spielleiter. ${starter} beginnt. Reihum sagt jeder ein Wort, ` +
-            'das zum geheimen Wort passt. Danach zeigen alle auf 3 auf die Person, die sie verdächtigen.', 'mt-3 mb-0');
+        addParagraph(container, 'Das Handy geht zurück an den Spielleiter. Lies vor:', 'mt-3 mb-0');
+        addList(container, [
+            `${starter} beginnt. Reihum sagt jeder genau ein Wort, das zum geheimen Wort passt.`,
+            'Sei nicht zu eindeutig, sonst errät der Imposter das Wort. Sei nicht zu vage, sonst wirkst du verdächtig.',
+            'Dann zeigen alle auf 3 auf die Person, die sie für den Imposter halten.'
+        ], true, '');
         addButton(container, 'Auflösen', showSolution);
     }
 
@@ -91,8 +98,14 @@ function startImposter(container, activity, { players: playersInOrder }, onDone)
     }
 
     showText(container, 'Imposter!');
-    addParagraph(container, 'Alle sehen gleich heimlich dasselbe Wort, nur eine Person nicht. ' +
-        'Das Handy geht einmal reihum.', 'mt-3 mb-0');
+    addParagraph(container, 'Spielleiter, lies das allen vor:', 'mt-3 mb-0');
+    addList(container, [
+        'Das Handy geht einmal reihum. Jeder schaut allein drauf und merkt sich das geheime Wort.',
+        'Alle sehen dasselbe Wort, nur eine Person nicht: der Imposter. Er erfährt nur das Thema und muss so tun, als wüsste er Bescheid.',
+        'Danach sagt reihum jeder ein Wort, das zum geheimen Wort passt. Bei „Strand“ passt zum Beispiel „Sand“.',
+        'Zum Schluss zeigen alle gleichzeitig auf die Person, die sie für den Imposter halten.'
+    ], true, '');
+    addParagraph(container, 'Zeigt die Mehrheit auf den Imposter, trinkt er 3 Schlücke. Sonst trinken alle anderen 2.', 'mt-3 mb-0');
     addButton(container, 'Los geht\'s', () => askForPlayer(0));
 }
 
