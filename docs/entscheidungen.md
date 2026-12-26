@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 26.12.2026 | Knopf „Entwickler unterstützen“ mit PayPal.Me-Link statt E-Mail-Adresse | Wunsch von Thomson. Eine Adresse auf der Seite zieht Spam an |
 | 26.12.2026 | Kein Fortschritt („Karte 2 von 21“) auf der Spielseite und kein Spruch auf der Startseite | Wunsch von Thomson |
 | 26.12.2026 | Neuer Aufbau der Seiten: grüner Kopfbereich mit Wellenkante, Schriftzug mit zwinkernden o statt Titelbox, die Karte füllt den Bildschirm | Wunsch von Thomson. Der alte Titel sah aus wie ein Knopf |
 | 26.12.2026 | „Weiter“ groß unten, „Spieler“ und „Beenden“ oben in der Kopfzeile | Wunsch von Thomson. „Spieler ändern“ lag direkt unter „Weiter“ und wurde versehentlich getroffen |
