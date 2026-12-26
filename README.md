@@ -8,7 +8,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 
 1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu.
 2. Namen eingeben. Jeder Name darf nur einmal vorkommen.
-3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Zwei Spielarten haben einen eigenen Ablauf:
+3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Drei Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. Vier davon kommen in jeder Runde vor.
