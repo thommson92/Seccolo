@@ -101,30 +101,12 @@
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    margin-bottom: 1rem;
 }
 .game-header .wordmark {
     width: 6.5rem;
     color: var(--seccolo-green);
     --eye-color: #212529;
-}
-.game-progress {
-    margin: 0.75rem 0;
-    color: #adb5bd;
-    font-size: 0.85rem;
-}
-.game-progress-track {
-    height: 0.3rem;
-    margin-top: 0.25rem;
-    overflow: hidden;
-    border-radius: 1rem;
-    background-color: #495057;
-}
-.game-progress-bar {
-    width: 0;
-    height: 100%;
-    border-radius: inherit;
-    background-color: var(--seccolo-green);
-    transition: width 0.3s;
 }
 .game-controls {
     display: grid;

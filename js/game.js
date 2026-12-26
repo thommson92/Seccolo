@@ -54,7 +54,6 @@ let minigame = null; // Spiel mit eigenem Ablauf: 'ready' bis zum ersten Tippen,
 const pastCards = [];
 let pastIndex = null; // Welche davon gerade zu sehen ist, null bei der aktuellen Karte
 let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
-let cardNumber = 0; // Für "Karte 3 von 21"
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -72,7 +71,7 @@ function fillCardText(card) {
     return text;
 }
 
-// Knöpfe und Fortschritt an die sichtbare Karte anpassen. "Weiter" und "Zurück" behalten ihren Platz auch
+// Knöpfe an die sichtbare Karte anpassen. "Weiter" und "Zurück" behalten ihren Platz auch
 // unsichtbar, damit nichts springt und niemand daneben tippt.
 function updateControls() {
     const lookingBack = pastIndex !== null;
@@ -81,11 +80,6 @@ function updateControls() {
     previousButton.classList.toggle('invisible', !lookingBack && minigame === 'running');
     previousButton.disabled = lookingBack ? pastIndex === 0 : pastCards.length === 0;
     playersButton.classList.toggle('d-none', lookingBack || minigame !== null);
-
-    document.getElementById('progress').classList.remove('invisible');
-    document.getElementById('progressLabel').textContent =
-        `${lookingBack ? 'Rückblick: ' : ''}Karte ${cardNumber} von ${round.length}`;
-    document.getElementById('progressBar').style.width = `${cardNumber / round.length * 100}%`;
 }
 
 function setMinigame(state) {
@@ -97,14 +91,12 @@ function setMinigame(state) {
 // und die Knöpfe eines noch nicht begonnenen Spiels funktionieren weiter.
 const captureCard = () => ({
     elements: [...activityContainer.childNodes],
-    exploded: activityContainer.classList.contains('bomb-exploded'),
-    number: cardNumber
+    exploded: activityContainer.classList.contains('bomb-exploded')
 });
 
-function restoreCard({ elements, exploded, number }) {
+function restoreCard({ elements, exploded }) {
     activityContainer.replaceChildren(...elements);
     activityContainer.classList.toggle('bomb-exploded', exploded);
-    cardNumber = number;
 }
 
 function goBack() {
@@ -229,7 +221,6 @@ function showNextCard() {
     }
 
     const card = round[currentIndex];
-    cardNumber = currentIndex + 1;
     if (card.category === 'geheimauftragEnde' && !players.includes(missionPlayer)) {
         currentIndex++; // Die Person mit dem Auftrag spielt nicht mehr mit
         showNextCard();
