@@ -13,7 +13,7 @@ const cards = await loadAllCards();
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
     'text', 'word', 'topic', 'question', 'answer', 'story', 'items', 'wrong', 'variants',
-    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'playersNeeded',
+    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
 
@@ -81,7 +81,7 @@ test('ein zweiter Text wird auch angezeigt', () => checkCards(card => {
     if (card.category === 'drinkRules') {
         if (textCount !== 2) return 'Trinkregeln brauchen einen zweiten Text für das Ende der Regel';
         if (card.multiStep) return 'Trinkregeln brauchen multiStep: false';
-        if (countPlaceholders(card.text[1])) return 'im Ende einer Trinkregel würde für X neu ausgelost';
+        if (countPlaceholders(card.text[1]) !== card.playersNeeded) return 'das Ende einer Trinkregel muss dieselben Personen nennen wie der Anfang';
         return null;
     }
     if (card.multiStep && textCount !== 2) return 'multiStep: true braucht zwei Texte';
@@ -99,6 +99,13 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
 
 test('Spiele, die eine dritte Person brauchen, gibt es erst ab 3 Spielern', () => checkCards(card => {
     if (['vote', 'imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
+}));
+
+test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter heißt', () => checkCards(card => {
+    if (card.thumbs && (card.thumbs.length !== 2 || card.thumbs[0] === card.thumbs[1] || !card.thumbs.every(Boolean))) return 'thumbs braucht zwei verschiedene Antworten';
+    if (card.category !== 'vote') return card.thumbs ? 'thumbs gibt es nur bei Abstimmungen' : null;
+    const isAboutPerson = card.text[0].startsWith('Abstimmung! Wer ');
+    if (isAboutPerson === Boolean(card.thumbs)) return isAboutPerson ? 'hier wird auf Personen gezeigt, ohne thumbs' : 'thumbs fehlt';
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {

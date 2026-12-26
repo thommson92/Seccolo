@@ -12,7 +12,7 @@
     {
         "text": [
             "X! Du sprichst ab sofort Englisch. Bei jedem Verstoß trinkst du einen Schluck.",
-            "Es muss nicht mehr Englisch gesprochen werden."
+            "X muss nicht mehr Englisch sprechen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -22,7 +22,7 @@
     {
         "text": [
             "Wer ab sofort X in die Augen schaut, trinkt 2 Schlücke.",
-            "Es darf wieder jedem in die Augen geschaut werden."
+            "X darf man wieder in die Augen schauen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -32,7 +32,7 @@
     {
         "text": [
             "Wer ab sofort mit X spricht, trinkt 2 Schlücke.",
-            "Es darf wieder mit jedem gesprochen werden."
+            "Mit X darf man wieder sprechen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -52,7 +52,7 @@
     {
         "text": [
             "X überlegt sich eine Trinkregel. Wer diese vergisst, trinkt die gleiche Anzahl an Schlücken nochmal.",
-            "Die Trinkregel muss nicht mehr eingehalten werden."
+            "Die Trinkregel von X muss nicht mehr eingehalten werden."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -82,7 +82,7 @@
     {
         "text": [
             "X du bist ab sofort Bauchredner. Zieh eine Socke auf deine Hand und benutz sie, um zu sprechen. Für jedes Vergessen trinkst du einen Schluck.",
-            "Der Bauchredner darf wieder normal sprechen."
+            "X ist kein Bauchredner mehr und darf wieder normal sprechen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -92,7 +92,7 @@
     {
         "text": [
             "X du flüsterst ab sofort. Für jedes Vergessen trinkst du einen Schluck.",
-            "Es muss nicht mehr geflüstert werden."
+            "X muss nicht mehr flüstern."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -102,7 +102,7 @@
     {
         "text": [
             "X sag ab sofort nach jedem Satz 'Over'. Für jedes Vergessen trinkst du einen Schluck.",
-            "Es muss nicht mehr 'Over' gesagt werden."
+            "X muss nicht mehr 'Over' sagen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -122,7 +122,7 @@
     {
         "text": [
             "X du bist ab sofort königlich. Wer dich ohne 'Eure Majestät' anspricht, trinkt 1 Schluck.",
-            "Die Monarchie ist abgeschafft. Alle dürfen wieder normal angesprochen werden."
+            "Die Monarchie ist abgeschafft. X darf wieder normal angesprochen werden."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -152,7 +152,7 @@
     {
         "text": [
             "X stellt ab sofort die Fallen. Wer eine Frage von dir beantwortet, trinkt 1 Schluck.",
-            "Fragen dürfen wieder gefahrlos beantwortet werden."
+            "X stellt keine Fallen mehr. Fragen von dieser Person dürfen wieder gefahrlos beantwortet werden."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -162,7 +162,7 @@
     {
         "text": [
             "X du bist Daumenmeister. Ein einziges Mal darfst du deinen Daumen auf die Tischkante legen, dann machen es alle nach. Der Letzte trinkt 2 Schlücke.",
-            "Der Daumenmeister geht in Rente."
+            "X geht als Daumenmeister in Rente. Beim Daumen auf der Tischkante muss niemand mehr mitmachen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -182,7 +182,7 @@
     {
         "text": [
             "X du sprichst ab sofort von dir nur noch in der dritten Person. Für jedes 'Ich' trinkst du einen Schluck.",
-            "Es darf wieder 'Ich' gesagt werden."
+            "X darf wieder 'Ich' sagen."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -192,7 +192,7 @@
     {
         "text": [
             "X und X, ihr seid ab sofort Trinkpartner. Trinkt eine Person, trinkt die andere mit.",
-            "Die Trinkpartnerschaft ist aufgelöst."
+            "Die Trinkpartnerschaft von X und X ist aufgelöst."
         ],
         "playersNeeded": 2,
         "multiStep": false,

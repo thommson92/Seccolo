@@ -1,9 +1,9 @@
 // Würfelspiele Mäxchen und Böse Sechs. Aufruf und onDone wie in js/minigames.js beschrieben.
-// CLAIMS, toClaim(), higherClaims() und isLie() greifen nicht auf die Seite zu und sind testbar.
+// CLAIMS, rollDie(), toClaim(), higherClaims() und isLie() greifen nicht auf die Seite zu und sind testbar.
 
 import { addButton, addChoices, addParagraph, passPhoneTo, showText } from './view.js';
 
-const rollDie = () => 1 + Math.floor(Math.random() * 6);
+export const rollDie = () => 1 + Math.floor(Math.random() * 6);
 
 const DICE_FACES = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
 const addDice = (container, dice) => addParagraph(container, dice.map(die => DICE_FACES[die - 1]).join(' '), 'dice mb-0');
@@ -77,7 +77,7 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
 
     showText(container, 'Mäxchen!');
     addParagraph(container, 'Reihum würfelt jeder einmal heimlich und sagt einen Wert an, der höher ist als der letzte. ' +
-        'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf.', 'mt-3');
+        'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf. Ihr braucht keine Würfel, das Handy würfelt.', 'mt-3');
     addParagraph(container, 'Die höhere Zahl steht vorn. Am wenigsten zählt 31, dann geht es hoch bis 65. ' +
         'Mehr zählen die Päsche von 1 bis 6, am meisten Mäxchen, also 2 und 1.', 'mb-0');
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, starter, 'anfangen', askForRoll));
@@ -106,7 +106,7 @@ export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
         showText(container, `Gesammelt: ${sips(collected)}`);
         addDice(container, [die]);
         addParagraph(container, `${player}, traust du dich noch einmal?`, 'mt-3 mb-0');
-        addChoices(container, [{ label: 'Weiter würfeln', value: true }, { label: 'Aufhören', value: false }], goOn => {
+        addChoices(container, [{ label: 'Weiterzocken', value: true }, { label: 'Aufhören', value: false }], goOn => {
             if (goOn) rollOnce();
             else showEnd('Gut gezockt!', die, `${player} verteilt ${sips(collected)}.`);
         });
@@ -120,8 +120,11 @@ export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
     }
 
     showText(container, `Böse Sechs! ${player} ist dran`);
-    addParagraph(container, 'Jeder Wurf ohne 6 bringt 1 Schluck zum Verteilen. Bei einer 6 trinkst du alle gesammelten selbst. ' +
-        `Nach ${MAX_ROLLS} Würfen ist Schluss.`, 'mt-3 mb-0');
+    addParagraph(container, 'Würfle, so oft du dich traust! Jeder Wurf ohne 6 bringt dir 1 Schluck zum Verteilen. ' +
+        'Kommt eine 6, trinkst du alle gesammelten Schlücke selbst.', 'mt-3');
+    addParagraph(container, 'Nach jedem Wurf entscheidest du: weiterzocken oder aufhören und verteilen. ' +
+        `Nach höchstens ${MAX_ROLLS} Würfen ist Schluss.`);
+    addParagraph(container, 'Ihr braucht keinen Würfel, das Handy würfelt für dich.', 'mb-0');
     addButton(container, 'Würfeln', rollOnce);
 }
 

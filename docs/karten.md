@@ -33,6 +33,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `morePlayersFrom` | Optional. Ab dieser Spielerzahl wird eine Person mehr ausgelost, zum Beispiel ein zweiter Ratender |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
+| `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
@@ -60,18 +61,18 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | --- | --- | --- | --- |
 | `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 52 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 44 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 43 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
-| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 21 |
+| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
-| `handySkala.json` | `handySkala` | Skalen von 1 bis 10 | 29 |
+| `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 29 |
 | `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 30 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
@@ -81,15 +82,15 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
 | `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
-| `quizWerLuegt.json` | `quizWerLuegt` | „Wer lügt?“, eine falsche Antwort in einer Liste | 28 |
+| `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je eine Frage zu einem Thema | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `single.json` | `single` | Trinkkarten für eine Person | 31 |
+| `single.json` | `single` | Trinkkarten für eine Person | 30 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 26.12.2026: 1.240 Einträge. 21 Karten haben `needsSpace`.
+Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -99,7 +100,7 @@ Stand 26.12.2026: 1.240 Einträge. 21 Karten haben `needsSpace`.
 
   | Kategorie | Angaben |
   | --- | --- |
-  | `handyVerboten` | `word` und vier verbotene Wörter in `items` |
+  | `handyVerboten` | `word` und vier Tabuwörter in `items` |
   | `handySkala` | `low` für die 1, `high` für die 10, dazu `example` und `exampleNumber`. Optional `topic` als Überschrift |
   | `handyWerBinIch` | `word` ist der Name, `topic` der Bereich, `status` ist „lebt“, „lebt nicht mehr“ oder „erfunden“. Alle Angaben zuletzt am 26.12.2026 geprüft, **bei einem Todesfall `status` ändern** |
   | `handyMalen` | `word`, mit wenigen Strichen zu malen |
@@ -120,5 +121,5 @@ Stand 26.12.2026: 1.240 Einträge. 21 Karten haben `needsSpace`.
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
-- **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
+- **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`.

@@ -163,7 +163,7 @@
     },
     {
         "text": [
-            "X und X, schätzt den Akkustand am Handy von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge den Akkustand am Handy von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -172,7 +172,7 @@
     },
     {
         "text": [
-            "X und X, schätzt, wann X heute aufgestanden ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge, wann X heute aufgestanden ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -181,7 +181,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie viele Tasten hat ein modernes Klavier?",
+            "Schätzfrage! X, X und X, wie viele Tasten hat ein modernes Klavier? Schätzt in dieser Reihenfolge.",
             "Lösung: 88 Tasten. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -191,7 +191,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie viele Stufen führen im Eiffelturm bis zur zweiten Etage?",
+            "Schätzfrage! X, X und X, wie viele Stufen führen im Eiffelturm bis zur zweiten Etage? Schätzt in dieser Reihenfolge.",
             "Lösung: 674 Stufen. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -201,7 +201,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie hoch ist der Kölner Dom?",
+            "Schätzfrage! X, X und X, wie hoch ist der Kölner Dom? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 157 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -239,7 +239,7 @@
     },
     {
         "text": [
-            "X stelle eine Schätzfrage, deren Antwort du kennst. X und X schätzen. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X stelle eine Schätzfrage, deren Antwort du kennst. X und X schätzen in dieser Reihenfolge. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -303,7 +303,7 @@
     },
     {
         "text": [
-            "X und X, schätzt, wie lange X gestern am Handy war. Die Bildschirmzeit verrät es. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge, wie lange X gestern am Handy war. Die Bildschirmzeit verrät es. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -312,16 +312,7 @@
     },
     {
         "text": [
-            "X und X, schätzt, wie viele Schritte X heute gemacht hat. Wer weiter daneben liegt, trinkt 2 Schlücke."
-        ],
-        "playersNeeded": 3,
-        "multiStep": false,
-        "category": "tripplePlayerActivity",
-        "id": "activitiesTripple32"
-    },
-    {
-        "text": [
-            "X und X, schätzt, wie viele Fotos X auf dem Handy hat. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge, wie viele Fotos X auf dem Handy hat. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -330,7 +321,7 @@
     },
     {
         "text": [
-            "X und X, schätzt, wann X gestern ins Bett gegangen ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge, wann X gestern ins Bett gegangen ist. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -339,7 +330,7 @@
     },
     {
         "text": [
-            "X und X, schätzt die Schuhgröße von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge die Schuhgröße von X. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -348,7 +339,7 @@
     },
     {
         "text": [
-            "X und X, schätzt die Körpergröße von X in Zentimetern. Wer weiter daneben liegt, trinkt 2 Schlücke."
+            "X und X, schätzt in dieser Reihenfolge die Körpergröße von X in Zentimetern. Wer weiter daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -357,7 +348,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie groß ist eine Frau in Deutschland im Durchschnitt?",
+            "Schätzfrage! X, X und X, wie groß ist eine Frau in Deutschland im Durchschnitt? Schätzt in dieser Reihenfolge.",
             "Lösung: 1,66 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -367,7 +358,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie hoch ist der Berliner Fernsehturm?",
+            "Schätzfrage! X, X und X, wie hoch ist der Berliner Fernsehturm? Schätzt in dieser Reihenfolge.",
             "Lösung: 368 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -377,7 +368,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie hoch ist der Burj Khalifa in Dubai?",
+            "Schätzfrage! X, X und X, wie hoch ist der Burj Khalifa in Dubai? Schätzt in dieser Reihenfolge.",
             "Lösung: 828 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -387,7 +378,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie hoch ist der Schiefe Turm von Pisa?",
+            "Schätzfrage! X, X und X, wie hoch ist der Schiefe Turm von Pisa? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 56 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -397,7 +388,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie lang war der größte vermessene Blauwal?",
+            "Schätzfrage! X, X und X, wie lang war der größte vermessene Blauwal? Schätzt in dieser Reihenfolge.",
             "Lösung: 33,6 Meter. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -407,7 +398,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie lang ist der Rhein?",
+            "Schätzfrage! X, X und X, wie lang ist der Rhein? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 1.233 Kilometer. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -417,7 +408,7 @@
     },
     {
         "text": [
-            "Schätzfrage! X, X und X, wie weit ist der Mond im Mittel von der Erde entfernt?",
+            "Schätzfrage! X, X und X, wie weit ist der Mond im Mittel von der Erde entfernt? Schätzt in dieser Reihenfolge.",
             "Lösung: Rund 384.400 Kilometer. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,

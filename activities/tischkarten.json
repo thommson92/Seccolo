@@ -121,16 +121,6 @@
     },
     {
         "text": [
-            "Schätzt reihum, wie viele Kontakte X im Handy gespeichert hat. Wer am weitesten daneben liegt, trinkt 3 Schlücke."
-        ],
-        "playersNeeded": 1,
-        "minPlayers": 3,
-        "multiStep": false,
-        "category": "tableActivity",
-        "id": "tischkarten12"
-    },
-    {
-        "text": [
             "X du bist ab jetzt Experte für Bierdeckel. Die Runde stellt dir 3 Fachfragen. Zögerst du oder musst du lachen, trinkst du 2 Schlücke."
         ],
         "playersNeeded": 1,

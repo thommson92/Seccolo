@@ -26,15 +26,22 @@ export function passPhoneTo(container, player, label, onReady) {
     addButton(container, `Ich bin ${player}, ${label}`, onReady);
 }
 
-export function addList(container, items, ordered = false) {
+export function addList(container, items, ordered = false, className = 'fs-5') {
     const list = document.createElement(ordered ? 'ol' : 'ul');
-    list.className = 'quiz-list fs-5 mt-3 mb-0';
+    list.className = `quiz-list ${className} mt-3 mb-0`;
     list.append(...items.map(item => {
         const entry = document.createElement('li');
         entry.textContent = item;
         return entry;
     }));
     container.appendChild(list);
+}
+
+// Abstimmung mit dem Daumen: zeigt, welche Antwort oben und welche unten ist
+export function addThumbs(container, [up, down]) {
+    addParagraph(container, 'Auf 3 stimmen alle gleichzeitig mit dem Daumen ab:', 'mt-3 mb-0');
+    addParagraph(container, `👍 Daumen hoch: ${up}`, 'fs-5 mt-2 mb-0');
+    addParagraph(container, `👎 Daumen runter: ${down}`, 'fs-5 mb-0');
 }
 
 // Mehrere Knöpfe nebeneinander, von denen einer gewählt wird
