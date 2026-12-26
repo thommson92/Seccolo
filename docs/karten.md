@@ -61,14 +61,14 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | --- | --- | --- | --- |
 | `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 52 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 44 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 43 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
-| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 21 |
+| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
@@ -85,12 +85,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je eine Frage zu einem Thema | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `single.json` | `single` | Trinkkarten für eine Person | 31 |
+| `single.json` | `single` | Trinkkarten für eine Person | 30 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 26.12.2026: 1.240 Einträge. 21 Karten haben `needsSpace`.
+Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

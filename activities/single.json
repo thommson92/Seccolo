@@ -210,15 +210,6 @@
     },
     {
         "text": [
-            "X! Verteile 3 Schlücke an die Person, die dir zuletzt eine Nachricht geschrieben hat, wenn sie hier ist. Ansonsten trinke sie selbst."
-        ],
-        "playersNeeded": 1,
-        "multiStep": false,
-        "category": "single",
-        "id": "single23"
-    },
-    {
-        "text": [
             "X! Verteile 3 Schlücke an eine Person mit längeren Haaren als du, wenn möglich. Ansonsten trinke sie selbst."
         ],
         "playersNeeded": 1,
