@@ -86,7 +86,7 @@ Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der
 
 ## Aufbau der Seiten und Vollbild auf dem iPhone
 
-Jede Seite füllt über die Klasse `page` den ganzen Bildschirm. Vom Home-Bildschirm geöffnet liegen Uhrzeit, Home-Strich und runde Ecken über der Seite. Die Abstände dafür stehen als `--edge-top`, `--edge-bottom`, `--edge-left` und `--edge-right` oben in `css/style.css`. Alles, was am Bildschirmrand liegt, muss sie verwenden. Sie wirken nur mit `viewport-fit=cover` im `viewport`-Tag.
+Jede Seite füllt über die Klasse `page` den ganzen Bildschirm. Vom Home-Bildschirm geöffnet liegen Uhrzeit, Home-Strich und runde Ecken über der Seite. Die Abstände dafür stehen als `--edge-top`, `--edge-bottom`, `--edge-left` und `--edge-right` oben in `css/style.css`. Alles, was am Bildschirmrand liegt, muss sie verwenden. Oben zeichnet iOS im Vollbild zusätzlich einen unscharfen Streifen, der etwa 20 Pixel tiefer reicht als der gemeldete Rand. Das gleicht `--top-inset` aus, auf dem `--edge-top` aufbaut. Sie wirken nur mit `viewport-fit=cover` im `viewport`-Tag.
 
 Knöpfe innerhalb einer Karte immer mit `addButton()` oder `addChoices()` aus `js/view.js` erzeugen, dann stehen sie unten auf der Karte. Der Schriftzug `img/schriftzug.svg` nimmt seine Farben von der Seite (`color` und `--eye-color`).
 
