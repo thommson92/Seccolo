@@ -13,7 +13,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. Vier davon kommen in jeder Runde vor.
    - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen vier in jeder Runde vor.
-   - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe, dann wird aufgelöst.
+   - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
 6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist.

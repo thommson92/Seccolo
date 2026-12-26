@@ -32,8 +32,8 @@ const QUIZ_GAMES = {
     quizWerLuegt: (card, [first, second]) => [{
         title: `Finde den Fehler! ${first} gegen ${second}`,
         main: `Thema: ${card.topic}`,
-        rules: `${READER_HINT} Sie liest gleich langsam mehrere Antworten zum Thema vor. Genau eine davon ist falsch. ` +
-            'Wer glaubt, sie gerade gehört zu haben, klopft sofort auf den Tisch oder macht ein Buzzer-Geräusch.',
+        rules: 'Gleich werden langsam mehrere Antworten zum Thema vorgelesen. ' +
+            'Wer glaubt, eine falsche gehört zu haben, klopft sofort auf den Tisch oder macht ein Buzzer-Geräusch.',
         button: 'Antworten zeigen'
     }, {
         title: card.topic,

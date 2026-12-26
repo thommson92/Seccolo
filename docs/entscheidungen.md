@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 26.12.2026 | Beim Geheimauftrag darf die Runde den Auftrag jederzeit erraten. Richtig: Die Person trinkt 2 Schlücke. Falsch: Wer geraten hat, trinkt 2 | Wunsch von Thomson. Vorher stand nirgends, dass die anderen aufpassen sollen |
 | 26.12.2026 | Knopf „Entwickler unterstützen“ mit PayPal.Me-Link statt E-Mail-Adresse | Wunsch von Thomson. Eine Adresse auf der Seite zieht Spam an |
 | 26.12.2026 | Kein Fortschritt („Karte 2 von 21“) auf der Spielseite und kein Spruch auf der Startseite | Wunsch von Thomson |
 | 26.12.2026 | Neuer Aufbau der Seiten: grüner Kopfbereich mit Wellenkante, Schriftzug mit zwinkernden o statt Titelbox, die Karte füllt den Bildschirm | Wunsch von Thomson. Der alte Titel sah aus wie ein Knopf |
