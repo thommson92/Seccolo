@@ -12,7 +12,7 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Zurück zum Start“ oder einem Neuladen mitten in der Runde.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Beenden“ oder einem Neuladen mitten in der Runde.
 
 Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
@@ -78,9 +78,19 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 
 Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen Spiels einen eingeschalteten Bildschirm an, auch wieder nach einem Wechsel in eine andere App. Der Browser darf das ablehnen, etwa im Energiesparmodus. Ein Test auf dem Handy geht nur über HTTPS, also nicht über die lokale Adresse des Rechners.
 
+## Zurückblättern
+
+Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der bisherigen Karte in `pastCards` auf. Der Pfeil neben „Weiter“ ruft `goBack()` auf und zeigt sie wieder an, „Weiter“ führt zurück bis zur aktuellen Karte. Am Spielstand ändert das nichts. Es werden die Elemente selbst aufgehoben, keine Kopien, damit Zeichnungen und die Knöpfe eines noch nicht begonnenen Spiels erhalten bleiben. Sobald in einem Spiel mit eigenem Ablauf der erste Knopf gedrückt ist, verschwindet der Pfeil bis zur Auflösung. Spiele dürfen deshalb vor dem ersten Tippen keine Zeit starten. Nach einem Neuladen ist die Liste leer.
+
+## Aufbau der Seiten und Vollbild auf dem iPhone
+
+Jede Seite füllt über die Klasse `page` den ganzen Bildschirm. Vom Home-Bildschirm geöffnet liegen Uhrzeit, Home-Strich und runde Ecken über der Seite. Die Abstände dafür stehen als `--edge-top`, `--edge-bottom`, `--edge-left` und `--edge-right` oben in `css/style.css`. Alles, was am Bildschirmrand liegt, muss sie verwenden. Sie wirken nur mit `viewport-fit=cover` im `viewport`-Tag.
+
+Knöpfe innerhalb einer Karte immer mit `addButton()` oder `addChoices()` aus `js/view.js` erzeugen, dann stehen sie unten auf der Karte. Der Schriftzug `img/schriftzug.svg` nimmt seine Farben von der Seite (`color` und `--eye-color`).
+
 ## Spieler während des Spiels ändern
 
-Der Knopf „Spieler ändern“ öffnet einen Dialog (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während eines Spiels mit eigenem Ablauf ist der Knopf ausgeblendet.
+Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
 
 - **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
 - **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.

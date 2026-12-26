@@ -2,46 +2,44 @@
 <html lang="de" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Seccolo</title>
     <link rel="apple-touch-icon" sizes="180x180" href="./img/apple-touch-icon.png">
     <link rel="icon" type="image/svg+xml" href="./img/logo.svg">
     <link href="./vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
     <link href="./css/style.css" rel="stylesheet">
 </head>
-<body>
-    <div class="container text-center mt-5">
-        <h1 class="text-center mb-4 header-bar">Seccolo</h1>
-        <p class="mb-4">Wähle die Anzahl der Spieler:</p>
+<body class="page">
+    <header class="hero">
+        <img src="./img/logo.svg" alt="" class="hero-logo">
+        <h1 class="mb-0"><svg class="wordmark" viewBox="0 -800 4048 1000" role="img" aria-label="Seccolo"><use href="./img/schriftzug.svg#wordmark"/></svg></h1>
+        <p class="mb-0">Ein Handy, eure Runde, los geht’s.</p>
+    </header>
 
-        <!-- Schieberegler für Spieleranzahl -->
-        <div class="mb-4">
-            <input type="range" class="form-range" id="playerRange" name="players" form="startForm" aria-label="Anzahl der Spieler" min="2" max="12" value="2">
-            <p id="playerCount" class="fw-bold">2 Spieler</p>
-        </div>
-
-        <!-- Button zur nächsten Seite -->
+    <main class="page-content">
         <form id="startForm" action="./html/player.html" method="get">
-            <p class="mb-2">Wo spielt ihr?</p>
+            <!-- Schieberegler für Spieleranzahl -->
+            <div class="text-center mb-4">
+                <label for="playerRange">Wie viele seid ihr?</label>
+                <p id="playerCount" class="player-count">2 Spieler</p>
+                <input type="range" class="form-range" id="playerRange" name="players" min="2" max="12" value="2">
+            </div>
+
+            <p class="text-center mb-2">Wo spielt ihr?</p>
             <div class="btn-group w-100 mb-4" role="group" aria-label="Wo spielt ihr?">
                 <input type="radio" class="btn-check" name="mode" id="modeRoom" value="platz" checked>
                 <label class="btn btn-outline-primary" for="modeRoom">Mit Platz</label>
                 <input type="radio" class="btn-check" name="mode" id="modeTable" value="tisch">
                 <label class="btn btn-outline-primary" for="modeTable">Am Tisch</label>
             </div>
-            <button type="submit" class="btn btn-primary">Weiter</button>
+            <button type="submit" class="btn btn-main w-100">Weiter</button>
         </form>
+    </main>
 
-        <hr class="my-4">
-
-        <!-- Feedback Button -->
-        <a href="mailto:thomson92@icloud.com?subject=Feedback%20zu%20Seccolo&body=Hallo%20Thomas,%0A%0Aich%20möchte%20folgendes%20Feedback%20geben:%0A"
-        class="btn btn-secondary w-100">Feedback senden</a>
-
-        <footer>
-            <span>Thomas Kellner &copy; <span id="copyrightYear">2026</span></span>
-        </footer>
-    </div>
+    <footer class="page-footer">
+        <a href="mailto:thomson92@icloud.com?subject=Feedback%20zu%20Seccolo&body=Hallo%20Thomas,%0A%0Aich%20möchte%20folgendes%20Feedback%20geben:%0A">Feedback senden</a>
+        <span>Thomas Kellner &copy; <span id="copyrightYear">2026</span></span>
+    </footer>
 
     <script type="module" src="./js/index.js"></script>
 </body>
