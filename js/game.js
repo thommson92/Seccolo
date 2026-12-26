@@ -6,7 +6,7 @@ import {
 } from './deck.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { showText } from './view.js';
+import { addThumbs, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -45,8 +45,9 @@ let currentIndex = 0;
 let currentStep = 0; // 1, solange der zweite Text der sichtbaren Karte noch fehlt
 let cardPlayers = []; // Spieler auf der sichtbaren Karte
 let finished = false;
-let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf und am Ende
+let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf, am Ende einer Trinkregel und am Spielende
 let missionPlayer = null; // Wer den Geheimauftrag dieser Runde hat
+let rulePlayers = []; // Wer in der Trinkregel dieser Runde steht, wird an ihrem Ende noch einmal genannt
 
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
@@ -168,6 +169,11 @@ function showNextCard() {
         showNextCard();
         return;
     }
+    if (card.category === 'drinkRuleFinished' && rulePlayers.length > 0 && !rulePlayers.some(player => players.includes(player))) {
+        currentIndex++; // Die Person mit der Trinkregel spielt nicht mehr mit
+        showNextCard();
+        return;
+    }
     if (currentStep === 1) {
         currentStep = 0;
         currentIndex++;
@@ -187,9 +193,15 @@ function showNextCard() {
 
     if (isMinigame(card)) {
         showMinigame(card);
+    } else if (card.category === 'drinkRuleFinished') {
+        cardPlayers = rulePlayers;
+        showCardText(card.text[0]);
+        shownText = null; // Für die genannte Person soll hier niemand einspringen
     } else {
         cardPlayers = drawPlayers(card.playersNeeded);
+        if (card.category === 'drinkRules') rulePlayers = cardPlayers;
         showCardText(fillCardText(card));
+        if (card.thumbs) addThumbs(activityContainer, card.thumbs);
     }
 }
 

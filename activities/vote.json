@@ -4,6 +4,7 @@
             "Abstimmung! Pizza oder Pasta? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Pizza oder Pasta?",
+        "thumbs": ["Pizza", "Pasta"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -15,6 +16,7 @@
             "Abstimmung! Urlaub in den Bergen oder am Strand. Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Berge oder Strand?",
+        "thumbs": ["Berge", "Strand"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -25,6 +27,7 @@
         "text": [
             "Abstimmung! Lieber blind oder taub sein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Blind", "Taub"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -35,6 +38,7 @@
         "text": [
             "Abstimmung! Überlebenskampf gegen einen Wolf oder ein Wildschwein? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Wolf", "Wildschwein"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -46,6 +50,7 @@
             "Abstimmung! Mehr Freizeit oder mehr Gehalt? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Mehr Freizeit oder mehr Gehalt?",
+        "thumbs": ["Mehr Freizeit", "Mehr Gehalt"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -56,6 +61,7 @@
         "text": [
             "Abstimmung! Nachwuchs steht an! Junge oder Mädchen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Junge", "Mädchen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -67,6 +73,7 @@
             "Abstimmung! Vodka Bull oder Jacky Cola? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Vodka Bull oder Jacky Cola?",
+        "thumbs": ["Vodka Bull", "Jacky Cola"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -78,6 +85,7 @@
             "Abstimmung! Für immer flüstern oder für immer schreien? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Für immer flüstern oder für immer schreien?",
+        "thumbs": ["Für immer flüstern", "Für immer schreien"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -88,6 +96,7 @@
         "text": [
             "Abstimmung! Niemals duschen oder niemals Zähneputzen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Niemals duschen", "Niemals Zähne putzen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -98,6 +107,7 @@
         "text": [
             "Abstimmung! Eine Zombie-Apokalypse überleben oder im Mittelalter leben? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Zombie-Apokalypse", "Mittelalter"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -108,6 +118,7 @@
         "text": [
             "Abstimmung! Jeden Tag einen neuen Job haben oder für immer denselben langweiligen Job machen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Jeden Tag ein neuer Job", "Für immer derselbe Job"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -118,6 +129,7 @@
         "text": [
             "Abstimmung! Immer Muskelkater haben oder immer einen leichten Sonnenbrand haben? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Immer Muskelkater", "Immer Sonnenbrand"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -129,6 +141,7 @@
             "Abstimmung! Immer hungrig sein oder immer müde sein? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Immer hungrig oder immer müde?",
+        "thumbs": ["Immer hungrig", "Immer müde"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -139,6 +152,7 @@
         "text": [
             "Abstimmung! Nie wieder eine Waschmaschine oder eine Spülmaschine nutzen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Ohne Waschmaschine", "Ohne Spülmaschine"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -150,6 +164,7 @@
             "Abstimmung! Gedanken lesen können, aber nicht abschalten können oder fliegen können? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Gedanken lesen oder fliegen können?",
+        "thumbs": ["Gedanken lesen", "Fliegen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -161,6 +176,7 @@
             "Abstimmung! Unter Wasser atmen können oder im Dunkeln sehen können? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Unter Wasser atmen oder im Dunkeln sehen?",
+        "thumbs": ["Unter Wasser atmen", "Im Dunkeln sehen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -172,6 +188,7 @@
             "Abstimmung! Nur in die Vergangenheit reisen können oder nur in die Zukunft reisen können? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Reise in die Vergangenheit oder in die Zukunft?",
+        "thumbs": ["Vergangenheit", "Zukunft"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -194,6 +211,7 @@
             "Abstimmung! Unbegrenzter Zugang zum Kino oder Essen bei McDonalds?",
             "Ronald McDonald trinkt 2 Schlücke."
         ],
+        "thumbs": ["Kino", "McDonalds"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": true,
@@ -206,6 +224,7 @@
             "Spidy trinkt 2 Schlücke."
         ],
         "duoText": "Superman oder Spiderman?",
+        "thumbs": ["Superman", "Spiderman"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": true,
@@ -216,6 +235,7 @@
         "text": [
             "Abstimmung! Ein 10-fach besseres Gehör oder im Dunkeln sehen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Besseres Gehör", "Im Dunkeln sehen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -227,6 +247,7 @@
             "Abstimmung! Nike oder Adidas? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Nike oder Adidas?",
+        "thumbs": ["Nike", "Adidas"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -237,6 +258,7 @@
         "text": [
             "Abstimmung! Lieber alle Sprachen der Welt oder mit Tieren sprechen können? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Alle Sprachen sprechen", "Mit Tieren sprechen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -247,6 +269,7 @@
         "text": [
             "Abstimmung! Lieber nie wieder Alkohol oder nie wieder Internet? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Nie wieder Alkohol", "Nie wieder Internet"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -257,6 +280,7 @@
         "text": [
             "Abstimmung! Ananas auf Pizza. Schmutz oder geile Kombination? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Schmutz", "Geile Kombination"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -267,6 +291,7 @@
         "text": [
             "Abstimmung! Lieber den Browserverlauf oder das Gehalt offenlegen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Browserverlauf", "Gehalt"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -277,6 +302,7 @@
         "text": [
             "Abstimmung! Lottogewinn: Einmalig 1 Million oder monatlich 10.000 €? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Einmalig 1 Million", "Monatlich 10.000 €"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -288,6 +314,7 @@
             "Abstimmung! Pommes entweder nur mit Mayo oder nur mit Ketchup? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Mayo oder Ketchup?",
+        "thumbs": ["Mayo", "Ketchup"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -299,6 +326,7 @@
             "Abstimmung! Kampf auf Leben und Tod gegen einen Bären oder einen Gorilla? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Kampf gegen einen Bären oder einen Gorilla?",
+        "thumbs": ["Bär", "Gorilla"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -310,6 +338,7 @@
             "Abstimmung! Als Schauspieler in einem Horrorfilm oder einem Actionfilm mitspielen? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Horrorfilm oder Actionfilm?",
+        "thumbs": ["Horrorfilm", "Actionfilm"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -320,6 +349,7 @@
         "text": [
             "Abstimmung! Jeden Tag nur noch das gleiche essen oder nie wieder dasselbe? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Immer das Gleiche essen", "Nie wieder dasselbe essen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -330,6 +360,7 @@
         "text": [
             "Abstimmung! Lieber nur noch barfuß laufen oder immer mit Skischuhen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Barfuß", "Skischuhe"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -340,6 +371,7 @@
         "text": [
             "Abstimmung! Lieber 10 Jahre in die Vergangenheit oder in die Zukunft reisen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Vergangenheit", "Zukunft"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -350,6 +382,7 @@
         "text": [
             "Abstimmung! Zähneputzen vor oder nach dem Frühstück? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Vor dem Frühstück", "Nach dem Frühstück"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -361,6 +394,7 @@
             "Abstimmung! Joko oder Klaas? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Joko oder Klaas?",
+        "thumbs": ["Joko", "Klaas"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -372,6 +406,7 @@
             "Abstimmung! Würdest du lieber ständig frieren oder ständig schwitzen? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Ständig frieren oder ständig schwitzen?",
+        "thumbs": ["Ständig frieren", "Ständig schwitzen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -383,6 +418,7 @@
             "Abstimmung! Nie wieder feiern gehen oder nie wieder chillen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Nie wieder feiern oder nie wieder chillen?",
+        "thumbs": ["Nie wieder feiern", "Nie wieder chillen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -393,6 +429,7 @@
         "text": [
             "Abstimmung! Würdest du lieber 10 Enten in Menschengröße bekämpfen oder 100 Menschen in Entengröße? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["10 Enten in Menschengröße", "100 Menschen in Entengröße"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -403,6 +440,7 @@
         "text": [
             "Abstimmung! Nur noch rückwärts gehen können oder nur noch hüpfen dürfen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Nur rückwärts gehen", "Nur hüpfen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -413,6 +451,7 @@
         "text": [
             "Abstimmung! Nie wieder im Bett schlafen oder nie wieder auf der Couch sitzen? Die Minderheit trinkt 2 Schlücke."
         ],
+        "thumbs": ["Nie wieder Bett", "Nie wieder Couch"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -425,6 +464,7 @@
             "Robinson Crusoe trinkt 2 Schlücke."
         ],
         "duoText": "1 Jahr Knast oder einsame Insel?",
+        "thumbs": ["Knast", "Einsame Insel"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": true,
@@ -469,6 +509,7 @@
             "Abstimmung! Kaffee oder Tee? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Kaffee oder Tee?",
+        "thumbs": ["Kaffee", "Tee"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -480,6 +521,7 @@
             "Abstimmung! Hund oder Katze? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Hund oder Katze?",
+        "thumbs": ["Hund", "Katze"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -491,6 +533,7 @@
             "Abstimmung! Bier oder Wein? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Bier oder Wein?",
+        "thumbs": ["Bier", "Wein"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -502,6 +545,7 @@
             "Abstimmung! Netflix-Abend oder Clubnacht? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Netflix-Abend oder Clubnacht?",
+        "thumbs": ["Netflix-Abend", "Clubnacht"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -513,6 +557,7 @@
             "Abstimmung! Süß oder salzig? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Süß oder salzig?",
+        "thumbs": ["Süß", "Salzig"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -524,6 +569,7 @@
             "Abstimmung! Döner oder Burger? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Döner oder Burger?",
+        "thumbs": ["Döner", "Burger"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -535,6 +581,7 @@
             "Abstimmung! Android oder iPhone? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Android oder iPhone?",
+        "thumbs": ["Android", "iPhone"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -546,6 +593,7 @@
             "Abstimmung! Nie wieder Käse oder nie wieder Schokolade? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Nie wieder Käse oder nie wieder Schokolade?",
+        "thumbs": ["Nie wieder Käse", "Nie wieder Schokolade"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -557,6 +605,7 @@
             "Abstimmung! Immer 10 Minuten zu spät oder immer 1 Stunde zu früh? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Immer 10 Minuten zu spät oder immer 1 Stunde zu früh?",
+        "thumbs": ["10 Minuten zu spät", "1 Stunde zu früh"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -568,6 +617,7 @@
             "Abstimmung! Lieber jede Nachricht als Sprachnachricht oder nur noch per Brief kommunizieren? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Nur noch Sprachnachrichten oder nur noch Briefe?",
+        "thumbs": ["Sprachnachricht", "Brief"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -579,6 +629,7 @@
             "Abstimmung! Unsichtbar sein oder die Zeit anhalten können? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Unsichtbar sein oder die Zeit anhalten können?",
+        "thumbs": ["Unsichtbar sein", "Zeit anhalten"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -590,6 +641,7 @@
             "Abstimmung! Nur noch kalt duschen oder nur noch kalt essen? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Nur noch kalt duschen oder nur noch kalt essen?",
+        "thumbs": ["Kalt duschen", "Kalt essen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -601,6 +653,7 @@
             "Abstimmung! Eine Woche ohne Handy oder eine Woche ohne Bett? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Eine Woche ohne Handy oder eine Woche ohne Bett?",
+        "thumbs": ["Ohne Handy", "Ohne Bett"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -612,6 +665,7 @@
             "Abstimmung! Den eigenen Todestag kennen oder die eigene Todesursache? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Todestag oder Todesursache kennen?",
+        "thumbs": ["Todestag", "Todesursache"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -623,6 +677,7 @@
             "Abstimmung! Lieber berühmt und pleite oder reich und unbekannt? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Berühmt und pleite oder reich und unbekannt?",
+        "thumbs": ["Berühmt und pleite", "Reich und unbekannt"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -634,6 +689,7 @@
             "Abstimmung! Jeden Tag den gleichen Song hören oder nie wieder Musik? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Jeden Tag der gleiche Song oder nie wieder Musik?",
+        "thumbs": ["Immer der gleiche Song", "Nie wieder Musik"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -645,6 +701,7 @@
             "Abstimmung! Für immer Sommer oder für immer Winter? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Für immer Sommer oder für immer Winter?",
+        "thumbs": ["Für immer Sommer", "Für immer Winter"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -656,6 +713,7 @@
             "Abstimmung! Lieber mit den Eltern in den Urlaub oder mit dem Chef? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Urlaub mit den Eltern oder mit dem Chef?",
+        "thumbs": ["Urlaub mit den Eltern", "Urlaub mit dem Chef"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
@@ -667,6 +725,7 @@
             "Abstimmung! Lieber beim Singen oder beim Tanzen gefilmt werden? Die Minderheit trinkt 2 Schlücke."
         ],
         "duoText": "Beim Singen oder beim Tanzen gefilmt werden?",
+        "thumbs": ["Beim Singen", "Beim Tanzen"],
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
