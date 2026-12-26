@@ -29,7 +29,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
-| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote` und `imposter` Pflicht und mindestens 3 |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote`, `imposter`, `quizWerLuegt` und `quizBlamieren` Pflicht und mindestens 3 |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
@@ -67,18 +67,38 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 33 |
+| `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
+| `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
+| `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
+| `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
+| `quizWerLuegt.json` | `quizWerLuegt` | „Wer lügt?“, eine falsche Antwort in einer Liste | 28 |
+| `quizZocken.json` | `quizZocken` | „Zocken“, je eine Frage zu einem Thema | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
 | `single.json` | `single` | Trinkkarten für eine Person | 31 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 25.12.2026: 786 Einträge. 21 Karten haben `needsSpace`.
+Stand 26.12.2026: 1.022 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
 - **Ein Format für alle Dateien:** `playersNeeded`, `multiStep`, `category` und `id` stehen in jeder Karte. Unbekannte Angaben meldet `npm test`.
 - **Imposter-Wörter** haben keinen `text`, sondern `word` und `topic`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
+- **Quizkarten** haben statt `text` nur den Inhalt, die Spielregeln stehen in `js/quiz.js`:
+
+  | Kategorie | Angaben |
+  | --- | --- |
+  | `quizStimmts` | `question` ist die Behauptung, `answer` beginnt mit „Stimmt.“ oder „Falsch.“ |
+  | `quizWerLuegt` | `topic`, `items`, dazu `wrong` genau wie in `items` und `answer` mit `wrong` am Anfang |
+  | `quizSortieren` | `topic` und `items` in der richtigen Reihenfolge. Gemischt wird beim Anzeigen |
+  | `quizJahr` | `question` und als `answer` das Jahr |
+  | `quizBuchstaben` | `word` mit weniger als 30 Buchstaben. Gezählt wird automatisch |
+  | `quizZocken` | `topic`, `question`, `answer`. Jedes Thema kommt nur einmal vor |
+  | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes |
+
+- **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 45 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er darf kein `X` enthalten, weil dafür neu ausgelost würde.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`.

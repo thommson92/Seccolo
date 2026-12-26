@@ -1,0 +1,338 @@
+[
+    {
+        "word": "Schnapsidee",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben1"
+    },
+    {
+        "word": "Kühlschrank",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben2"
+    },
+    {
+        "word": "Türsteher",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben3"
+    },
+    {
+        "word": "Pfandflasche",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben4"
+    },
+    {
+        "word": "Kronkorken",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben5"
+    },
+    {
+        "word": "Weihnachtsmann",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben6"
+    },
+    {
+        "word": "Kopfschmerztablette",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben7"
+    },
+    {
+        "word": "Bratwurst",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben8"
+    },
+    {
+        "word": "Sonnenbrille",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben9"
+    },
+    {
+        "word": "Schwiegermutter",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben10"
+    },
+    {
+        "word": "Flaschenöffner",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben11"
+    },
+    {
+        "word": "Kneipentour",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben12"
+    },
+    {
+        "word": "Polizeikontrolle",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben13"
+    },
+    {
+        "word": "Bademeister",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben14"
+    },
+    {
+        "word": "Luftmatratze",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben15"
+    },
+    {
+        "word": "Karaokebar",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben16"
+    },
+    {
+        "word": "Schienenersatzverkehr",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben17"
+    },
+    {
+        "word": "Gartenzwerg",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben18"
+    },
+    {
+        "word": "Steuererklärung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben19"
+    },
+    {
+        "word": "Feuerzeug",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben20"
+    },
+    {
+        "word": "Lagerfeuer",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben21"
+    },
+    {
+        "word": "Klobürste",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben22"
+    },
+    {
+        "word": "Quietscheentchen",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben23"
+    },
+    {
+        "word": "Taxifahrer",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben24"
+    },
+    {
+        "word": "Mitternachtssnack",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben25"
+    },
+    {
+        "word": "Zapfhahn",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben26"
+    },
+    {
+        "word": "Streichholzschachtel",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben27"
+    },
+    {
+        "word": "Rolltreppe",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben28"
+    },
+    {
+        "word": "Geburtstagstorte",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben29"
+    },
+    {
+        "word": "Donaudampfschifffahrt",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben30"
+    },
+    {
+        "word": "Geschwindigkeitsbegrenzung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben31"
+    },
+    {
+        "word": "Haftpflichtversicherung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben32"
+    },
+    {
+        "word": "Führerscheinprüfung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben33"
+    },
+    {
+        "word": "Bezirksschornsteinfeger",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben34"
+    },
+    {
+        "word": "Mehrzweckhalle",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben35"
+    },
+    {
+        "word": "Fußbodenheizung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben36"
+    },
+    {
+        "word": "Lebensabschnittsgefährte",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben37"
+    },
+    {
+        "word": "Aufenthaltsgenehmigung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben38"
+    },
+    {
+        "word": "Einkaufswagenchip",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben39"
+    },
+    {
+        "word": "Feierabendbier",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben40"
+    },
+    {
+        "word": "Gebrauchsanweisung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben41"
+    },
+    {
+        "word": "Kleingartenverein",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben42"
+    },
+    {
+        "word": "Waschmaschinenanschluss",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben43"
+    },
+    {
+        "word": "Rundfunkbeitrag",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben44"
+    },
+    {
+        "word": "Betriebsweihnachtsfeier",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben45"
+    },
+    {
+        "word": "Tiefkühlpizza",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben46"
+    },
+    {
+        "word": "Parkscheinautomat",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben47"
+    },
+    {
+        "word": "Frühstücksfernsehen",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben48"
+    }
+]

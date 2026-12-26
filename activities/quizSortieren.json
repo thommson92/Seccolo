@@ -1,0 +1,210 @@
+[
+    {
+        "topic": "Einwohnern, größte Stadt zuerst",
+        "items": ["Berlin", "Hamburg", "München", "Köln"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren1"
+    },
+    {
+        "topic": "Fläche, größtes Land zuerst",
+        "items": ["Russland", "Kanada", "Brasilien", "Australien"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren2"
+    },
+    {
+        "topic": "Einwohnern, größtes Land zuerst",
+        "items": ["Indien", "USA", "Brasilien", "Deutschland"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren3"
+    },
+    {
+        "topic": "Tempo, schnellstes Tier zuerst",
+        "items": ["Wanderfalke im Sturzflug", "Gepard", "Pferd", "Windhund"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren4"
+    },
+    {
+        "topic": "Abstand zur Sonne, nächster Planet zuerst",
+        "items": ["Merkur", "Mars", "Jupiter", "Neptun"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren5"
+    },
+    {
+        "topic": "Höhe, niedrigster Berg zuerst",
+        "items": ["Zugspitze", "Großglockner", "Matterhorn", "Mont Blanc"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren6"
+    },
+    {
+        "topic": "Länge, längster Fluss zuerst",
+        "items": ["Nil", "Wolga", "Donau", "Rhein"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren7"
+    },
+    {
+        "topic": "Höhe, niedrigstes Bauwerk zuerst",
+        "items": ["Freiheitsstatue", "Kölner Dom", "Eiffelturm", "Burj Khalifa"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren8"
+    },
+    {
+        "topic": "Alter, älteste Erfindung zuerst",
+        "items": ["Buchdruck", "Fernrohr", "Telefon", "World Wide Web"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren9"
+    },
+    {
+        "topic": "Start, älteste App zuerst",
+        "items": ["Facebook", "WhatsApp", "Instagram", "TikTok"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren10"
+    },
+    {
+        "topic": "Amtszeit, frühester Kanzler zuerst",
+        "items": ["Adenauer", "Brandt", "Kohl", "Merkel"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren11"
+    },
+    {
+        "topic": "Zeit, frühestes Ereignis zuerst",
+        "items": ["Kolumbus erreicht Amerika", "Französische Revolution", "Mondlandung", "Mauerfall"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren12"
+    },
+    {
+        "topic": "Fläche, größte Insel zuerst",
+        "items": ["Grönland", "Madagaskar", "Island", "Mallorca"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren13"
+    },
+    {
+        "topic": "Schwangerschaft, kürzeste zuerst",
+        "items": ["Hund", "Mensch", "Pferd", "Elefant"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren14"
+    },
+    {
+        "topic": "Gewicht, leichtester Ball zuerst",
+        "items": ["Tischtennisball", "Golfball", "Fußball", "Bowlingkugel"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren15"
+    },
+    {
+        "topic": "Wert beim Poker, schwächste Hand zuerst",
+        "items": ["Paar", "Straße", "Full House", "Royal Flush"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren16"
+    },
+    {
+        "topic": "Entfernung von Berlin, nächste Stadt zuerst",
+        "items": ["Hamburg", "München", "Paris", "Rom"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren17"
+    },
+    {
+        "topic": "Lage im Jahr, ab Januar",
+        "items": ["Valentinstag", "Vatertag", "Halloween", "Nikolaus"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren18"
+    },
+    {
+        "topic": "Zahl der Beine, wenigste zuerst",
+        "items": ["Huhn", "Biene", "Spinne", "Krabbe"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren19"
+    },
+    {
+        "topic": "Gewicht, leichtestes Tier zuerst",
+        "items": ["Igel", "Strauß", "Nashorn", "Blauwal"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren20"
+    },
+    {
+        "topic": "Lebenserwartung, kürzeste zuerst",
+        "items": ["Eintagsfliege nach dem Schlüpfen", "Hamster", "Hund", "Riesenschildkröte"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren21"
+    },
+    {
+        "topic": "Einwohnern, größtes Bundesland zuerst",
+        "items": ["Nordrhein-Westfalen", "Bayern", "Sachsen", "Bremen"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren22"
+    },
+    {
+        "topic": "Lautstärke, leiseste zuerst",
+        "items": ["Flüstern", "normales Gespräch", "Staubsauger", "startendes Flugzeug"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren23"
+    },
+    {
+        "topic": "Mindestalter in Deutschland, niedrigstes zuerst",
+        "items": ["Strafmündig sein", "Bier kaufen", "Schnaps kaufen", "Bundespräsident werden"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren24"
+    },
+    {
+        "topic": "Lage, nördlichste Stadt zuerst",
+        "items": ["Kiel", "Hannover", "Frankfurt am Main", "München"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren25"
+    },
+    {
+        "topic": "Größe, kleinster Himmelskörper zuerst",
+        "items": ["Mond", "Erde", "Jupiter", "Sonne"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren26"
+    }
+]

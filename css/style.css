@@ -49,6 +49,17 @@ footer {
     color: white;
 }
 
+/* Quiz */
+.quiz-list {
+    display: inline-block;
+    text-align: left;
+}
+.quiz-story {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
 /* Mattes Grün passend zur Kopfzeile, ersetzt das Blau von Bootstrap */
 :root {
     --seccolo-green: #8FBC8F;

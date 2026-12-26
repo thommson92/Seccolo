@@ -10,6 +10,12 @@ const EASY_START = ['allDrink', 'single', 'vote', 'allPlayerActivity', 'aufdieEi
 // Davon kommen nie drei direkt hintereinander
 const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 'sprichwort'];
 
+// Quizspiele. In jeder Runde kommen QUIZ_COUNT verschiedene davon mit je einer Karte vor.
+const QUIZ_COUNT = 4;
+const QUIZ_CATEGORIES = [
+    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
+];
+
 // Mischt fair (Fisher-Yates) und lässt die übergebene Liste unverändert
 export function shuffle(items) {
     const shuffled = [...items];
@@ -20,8 +26,11 @@ export function shuffle(items) {
     return shuffled;
 }
 
-// Die Bombe ist auch ein Kategorie-Spiel und zählt beim Abstand als solches
-const spacingCategory = card => (card.category === 'bombe' ? 'categories' : card.category);
+// Beim Abstand zählt die Bombe als Kategorie-Spiel, und alle Quizspiele zählen als dasselbe
+function spacingCategory({ category }) {
+    if (category === 'bombe') return 'categories';
+    return QUIZ_CATEGORIES.includes(category) ? 'quiz' : category;
+}
 
 export function hasSameCategoryWithin(cards, distance) {
     return cards.some((card, i) =>
@@ -38,7 +47,7 @@ export const hasEasyStart = cards => EASY_START.includes(cards[0].category);
 const isVaried = cards => !hasSameCategoryWithin(cards, MIN_CARDS_BETWEEN) && !hasThreeWordGamesInARow(cards);
 
 // Mischt so lange neu, bis die Reihenfolge passt. Bei einer ganzen Runde klappt das im Schnitt nach
-// etwa 25 Versuchen, zu zweit nach etwa 300. Geht es nicht, zum Beispiel kurz vor Schluss, soll wenigstens keine Kategorie
+// etwa 200 Versuchen, zu zweit nach etwa 400. Geht es nicht, zum Beispiel kurz vor Schluss, soll wenigstens keine Kategorie
 // zweimal direkt hintereinander kommen.
 function shuffleUntil(shuffleCards, isGood) {
     let shuffled;
@@ -73,6 +82,12 @@ function pickBombs(cards, count, playedIds) {
         .map(card => ({ ...card, category: 'bombe' }));
 }
 
+// Lost verschiedene Quizspiele aus, für die es passende Karten gibt
+function drawQuizCategories(cards, count) {
+    const available = QUIZ_CATEGORIES.filter(category => cards.some(card => card.category === category));
+    return shuffle(available).slice(0, count);
+}
+
 // Lücken in Kartentexten wie "{kategorie}" und woher ihr Inhalt kommt
 const BLANKS = {
     '{kategorie}': { count: 1, options: (card, cards) => cards.map(other => other.bombText) },
@@ -99,18 +114,19 @@ const randomOf = (...options) => options[Math.floor(Math.random() * options.leng
 
 // Wie viele Karten jeder Kategorie eine Runde enthält. Zusammen sind es immer 20,
 // dazu kommt die Karte, die die Trinkregel wieder aufhebt.
-function categoryCounts({ playerCount, tableMode }) {
+function categoryCounts({ playerCount, tableMode, quizCategories }) {
     const counts = {
-        allDrink: 3,
+        ...Object.fromEntries(quizCategories.map(category => [category, 1])),
+        allDrink: 2,
         single: 2,
         [randomOf('koffer', 'singlePlayerSatzbildung')]: 1,
         singlePlayerActivity: 2,
         aufdieEins: 1,
         sprichwort: 2,
-        categories: 2,
+        categories: 1,
         [playerCount >= 3 ? randomOf('bombe', 'imposter') : 'bombe']: 1,
-        allPlayerActivity: 2,
-        doublePlayerActivity: 3,
+        allPlayerActivity: 1,
+        doublePlayerActivity: 2,
         drinkRules: 1
     };
 
@@ -121,14 +137,12 @@ function categoryCounts({ playerCount, tableMode }) {
         counts.allDrink--;
     }
 
-    // Ab 3 Spielern ersetzen zwei Aufgaben für drei zwei einfache Trinkkarten. Dazu kommen
-    // Abstimmungen, für die es zu zweit keine Minderheit gäbe.
+    // Ab 3 Spielern ersetzen eine Aufgabe für drei und eine Abstimmung, für die es zu zweit
+    // keine Minderheit gäbe, eine einfache Trinkkarte und eine Zweieraufgabe
     if (playerCount >= 3) {
-        counts.vote = 2;
-        counts.categories--;
+        counts.vote = 1;
         counts.doublePlayerActivity--;
-        counts.tripplePlayerActivity = 2;
-        counts.allDrink--;
+        counts.tripplePlayerActivity = 1;
         counts.single--;
     }
 
@@ -140,7 +154,8 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
-    const { bombe = 0, drinkRules, ...regularCounts } = categoryCounts({ playerCount, tableMode });
+    const quizCategories = drawQuizCategories(cards, QUIZ_COUNT);
+    const { bombe = 0, drinkRules, ...regularCounts } = categoryCounts({ playerCount, tableMode, quizCategories });
 
     // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
     const bombs = pickBombs(cards, bombe, playedIds);
@@ -174,8 +189,8 @@ function addDrinkRules(cards, drinkRules) {
 // ein Eintrag je Karte pro Runde
 const TWO_PLAYER_SUBSTITUTES = {
     imposter: ['bombe'],
-    tripplePlayerActivity: ['allDrink', 'single'],
-    vote: ['doublePlayerActivity', 'categories']
+    tripplePlayerActivity: ['single'],
+    vote: ['doublePlayerActivity']
 };
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
@@ -196,11 +211,22 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         changed = true;
     }
 
+    // Ein Quizspiel durch ein anderes ersetzen, das in dieser Runde noch nicht vorkommt
+    function replaceQuiz(index) {
+        const unused = allCards.filter(card => fits(card) && !adapted.some(other => other.category === card.category));
+        const [category] = drawQuizCategories(unused, 1);
+        if (category) replaceCard(index, category);
+    }
+
     // Zu wenige Spieler: unpassende Karten austauschen
     const replacedCount = {};
     for (let i = nextIndex; i < adapted.length; i++) {
         const { category } = adapted[i];
         if (fits(adapted[i])) continue;
+        if (QUIZ_CATEGORIES.includes(category)) {
+            replaceQuiz(i);
+            continue;
+        }
         const substitutes = TWO_PLAYER_SUBSTITUTES[category] || [category];
         const position = replacedCount[category] || 0;
         replacedCount[category] = position + 1;

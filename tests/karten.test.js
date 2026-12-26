@@ -5,13 +5,14 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { CARD_FILES } from '../js/cards.js';
+import { countLetters } from '../js/quiz.js';
 import { CARD_DIR, loadAllCards, readCardFile } from './helpers.js';
 
 const cards = await loadAllCards();
 
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
-    'text', 'word', 'topic', 'variants', 'bombText', 'duoText', 'playersNeeded',
+    'text', 'word', 'topic', 'question', 'answer', 'story', 'items', 'wrong', 'variants', 'bombText', 'duoText', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
 
@@ -27,6 +28,18 @@ function checkCards(findProblem) {
 function findDuplicates(values) {
     return [...new Set(values.filter((value, index) => values.indexOf(value) !== index))];
 }
+
+// Welche Angaben eine Karte statt text braucht
+const CONTENT_FIELDS = {
+    imposter: ['word', 'topic'],
+    quizBlamieren: ['story', 'question', 'answer'],
+    quizBuchstaben: ['word'],
+    quizJahr: ['question', 'answer'],
+    quizSortieren: ['topic', 'items'],
+    quizStimmts: ['question', 'answer'],
+    quizWerLuegt: ['topic', 'items', 'wrong', 'answer'],
+    quizZocken: ['topic', 'question', 'answer']
+};
 
 const countPlaceholders = text => (text.match(/X/g) || []).length;
 
@@ -45,9 +58,10 @@ test('jede Karte hat gültige Pflichtangaben', () => checkCards(card => {
 
 test('jede Karte hat einen Inhalt', () => checkCards(card => {
     const isFilled = value => typeof value === 'string' && value.trim() !== '';
-    // Imposter-Karten bestehen aus Wort und Thema statt aus einem Text
-    if (card.category === 'imposter') {
-        return isFilled(card.word) && isFilled(card.topic) ? null : 'word oder topic fehlt';
+    const fields = CONTENT_FIELDS[card.category];
+    if (fields) {
+        const missing = fields.filter(field => !(field === 'items' ? card.items?.every(isFilled) : isFilled(card[field])));
+        return missing.length ? `${missing.join(', ')} fehlt` : null;
     }
     if (!Array.isArray(card.text) || !card.text.every(isFilled)) return 'text muss eine Liste aus Texten sein';
     if (card.text.length < 1 || card.text.length > 2) return 'text braucht einen oder zwei Einträge';
@@ -74,8 +88,8 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
     if (card.text && countPlaceholders(card.text[0]) < card.playersNeeded) return 'weniger X als playersNeeded im ersten Text';
 }));
 
-test('Abstimmungen und Imposter gibt es erst ab 3 Spielern', () => checkCards(card => {
-    if (['vote', 'imposter'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
+test('Spiele mit Minderheit, Imposter oder Vorleser gibt es erst ab 3 Spielern', () => checkCards(card => {
+    if (['vote', 'imposter', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {
@@ -93,8 +107,27 @@ test('jede ID ist eindeutig', () => {
 });
 
 test('jeder Karteninhalt kommt nur einmal vor', () => {
-    assert.deepEqual(findDuplicates(cards.map(card => JSON.stringify(card.text ?? card.word))), []);
+    // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
+    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.items]);
+    assert.deepEqual(findDuplicates(cards.map(content)), []);
 });
+
+test('Quizkarten sind eindeutig lösbar', () => checkCards(card => {
+    if (card.items && findDuplicates(card.items).length) return 'ein Eintrag in items ist doppelt';
+    if (card.category === 'quizWerLuegt') {
+        if (!card.items.includes(card.wrong)) return 'wrong steht nicht in items';
+        if (!card.answer.startsWith(card.wrong)) return 'answer nennt nicht den Eintrag aus wrong';
+    }
+    if (card.category === 'quizStimmts' && !/^(Stimmt|Falsch)\./.test(card.answer)) return 'answer muss mit "Stimmt." oder "Falsch." beginnen';
+    if (card.category === 'quizJahr' && !/^\d{4}$/.test(card.answer)) return 'answer muss ein Jahr sein';
+    if (card.category === 'quizBuchstaben' && countLetters(card.word) >= 30) return 'das Wort hat 30 oder mehr Buchstaben';
+}));
+
+test('in einer Geschichte steht nur eine Frage, und zwar am Ende', () => checkCards(card => {
+    if (card.category !== 'quizBlamieren') return;
+    if (card.story.includes('?')) return 'in story steht eine Frage';
+    if (card.question.split('?').length !== 2 || !card.question.endsWith('?')) return 'question muss genau eine Frage sein';
+}));
 
 // Ein Tippfehler in der Kategorie führt sonst dazu, dass die Karte nie gezogen wird
 test('ID und Kategorie passen zur Datei', () => {
