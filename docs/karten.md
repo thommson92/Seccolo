@@ -29,7 +29,8 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
-| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote`, `imposter`, `quizWerLuegt` und `quizBlamieren` Pflicht und mindestens 3 |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote`, `imposter`, `handyMaexchen`, `quizWerLuegt` und `quizBlamieren` Pflicht und mindestens 3 |
+| `morePlayersFrom` | Optional. Ab dieser Spielerzahl wird eine Person mehr ausgelost, zum Beispiel ein zweiter Ratender |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
@@ -65,6 +66,14 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
+| `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
+| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 21 |
+| `handyBoeseSechs.json` | `handyBoeseSechs` | Würfelspiel, eine Karte genügt | 1 |
+| `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
+| `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
+| `handySkala.json` | `handySkala` | Skalen von 1 bis 10 | 29 |
+| `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 30 |
+| `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
 | `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 33 |
@@ -80,12 +89,23 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 28 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 26.12.2026: 1.022 Einträge. 21 Karten haben `needsSpace`.
+Stand 26.12.2026: 1.240 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
 - **Ein Format für alle Dateien:** `playersNeeded`, `multiStep`, `category` und `id` stehen in jeder Karte. Unbekannte Angaben meldet `npm test`.
 - **Imposter-Wörter** haben keinen `text`, sondern `word` und `topic`. Das Thema bekommt auch der Imposter zu sehen, es darf das Wort also nicht verraten.
+- **Handyspiele, Geheimauftrag und Falsche Antwort** haben statt `text` ebenfalls nur den Inhalt, die Regeln stehen in `js/phonegames.js`, `js/drawing.js` und `js/dice.js`:
+
+  | Kategorie | Angaben |
+  | --- | --- |
+  | `handyVerboten` | `word` und vier verbotene Wörter in `items` |
+  | `handySkala` | `low` für die 1, `high` für die 10, dazu `example` und `exampleNumber`. Optional `topic` als Überschrift |
+  | `handyWerBinIch` | `word` ist der Name, `topic` der Bereich, `status` ist „lebt“, „lebt nicht mehr“ oder „erfunden“. Alle Angaben zuletzt am 26.12.2026 geprüft, **bei einem Todesfall `status` ändern** |
+  | `handyMalen` | `word`, mit wenigen Strichen zu malen |
+  | `geheimauftrag` | `mission` |
+  | `falscheAntwort` | `items` mit allen Fragen, `itemsShown` mit der Anzahl pro Karte |
+
 - **Quizkarten** haben statt `text` nur den Inhalt, die Spielregeln stehen in `js/quiz.js`:
 
   | Kategorie | Angaben |

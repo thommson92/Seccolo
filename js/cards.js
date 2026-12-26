@@ -4,7 +4,8 @@
 export const CARD_FILES = [
     'activitiesAll.json', 'activitiesDouble.json', 'activitiesTripple.json',
     'activitySingle.json', 'allDrink.json', 'aufDieEins.json', 'categories.json', 'drinkRules.json',
-    'imposter.json', 'koffer.json', 'quizBlamieren.json', 'quizBuchstaben.json', 'quizJahr.json', 'quizSortieren.json',
+    'falscheAntwort.json', 'geheimauftrag.json', 'handyBoeseSechs.json', 'handyMaexchen.json', 'handyMalen.json',
+    'handySkala.json', 'handyVerboten.json', 'handyWerBinIch.json', 'imposter.json', 'koffer.json', 'quizBlamieren.json', 'quizBuchstaben.json', 'quizJahr.json', 'quizSortieren.json',
     'quizStimmts.json', 'quizWerLuegt.json', 'quizZocken.json', 'satzbildung.json', 'single.json', 'sprichwort.json',
     'tischkarten.json', 'vote.json'
 ];

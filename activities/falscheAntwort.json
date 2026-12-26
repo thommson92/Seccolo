@@ -1,0 +1,10 @@
+[
+    {
+        "items": ["Wie heißt du?", "Wie alt bist du?", "Wo wohnst du?", "Welche Haarfarbe hast du?", "Wie viele Geschwister hast du?", "Was machst du beruflich?", "In welchem Monat hast du Geburtstag?", "Wie viele Finger hast du?", "Hast du ein Auto?", "Wie heißt deine Mutter?", "Trägst du eine Brille?", "Kannst du schwimmen?", "Was ist dein Lieblingsessen?", "Welche Sprache sprichst du gerade?", "Welche Farbe hat Schnee?", "Wie viel ist 2 plus 2?", "Welches Tier macht Muh?", "Wie heißt die Hauptstadt von Deutschland?", "Wie viele Beine hat ein Hund?", "Welche Farbe hat eine Banane?", "Ist Wasser nass?", "Was kommt nach Dienstag?", "Wie viele Minuten hat eine Stunde?", "Wo wohnt der Papst?", "Ist die Erde eine Scheibe?", "Wer bringt die Ostereier?", "In welchem Monat ist Weihnachten?", "Können Fische fliegen?", "Welcher Wochentag ist heute?", "Was trinkst du gerade?", "Wer sitzt links von dir?", "Ist es draußen hell?", "Welche Farbe hat dein Oberteil?", "In welchem Jahr sind wir?", "Hast du heute schon getrunken?", "Magst du die Person rechts von dir?", "Welche Augenfarbe hast du?", "Wie heißt du mit Nachnamen?", "Bist du verheiratet?", "Hast du ein Haustier?", "Wo bist du geboren?", "Welches Tier macht Miau?", "Welche Farbe hat Gras?", "Wie viele Räder hat ein Fahrrad?", "Was ist das Gegenteil von heiß?", "Welche Jahreszeit haben wir?"],
+        "itemsShown": 5,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "falscheAntwort",
+        "id": "falscheAntwort1"
+    }
+]

@@ -1,0 +1,293 @@
+[
+    {
+        "topic": "Macke beim Partner",
+        "low": "Völlig harmlos",
+        "high": "Trennungsgrund",
+        "example": "Schnarchen",
+        "exampleNumber": 4,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala1"
+    },
+    {
+        "low": "Kein bisschen peinlich",
+        "high": "Extrem peinlich",
+        "example": "Die Chefin „Mama“ nennen",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala2"
+    },
+    {
+        "low": "Schlechtestes Essen gegen Kater",
+        "high": "Bestes Essen gegen Kater",
+        "example": "Döner",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala3"
+    },
+    {
+        "low": "Schlechtes erstes Date",
+        "high": "Perfektes erstes Date",
+        "example": "Fitnessstudio",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala4"
+    },
+    {
+        "low": "Völlig unsexy",
+        "high": "Extrem sexy",
+        "example": "Socken in Sandalen",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala5"
+    },
+    {
+        "low": "Ungefährlich",
+        "high": "Lebensgefährlich",
+        "example": "Motorrad fahren",
+        "exampleNumber": 6,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala6"
+    },
+    {
+        "low": "Billig",
+        "high": "Unbezahlbar",
+        "example": "Städtetrip nach Paris",
+        "exampleNumber": 5,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala7"
+    },
+    {
+        "low": "Braucht kein Mensch",
+        "high": "Unverzichtbar",
+        "example": "Spülmaschine",
+        "exampleNumber": 7,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala8"
+    },
+    {
+        "low": "Kleine Notlüge",
+        "high": "Unverzeihliche Lüge",
+        "example": "„Bin gleich da“",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala9"
+    },
+    {
+        "low": "Leichter Job",
+        "high": "Härtester Job der Welt",
+        "example": "Pflegekraft",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala10"
+    },
+    {
+        "low": "Schmeckt furchtbar",
+        "high": "Schmeckt göttlich",
+        "example": "Lakritze",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala11"
+    },
+    {
+        "low": "Schlechtes Geschenk",
+        "high": "Bestes Geschenk",
+        "example": "Duschgel",
+        "exampleNumber": 4,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala12"
+    },
+    {
+        "low": "Tut gar nicht weh",
+        "high": "Höllische Schmerzen",
+        "example": "Auf einen Legostein treten",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala13"
+    },
+    {
+        "low": "Schlechteste Superkraft",
+        "high": "Beste Superkraft",
+        "example": "Zeit anhalten",
+        "exampleNumber": 10,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala14"
+    },
+    {
+        "low": "Ruhiger Abend",
+        "high": "Eskalation",
+        "example": "Hausparty",
+        "exampleNumber": 6,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala15"
+    },
+    {
+        "low": "Völlig normal",
+        "high": "Sehr seltsam",
+        "example": "Mit Pflanzen reden",
+        "exampleNumber": 7,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala16"
+    },
+    {
+        "low": "Leise",
+        "high": "Ohrenbetäubend",
+        "example": "Staubsauger",
+        "exampleNumber": 5,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala17"
+    },
+    {
+        "low": "Längst out",
+        "high": "Gerade voll im Trend",
+        "example": "Selfie-Stick",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala18"
+    },
+    {
+        "low": "Schlechtestes Haustier",
+        "high": "Bestes Haustier",
+        "example": "Vogelspinne",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala19"
+    },
+    {
+        "low": "Schlechte Ausrede",
+        "high": "Perfekte Ausrede",
+        "example": "„Der Hund hat es gefressen“",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala20"
+    },
+    {
+        "low": "Entspannend",
+        "high": "Purer Stress",
+        "example": "Umzug",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala21"
+    },
+    {
+        "low": "Mag niemand",
+        "high": "Mag jeder",
+        "example": "Pommes",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala22"
+    },
+    {
+        "low": "Würde ich nie machen",
+        "high": "Bin sofort dabei",
+        "example": "Fallschirmsprung",
+        "exampleNumber": 4,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala23"
+    },
+    {
+        "low": "Überhaupt nicht eklig",
+        "high": "Extrem eklig",
+        "example": "Haare im Abfluss",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala24"
+    },
+    {
+        "low": "Kann jeder",
+        "high": "Kann fast niemand",
+        "example": "Handstand",
+        "exampleNumber": 5,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala25"
+    },
+    {
+        "low": "Schlechtestes Urlaubsziel",
+        "high": "Traumziel",
+        "example": "Malediven",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala26"
+    },
+    {
+        "low": "Nervt gar nicht",
+        "high": "Nervt extrem",
+        "example": "Laut telefonieren in der Bahn",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala27"
+    },
+    {
+        "low": "Völlig unromantisch",
+        "high": "Superromantisch",
+        "example": "Döner bei Kerzenschein",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala28"
+    },
+    {
+        "low": "Total kindisch",
+        "high": "Sehr erwachsen",
+        "example": "Kissenschlacht",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala29"
+    }
+]

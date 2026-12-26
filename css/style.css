@@ -60,6 +60,87 @@ footer {
     text-align: left;
 }
 
+/* Handyspiele */
+.countdown {
+    font-size: 4rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+.dice {
+    font-size: 5rem;
+    line-height: 1.2;
+}
+.choices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));
+    gap: 0.5rem;
+}
+.choices .btn {
+    padding-inline: 0.2rem;
+}
+#activityContainer .forehead {
+    font-size: clamp(2.5rem, 14vw, 6rem);
+    overflow-wrap: anywhere;
+}
+
+/* Zeichenfläche, liegt über der ganzen Seite. Beim Malen darf nichts scrollen oder zoomen */
+.drawing-open {
+    overflow: hidden;
+}
+.drawing-board {
+    position: fixed;
+    inset: 0;
+    z-index: 1080;
+    display: flex;
+    flex-direction: column;
+    background-color: #343a40;
+    color: white;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.drawing-board canvas {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    background-color: white;
+    touch-action: none;
+}
+.drawing-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.75rem;
+}
+.drawing-tool {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 2.5rem;
+    height: 2.5rem;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    background-color: #6c757d;
+    color: white;
+}
+.drawing-color {
+    border-radius: 50%;
+    border-color: #6c757d;
+}
+.drawing-tool.active {
+    border-color: white;
+}
+.drawing-dot {
+    border-radius: 50%;
+    background-color: white;
+}
+.drawing-result {
+    width: 100%;
+    border: 1px solid #6c757d;
+    border-radius: 8px;
+}
+
 /* Mattes Grün passend zur Kopfzeile, ersetzt das Blau von Bootstrap */
 :root {
     --seccolo-green: #8FBC8F;

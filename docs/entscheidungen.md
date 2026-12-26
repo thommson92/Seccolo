@@ -5,7 +5,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 26.12.2026 | Sieben Quizspiele mit 236 Karten, von Thomson einzeln ausgewählt, eigener Ablauf in `js/quiz.js` | Wunsch von Thomson. Quiz als eigene Kategorie neben den Trinkkarten |
-| 26.12.2026 | Vier Quizkarten pro Runde, dafür weniger Abstimmungen, Dreier-, Zweier- und Gruppenaufgaben. Die Runde bleibt bei 20 Karten | Thomson möchte mehr neue Spiele pro Runde und dafür weniger alte Karten |
+| 26.12.2026 | Pro Runde vier Quizspiele und vier Handyspiele, dafür weniger alte Karten. Die Runde bleibt bei 20 Karten und darf länger dauern | Entscheidung von Thomson. Mit der alten Verteilung wären nur etwa 3 von 20 Karten neu gewesen |
+| 26.12.2026 | Zwischen zwei Quiz- oder Handyspielen liegt immer eine kurze Karte | Lange Spiele direkt hintereinander bremsen die Runde |
+| 26.12.2026 | Sechs Handyspiele, Geheimauftrag und Falsche Antwort, Inhalte von Thomson einzeln ausgewählt | Wunsch von Thomson. Spiele, die ohne das Handy nicht gehen |
 | 25.12.2026 | Der Bildschirm bleibt während des ganzen Spiels an, nicht nur bei der Bombe | Wunsch von Thomson. Das Handy soll sich nicht sperren, während es herumgeht oder jemand es hochhält |
 | 25.12.2026 | Namen werden gleichmäßig ausgelost, höchstens eine Nennung Unterschied pro Runde | Wunsch von Thomson. Bei 8 Spielern wurde vorher in 37 % der Runden jemand nie genannt |
 | 25.12.2026 | Pro Runde Koffer oder Satzbildung und Bombe oder Imposter, dafür mehr „Alle, die …“ und Sprichwörter | Entscheidung von Thomson. Nicht jede Runde ist gleich zusammengesetzt |

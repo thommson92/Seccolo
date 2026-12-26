@@ -1,6 +1,6 @@
 // Stellt eine Runde zusammen. Greift nicht auf die Seite zu und ist deshalb testbar.
 
-const DRINK_RULE_DURATION = 5; // So viele Positionen später wird eine Trinkregel aufgehoben
+const FOLLOW_UP_DISTANCE = 5; // So viele Positionen später endet eine Trinkregel oder ein Geheimauftrag
 const MIN_CARDS_BETWEEN = 3; // So viele andere Karten liegen mindestens zwischen zwei derselben Kategorie
 const MAX_SHUFFLES = 5000; // Verhindert eine Endlosschleife, falls keine Mischung alle Regeln erfüllt
 
@@ -10,11 +10,19 @@ const EASY_START = ['allDrink', 'single', 'vote', 'allPlayerActivity', 'aufdieEi
 // Davon kommen nie drei direkt hintereinander
 const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 'sprichwort'];
 
-// Quizspiele. In jeder Runde kommen QUIZ_COUNT verschiedene davon mit je einer Karte vor.
+// Von den Quizspielen und den Handyspielen kommen in jeder Runde je so viele verschiedene vor
 const QUIZ_COUNT = 4;
-const QUIZ_CATEGORIES = [
+const PHONE_COUNT = 4;
+export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
+export const PHONE_CATEGORIES = [
+    'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
+];
+
+// Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
+const FOLLOW_UPS = { drinkRules: 'drinkRuleFinished', geheimauftrag: 'geheimauftragEnde' };
+const FIXED_CATEGORIES = Object.entries(FOLLOW_UPS).flat();
 
 // Mischt fair (Fisher-Yates) und lässt die übergebene Liste unverändert
 export function shuffle(items) {
@@ -26,10 +34,17 @@ export function shuffle(items) {
     return shuffled;
 }
 
-// Beim Abstand zählt die Bombe als Kategorie-Spiel, und alle Quizspiele zählen als dasselbe
-function spacingCategory({ category }) {
-    if (category === 'bombe') return 'categories';
-    return QUIZ_CATEGORIES.includes(category) ? 'quiz' : category;
+// Die Bombe ist auch ein Kategorie-Spiel und zählt beim Abstand als solches
+const spacingCategory = card => (card.category === 'bombe' ? 'categories' : card.category);
+
+function kindOf({ category }) {
+    if (QUIZ_CATEGORIES.includes(category)) return 'quiz';
+    return PHONE_CATEGORIES.includes(category) ? 'phone' : 'short';
+}
+
+// Quiz- und Handyspiele dauern länger, deshalb liegt zwischen ihnen immer eine kurze Karte
+export function hasLongCardsInARow(cards) {
+    return cards.some((card, i) => i > 0 && kindOf(card) !== 'short' && kindOf(cards[i - 1]) !== 'short');
 }
 
 export function hasSameCategoryWithin(cards, distance) {
@@ -46,8 +61,34 @@ export const hasEasyStart = cards => EASY_START.includes(cards[0].category);
 
 const isVaried = cards => !hasSameCategoryWithin(cards, MIN_CARDS_BETWEEN) && !hasThreeWordGamesInARow(cards);
 
+// Legt fest, an welcher Stelle welche Art Karte liegt: Quiz- und Handyspiele abwechselnd,
+// jeweils nach einer kurzen Karte. Welche Lücken sie füllen, ist Zufall.
+function createPattern(cards) {
+    const count = kind => cards.filter(card => kindOf(card) === kind).length;
+    const remaining = { quiz: count('quiz'), phone: count('phone') };
+    const longKinds = [];
+    let next = randomOf('quiz', 'phone');
+    while (remaining.quiz + remaining.phone > 0) {
+        if (remaining[next] > 0) {
+            longKinds.push(next);
+            remaining[next]--;
+        }
+        next = next === 'quiz' ? 'phone' : 'quiz';
+    }
+    const shortPositions = Array.from({ length: count('short') }, (_, i) => i);
+    const gaps = shuffle(shortPositions).slice(0, longKinds.length);
+    const pattern = shortPositions.flatMap(i => (gaps.includes(i) ? ['short', longKinds.shift()] : ['short']));
+    return [...pattern, ...longKinds];
+}
+
+// Mischt die Karten so, dass an jeder Stelle die Art aus dem Muster liegt
+function fillPattern(pattern, cards) {
+    const shuffled = shuffle(cards);
+    return pattern.map(kind => shuffled.splice(shuffled.findIndex(card => kindOf(card) === kind), 1)[0]);
+}
+
 // Mischt so lange neu, bis die Reihenfolge passt. Bei einer ganzen Runde klappt das im Schnitt nach
-// etwa 200 Versuchen, zu zweit nach etwa 400. Geht es nicht, zum Beispiel kurz vor Schluss, soll wenigstens keine Kategorie
+// höchstens etwa 5 Versuchen. Geht es nicht, zum Beispiel kurz vor Schluss, soll wenigstens keine Kategorie
 // zweimal direkt hintereinander kommen.
 function shuffleUntil(shuffleCards, isGood) {
     let shuffled;
@@ -82,11 +123,17 @@ function pickBombs(cards, count, playedIds) {
         .map(card => ({ ...card, category: 'bombe' }));
 }
 
-// Lost verschiedene Quizspiele aus, für die es passende Karten gibt
-function drawQuizCategories(cards, count) {
-    const available = QUIZ_CATEGORIES.filter(category => cards.some(card => card.category === category));
+// Lost verschiedene Spiele aus, für die es passende Karten gibt
+function drawGames(categories, cards, count) {
+    const available = categories.filter(category =>
+        cards.some(card => (category === 'bombe' ? card.bombText : card.category === category))
+    );
     return shuffle(available).slice(0, count);
 }
+
+// Manche Spiele losen in größeren Gruppen eine Person mehr aus
+export const playersOnCard = (card, playerCount) =>
+    card.playersNeeded + (playerCount >= (card.morePlayersFrom || Infinity) ? 1 : 0);
 
 // Lücken in Kartentexten wie "{kategorie}" und woher ihr Inhalt kommt
 const BLANKS = {
@@ -113,28 +160,31 @@ export function fillBlanks(card, cards, usedOptions) {
 const randomOf = (...options) => options[Math.floor(Math.random() * options.length)];
 
 // Wie viele Karten jeder Kategorie eine Runde enthält. Zusammen sind es immer 20,
-// dazu kommt die Karte, die die Trinkregel wieder aufhebt.
-function categoryCounts({ playerCount, tableMode, quizCategories }) {
+// dazu kommt die Karte, die die Trinkregel oder den Geheimauftrag beendet.
+// games sind die ausgelosten Quiz- und Handyspiele.
+function categoryCounts({ playerCount, tableMode, games }) {
     const counts = {
-        ...Object.fromEntries(quizCategories.map(category => [category, 1])),
-        allDrink: 2,
+        allDrink: 1,
         single: 2,
-        [randomOf('koffer', 'singlePlayerSatzbildung')]: 1,
         singlePlayerActivity: 2,
         aufdieEins: 1,
-        sprichwort: 2,
-        categories: 1,
-        [playerCount >= 3 ? randomOf('bombe', 'imposter') : 'bombe']: 1,
         allPlayerActivity: 1,
-        doublePlayerActivity: 2,
-        drinkRules: 1
+        doublePlayerActivity: 2
     };
+    const wordGames = shuffle(['koffer', 'singlePlayerSatzbildung', 'sprichwort', 'categories']).slice(0, 2);
+    for (const category of [...games, ...wordGames, randomOf(...Object.keys(FOLLOW_UPS))]) counts[category] = 1;
 
-    // Am Tisch ersetzen Tischkarten einen Teil der Einzelaufgaben und Trinkkarten
+    // Am Tisch ersetzen Tischkarten eine Einzelaufgabe und eine Trinkkarte
     if (tableMode) {
         counts.tableActivity = 2;
         counts.singlePlayerActivity--;
-        counts.allDrink--;
+        counts.single--;
+    }
+
+    // In jeder zweiten Runde ist eine der Einzelaufgaben "Falsche Antwort"
+    if (randomOf(true, false)) {
+        counts.falscheAntwort = 1;
+        counts.singlePlayerActivity--;
     }
 
     // Ab 3 Spielern ersetzen eine Aufgabe für drei und eine Abstimmung, für die es zu zweit
@@ -154,8 +204,8 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
-    const quizCategories = drawQuizCategories(cards, QUIZ_COUNT);
-    const { bombe = 0, drinkRules, ...regularCounts } = categoryCounts({ playerCount, tableMode, quizCategories });
+    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
+    const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
 
     // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
     const bombs = pickBombs(cards, bombe, playedIds);
@@ -164,23 +214,28 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
         cards.filter(card => card.category === category && !bombIds.includes(card.id)), count, playedIds
     );
 
-    const regularCards = Object.entries(regularCounts).flatMap(([category, count]) => draw(category, count));
-    const roundCards = [...bombs, ...regularCards];
-    const ordered = shuffleUntil(() => shuffle(roundCards), order => hasEasyStart(order) && isVaried(order));
-    return addDrinkRules(ordered, draw('drinkRules', drinkRules));
+    const drawnCards = Object.entries(counts).flatMap(([category, count]) => draw(category, count));
+    const isFixed = card => FIXED_CATEGORIES.includes(card.category);
+    const roundCards = [...bombs, ...drawnCards.filter(card => !isFixed(card))];
+    const ordered = shuffleUntil(
+        () => fillPattern(createPattern(roundCards), roundCards),
+        order => hasEasyStart(order) && isVaried(order)
+    );
+    return addFollowUps(ordered, drawnCards.filter(isFixed));
 }
 
-// Streut Trinkregeln ein, nie an erster Stelle, und hebt sie einige Karten später wieder auf
-function addDrinkRules(cards, drinkRules) {
-    const lastPosition = cards.length - DRINK_RULE_DURATION;
-    if (lastPosition < 1) return cards; // Zu wenige Karten, um eine Regel auch wieder zu beenden
+// Streut Trinkregel oder Geheimauftrag ein, nie an erster Stelle, und einige Karten später das Ende dazu
+function addFollowUps(cards, starts) {
+    const lastPosition = cards.length - FOLLOW_UP_DISTANCE;
+    if (lastPosition < 1) return cards; // Zu wenige Karten, um sie auch wieder zu beenden
 
     const round = [...cards];
-    for (const rule of drinkRules) {
+    for (const start of starts) {
         const position = 1 + Math.floor(Math.random() * lastPosition);
-        const ruleEnd = { ...rule, text: [rule.text[1]], category: 'drinkRuleFinished' };
-        round.splice(position, 0, rule);
-        round.splice(position + DRINK_RULE_DURATION, 0, ruleEnd);
+        const end = { ...start, category: FOLLOW_UPS[start.category] };
+        if (start.text) end.text = [start.text[1]];
+        round.splice(position, 0, start);
+        round.splice(position + FOLLOW_UP_DISTANCE, 0, end);
     }
     return round;
 }
@@ -188,13 +243,12 @@ function addDrinkRules(cards, drinkRules) {
 // Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt,
 // ein Eintrag je Karte pro Runde
 const TWO_PLAYER_SUBSTITUTES = {
-    imposter: ['bombe'],
     tripplePlayerActivity: ['single'],
     vote: ['doublePlayerActivity']
 };
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
-// gespielt und bleiben, ebenso Länge der Runde und Position der Trinkregeln.
+// gespielt und bleiben, ebenso Länge der Runde und Position von Trinkregel oder Geheimauftrag.
 export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
     const fits = card => playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
     const adapted = [...round];
@@ -211,10 +265,10 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         changed = true;
     }
 
-    // Ein Quizspiel durch ein anderes ersetzen, das in dieser Runde noch nicht vorkommt
-    function replaceQuiz(index) {
-        const unused = allCards.filter(card => fits(card) && !adapted.some(other => other.category === card.category));
-        const [category] = drawQuizCategories(unused, 1);
+    // Ein Quiz- oder Handyspiel durch ein anderes ersetzen, das in dieser Runde noch nicht vorkommt
+    function replaceGame(index, games) {
+        const unused = games.filter(category => !adapted.some(card => card.category === category));
+        const [category] = drawGames(unused, allCards.filter(fits), 1);
         if (category) replaceCard(index, category);
     }
 
@@ -223,8 +277,9 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     for (let i = nextIndex; i < adapted.length; i++) {
         const { category } = adapted[i];
         if (fits(adapted[i])) continue;
-        if (QUIZ_CATEGORIES.includes(category)) {
-            replaceQuiz(i);
+        const games = [QUIZ_CATEGORIES, PHONE_CATEGORIES].find(categories => categories.includes(category));
+        if (games) {
+            replaceGame(i, games);
             continue;
         }
         const substitutes = TWO_PLAYER_SUBSTITUTES[category] || [category];
@@ -233,8 +288,7 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         replaceCard(i, substitutes[position % substitutes.length]);
     }
 
-    // Ab 3 Spielern: Dreieraufgaben und Abstimmungen nachholen, soweit sie in der Runde fehlen.
-    // Imposter nicht, denn die Runde hat schon eine Bombe.
+    // Ab 3 Spielern: Dreieraufgaben und Abstimmungen nachholen, soweit sie in der Runde fehlen
     if (playerCount >= 3) {
         for (const category of ['tripplePlayerActivity', 'vote']) {
             const substitutes = TWO_PLAYER_SUBSTITUTES[category];
@@ -250,18 +304,18 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
 }
 
 // Mischt die kommenden Karten neu, falls ihre Reihenfolge nach einem Austausch nicht mehr passt.
-// Trinkregeln bleiben an ihrer Stelle, damit ihre Dauer stimmt.
+// Trinkregel und Geheimauftrag bleiben an ihrer Stelle, damit ihre Dauer stimmt.
 function reshuffleUpcoming(round, nextIndex) {
     // Die letzten gespielten Karten zählen beim Abstand mit
     const fromLastPlayed = cards => cards.slice(Math.max(0, nextIndex - MIN_CARDS_BETWEEN));
     if (isVaried(fromLastPlayed(round))) return round;
 
-    const isDrinkRule = card => card.category === 'drinkRules' || card.category === 'drinkRuleFinished';
-    const slots = round.map((_, i) => i).filter(i => i >= nextIndex && !isDrinkRule(round[i]));
+    const slots = round.map((_, i) => i).filter(i => i >= nextIndex && !FIXED_CATEGORIES.includes(round[i].category));
     const upcoming = slots.map(i => round[i]);
+    const pattern = upcoming.map(kindOf);
     return shuffleUntil(() => {
         const result = [...round];
-        shuffle(upcoming).forEach((card, i) => { result[slots[i]] = card; });
+        fillPattern(pattern, upcoming).forEach((card, i) => { result[slots[i]] = card; });
         return result;
     }, result => isVaried(fromLastPlayed(result)));
 }
