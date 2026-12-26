@@ -1,9 +1,6 @@
 // Bausteine für die Anzeige. Texte immer nur als reinen Text einfügen, nie per innerHTML:
 // Spielernamen kommen aus der URL und könnten sonst fremdes HTML oder JavaScript einschleusen.
 
-// Hinweis für Spiele, bei denen jemand Drittes vorliest
-export const READER_HINT = 'Eine andere Person liest vor, nur sie schaut aufs Handy.';
-
 // Ersetzt den bisherigen Inhalt durch eine Überschrift
 export function showText(container, text) {
     const heading = document.createElement('h3');
