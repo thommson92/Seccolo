@@ -6,7 +6,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 
 ## So läuft ein Spiel
 
-1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu.
+1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu. Unter „Was spielt ihr?“ lässt sich statt der bunten Mischung ein einzelnes Spiel wählen, zum Beispiel fünfmal Imposter hintereinander.
 2. Namen eingeben. Jeder Name darf nur einmal vorkommen.
 3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
@@ -32,12 +32,13 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 
 | Pfad | Inhalt |
 | --- | --- |
-| `index.html`, `js/index.js` | Startseite: Spielerzahl und Spielort wählen, Karten vorab laden |
+| `index.html`, `js/index.js` | Startseite: Spielerzahl, Spielort und Spiel wählen, Karten vorab laden |
 | `html/player.html`, `js/player.js` | Namen eingeben und prüfen |
 | `html/game.html`, `js/game.js` | Karten anzeigen und Runde steuern |
 | `js/playerlist.js` | Dialog „Spieler ändern“ während des Spiels |
 | `js/cards.js` | Kartendateien laden und merken |
 | `js/deck.js` | Runde zusammenstellen: Karten ziehen und mischen |
+| `js/games.js` | Einzeln wählbare Spiele und ihr Rundenaufbau |
 | `js/minigames.js` | Bombe, Imposter und die Liste aller Spielarten mit eigenem Ablauf |
 | `js/phonegames.js` | Tabu, Geheime Zahl, Wer bin ich?, Geheimauftrag und Falsche Antwort |
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |

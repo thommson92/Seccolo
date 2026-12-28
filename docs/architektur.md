@@ -6,15 +6,15 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `activities`, Spielerzahl und Spielort als `?players=4&mode=tisch` (oder `mode=platz`) |
-| 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch` |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `activities`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter&count=5`. Bei einer gemischten Runde ist `game` leer |
+| 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` und `count` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `sessionStorage` unter `playedIds` |
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
 Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Beenden“ oder einem Neuladen mitten in der Runde.
 
-Spielerzahl und Spielort merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
+Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
 Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
@@ -46,6 +46,14 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 - Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
 
 `addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 31 Karten.
+
+## Einzelne Spiele
+
+Statt einer gemischten Runde lässt sich auf der Startseite ein einzelnes Spiel wählen, zum Beispiel fünfmal Imposter. Die Liste `GAME_GROUPS` steht in `js/games.js`, ihre Kennungen (`id`) stehen im Link. Die Regeln für gemischte Runden (Verteilung, leichter Einstieg, Abstände) gelten hier nicht, `needsSpace` und `minPlayers` schon.
+
+- **Aufbau:** `createGameRound()` zieht `count` Karten (1 bis 20) der Kategorien des Spiels, zuerst ungespielte. „Quiz gemischt“ und „Handyspiele gemischt“ gehen ihre Kategorien reihum durch. Hat ein Spiel zu wenige Karten, zum Beispiel Mäxchen mit einer, kommen sie mehrmals.
+- **Spielerzahl:** `minPlayers` im Spiel ist die kleinste erlaubte Zahl. Der Regler auf der Startseite beginnt dort, und der Dialog „Spieler ändern“ lässt nicht weniger zu. `adaptGameRound()` tauscht kommende Karten, die nicht mehr passen, gegen andere desselben Spiels.
+- **Nicht einzeln wählbar:** Trinkregeln und Geheimauftrag, weil sie andere Karten dazwischen brauchen, und die einfachen Trinkkarten (`single`).
 
 ## So wird eine Karte angezeigt
 
@@ -96,7 +104,7 @@ Knöpfe innerhalb einer Karte immer mit `addButton()` oder `addChoices()` aus `j
 
 ## Spieler während des Spiels ändern
 
-Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
+Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler, bei einzelnen Spielen teils mindestens 3. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
 
 - **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
 - **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.

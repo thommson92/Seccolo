@@ -1,0 +1,83 @@
+// Prüft die einzeln wählbaren Spiele aus js/games.js. Starten mit: npm test
+
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { fitsPlayers, mergePlayedIds } from '../js/deck.js';
+import { adaptGameRound, createGameRound, GAME_GROUPS, readGame } from '../js/games.js';
+import { loadAllCards } from './helpers.js';
+
+const cards = await loadAllCards();
+const ALL_GAMES = GAME_GROUPS.flatMap(group => group.games);
+const gameFor = (id, count) => readGame(new URLSearchParams({ game: id, count }));
+
+function forManyRounds(check) {
+    for (const { id } of ALL_GAMES) {
+        const game = gameFor(id, 20);
+        for (const playerCount of [game.minPlayers, 3, 12]) {
+            for (const tableMode of [false, true]) {
+                const settings = { playerCount, tableMode };
+                for (let i = 0; i < 20; i++) check(createGameRound(cards, game, settings), game, settings);
+            }
+        }
+    }
+}
+
+test('jedes Spiel hat eine eigene Kennung', () => {
+    assert.equal(new Set(ALL_GAMES.map(game => game.id)).size, ALL_GAMES.length);
+});
+
+test('der Link bestimmt Spiel und Anzahl, Ungültiges wird abgefangen', () => {
+    assert.equal(gameFor('imposter', 5).count, 5);
+    assert.equal(gameFor('imposter', 'abc').count, 5);
+    assert.equal(gameFor('imposter', 9999).count, 20);
+    assert.equal(gameFor('imposter', -3).count, 1);
+    assert.equal(gameFor('gibtsnicht', 5), null);
+    assert.equal(readGame(new URLSearchParams()), null);
+});
+
+test('schon mit der kleinsten Spielerzahl ist jede Runde vollständig, alle Karten passen', () => {
+    forManyRounds((round, game, { playerCount, tableMode }) => {
+        assert.equal(round.length, 20, game.id);
+        for (const card of round) {
+            assert.ok(game.categories.includes(card.category), `${game.id}: ${card.id}`);
+            assert.ok(fitsPlayers(card, playerCount), card.id);
+            if (tableMode) assert.ok(!card.needsSpace, card.id);
+        }
+    });
+});
+
+test('Karten wiederholen sich nur, wenn es zu wenige verschiedene gibt', () => forManyRounds((round, game) => {
+    const ids = round.map(card => card.id);
+    const isSingleCard = card => cards.filter(other => other.category === card.category).length === 1;
+    const repeated = round.filter((card, i) => ids.indexOf(card.id) !== i && !isSingleCard(card));
+    assert.deepEqual(repeated.map(card => card.id), [], game.id);
+}));
+
+test('in der nächsten Runde kommen zuerst neue Karten', () => {
+    const settings = { playerCount: 5 };
+    const first = createGameRound(cards, gameFor('imposter', 20), settings);
+    const playedIds = mergePlayedIds(first, []);
+    const second = createGameRound(cards, gameFor('imposter', 20), { ...settings, playedIds });
+    assert.ok(second.every(card => !playedIds.includes(card.id)));
+});
+
+test('gemischte Spiele wechseln sich ab', () => forManyRounds((round, game) => {
+    if (game.categories.length === 1) return;
+    assert.ok(round.every((card, i) => i === 0 || card.category !== round[i - 1].category), game.id);
+}));
+
+test('nach einem Wechsel der Spielerzahl passen die kommenden Karten, gespielte bleiben', () => {
+    for (const { id } of ALL_GAMES) {
+        const game = gameFor(id, 20);
+        for (let i = 0; i < 50; i++) {
+            const round = createGameRound(cards, game, { playerCount: 5 });
+            const adapted = adaptGameRound(round, 7, cards, game, { playerCount: game.minPlayers });
+            assert.equal(adapted.length, 20);
+            assert.deepEqual(adapted.slice(0, 7), round.slice(0, 7));
+            for (const card of adapted.slice(7)) {
+                assert.ok(game.categories.includes(card.category), `${id}: ${card.id}`);
+                assert.ok(fitsPlayers(card, game.minPlayers), `${id}: ${card.id}`);
+            }
+        }
+    }
+});

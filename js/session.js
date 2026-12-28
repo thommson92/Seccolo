@@ -14,5 +14,5 @@ export const playedIds = createStored('playedIds', []);
 // Inhalte, die schon in einer Textlücke wie "{kategorie}" standen
 export const usedOptions = createStored('usedOptions', []);
 
-// Spielerzahl und Spielort von der Startseite: { players: '4', mode: 'tisch' }, vor dem ersten „Weiter“ null
+// Einstellungen der Startseite: { players: '4', mode: 'tisch', game: 'imposter', count: '5' }, vor dem ersten „Weiter“ null
 export const settings = createStored('settings', null);

@@ -18,18 +18,39 @@
     <main class="page-content">
         <form id="startForm" action="./html/player.html" method="get" autocomplete="off">
             <!-- Schieberegler für Spieleranzahl -->
-            <div class="text-center mb-4">
+            <div class="text-center mb-3">
                 <label for="playerRange">Wie viele seid ihr?</label>
                 <p id="playerCount" class="player-count">2 Spieler</p>
                 <input type="range" class="form-range" id="playerRange" name="players" min="2" max="12" value="2">
             </div>
 
             <p class="text-center mb-2">Wo spielt ihr?</p>
-            <div class="btn-group w-100 mb-4" role="group" aria-label="Wo spielt ihr?">
+            <div class="btn-group w-100 mb-3" role="group" aria-label="Wo spielt ihr?">
                 <input type="radio" class="btn-check" name="mode" id="modeRoom" value="platz" checked>
                 <label class="btn btn-outline-primary" for="modeRoom">Mit Platz</label>
                 <input type="radio" class="btn-check" name="mode" id="modeTable" value="tisch">
                 <label class="btn btn-outline-primary" for="modeTable">Am Tisch</label>
+            </div>
+
+            <div class="text-center mb-4">
+                <label for="gameSelect" class="mb-2">Was spielt ihr?</label>
+                <select id="gameSelect" name="game" class="form-select">
+                    <option value="">Bunt gemischt</option>
+                    <!-- Die einzelnen Spiele ergänzt js/index.js -->
+                </select>
+            </div>
+            <div id="countSection" class="d-none">
+                <p class="text-center mb-2">Wie oft hintereinander?</p>
+                <div class="btn-group w-100 mb-4" role="group" aria-label="Wie oft hintereinander?">
+                    <input type="radio" class="btn-check" name="count" id="count3" value="3">
+                    <label class="btn btn-outline-primary" for="count3">3-mal</label>
+                    <input type="radio" class="btn-check" name="count" id="count5" value="5" checked>
+                    <label class="btn btn-outline-primary" for="count5">5-mal</label>
+                    <input type="radio" class="btn-check" name="count" id="count10" value="10">
+                    <label class="btn btn-outline-primary" for="count10">10-mal</label>
+                    <input type="radio" class="btn-check" name="count" id="count20" value="20">
+                    <label class="btn btn-outline-primary" for="count20">20-mal</label>
+                </div>
             </div>
             <button type="submit" class="btn btn-main w-100">Weiter</button>
         </form>

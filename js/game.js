@@ -4,6 +4,7 @@ import { getCards } from './cards.js';
 import {
     adaptRound, createRound, drawCards, fillBlanks, mergePlayedIds, pickPlayers, playersOnCard, replacePlaceholders
 } from './deck.js';
+import { adaptGameRound, createGameRound, readGame } from './games.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
 import { addThumbs, showText } from './view.js';
@@ -16,6 +17,8 @@ urlParams.forEach((value, key) => {
     if (key.startsWith('player')) players.push(value);
 });
 const tableMode = urlParams.get('mode') === 'tisch';
+const game = readGame(urlParams); // Das einzeln gewählte Spiel, null bei einer gemischten Runde
+export const minPlayers = game ? game.minPlayers : 2;
 let playedIds = session.playedIds.load();
 
 const activityContainer = document.getElementById('activityContainer');
@@ -133,6 +136,10 @@ function gameUrl() {
     const params = new URLSearchParams();
     players.forEach((player, index) => params.append(`player${index + 1}`, player));
     if (tableMode) params.append('mode', 'tisch');
+    if (game) {
+        params.append('game', game.id);
+        params.append('count', game.count);
+    }
     return `game.html?${params}`;
 }
 
@@ -140,11 +147,11 @@ function gameUrl() {
 // damit die Änderung auch ein Neuladen der Seite übersteht
 function applyPlayerChange() {
     // Bei currentStep 1 ist die sichtbare Karte noch nicht zu Ende
-    round = adaptRound(round, currentIndex + currentStep, allCards, {
-        playerCount: players.length,
-        tableMode,
-        playedIds
-    });
+    const nextIndex = currentIndex + currentStep;
+    const settings = { playerCount: players.length, tableMode, playedIds };
+    round = game
+        ? adaptGameRound(round, nextIndex, allCards, game, settings)
+        : adaptRound(round, nextIndex, allCards, settings);
     history.replaceState(null, '', gameUrl());
 }
 
@@ -283,7 +290,8 @@ async function startGame() {
         return;
     }
 
-    round = createRound(allCards, { playerCount: players.length, tableMode, playedIds });
+    const settings = { playerCount: players.length, tableMode, playedIds };
+    round = game ? createGameRound(allCards, game, settings) : createRound(allCards, settings);
     nextButton.addEventListener('click', goForward);
     previousButton.addEventListener('click', goBack);
     playersButton.disabled = false;
