@@ -271,6 +271,10 @@
     grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));
     gap: 0.5rem;
 }
+/* Alle fünf Einsätze passen auch auf kleinen Handys in eine Reihe */
+.stakes {
+    grid-template-columns: repeat(5, 1fr);
+}
 .choices .btn {
     padding-inline: 0.2rem;
 }

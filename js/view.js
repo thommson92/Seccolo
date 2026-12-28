@@ -42,9 +42,9 @@ export function addThumbs(container, [up, down]) {
 }
 
 // Mehrere Knöpfe nebeneinander, von denen einer gewählt wird
-export function addChoices(container, choices, onChoose) {
+export function addChoices(container, choices, onChoose, className = '') {
     const grid = document.createElement('div');
-    grid.className = 'card-action choices';
+    grid.className = `card-action choices ${className}`;
     for (const { label, value } of choices) {
         const button = document.createElement('button');
         button.type = 'button';

@@ -1,8 +1,13 @@
 [
     {
         "topic": "Fußball",
-        "question": "Wer schoss im WM-Finale 2014 das Siegtor?",
-        "answer": "Mario Götze",
+        "questions": [
+            { "question": "Wie viele Spieler einer Mannschaft stehen beim Anpfiff auf dem Platz?", "answer": "11" },
+            { "question": "Wer schoss im WM-Finale 2014 das Siegtor?", "answer": "Mario Götze" },
+            { "question": "Welches Land wurde 2018 in Russland Weltmeister der Männer?", "answer": "Frankreich" },
+            { "question": "In welcher Stadt gewann Deutschland 1990 das WM-Finale?", "answer": "Rom" },
+            { "question": "Wer schoss im WM-Finale 1954 das Siegtor zum 3:2 für Deutschland?", "answer": "Helmut Rahn" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -10,8 +15,13 @@
     },
     {
         "topic": "Bier",
-        "question": "Welche Pflanze macht das Bier bitter?",
-        "answer": "Hopfen",
+        "questions": [
+            { "question": "In welcher Stadt findet das größte Oktoberfest der Welt statt?", "answer": "München" },
+            { "question": "Welche Pflanze macht das Bier bitter?", "answer": "Hopfen" },
+            { "question": "Aus welcher Stadt kommt die Biermarke Guinness?", "answer": "Dublin" },
+            { "question": "Welche drei Zutaten erlaubte das bayerische Reinheitsgebot ursprünglich für Bier?", "answer": "Wasser, Gerste und Hopfen. Malz statt Gerste zählt auch" },
+            { "question": "Welche deutsche Stadt ist für ihr Rauchbier bekannt?", "answer": "Bamberg" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -19,8 +29,13 @@
     },
     {
         "topic": "Cocktails",
-        "question": "Welche Spirituose gehört in einen Moscow Mule?",
-        "answer": "Wodka",
+        "questions": [
+            { "question": "Welche Frucht gehört neben Kokos in eine Piña Colada?", "answer": "Ananas" },
+            { "question": "Welche Spirituose gehört in einen Mojito?", "answer": "Rum" },
+            { "question": "Welche Spirituose gehört in einen Moscow Mule?", "answer": "Wodka" },
+            { "question": "Welche Spirituose gehört in einen Caipirinha?", "answer": "Cachaça. Zuckerrohrschnaps zählt auch" },
+            { "question": "Aus welchen drei Zutaten besteht ein klassischer Negroni?", "answer": "Gin, Campari und roter Wermut" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -28,8 +43,13 @@
     },
     {
         "topic": "Wein",
-        "question": "Aus welchem Land kommt der Rioja?",
-        "answer": "Spanien",
+        "questions": [
+            { "question": "Wie heißt der heiße, gewürzte Wein auf dem Weihnachtsmarkt?", "answer": "Glühwein" },
+            { "question": "Aus welchem Land kommt der Prosecco?", "answer": "Italien" },
+            { "question": "Aus welchem Land kommt der Rioja?", "answer": "Spanien" },
+            { "question": "Welche Rebsorte wird in Deutschland am meisten angebaut?", "answer": "Riesling" },
+            { "question": "Wie heißen die Gerbstoffe, durch die sich der Mund nach einem Schluck Rotwein trocken anfühlt?", "answer": "Tannine" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -37,8 +57,13 @@
     },
     {
         "topic": "Erdkunde",
-        "question": "Wie heißt die Hauptstadt von Australien?",
-        "answer": "Canberra",
+        "questions": [
+            { "question": "Auf welchem Kontinent liegt Kenia?", "answer": "Afrika" },
+            { "question": "Wie heißt die Hauptstadt von Portugal?", "answer": "Lissabon" },
+            { "question": "Wie heißt die Hauptstadt von Australien?", "answer": "Canberra" },
+            { "question": "Wie heißt der tiefste See der Welt?", "answer": "Baikalsee" },
+            { "question": "Wie heißt die Hauptstadt der Mongolei?", "answer": "Ulaanbaatar. Ulan-Bator zählt auch" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -46,8 +71,13 @@
     },
     {
         "topic": "Flaggen",
-        "question": "Welches Land hat als einziges eine Flagge, die nicht viereckig ist?",
-        "answer": "Nepal",
+        "questions": [
+            { "question": "Welches Land hat ein rotes Ahornblatt auf der Flagge?", "answer": "Kanada" },
+            { "question": "Wie viele Sterne hat die Flagge der USA?", "answer": "50" },
+            { "question": "Wie viele Sterne hat die Flagge der Europäischen Union?", "answer": "12" },
+            { "question": "Welches Land hat als einziges eine Flagge, die nicht viereckig ist?", "answer": "Nepal" },
+            { "question": "Welcher Baum ist auf der Flagge des Libanon zu sehen?", "answer": "Zeder" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -55,8 +85,13 @@
     },
     {
         "topic": "Geld",
-        "question": "Mit welcher Währung bezahlt man in Japan?",
-        "answer": "Yen",
+        "questions": [
+            { "question": "Mit welcher Währung bezahlt man in Großbritannien?", "answer": "Pfund" },
+            { "question": "Mit welcher Währung bezahlt man in Japan?", "answer": "Yen" },
+            { "question": "Welche Farbe hat der 50-Euro-Schein?", "answer": "Orange" },
+            { "question": "Welches Bauwerk ist auf den deutschen 10-, 20- und 50-Cent-Münzen zu sehen?", "answer": "Brandenburger Tor" },
+            { "question": "Mit welcher Währung bezahlt man in Südafrika?", "answer": "Rand" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -64,8 +99,13 @@
     },
     {
         "topic": "Tiere",
-        "question": "Wie heißt das männliche Schwein?",
-        "answer": "Eber",
+        "questions": [
+            { "question": "Welches ist das größte Landtier der Welt?", "answer": "Elefant" },
+            { "question": "Wie heißt das männliche Schwein?", "answer": "Eber" },
+            { "question": "Welche Säugetiere können als einzige richtig fliegen?", "answer": "Fledermäuse. Flughunde zählen auch" },
+            { "question": "Wie heißt das männliche Kaninchen?", "answer": "Rammler" },
+            { "question": "Wie heißt das Fohlen eines Pferdehengsts und einer Eselstute?", "answer": "Maulesel. Ein Maultier hat eine Pferdestute als Mutter" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -73,8 +113,13 @@
     },
     {
         "topic": "Der menschliche Körper",
-        "question": "Was ist das größte Organ des Menschen?",
-        "answer": "Die Haut",
+        "questions": [
+            { "question": "Welches Organ pumpt das Blut durch den Körper?", "answer": "Das Herz" },
+            { "question": "Was ist das größte Organ des Menschen?", "answer": "Die Haut" },
+            { "question": "Wie heißt der längste Knochen des Menschen?", "answer": "Oberschenkelknochen" },
+            { "question": "Welches Organ stellt Insulin her?", "answer": "Bauchspeicheldrüse" },
+            { "question": "Wie heißt der kleinste Knochen des Menschen?", "answer": "Steigbügel. Er sitzt im Ohr" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -82,8 +127,13 @@
     },
     {
         "topic": "Weltraum",
-        "question": "Wie heißt der größte Planet im Sonnensystem?",
-        "answer": "Jupiter",
+        "questions": [
+            { "question": "Welcher Planet wird auch der Rote Planet genannt?", "answer": "Mars" },
+            { "question": "Wie heißt der größte Planet im Sonnensystem?", "answer": "Jupiter" },
+            { "question": "Wer war der erste Mensch im Weltall?", "answer": "Juri Gagarin" },
+            { "question": "Wie lange braucht das Licht ungefähr von der Sonne zur Erde?", "answer": "Etwa 8 Minuten" },
+            { "question": "Wie hieß der erste Deutsche im Weltall?", "answer": "Sigmund Jähn" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -91,8 +141,13 @@
     },
     {
         "topic": "Deutsche Geschichte",
-        "question": "Wer war der erste Bundeskanzler?",
-        "answer": "Konrad Adenauer",
+        "questions": [
+            { "question": "Welche Stadt war bis 1989 durch eine Mauer geteilt?", "answer": "Berlin" },
+            { "question": "Wie wurde der Geheimdienst der DDR kurz genannt?", "answer": "Stasi" },
+            { "question": "Wer war der erste Bundeskanzler?", "answer": "Konrad Adenauer" },
+            { "question": "Wie hieß der letzte deutsche Kaiser?", "answer": "Wilhelm II." },
+            { "question": "In welchem Schloss wurde 1871 das Deutsche Kaiserreich ausgerufen?", "answer": "Schloss Versailles" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -100,8 +155,13 @@
     },
     {
         "topic": "Politik",
-        "question": "Für wie viele Jahre wird der Bundespräsident gewählt?",
-        "answer": "5",
+        "questions": [
+            { "question": "Wie heißt das deutsche Parlament, das im Berliner Reichstagsgebäude sitzt?", "answer": "Bundestag" },
+            { "question": "Wie viele Bundesländer hat Deutschland?", "answer": "16" },
+            { "question": "Wie viel Prozent der Zweitstimmen braucht eine Partei normalerweise, um in den Bundestag zu kommen?", "answer": "5 Prozent" },
+            { "question": "Für wie viele Jahre wird der Bundespräsident gewählt?", "answer": "5" },
+            { "question": "Wie heißt die Versammlung, die den Bundespräsidenten wählt?", "answer": "Bundesversammlung" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -109,8 +169,13 @@
     },
     {
         "topic": "Kunst",
-        "question": "Wer malte die „Mona Lisa“?",
-        "answer": "Leonardo da Vinci",
+        "questions": [
+            { "question": "Wer malte die „Mona Lisa“?", "answer": "Leonardo da Vinci" },
+            { "question": "Welcher Maler schnitt sich ein Ohr ab?", "answer": "Vincent van Gogh" },
+            { "question": "Wer malte „Der Schrei“?", "answer": "Edvard Munch" },
+            { "question": "Wer malte die zerfließenden Uhren?", "answer": "Salvador Dalí" },
+            { "question": "Wer malte „Das Mädchen mit dem Perlenohrgehänge“?", "answer": "Jan Vermeer" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -118,8 +183,13 @@
     },
     {
         "topic": "Bücher",
-        "question": "Wer schrieb „Faust“?",
-        "answer": "Johann Wolfgang von Goethe",
+        "questions": [
+            { "question": "Wer schrieb die „Harry Potter“-Bücher?", "answer": "J. K. Rowling" },
+            { "question": "Wer schrieb „Faust“?", "answer": "Johann Wolfgang von Goethe" },
+            { "question": "Wer schrieb den Roman „1984“?", "answer": "George Orwell" },
+            { "question": "Wer schrieb „Die Verwandlung“, in der ein Mann als Ungeziefer aufwacht?", "answer": "Franz Kafka" },
+            { "question": "Wer schrieb „Die Blechtrommel“?", "answer": "Günter Grass" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -127,8 +197,13 @@
     },
     {
         "topic": "Religion",
-        "question": "Wie viele Apostel hatte Jesus?",
-        "answer": "12",
+        "questions": [
+            { "question": "Wie heißt das heilige Buch des Islam?", "answer": "Koran" },
+            { "question": "Wie viele Apostel hatte Jesus?", "answer": "12" },
+            { "question": "Wie heißt das Gotteshaus im Judentum?", "answer": "Synagoge" },
+            { "question": "Wie heißt das jüdische Lichterfest?", "answer": "Chanukka" },
+            { "question": "Auf welchem Berg bekam Mose laut Bibel die Zehn Gebote?", "answer": "Sinai. Horeb zählt auch" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -136,8 +211,13 @@
     },
     {
         "topic": "Griechische Götter",
-        "question": "Wie heißt der Gott des Weines?",
-        "answer": "Dionysos",
+        "questions": [
+            { "question": "Wie heißt der oberste Gott der Griechen?", "answer": "Zeus" },
+            { "question": "Wie heißt der Gott des Meeres?", "answer": "Poseidon" },
+            { "question": "Wie heißt die Göttin der Liebe?", "answer": "Aphrodite" },
+            { "question": "Wie heißt der Gott des Weines?", "answer": "Dionysos" },
+            { "question": "Wie heißt die Göttin der Jagd?", "answer": "Artemis" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -145,8 +225,13 @@
     },
     {
         "topic": "Märchen",
-        "question": "Wer spinnt im Märchen Stroh zu Gold?",
-        "answer": "Rumpelstilzchen",
+        "questions": [
+            { "question": "Bei wie vielen Zwergen wohnt Schneewittchen?", "answer": "7" },
+            { "question": "Wer spinnt im Märchen Stroh zu Gold?", "answer": "Rumpelstilzchen" },
+            { "question": "Welche vier Tiere sind die Bremer Stadtmusikanten?", "answer": "Esel, Hund, Katze und Hahn" },
+            { "question": "Wie viele der sieben Geißlein frisst der Wolf?", "answer": "6. Das jüngste versteckt sich im Uhrenkasten" },
+            { "question": "Mit welchen zwei Dingen will die böse Königin Schneewittchen töten, bevor sie es mit dem Apfel versucht?", "answer": "Schnürriemen und Kamm. Gürtel oder Mieder zählt auch" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -154,8 +239,13 @@
     },
     {
         "topic": "Hollywood",
-        "question": "Wer spielte Jack in „Titanic“?",
-        "answer": "Leonardo DiCaprio",
+        "questions": [
+            { "question": "In welcher Stadt liegt Hollywood?", "answer": "Los Angeles" },
+            { "question": "Wer spielte Jack in „Titanic“?", "answer": "Leonardo DiCaprio" },
+            { "question": "Wer spielte die Hauptrolle in „Forrest Gump“?", "answer": "Tom Hanks" },
+            { "question": "Wer führte Regie bei „Pulp Fiction“?", "answer": "Quentin Tarantino" },
+            { "question": "Wer spielte Hannibal Lecter in „Das Schweigen der Lämmer“?", "answer": "Anthony Hopkins" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -163,8 +253,13 @@
     },
     {
         "topic": "Serien",
-        "question": "Welches Fach unterrichtet Walter White in „Breaking Bad“?",
-        "answer": "Chemie",
+        "questions": [
+            { "question": "Wie heißt die gelbe Zeichentrickfamilie aus Springfield?", "answer": "Die Simpsons" },
+            { "question": "Welches Fach unterrichtet Walter White in „Breaking Bad“?", "answer": "Chemie" },
+            { "question": "In welcher spanischen Serie tragen die Räuber rote Overalls und Dalí-Masken?", "answer": "Haus des Geldes" },
+            { "question": "Wie heißt das Café, in dem sich die Clique in „Friends“ trifft?", "answer": "Central Perk" },
+            { "question": "In welcher Stadt spielt „Breaking Bad“?", "answer": "Albuquerque" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -172,8 +267,13 @@
     },
     {
         "topic": "Disney",
-        "question": "Wie heißt der böse Onkel in „Der König der Löwen“?",
-        "answer": "Scar",
+        "questions": [
+            { "question": "Wie heißt der kleine Clownfisch, den sein Vater im ganzen Meer sucht?", "answer": "Nemo" },
+            { "question": "Wie heißt der Schneemann in „Die Eiskönigin“?", "answer": "Olaf" },
+            { "question": "Wie heißt der böse Onkel in „Der König der Löwen“?", "answer": "Scar" },
+            { "question": "Wie heißt das Königreich von Elsa und Anna in „Die Eiskönigin“?", "answer": "Arendelle" },
+            { "question": "Welches Märchen war 1937 der erste lange Zeichentrickfilm von Disney?", "answer": "Schneewittchen und die sieben Zwerge" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -181,8 +281,13 @@
     },
     {
         "topic": "Harry Potter",
-        "question": "Wie heißt der Hauself der Familie Malfoy?",
-        "answer": "Dobby",
+        "questions": [
+            { "question": "Von welchem Gleis fährt der Zug nach Hogwarts ab?", "answer": "Gleis 9¾" },
+            { "question": "Wie heißt Harrys Eule?", "answer": "Hedwig" },
+            { "question": "Wie heißt der Hauself der Familie Malfoy?", "answer": "Dobby" },
+            { "question": "Welche Tiergestalt hat Harrys Patronus?", "answer": "Hirsch" },
+            { "question": "Wie heißt Lord Voldemort in der deutschen Ausgabe mit vollem bürgerlichen Namen?", "answer": "Tom Vorlost Riddle" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -190,8 +295,13 @@
     },
     {
         "topic": "Rockmusik",
-        "question": "Von welcher Band ist „Bohemian Rhapsody“?",
-        "answer": "Queen",
+        "questions": [
+            { "question": "Von welcher Band ist „Bohemian Rhapsody“?", "answer": "Queen" },
+            { "question": "Von welcher Band ist „Smells Like Teen Spirit“?", "answer": "Nirvana" },
+            { "question": "Aus welchem Land kommt die Band AC/DC?", "answer": "Australien" },
+            { "question": "Von welcher Band ist „Smoke on the Water“?", "answer": "Deep Purple" },
+            { "question": "Von welcher Band ist „Stairway to Heaven“?", "answer": "Led Zeppelin" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -199,8 +309,13 @@
     },
     {
         "topic": "Schlager",
-        "question": "Wer singt „Atemlos durch die Nacht“?",
-        "answer": "Helene Fischer",
+        "questions": [
+            { "question": "Wer singt „Atemlos durch die Nacht“?", "answer": "Helene Fischer" },
+            { "question": "Wer singt „Wahnsinn“ mit der Zeile „Hölle, Hölle, Hölle“?", "answer": "Wolfgang Petry" },
+            { "question": "Wer sang „Griechischer Wein“?", "answer": "Udo Jürgens" },
+            { "question": "Wer singt „Er gehört zu mir“?", "answer": "Marianne Rosenberg" },
+            { "question": "Wer sang „Marmor, Stein und Eisen bricht“?", "answer": "Drafi Deutscher" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -208,8 +323,13 @@
     },
     {
         "topic": "Deutsches Fernsehen",
-        "question": "Wer moderierte 1999 die erste Folge von „Wer wird Millionär?“?",
-        "answer": "Günther Jauch",
+        "questions": [
+            { "question": "Wer moderierte 1999 die erste Folge von „Wer wird Millionär?“?", "answer": "Günther Jauch" },
+            { "question": "Wer moderierte ab 1999 „TV total“ auf ProSieben?", "answer": "Stefan Raab" },
+            { "question": "Wer moderierte die meisten Folgen von „Wetten, dass..?“?", "answer": "Thomas Gottschalk" },
+            { "question": "Wie heißt der Chef in der Serie „Stromberg“ mit Vornamen?", "answer": "Bernd" },
+            { "question": "Wer moderierte die allererste Folge von „Wetten, dass..?“?", "answer": "Frank Elstner" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -217,8 +337,13 @@
     },
     {
         "topic": "Autos",
-        "question": "Aus welchem Land kommt die Marke Škoda?",
-        "answer": "Tschechien",
+        "questions": [
+            { "question": "Welche Marke baut den Golf?", "answer": "Volkswagen" },
+            { "question": "Aus welchem Land kommt die Marke Škoda?", "answer": "Tschechien" },
+            { "question": "Wofür steht die Abkürzung BMW?", "answer": "Bayerische Motoren Werke" },
+            { "question": "Aus welchem Land kommt die Marke Dacia?", "answer": "Rumänien" },
+            { "question": "Wofür stehen die vier Ringe im Logo von Audi?", "answer": "Für vier Automarken, die sich zusammengeschlossen haben: Audi, DKW, Horch und Wanderer. Die Namen sind nicht nötig" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -226,8 +351,13 @@
     },
     {
         "topic": "Olympia",
-        "question": "In welcher Stadt fanden die Sommerspiele 2016 statt?",
-        "answer": "Rio de Janeiro",
+        "questions": [
+            { "question": "Wie viele Ringe hat das olympische Symbol?", "answer": "5" },
+            { "question": "In welchem Land fanden die Olympischen Spiele der Antike statt?", "answer": "Griechenland" },
+            { "question": "In welcher Stadt fanden die Sommerspiele 2016 statt?", "answer": "Rio de Janeiro" },
+            { "question": "In welcher deutschen Stadt fanden die Sommerspiele 1972 statt?", "answer": "München" },
+            { "question": "In welchem deutschen Ort fanden 1936 die Winterspiele statt?", "answer": "Garmisch-Partenkirchen" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -235,8 +365,13 @@
     },
     {
         "topic": "Essen",
-        "question": "Aus welcher Bohne wird Tofu gemacht?",
-        "answer": "Sojabohne",
+        "questions": [
+            { "question": "Aus welchem Gemüse macht man Pommes?", "answer": "Kartoffeln" },
+            { "question": "Aus welcher Bohne wird Tofu gemacht?", "answer": "Sojabohne" },
+            { "question": "Aus welcher Hülsenfrucht besteht klassisches Hummus?", "answer": "Kichererbsen" },
+            { "question": "Von welchem Fisch stammt echter Kaviar?", "answer": "Stör" },
+            { "question": "Aus welchem Getreide wird Seitan normalerweise gemacht?", "answer": "Weizen" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -244,8 +379,13 @@
     },
     {
         "topic": "Sprachen",
-        "question": "Welche Sprache hat weltweit die meisten Muttersprachler?",
-        "answer": "Mandarin (Chinesisch)",
+        "questions": [
+            { "question": "Welche Sprache spricht man in Mexiko hauptsächlich?", "answer": "Spanisch" },
+            { "question": "Welche Sprache spricht man in Brasilien?", "answer": "Portugiesisch" },
+            { "question": "Welche Sprache hat weltweit die meisten Muttersprachler?", "answer": "Mandarin (Chinesisch)" },
+            { "question": "Wie heißen die vier Landessprachen der Schweiz?", "answer": "Deutsch, Französisch, Italienisch und Rätoromanisch" },
+            { "question": "Was ist die Amtssprache im Iran?", "answer": "Persisch. Farsi zählt auch" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -253,8 +393,13 @@
     },
     {
         "topic": "Internet",
-        "question": "Welchem Konzern gehören Instagram und WhatsApp?",
-        "answer": "Meta",
+        "questions": [
+            { "question": "Wofür steht die Abkürzung „LOL“?", "answer": "Laughing out loud, also laut lachen" },
+            { "question": "Welchem Konzern gehören Instagram und WhatsApp?", "answer": "Meta" },
+            { "question": "Wer gründete Amazon?", "answer": "Jeff Bezos" },
+            { "question": "Aus welchem Land kommt Spotify?", "answer": "Schweden" },
+            { "question": "Wer gründete Wikipedia zusammen mit Larry Sanger?", "answer": "Jimmy Wales" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -262,8 +407,13 @@
     },
     {
         "topic": "Basketball",
-        "question": "Bei welchem NBA-Team spielte Dirk Nowitzki?",
-        "answer": "Dallas Mavericks",
+        "questions": [
+            { "question": "Wie viele Punkte bringt ein Treffer höchstens, wenn kein Foul dazukommt?", "answer": "3" },
+            { "question": "Wie viele Spieler pro Team stehen gleichzeitig auf dem Feld?", "answer": "5" },
+            { "question": "Bei welchem NBA-Team spielte Dirk Nowitzki?", "answer": "Dallas Mavericks" },
+            { "question": "Welches Land wurde 2023 Weltmeister der Männer?", "answer": "Deutschland" },
+            { "question": "Wie hoch hängt der Korb? 10 Zentimeter daneben sind erlaubt.", "answer": "3,05 Meter" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -271,8 +421,13 @@
     },
     {
         "topic": "Hip-Hop",
-        "question": "Welcher Rapper heißt eigentlich Marshall Mathers?",
-        "answer": "Eminem",
+        "questions": [
+            { "question": "Welcher deutsche Rapper wurde mit einer silbernen Totenkopfmaske bekannt?", "answer": "Sido" },
+            { "question": "Welcher Rapper heißt eigentlich Marshall Mathers?", "answer": "Eminem" },
+            { "question": "Von welcher Gruppe ist „Die da!?!“?", "answer": "Die Fantastischen Vier" },
+            { "question": "Welcher Rapper wurde 1996 in Las Vegas niedergeschossen und starb kurz darauf?", "answer": "Tupac Shakur, auch 2Pac" },
+            { "question": "In welchem Stadtteil von New York entstand Hip-Hop?", "answer": "Bronx" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -280,8 +435,13 @@
     },
     {
         "topic": "Superhelden",
-        "question": "Wie heißt Batman mit bürgerlichem Namen?",
-        "answer": "Bruce Wayne",
+        "questions": [
+            { "question": "Welcher Superheld kann Netze schießen und Wände hochklettern?", "answer": "Spider-Man" },
+            { "question": "Wie heißt Batman mit bürgerlichem Namen?", "answer": "Bruce Wayne" },
+            { "question": "Welches Gestein raubt Superman die Kräfte?", "answer": "Kryptonit" },
+            { "question": "Wie heißt der Hammer von Thor?", "answer": "Mjölnir" },
+            { "question": "Aus welchem Metall besteht der Schild von Captain America in den Marvel-Filmen?", "answer": "Vibranium" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -289,8 +449,13 @@
     },
     {
         "topic": "Berge",
-        "question": "Wie heißt der höchste Berg Afrikas?",
-        "answer": "Kilimandscharo",
+        "questions": [
+            { "question": "Wie heißt der höchste Berg der Welt?", "answer": "Mount Everest" },
+            { "question": "Wie heißt der höchste Berg Deutschlands?", "answer": "Zugspitze" },
+            { "question": "Wie heißt der höchste Berg Afrikas?", "answer": "Kilimandscharo" },
+            { "question": "Wie heißt der höchste Berg Österreichs?", "answer": "Großglockner" },
+            { "question": "Wie heißt der höchste Berg Südamerikas?", "answer": "Aconcagua" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -298,8 +463,13 @@
     },
     {
         "topic": "Gesundheit",
-        "question": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?",
-        "answer": "Vitamin D",
+        "questions": [
+            { "question": "Unter welcher Nummer erreicht man in Deutschland den Rettungsdienst?", "answer": "112" },
+            { "question": "Für welches Vitamin sind Zitronen und Orangen bekannt?", "answer": "Vitamin C" },
+            { "question": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?", "answer": "Vitamin D" },
+            { "question": "Welche Blutgruppe kann man im Notfall fast allen Menschen spenden?", "answer": "0 negativ" },
+            { "question": "Wer entdeckte das Penicillin?", "answer": "Alexander Fleming" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -307,8 +477,13 @@
     },
     {
         "topic": "Gewürze",
-        "question": "Was ist das teuerste Gewürz der Welt?",
-        "answer": "Safran",
+        "questions": [
+            { "question": "Welches Gewürz steht im Restaurant meist neben dem Salz?", "answer": "Pfeffer" },
+            { "question": "Welches braune Gewürz streut man mit Zucker auf Milchreis?", "answer": "Zimt" },
+            { "question": "Was ist das teuerste Gewürz der Welt?", "answer": "Safran" },
+            { "question": "Welches Gewürz macht Currypulver gelb?", "answer": "Kurkuma. Gelbwurz zählt auch" },
+            { "question": "Zu welcher Pflanzenfamilie gehört die Vanille?", "answer": "Orchideen" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -316,8 +491,13 @@
     },
     {
         "topic": "Leichtathletik",
-        "question": "Wer hält den Weltrekord der Männer über 100 Meter?",
-        "answer": "Usain Bolt",
+        "questions": [
+            { "question": "In welcher Disziplin läuft man gut 42 Kilometer?", "answer": "Marathon" },
+            { "question": "Wer hält den Weltrekord der Männer über 100 Meter?", "answer": "Usain Bolt" },
+            { "question": "Wie viele Meter hat eine Runde auf der Innenbahn im Stadion?", "answer": "400" },
+            { "question": "Mit welcher Disziplin beginnt der Zehnkampf der Männer?", "answer": "100-Meter-Lauf" },
+            { "question": "Mit welcher Disziplin endet der Zehnkampf der Männer?", "answer": "1500-Meter-Lauf" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -325,8 +505,13 @@
     },
     {
         "topic": "Musikinstrumente",
-        "question": "Wie viele Tasten hat ein normales Klavier?",
-        "answer": "88",
+        "questions": [
+            { "question": "Welches Instrument mit Luftsack ist typisch für Schottland?", "answer": "Dudelsack" },
+            { "question": "Wie viele Saiten hat eine normale Gitarre?", "answer": "6" },
+            { "question": "Wie viele Saiten hat eine Geige?", "answer": "4" },
+            { "question": "Wie viele Tasten hat ein normales Klavier?", "answer": "88" },
+            { "question": "Das Saxofon ist aus Metall. Zu welcher Instrumentengruppe gehört es trotzdem?", "answer": "Holzblasinstrumente" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
@@ -334,8 +519,13 @@
     },
     {
         "topic": "Karneval",
-        "question": "In welcher Stadt ruft man „Alaaf“?",
-        "answer": "Köln",
+        "questions": [
+            { "question": "In welcher Stadt ruft man „Alaaf“?", "answer": "Köln" },
+            { "question": "An welchem Datum beginnt die Karnevalssession?", "answer": "Am 11. November" },
+            { "question": "An welchem Tag schneiden Frauen den Männern die Krawatten ab?", "answer": "Weiberfastnacht" },
+            { "question": "Aus welchen drei Figuren besteht das Kölner Dreigestirn?", "answer": "Prinz, Bauer und Jungfrau" },
+            { "question": "Wie heißt die Strohpuppe, die in Köln am Ende des Karnevals verbrannt wird?", "answer": "Nubbel" }
+        ],
         "playersNeeded": 1,
         "multiStep": false,
         "category": "quizZocken",
