@@ -1,15 +1,18 @@
-// Merkt sich im Browser, was schon gespielt wurde. Das gilt, bis der Tab geschlossen wird.
-// Beide Listen beginnen mit den neuesten Einträgen.
+// Merkt sich im Browser, was schon gespielt wurde und wer dabei dran war.
+// Das gilt, bis der Tab geschlossen wird. Die Listen beginnen mit den neuesten Einträgen.
 
-function createStoredList(key) {
+function createStored(key, emptyValue) {
     return {
-        load: () => JSON.parse(sessionStorage.getItem(key) || '[]'),
-        save: entries => sessionStorage.setItem(key, JSON.stringify(entries))
+        load: () => JSON.parse(sessionStorage.getItem(key)) ?? emptyValue,
+        save: value => sessionStorage.setItem(key, JSON.stringify(value))
     };
 }
 
 // IDs der gespielten Karten
-export const playedIds = createStoredList('playedIds');
+export const playedIds = createStored('playedIds', []);
+
+// Wer bei welcher Kategorie zuletzt ausgelost wurde, siehe rememberPlayers() in js/deck.js
+export const playerHistory = createStored('playerHistory', {});
 
 // Inhalte, die schon in einer Textlücke wie "{kategorie}" standen
-export const usedOptions = createStoredList('usedOptions');
+export const usedOptions = createStored('usedOptions', []);
