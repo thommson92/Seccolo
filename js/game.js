@@ -2,7 +2,8 @@
 
 import { getCards } from './cards.js';
 import {
-    adaptRound, createRound, drawCards, fillBlanks, mergePlayedIds, pickPlayers, playersOnCard, replacePlaceholders
+    adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
+    replacePlaceholders
 } from './deck.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
@@ -32,11 +33,28 @@ if (players.length === 0) {
 // Wie oft jede Person in dieser Runde schon genannt wurde
 const mentions = new Map(players.map(player => [player, 0]));
 
-// Lost Spieler für eine Karte aus und zählt sie mit, damit alle etwa gleich oft drankommen
-function drawPlayers(count, candidates = players) {
-    const drawn = pickPlayers(candidates, count, mentions);
+// Zählt ausgeloste Spieler mit, damit alle etwa gleich oft drankommen, und merkt sich über mehrere Runden,
+// wer bei welchem Spiel dran war
+function countPlayers(card, drawn) {
     drawn.forEach(player => mentions.set(player, mentions.get(player) + 1));
+    session.playerHistory.save(rememberPlayers(card, drawn, session.playerHistory.load()));
+}
+
+// Lost Spieler für die sichtbare Karte aus
+function drawPlayers() {
+    const upcomingCards = round.slice(visibleIndex());
+    const drawn = drawPlayersFor(upcomingCards, players, mentions, session.playerHistory.load());
+    countPlayers(upcomingCards[0], drawn);
     return drawn;
+}
+
+// Lost jemanden aus, der auf der sichtbaren Karte für eine entfernte Person einspringt
+function drawSubstitute() {
+    const card = round[visibleIndex()];
+    const candidates = players.filter(player => !cardPlayers.includes(player));
+    const drawn = pickPlayers(candidates, 1, mentions, session.playerHistory.load()[card.category]);
+    countPlayers(card, drawn);
+    return drawn[0];
 }
 
 // Karten dieser Runde und wo wir gerade stehen
@@ -44,6 +62,7 @@ let allCards = [];
 let round = [];
 let currentIndex = 0;
 let currentStep = 0; // 1, solange der zweite Text der sichtbaren Karte noch fehlt
+const visibleIndex = () => (currentStep === 1 ? currentIndex : currentIndex - 1);
 let cardPlayers = []; // Spieler auf der sichtbaren Karte
 let finished = false;
 let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf, am Ende einer Trinkregel und am Spielende
@@ -161,7 +180,7 @@ export function removePlayer(name) {
     applyPlayerChange();
 
     if (shownText === null) return;
-    const visibleCard = round[currentStep === 1 ? currentIndex : currentIndex - 1];
+    const visibleCard = round[visibleIndex()];
     if (players.length < (visibleCard.minPlayers || 0)) {
         skipVisibleCard();
         return;
@@ -170,7 +189,7 @@ export function removePlayer(name) {
     // Steht die Person auf der sichtbaren Karte, springt jemand anderes ein
     const position = cardPlayers.indexOf(name);
     if (position === -1) return;
-    const [substitute] = drawPlayers(1, players.filter(player => !cardPlayers.includes(player)));
+    const substitute = drawSubstitute();
     if (substitute !== undefined) {
         cardPlayers[position] = substitute;
         showCardText(shownText);
@@ -206,7 +225,7 @@ function showMinigame(card) {
     shownText = null;
     setMinigame('ready');
     const isMissionEnd = card.category === 'geheimauftragEnde';
-    const drawn = isMissionEnd ? [missionPlayer] : drawPlayers(playersOnCard(card, players.length));
+    const drawn = isMissionEnd ? [missionPlayer] : drawPlayers();
     if (card.category === 'geheimauftrag') [missionPlayer] = drawn;
 
     const shownCard = card.itemsShown ? { ...card, items: drawItems(card) } : card;
@@ -257,7 +276,7 @@ function showNextCard() {
         showCardText(card.text[0]);
         shownText = null; // Für die genannte Person soll hier niemand einspringen
     } else {
-        cardPlayers = drawPlayers(card.playersNeeded);
+        cardPlayers = drawPlayers();
         if (card.category === 'drinkRules') rulePlayers = cardPlayers;
         showCardText(fillCardText(card));
         if (card.thumbs) addThumbs(activityContainer, card.thumbs);

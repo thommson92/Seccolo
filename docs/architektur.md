@@ -12,7 +12,7 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Beenden“ oder einem Neuladen mitten in der Runde.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Beenden“ oder einem Neuladen mitten in der Runde. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde.
 
 Spielerzahl und Spielort merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
@@ -51,7 +51,9 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 
 `showNextCard()` in `js/game.js` lost Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
 
-Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in dieser Runde am seltensten genannt wurden, bei Gleichstand zufällig. Dadurch wird jede Person mindestens einmal genannt, und alle liegen höchstens eine Nennung auseinander. Imposter zählt nicht mit, weil dort alle mitspielen.
+Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in dieser Runde am seltensten genannt wurden. Dadurch wird jede Person mindestens einmal genannt, und alle liegen höchstens eine Nennung auseinander. Imposter zählt nicht mit, weil dort alle mitspielen.
+
+Bei Gleichstand kommt dran, wer bei dieser Kategorie am längsten nicht dran war, auch in früheren Runden. Weil gegen Ende eines Durchgangs nur noch wenige Personen zur Wahl stehen, spielt `drawPlayersFor()` vor jeder Karte den Rest der Runde bis zu 200-mal durch (`DRAW_ATTEMPTS`) und nimmt die Auslosung mit den wenigsten Wiederholungen. Quiz- und Handyspiele zählen dabei dreifach (`LONG_CARD_WEIGHT`). Ganz ausschließen lassen sich Wiederholungen in kleinen Gruppen nicht. An erster Stelle steht, wer dort am längsten nicht vorne war. So wechselt zum Beispiel bei Tabu auch zu zweit, wer erklärt.
 
 Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 

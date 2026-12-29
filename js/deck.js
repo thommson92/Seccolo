@@ -4,6 +4,9 @@ const FOLLOW_UP_DISTANCE = 5; // So viele Positionen später endet eine Trinkreg
 const MIN_CARDS_BETWEEN = 3; // So viele andere Karten liegen mindestens zwischen zwei derselben Kategorie
 const MAX_SHUFFLES = 5000; // Verhindert eine Endlosschleife, falls keine Mischung alle Regeln erfüllt
 
+const DRAW_ATTEMPTS = 200; // So viele Auslosungen für den Rest der Runde werden verglichen
+const LONG_CARD_WEIGHT = 3; // So viel stärker zählen Wiederholungen bei Quiz- und Handyspielen
+
 // Mit einer dieser Kategorien beginnt eine Runde: schnell erklärt und niemand muss etwas vorführen
 const EASY_START = ['allDrink', 'single', 'vote', 'allPlayerActivity', 'aufdieEins', 'sprichwort', 'categories'];
 
@@ -104,11 +107,79 @@ function shuffleUntil(shuffleCards, isGood) {
     return shuffled;
 }
 
+// Wie lange jemand nicht dran war. recentPlayers beginnt mit den neuesten, wer fehlt, war noch nie dran.
+function waitingTime(player, recentPlayers) {
+    const position = recentPlayers.indexOf(player);
+    return position === -1 ? recentPlayers.length : position;
+}
+
 // Lost Spieler aus und nimmt zuerst die, die in dieser Runde am seltensten genannt wurden.
 // So unterscheiden sich alle um höchstens eine Nennung. mentions ordnet jedem Namen seine Anzahl zu.
-export function pickPlayers(players, count, mentions) {
-    const rarestFirst = shuffle(players).sort((a, b) => (mentions.get(a) || 0) - (mentions.get(b) || 0));
-    return shuffle(rarestFirst.slice(0, count));
+// Bei Gleichstand kommt, wer in recentPlayers am weitesten hinten oder gar nicht steht.
+export function pickPlayers(players, count, mentions, recentPlayers = []) {
+    return shuffle(players)
+        .sort((a, b) => (mentions.get(a) || 0) - (mentions.get(b) || 0) ||
+            waitingTime(b, recentPlayers) - waitingTime(a, recentPlayers))
+        .slice(0, count);
+}
+
+// Setzt die ausgelosten Personen an den Anfang, jeden Namen nur einmal
+const mergeRecent = (drawn, recentPlayers = []) => [...new Set([...drawn, ...recentPlayers])];
+
+// Merkt sich, wer bei einer Kategorie dran war und wer dabei an erster Stelle stand
+export function rememberPlayers({ category }, drawn, history) {
+    const firstKey = `${category}:first`;
+    return {
+        ...history,
+        [category]: mergeRecent(drawn, history[category]),
+        [firstKey]: mergeRecent(drawn.slice(0, 1), history[firstKey])
+    };
+}
+
+// Bewertet, wie sehr sich ein Spiel bei denselben Personen wiederholt. 0 heißt: Alle anderen waren zuletzt dran.
+// Bei Quiz- und Handyspielen fällt es mehr auf als bei kurzen Karten.
+function repetition(card, drawn, players, recentPlayers) {
+    const penalties = drawn.map(player => {
+        const longerWaiting = players.filter(other =>
+            waitingTime(other, recentPlayers) > waitingTime(player, recentPlayers)
+        ).length;
+        return Math.max(0, longerWaiting - (drawn.length - 1)) ** 2;
+    });
+    return penalties.reduce((sum, penalty) => sum + penalty, 0) * (kindOf(card) === 'short' ? 1 : LONG_CARD_WEIGHT);
+}
+
+// Lost die Spieler für die erste der übergebenen Karten aus. history kommt aus rememberPlayers() und enthält auch
+// frühere Runden. Weil alle gleich oft genannt werden, bleiben für eine Karte manchmal nur wenige Personen übrig.
+// Deshalb wird der Rest der Runde mehrmals durchgespielt und die Auslosung mit den wenigsten Wiederholungen genommen.
+export function drawPlayersFor(upcomingCards, players, mentions, history) {
+    let best = [];
+    let lowestScore = Infinity;
+    for (let attempt = 0; attempt < DRAW_ATTEMPTS && lowestScore > 0; attempt++) {
+        const attemptMentions = new Map(mentions);
+        let attemptHistory = history;
+        let first = null;
+        let score = 0;
+        for (const card of upcomingCards) {
+            const recentPlayers = attemptHistory[card.category] || [];
+            // Ab und zu rein zufällig, sonst wären alle Versuche fast gleich
+            const preferred = attempt === 0 || Math.random() < 0.7 ? recentPlayers : [];
+            const drawn = pickPlayers(players, playersOnCard(card, players.length), attemptMentions, preferred);
+            first ??= drawn;
+            score += repetition(card, drawn, players, recentPlayers);
+            if (score >= lowestScore) break;
+            drawn.forEach(player => attemptMentions.set(player, attemptMentions.get(player) + 1));
+            attemptHistory = rememberPlayers(card, drawn, attemptHistory);
+        }
+        if (score < lowestScore) {
+            lowestScore = score;
+            best = first;
+        }
+    }
+
+    // An erster Stelle steht, wer bei dieser Kategorie am längsten nicht vorne war, zum Beispiel beim Erklären in Tabu
+    const recentFirst = history[`${upcomingCards[0].category}:first`] || [];
+    const [starter] = pickPlayers(best, 1, new Map(), recentFirst);
+    return best.length === 0 ? [] : [starter, ...shuffle(best.filter(player => player !== starter))];
 }
 
 // Zieht zufällige Karten, zuerst ungespielte. Reichen die nicht, kommen die Karten
@@ -138,9 +209,12 @@ function drawGames(categories, cards, count) {
     return games.length === 0 ? [] : Array.from({ length: count }, (_, i) => games[i % games.length]);
 }
 
-// Manche Spiele losen in größeren Gruppen eine Person mehr aus
-export const playersOnCard = (card, playerCount) =>
-    card.playersNeeded + (playerCount >= (card.morePlayersFrom || Infinity) ? 1 : 0);
+// Wie viele Personen eine Karte neu auslost. Manche Spiele losen in größeren Gruppen eine mehr aus,
+// das Ende einer Trinkregel oder eines Geheimauftrags nennt dieselben Personen wie der Anfang.
+export function playersOnCard(card, playerCount) {
+    if (Object.values(FOLLOW_UPS).includes(card.category)) return 0;
+    return card.playersNeeded + (playerCount >= (card.morePlayersFrom || Infinity) ? 1 : 0);
+}
 
 // Lücken in Kartentexten wie "{kategorie}" und woher ihr Inhalt kommt
 const BLANKS = {
