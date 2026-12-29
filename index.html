@@ -16,6 +16,7 @@
     </header>
 
     <main class="page-content">
+        <div id="handoverMessage" class="alert alert-secondary d-none" role="status"></div>
         <form id="startForm" action="./html/player.html" method="get">
             <!-- Schieberegler für Spieleranzahl -->
             <div class="text-center mb-4">
@@ -32,6 +33,7 @@
                 <label class="btn btn-outline-primary" for="modeTable">Am Tisch</label>
             </div>
             <button type="submit" class="btn btn-main w-100">Weiter</button>
+            <button id="forgetButton" type="button" class="btn btn-link link-secondary w-100 mt-2 d-none">Gespielte Karten vergessen</button>
         </form>
     </main>
 
