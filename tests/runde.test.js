@@ -3,9 +3,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    adaptRound, createRound, drawCards, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
-    hasThreeWordGamesInARow, mergePlayedIds, PHONE_CATEGORIES, pickPlayers, playersOnCard, QUIZ_CATEGORIES,
-    replacePlaceholders, shuffle
+    adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
+    hasThreeWordGamesInARow, mergePlayedIds, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
+    rememberPlayers, replacePlaceholders, shuffle
 } from '../js/deck.js';
 import { loadAllCards } from './helpers.js';
 
@@ -174,24 +174,73 @@ test('eine Runde beginnt leicht, hat Abstand zwischen gleichen Kategorien und ku
     assert.equal(hasLongCardsInARow(round), false);
 }));
 
+// Lost alle Karten einer Runde aus wie js/game.js. Gibt die Auslosungen und den neuen Verlauf zurück
+function playRound(round, players, history) {
+    const mentions = new Map(players.map(player => [player, 0]));
+    const draws = round.map((card, i) => {
+        const drawn = drawPlayersFor(round.slice(i), players, mentions, history);
+        drawn.forEach(player => mentions.set(player, mentions.get(player) + 1));
+        history = rememberPlayers(card, drawn, history);
+        return { card, drawn };
+    });
+    return { draws, history, counts: [...mentions.values()] };
+}
+
+const createPlayers = count => Array.from({ length: count }, (_, i) => `P${i}`);
+
 test('jede Person wird in einer Runde mindestens einmal genannt und alle fast gleich oft', () => {
     for (let playerCount = 2; playerCount <= 12; playerCount++) {
-        const players = Array.from({ length: playerCount }, (_, i) => `P${i}`);
         for (const tableMode of [false, true]) {
-            for (let i = 0; i < REPEATS; i++) {
-                const mentions = new Map(players.map(player => [player, 0]));
-                for (const card of createRound(cards, { playerCount, tableMode })) {
-                    const count = isEnd(card) ? 0 : playersOnCard(card, playerCount);
-                    const drawn = pickPlayers(players, count, mentions);
-                    assert.equal(new Set(drawn).size, count);
-                    drawn.forEach(player => mentions.set(player, mentions.get(player) + 1));
+            let history = {};
+            for (let i = 0; i < 3; i++) {
+                const round = createRound(cards, { playerCount, tableMode });
+                const result = playRound(round, createPlayers(playerCount), history);
+                history = result.history;
+                for (const { card, drawn } of result.draws) {
+                    assert.equal(new Set(drawn).size, isEnd(card) ? 0 : playersOnCard(card, playerCount));
                 }
-                const counts = [...mentions.values()];
+                const { counts } = result;
                 assert.ok(Math.min(...counts) >= 1, `${playerCount} Spieler: ${counts}`);
                 assert.ok(Math.max(...counts) - Math.min(...counts) <= 1, `${playerCount} Spieler: ${counts}`);
             }
         }
     }
+});
+
+test('in aufeinanderfolgenden Runden treffen Quiz- und Handyspiele fast immer andere Personen', () => {
+    let games = 0;
+    let repeated = 0;
+    for (let i = 0; i < 10; i++) {
+        let history = {};
+        const lastDrawn = {};
+        for (let roundNumber = 0; roundNumber < 4; roundNumber++) {
+            const result = playRound(createRound(cards, { playerCount: 8 }), createPlayers(8), history);
+            history = result.history;
+            for (const { card: { category }, drawn } of result.draws) {
+                if (![...QUIZ_CATEGORIES, ...PHONE_CATEGORIES].includes(category) || drawn.length === 0) continue;
+                if (lastDrawn[category]) {
+                    games++;
+                    if (drawn.some(player => lastDrawn[category].includes(player))) repeated++;
+                }
+                lastDrawn[category] = drawn;
+            }
+        }
+    }
+    // Ohne den Verlauf wären es etwa 37 %
+    assert.ok(repeated / games < 0.1, `${repeated} von ${games}`);
+});
+
+test('bei Spielen für zwei wechselt, wer an erster Stelle steht, auch wenn immer beide mitspielen', () => {
+    const card = cards.find(({ category }) => category === 'handyVerboten');
+    const mentions = new Map([['A', 0], ['B', 0]]);
+    let history = {};
+    const starters = [];
+    for (let i = 0; i < 6; i++) {
+        const drawn = drawPlayersFor([card], ['A', 'B'], mentions, history);
+        history = rememberPlayers(card, drawn, history);
+        starters.push(drawn[0]);
+    }
+    assert.ok(starters.every((starter, i) => i === 0 || starter !== starters[i - 1]), starters.join());
 });
 
 test('Lücken bekommen erst dann wieder denselben Inhalt, wenn alle dran waren', () => {

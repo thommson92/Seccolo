@@ -1,4 +1,4 @@
-// Merkt sich im Browser, was schon gespielt wurde und was auf der Startseite eingestellt ist.
+// Merkt sich im Browser, was schon gespielt wurde, wer dabei dran war und was auf der Startseite eingestellt ist.
 // Das gilt, bis der Tab geschlossen wird. Die Listen beginnen mit den neuesten Einträgen.
 
 function createStored(key, emptyValue) {
@@ -10,6 +10,9 @@ function createStored(key, emptyValue) {
 
 // IDs der gespielten Karten
 export const playedIds = createStored('playedIds', []);
+
+// Wer bei welcher Kategorie zuletzt ausgelost wurde, siehe rememberPlayers() in js/deck.js
+export const playerHistory = createStored('playerHistory', {});
 
 // Inhalte, die schon in einer Textlücke wie "{kategorie}" standen
 export const usedOptions = createStored('usedOptions', []);
