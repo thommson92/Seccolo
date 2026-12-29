@@ -45,7 +45,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/timer.js`, `js/sound.js` | Countdown und Töne |
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
-| `js/session.js` | Merkt sich gespielte Karten bis zum Schließen des Tabs |
+| `js/session.js` | Merkt sich gespielte Karten und wer bei welchem Spiel dran war, bis zum Schließen des Tabs |
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
