@@ -18,7 +18,7 @@ test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', (
     for (const card of quizCards) {
         const steps = stepsOf(card);
         assert.ok(steps.length >= 2, card.id);
-        assert.ok(steps.slice(0, -1).every(step => step.button), card.id);
+        assert.ok(steps.slice(0, -1).every(step => step.button || step.stakes), card.id);
         assert.equal(steps.at(-1).button, undefined, card.id);
         assert.ok(!/undefined|:null/.test(textOf(steps)), card.id);
     }
@@ -38,6 +38,21 @@ test('die Lösung steht erst auf der letzten Seite', () => {
         for (const step of steps.slice(0, -1)) {
             assert.ok(![step.title, step.main].some(text => text?.includes(card.answer)), card.id);
         }
+    }
+});
+
+test('beim Zocken bestimmt der Einsatz die Frage und die Schlücke', () => {
+    for (const card of quizCards.filter(card => card.category === 'quizZocken')) {
+        assert.deepEqual(stepsOf(card)[0].stakes, [1, 2, 3, 4, 5], card.id);
+        card.questions.forEach(({ question, answer }, i) => {
+            const [, asked, solution] = quizSteps(card, ['Mia'], i + 1);
+            const sips = i === 0 ? '1 Schluck' : `${i + 1} Schlücke`;
+            assert.equal(asked.main, question, card.id);
+            assert.ok(asked.title.endsWith(sips), card.id);
+            assert.ok(!textOf(asked).includes(answer), `${card.id}: ${question}`);
+            assert.equal(solution.title, answer, card.id);
+            assert.equal(solution.rules, `Richtig: Mia verteilt ${sips}. Falsch: Mia trinkt ${sips}.`, card.id);
+        });
     }
 });
 
