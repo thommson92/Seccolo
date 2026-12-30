@@ -1,8 +1,8 @@
-// Prüft den Ablauf von „Der heiße Topf“ aus js/hotpot.js. Starten mit: npm test
+// Prüft den Ablauf von „Wer wird Promillionär?“ aus js/promillionaer.js. Starten mit: npm test
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canStop, describeEnd, playerAt } from '../js/hotpot.js';
+import { canStop, describeEnd, playerAt } from '../js/promillionaer.js';
 
 const players = ['Anna', 'Ben', 'Carla', 'David'];
 const order = (names, starter) => [1, 2, 3, 4, 5].map(stage => playerAt(names, starter, stage)).join();

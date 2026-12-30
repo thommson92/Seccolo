@@ -4,8 +4,10 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
-| 30.12.2026 | Neues Quizspiel „Der heiße Topf“ mit fünf Stufen, ohne Joker. Hört jemand auf, verteilt die Person den Topf, die zuletzt richtig lag. Aufhören geht erst ab Stufe 3 | Gemeinsam mit Thomson entwickelt, Vorbild ist „Wer wird Millionär?“ |
-| 30.12.2026 | Pro Runde höchstens eins von „Der heiße Topf“ und „Zocken“ | Vorschlag von Claude. Beide drehen sich um Fragen, die mit den Schlücken schwerer werden |
+| 30.12.2026 | Das Quizspiel heißt „Wer wird Promillionär?“. **Vor einer Veröffentlichung als App, zum Beispiel für das iPhone, neu entscheiden** | Entscheidung von Thomson. Der Name liegt nah am geschützten „Wer wird Millionär?“ und könnte dann Namensrechte verletzen |
+| 30.12.2026 | Schwierigkeit der ersten 125 Fragen: Fragen, für die man ein bestimmtes Buch, einen Film oder eine Serie kennen muss, sind selten leicht und gehören meist eine Stufe höher | Thomson hat alle Fragen durchgesehen und 19 davon höher eingestuft oder gestrichen |
+| 30.12.2026 | Neues Quizspiel „Wer wird Promillionär?“ mit fünf Stufen, ohne Joker. Hört jemand auf, verteilt die Person den Topf, die zuletzt richtig lag. Aufhören geht erst ab Stufe 3 | Gemeinsam mit Thomson entwickelt, Vorbild ist „Wer wird Millionär?“ |
+| 30.12.2026 | Pro Runde höchstens eins von „Wer wird Promillionär?“ und „Zocken“ | Vorschlag von Claude, von Thomson freigegeben. Beide drehen sich um Fragen, die mit den Schlücken schwerer werden |
 | 30.12.2026 | Fragenvorrat aus Quizify (MIT), keine Fragen aus „Wer wird Millionär?“ | Entscheidung von Thomson. Die Originalfragen sind urheberrechtlich geschützt |
 | 30.12.2026 | 122 Geschichten zu bekannten Ereignissen von der Antike bis 2026 für „Blamieren oder Kassieren“. Holocaust und Terroranschläge kommen nicht vor | Wunsch von Thomson, jede Geschichte einzeln freigegeben |
 | 30.12.2026 | Themen dürfen in mehreren Spielen vorkommen, aber keine Karte verrät die Lösung einer anderen | Entscheidung von Thomson. Die Titanic-Geschichte nannte das Jahr, nach dem „Wann war das?“ fragt |

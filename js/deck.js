@@ -17,15 +17,15 @@ const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 
 const QUIZ_COUNT = 6;
 const PHONE_COUNT = 6;
 export const QUIZ_CATEGORIES = [
-    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizTopf', 'quizWerLuegt', 'quizZocken'
+    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
     'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
 ];
 
-// Von jedem Paar kommt pro Runde höchstens eins vor. Bei Topf und Zocken geht es beide Male um Fragen,
+// Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
 // die mit der Zahl der Schlücke schwerer werden.
-const RIVALS = [['bombe', 'imposter'], ['quizTopf', 'quizZocken']];
+const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken']];
 const areRivals = (a, b) => RIVALS.some(pair => pair.includes(a) && pair.includes(b));
 
 // Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
@@ -298,8 +298,8 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
-    // Der heiße Topf dauert zu lange, um in einer Runde zweimal vorzukommen
-    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizTopf']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
+    // „Wer wird Promillionär?“ dauert zu lange, um in einer Runde zweimal vorzukommen
+    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizPromillionaer']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
     const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
 
     // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.

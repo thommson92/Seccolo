@@ -46,7 +46,7 @@ const CONTENT_FIELDS = {
     quizJahr: ['question', 'answer'],
     quizSortieren: ['topic', 'items'],
     quizStimmts: ['question', 'answer'],
-    quizTopf: ['questions'],
+    quizPromillionaer: ['questions'],
     quizWerLuegt: ['topic', 'items', 'wrong', 'answer'],
     quizZocken: ['topic', 'questions']
 };
@@ -153,9 +153,9 @@ test('beim Zocken gibt es zu jedem Einsatz von 1 bis 5 eine eigene Frage', () =>
     assert.deepEqual(findDuplicates(zocken.flatMap(card => card.questions).map(({ question }) => question)), []);
 });
 
-test('beim heißen Topf gibt es fünf Stufen mit je drei Antworten zu verschiedenen Themen', () => {
+test('bei „Wer wird Promillionär?“ gibt es fünf Stufen mit je drei Antworten zu verschiedenen Themen', () => {
     checkCards(card => {
-        if (card.category !== 'quizTopf') return;
+        if (card.category !== 'quizPromillionaer') return;
         if (card.questions.length !== 5) return 'questions braucht genau fünf Fragen';
         if (findDuplicates(card.questions.map(({ topic }) => topic)).length) return 'ein Thema kommt doppelt vor';
         for (const { topic, answer, wrong } of card.questions) {
@@ -163,7 +163,7 @@ test('beim heißen Topf gibt es fünf Stufen mit je drei Antworten zu verschiede
             if (wrong?.length !== 2 || new Set([answer, ...wrong]).size !== 3) return 'wrong braucht zwei andere Antworten';
         }
     });
-    const questions = cards.filter(card => card.category === 'quizTopf').flatMap(card => card.questions);
+    const questions = cards.filter(card => card.category === 'quizPromillionaer').flatMap(card => card.questions);
     assert.deepEqual(findDuplicates(questions.map(({ question }) => question)), []);
 });
 

@@ -62,19 +62,19 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 });
 
 // Fehlt eine Kategorie in categoryCounts(), erscheinen ihre Karten nie
-test('der Heiße Topf kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
+test('„Wer wird Promillionär?“ kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
     const available = cards.filter(card => !['quizJahr', 'quizSortieren', 'quizWerLuegt'].includes(card.category));
     for (let i = 0; i < REPEATS; i++) {
-        const games = drawGames(QUIZ_CATEGORIES, available, 6, ['quizTopf']);
+        const games = drawGames(QUIZ_CATEGORIES, available, 6, ['quizPromillionaer']);
         assert.equal(games.length, 6);
-        assert.ok(games.filter(category => category === 'quizTopf').length <= 1, games.join());
+        assert.ok(games.filter(category => category === 'quizPromillionaer').length <= 1, games.join());
     }
-    const onlyTopf = cards.filter(card => !QUIZ_CATEGORIES.includes(card.category) || card.category === 'quizTopf');
-    assert.equal(countCategory(createRound(onlyTopf, { playerCount: 3 }), 'quizTopf'), 1);
+    const onlyPromillionaire = cards.filter(card => !QUIZ_CATEGORIES.includes(card.category) || card.category === 'quizPromillionaer');
+    assert.equal(countCategory(createRound(onlyPromillionaire, { playerCount: 3 }), 'quizPromillionaer'), 1);
     // Ohne die Begrenzung, also beim einzelnen Quizspiel, wechseln sich alle gleichmäßig ab
     const single = drawGames(QUIZ_CATEGORIES, cards, 20);
     assert.ok(single.every((category, i) => i < 7 || category === single[i - 7]), single.join());
-    assert.deepEqual(drawGames(['quizTopf'], cards, 3, ['quizTopf']), ['quizTopf']);
+    assert.deepEqual(drawGames(['quizPromillionaer'], cards, 3, ['quizPromillionaer']), ['quizPromillionaer']);
 });
 
 test('jede Kategorie kommt im Spiel vor', () => {
@@ -159,9 +159,9 @@ function assertGames(round, playerCount) {
         assert.ok(new Set(categories).size >= minimum, categories.join());
     }
     assert.ok(countCategory(round, 'bombe') + countCategory(round, 'imposter') <= 1, 'Bombe und Imposter in einer Runde');
-    const stakes = ['quizTopf', 'quizZocken'].filter(category => categories(round).includes(category));
-    assert.ok(stakes.length <= 1, 'Heißer Topf und Zocken in einer Runde');
-    assert.ok(countCategory(round, 'quizTopf') <= 1, 'zweimal Heißer Topf in einer Runde');
+    const stakes = ['quizPromillionaer', 'quizZocken'].filter(category => categories(round).includes(category));
+    assert.ok(stakes.length <= 1, 'Promillionär und Zocken in einer Runde');
+    assert.ok(countCategory(round, 'quizPromillionaer') <= 1, 'zweimal Promillionär in einer Runde');
 }
 
 test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRounds((round, { playerCount, tableMode }) => {

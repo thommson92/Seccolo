@@ -1,5 +1,5 @@
-// „Der heiße Topf“: Reihum Fragen von Stufe 1 bis 5. Wer richtig liegt, dem gehört der Topf, bis die nächste Person
-// richtig liegt. Aufruf und onDone wie in js/minigames.js beschrieben, das Kartenformat steht in docs/karten.md.
+// „Wer wird Promillionär?“: Reihum Fragen von Stufe 1 bis 5. Wer richtig liegt, dem gehört der Topf,
+// bis die nächste Person richtig liegt. Aufruf und onDone wie in js/minigames.js beschrieben, das Kartenformat steht in docs/karten.md.
 
 import { shuffle } from './deck.js';
 import { countSips } from './quiz.js';
@@ -23,7 +23,7 @@ export function describeEnd(how, stage, players, starter) {
     return `${player} hört auf. Der Topf gehört ${owner}: ${owner} verteilt ${countSips(stage - 1)}, gern auch an ${player}.`;
 }
 
-export function startHotPot(container, card, { drawn: [starter], players }, onDone) {
+export function startPromillionaer(container, card, { drawn: [starter], players }, onDone) {
     // Kopie, damit die Reihenfolge während des Durchgangs gleich bleibt
     const order = [...players];
     const playerOn = stage => playerAt(order, starter, stage);
@@ -70,7 +70,7 @@ export function startHotPot(container, card, { drawn: [starter], players }, onDo
         onDone();
     }
 
-    showText(container, `Der heiße Topf! ${starter} beginnt`);
+    showText(container, `Wer wird Promillionär? ${starter} beginnt`);
     addList(container, [
         `Reihum bekommt jeder eine Frage mit drei Antworten, von Stufe 1 (leicht) bis Stufe ${LAST_STAGE} (schwer). Vorsagen ist verboten.`,
         'Richtig: Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dir, bis die nächste Person richtig liegt.',

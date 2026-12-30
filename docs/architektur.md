@@ -26,7 +26,7 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizTopf` und `quizZocken` (`RIVALS`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor, aber nie `quizTopf` |
+| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizPromillionaer` und `quizZocken` (`RIVALS`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor, aber nie `quizPromillionaer` |
 | Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
 | `sprichwort`, `categories`, `aufdieEins` | je 1 |
@@ -92,7 +92,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch |
 
-**Der heiße Topf** (Kategorie `quizTopf`) hat einen eigenen Ablauf in `js/hotpot.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
+**Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
 
 - **Richtig:** Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dieser Person, bis die nächste richtig liegt.
 - **Falsch:** Die Person trinkt so viele Schlücke, wie die Stufe hoch ist. Der Durchgang ist vorbei.
