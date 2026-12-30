@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Browser-Tests mit Playwright bei jedem Pull Request, dazu eine Prüfung der Live-Seite nach jedem Release. Playwright ist das erste Entwicklungspaket, das Spiel bleibt ohne Pakete und ohne Build | Vorschlag von Claude, von Thomson freigegeben. Den Ablauf im Browser prüfte vorher nur eine Klickliste von Hand |
 | 30.12.2026 | Releases haben Versionen als Tag und GitHub-Release, beginnend mit `v1.0.0` für den Stand vom 30.12.2026. Die Nummer steht nur dort, nicht zusätzlich in einer Datei | Wunsch von Thomson. Eine zweite Stelle könnte abweichen |
 | 30.12.2026 | Münzwurf als Knopf unter einer Textkarte (Feld `coin`) statt als eigene Spielart | Wunsch von Thomson. So lässt sich beliebig oft werfen, und niemand braucht eine echte Münze |
 | 30.12.2026 | Jede Kategorie soll für mindestens 50 Runden ohne doppelte Karte reichen, auch zu zweit. Neue Karten kommen in Paketen, zuerst 90 Tischaufgaben | Wunsch von Thomson, jede Karte einzeln freigegeben. Zu zweit am Tisch kam die erste doppelte Karte schon nach 7 Runden |

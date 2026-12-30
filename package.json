@@ -3,6 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "test:browser": "playwright test",
+    "test:live": "node tests/browser/live-warten.js && playwright test --grep @smoke"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
   }
 }

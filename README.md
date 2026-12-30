@@ -56,7 +56,9 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der die Fragen für „Wer wird Promillionär?“ stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
-| `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/*.test.js` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/browser/`, `playwright.config.js` | Browser-Tests: spielen Seccolo von der Startseite bis zum Rundenende durch |
+| `package.json`, `package-lock.json` | Befehle für die Tests und das einzige Entwicklungspaket, Playwright. Das Spiel selbst braucht keine Pakete |
 
 ## Tests
 
@@ -64,7 +66,17 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
+Prüft Karten und Spiellogik und braucht nur Node.js, keine weiteren Pakete.
+
+```sh
+npm ci                                              # einmalig: Playwright installieren
+npx playwright install --only-shell chromium        # einmalig: Browser dafür laden
+npm run test:browser
+```
+
+Spielt ganze Runden, jedes einzelne Spiel, das Zurückblättern, „Spieler ändern“, den Wechsel auf ein anderes Handy und den Spielfortschritt im Browser durch. Jeder Fehler in der Browser-Konsole lässt den Test scheitern. Ein neues Spiel in `js/games.js` ist von selbst dabei. Karten und Namen werden bei jedem Lauf anders ausgelost. Am Anfang der Ausgabe steht dafür eine Zahl, mit der sich ein Fehlschlag nachstellen lässt: `SECCOLO_SEED=123 npm run test:browser`.
+
+GitHub führt beides bei jedem Pull Request sowie auf `dev` und `main` aus. Nach jedem Release wartet der Ablauf „Live-Seite“, bis alle Dateien der neuen Version online sind, und spielt dort die ersten Karten. Er lässt sich unter „Actions“ auch von Hand starten.
 
 ## Veröffentlichen
 
