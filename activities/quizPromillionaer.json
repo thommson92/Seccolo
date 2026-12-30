@@ -648,5 +648,330 @@
         "multiStep": false,
         "category": "quizPromillionaer",
         "id": "quizPromillionaer50"
+    },
+    {
+        "questions": [
+            { "topic": "Geschichte", "question": "Wie hießen die Herrscher im alten Ägypten?", "answer": "Pharaonen", "wrong": ["Zaren", "Sultane"] },
+            { "topic": "Musik", "question": "Welches Duo trat immer mit Roboterhelmen auf?", "answer": "Daft Punk", "wrong": ["Modern Talking", "Pet Shop Boys"] },
+            { "topic": "Tiere", "question": "Wie viele Beine hat ein Skorpion?", "answer": "8", "wrong": ["6", "10"] },
+            { "topic": "Erdkunde", "question": "Zu welchem Land gehört die Osterinsel?", "answer": "Chile", "wrong": ["Ecuador", "Neuseeland"] },
+            { "topic": "Wissenschaft", "question": "Wie heißt der größte Mond im Sonnensystem?", "answer": "Ganymed", "wrong": ["Titan", "Europa"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer51"
+    },
+    {
+        "questions": [
+            { "topic": "Marken", "question": "Welches Tier ist das Logo von Lacoste?", "answer": "Ein Krokodil", "wrong": ["Ein Tiger", "Ein Adler"] },
+            { "topic": "Film", "question": "In welcher Stadt lebt „Die fabelhafte Welt der Amélie“?", "answer": "Paris", "wrong": ["Brüssel", "Marseille"] },
+            { "topic": "Musik", "question": "Welche Sängerin heißt eigentlich Stefani Germanotta?", "answer": "Lady Gaga", "wrong": ["Katy Perry", "Ariana Grande"] },
+            { "topic": "Spiel und Sport", "question": "Wie schwer ist ein Curlingstein ungefähr?", "answer": "20 Kilo", "wrong": ["8 Kilo", "35 Kilo"] },
+            { "topic": "Bücher", "question": "Welcher Buchstabe fehlt komplett im Roman „Anton Voyls Fortgang“ von Georges Perec?", "answer": "E", "wrong": ["A", "S"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer52"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Aus welchem Land kommt Sushi, wie wir es heute kennen?", "answer": "Japan", "wrong": ["Thailand", "Vietnam"] },
+            { "topic": "Tiere", "question": "Wie heißt das Junge vom Wildschwein?", "answer": "Frischling", "wrong": ["Kitz", "Welpe"] },
+            { "topic": "Wissenschaft", "question": "Wie viele Chromosomen hat eine Körperzelle des Menschen normalerweise?", "answer": "46", "wrong": ["23", "64"] },
+            { "topic": "Märchen und Sagen", "question": "Welchen Tierkopf hat der ägyptische Totengott Anubis?", "answer": "Schakal", "wrong": ["Falke", "Widder"] },
+            { "topic": "Geschichte", "question": "Womit reinigten die Wäschereien im alten Rom die Kleidung?", "answer": "Mit Urin", "wrong": ["Mit Wein", "Mit Olivenöl"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer53"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Wie heißt die größte Wüste Afrikas?", "answer": "Sahara", "wrong": ["Gobi", "Atacama"] },
+            { "topic": "Wissenschaft", "question": "Wie viele Zähne hat ein vollständiges Gebiss mit allen Weisheitszähnen?", "answer": "32", "wrong": ["28", "40"] },
+            { "topic": "Marken", "question": "Welcher Berg war jahrzehntelang auf der Toblerone-Packung zu sehen?", "answer": "Matterhorn", "wrong": ["Mont Blanc", "Eiger"] },
+            { "topic": "Kunst", "question": "Welche Farben haben die Flächen in Piet Mondrians berühmten Gitterbildern neben Weiß?", "answer": "Rot, Blau und Gelb", "wrong": ["Rot, Grün und Blau", "Orange, Grün und Lila"] },
+            { "topic": "Bauwerke", "question": "Was wurde in den Mörtel der Chinesischen Mauer gemischt?", "answer": "Klebreis", "wrong": ["Honig", "Sojamehl"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer54"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "Welches Tier trägt sein Junges in einem Beutel?", "answer": "Känguru", "wrong": ["Waschbär", "Lama"] },
+            { "topic": "Film", "question": "Was dient in „Zurück in die Zukunft“ als Zeitmaschine?", "answer": "Ein Auto", "wrong": ["Eine Telefonzelle", "Ein Kühlschrank"] },
+            { "topic": "Geschichte", "question": "An welcher Krankheit starben früher viele Seefahrer, weil ihnen Obst und Gemüse fehlten?", "answer": "Skorbut", "wrong": ["Cholera", "Pocken"] },
+            { "topic": "Spiel und Sport", "question": "Woher hat die Frisbeescheibe ihren Namen?", "answer": "Von einer Bäckerei", "wrong": ["Von ihrem Erfinder", "Von einem Strand"] },
+            { "topic": "Musik", "question": "In welcher Stadt baute Antonio Stradivari seine Geigen?", "answer": "Cremona", "wrong": ["Verona", "Florenz"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer55"
+    },
+    {
+        "questions": [
+            { "topic": "Internet", "question": "Welches Tier steckt im Namen des Browsers Firefox?", "answer": "Fuchs", "wrong": ["Wolf", "Luchs"] },
+            { "topic": "Kunst", "question": "Wessen Bild schredderte sich direkt nach der Versteigerung zur Hälfte selbst?", "answer": "Banksy", "wrong": ["Jeff Koons", "Keith Haring"] },
+            { "topic": "Film", "question": "Was ist „Wilson“, der einzige Gefährte von Tom Hanks in „Cast Away“?", "answer": "Ein Volleyball", "wrong": ["Ein Hund", "Ein Papagei"] },
+            { "topic": "Musik", "question": "Welche Band ließ für ein Albumcover ein aufblasbares Schwein über London schweben?", "answer": "Pink Floyd", "wrong": ["The Rolling Stones", "Genesis"] },
+            { "topic": "Erdkunde", "question": "Wie heißt die Hauptstadt von Bhutan?", "answer": "Thimphu", "wrong": ["Dhaka", "Vientiane"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer56"
+    },
+    {
+        "questions": [
+            { "topic": "Film", "question": "Was für ein Tier ist King Kong?", "answer": "Ein Gorilla", "wrong": ["Ein Bär", "Ein Dinosaurier"] },
+            { "topic": "Marken", "question": "Welches Tier ist im Logo von Ferrari zu sehen?", "answer": "Pferd", "wrong": ["Stier", "Löwe"] },
+            { "topic": "Bräuche", "question": "Was sollte beim Polterabend nicht zerschlagen werden, weil es Unglück bringt?", "answer": "Glas", "wrong": ["Porzellan", "Steingut"] },
+            { "topic": "Essen und Trinken", "question": "Aus welcher Milch wird Roquefort gemacht?", "answer": "Schafsmilch", "wrong": ["Kuhmilch", "Ziegenmilch"] },
+            { "topic": "Tiere", "question": "Welches Tier überlebte 2007 zehn Tage ungeschützt im Weltall?", "answer": "Bärtierchen", "wrong": ["Kakerlake", "Ameise"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer57"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Welches Mädchen lebt beim Alm-Öhi in den Bergen?", "answer": "Heidi", "wrong": ["Momo", "Ronja"] },
+            { "topic": "Tiere", "question": "Welcher Vogel legt seine Eier in fremde Nester?", "answer": "Kuckuck", "wrong": ["Specht", "Schwalbe"] },
+            { "topic": "Film", "question": "Welche Farbe hat die Pille, die Neo in „Matrix“ schluckt?", "answer": "Rot", "wrong": ["Blau", "Grün"] },
+            { "topic": "Serien", "question": "Aus welchem Land kommt die Fernsehshow „Big Brother“?", "answer": "Niederlande", "wrong": ["USA", "Schweden"] },
+            { "topic": "Kunst", "question": "Wer malte „Nighthawks“, das Bild mit den einsamen Gästen in einer nächtlichen Bar?", "answer": "Edward Hopper", "wrong": ["Norman Rockwell", "Jackson Pollock"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer58"
+    },
+    {
+        "questions": [
+            { "topic": "Bräuche", "question": "Was wirft die Braut bei der Hochzeit hinter sich in die Menge?", "answer": "Den Brautstrauß", "wrong": ["Den Schleier", "Die Torte"] },
+            { "topic": "Bauwerke", "question": "In welchem Land steht das Taj Mahal?", "answer": "Indien", "wrong": ["Iran", "Thailand"] },
+            { "topic": "Spiel und Sport", "question": "Wie lange dauert beim Profiboxen der Männer eine Runde?", "answer": "3 Minuten", "wrong": ["2 Minuten", "5 Minuten"] },
+            { "topic": "Kunst", "question": "Was war der Anlass für Picassos riesiges Bild „Guernica“?", "answer": "Ein Bombenangriff", "wrong": ["Ein Stierkampf", "Ein Erdbeben"] },
+            { "topic": "Film", "question": "Was für ein Tier war Oswald, die Disney-Figur vor Micky Maus?", "answer": "Ein Hase", "wrong": ["Ein Hund", "Ein Frosch"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer59"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Was bringt Rotkäppchen der Großmutter in seinem Korb?", "answer": "Kuchen und Wein", "wrong": ["Brot und Käse", "Äpfel und Nüsse"] },
+            { "topic": "Musik", "question": "Was überqueren die Beatles auf dem Cover von „Abbey Road“?", "answer": "Einen Zebrastreifen", "wrong": ["Eine Brücke", "Einen Bahnübergang"] },
+            { "topic": "Erdkunde", "question": "Wie heißt die Hauptstadt von Liechtenstein?", "answer": "Vaduz", "wrong": ["Bregenz", "Chur"] },
+            { "topic": "Internet", "question": "Welche Suchmaschine hieß anfangs „BackRub“, also Rückenmassage?", "answer": "Google", "wrong": ["Yahoo", "Bing"] },
+            { "topic": "Bauwerke", "question": "Wer entwarf das spiralförmige Guggenheim-Museum in New York?", "answer": "Frank Lloyd Wright", "wrong": ["Frank Gehry", "Le Corbusier"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer60"
+    },
+    {
+        "questions": [
+            { "topic": "Kunst", "question": "Welche Farbe entsteht, wenn man Blau und Gelb mischt?", "answer": "Grün", "wrong": ["Lila", "Braun"] },
+            { "topic": "Geschichte", "question": "Welches Volk baute den Limes quer durch das heutige Deutschland?", "answer": "Die Römer", "wrong": ["Die Kelten", "Die Germanen"] },
+            { "topic": "Essen und Trinken", "question": "Aus welchem Getreide wird Pumpernickel gebacken?", "answer": "Roggen", "wrong": ["Dinkel", "Hafer"] },
+            { "topic": "Tiere", "question": "Von welchem Tier stammt Mohairwolle?", "answer": "Ziege", "wrong": ["Kaninchen", "Alpaka"] },
+            { "topic": "Bräuche", "question": "Wie kommen viele Menschen in Caracas in der Adventszeit morgens zur Messe?", "answer": "Auf Rollschuhen", "wrong": ["Auf Eseln", "Auf Stelzen"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer61"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Wie heißt die Hauptstadt von Spanien?", "answer": "Madrid", "wrong": ["Barcelona", "Sevilla"] },
+            { "topic": "Essen und Trinken", "question": "Woraus wird Sake gebraut?", "answer": "Reis", "wrong": ["Soja", "Algen"] },
+            { "topic": "Musik", "question": "Welche Band hatte 1982 den Hit „Da Da Da“?", "answer": "Trio", "wrong": ["Ideal", "Extrabreit"] },
+            { "topic": "Bücher", "question": "Wer schrieb den Roman „Effi Briest“?", "answer": "Theodor Fontane", "wrong": ["Theodor Storm", "Heinrich Heine"] },
+            { "topic": "Bräuche", "question": "Wie viele Weihnachtsmänner kennt man in Island?", "answer": "13", "wrong": ["2", "24"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer62"
+    },
+    {
+        "questions": [
+            { "topic": "Musik", "question": "Welche Band sang „Yellow Submarine“?", "answer": "Die Beatles", "wrong": ["Queen", "ABBA"] },
+            { "topic": "Internet", "question": "Wofür steht das W in WLAN?", "answer": "Wireless", "wrong": ["Web", "Wide"] },
+            { "topic": "Essen und Trinken", "question": "Worin wird der schottische Haggis traditionell gekocht?", "answer": "In einem Schafsmagen", "wrong": ["In Kohlblättern", "In einem Brotlaib"] },
+            { "topic": "Wissenschaft", "question": "Welcher Planet liegt so schräg, dass er fast auf der Seite um die Sonne rollt?", "answer": "Uranus", "wrong": ["Saturn", "Merkur"] },
+            { "topic": "Marken", "question": "Womit handelte Samsung nach der Gründung 1938?", "answer": "Mit Lebensmitteln", "wrong": ["Mit Radios", "Mit Möbeln"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer63"
+    },
+    {
+        "questions": [
+            { "topic": "Spiel und Sport", "question": "Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?", "answer": "Gelb", "wrong": ["Weiß", "Blau"] },
+            { "topic": "Geschichte", "question": "Wer war der erste Präsident der USA?", "answer": "George Washington", "wrong": ["Abraham Lincoln", "Thomas Jefferson"] },
+            { "topic": "Serien", "question": "In welcher Serie verbreitet Lady Whistledown den neuesten Klatsch?", "answer": "„Bridgerton“", "wrong": ["„Downton Abbey“", "„The Crown“"] },
+            { "topic": "Tiere", "question": "Welche Farbe hat das Blut eines Oktopus?", "answer": "Blau", "wrong": ["Grün", "Gelb"] },
+            { "topic": "Märchen und Sagen", "question": "Wie heißen die Schicksalsfrauen der nordischen Sagen?", "answer": "Nornen", "wrong": ["Walküren", "Musen"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer64"
+    },
+    {
+        "questions": [
+            { "topic": "Film", "question": "Welche Farbe haben die Minions?", "answer": "Gelb", "wrong": ["Lila", "Orange"] },
+            { "topic": "Erdkunde", "question": "Zu welchem Land gehört Grönland politisch?", "answer": "Dänemark", "wrong": ["Norwegen", "Kanada"] },
+            { "topic": "Märchen und Sagen", "question": "In welchem Gebirge ist der Berggeist Rübezahl zu Hause?", "answer": "Riesengebirge", "wrong": ["Harz", "Schwarzwald"] },
+            { "topic": "Geschichte", "question": "Was war die russische Zarin Katharina die Große von Geburt?", "answer": "Deutsche", "wrong": ["Französin", "Schwedin"] },
+            { "topic": "Tiere", "question": "Wie viele Halswirbel hat eine Giraffe?", "answer": "7", "wrong": ["14", "25"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer65"
+    },
+    {
+        "questions": [
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht der berühmteste schiefe Turm der Welt?", "answer": "Pisa", "wrong": ["Mailand", "Neapel"] },
+            { "topic": "Spiel und Sport", "question": "Wie heißt die teuerste Straße im deutschen Monopoly?", "answer": "Schlossallee", "wrong": ["Parkstraße", "Goethestraße"] },
+            { "topic": "Kunst", "question": "In welcher Stadt ist die Büste der Nofretete ausgestellt?", "answer": "Berlin", "wrong": ["Kairo", "London"] },
+            { "topic": "Film", "question": "Wie nennt man es beim Film, wenn Nachtszenen am helllichten Tag gedreht werden?", "answer": "Amerikanische Nacht", "wrong": ["Italienische Nacht", "Polnische Nacht"] },
+            { "topic": "Marken", "question": "Was baute Ferruccio Lamborghini, bevor er Sportwagen herstellte?", "answer": "Traktoren", "wrong": ["Flugzeuge", "Nähmaschinen"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer66"
+    },
+    {
+        "questions": [
+            { "topic": "Spiel und Sport", "question": "Was schlägt bei „Schere, Stein, Papier“ den Stein?", "answer": "Papier", "wrong": ["Schere", "Nichts"] },
+            { "topic": "Serien", "question": "Wie heißt die Stammkneipe von Homer Simpson?", "answer": "Moe’s", "wrong": ["Joe’s", "Ned’s"] },
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht die bunte Basilius-Kathedrale?", "answer": "Moskau", "wrong": ["Kiew", "Sankt Petersburg"] },
+            { "topic": "Wissenschaft", "question": "Wer veröffentlichte schon im 19. Jahrhundert das erste Computerprogramm?", "answer": "Ada Lovelace", "wrong": ["Konrad Zuse", "Alan Turing"] },
+            { "topic": "Internet", "question": "Welcher Gegenstand gilt als erster verkaufter Artikel auf eBay?", "answer": "Ein kaputter Laserpointer", "wrong": ["Ein altes Fahrrad", "Eine seltene Briefmarke"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer67"
+    },
+    {
+        "questions": [
+            { "topic": "Serien", "question": "Welche Farbe hat die Haut der Schlümpfe?", "answer": "Blau", "wrong": ["Grün", "Rot"] },
+            { "topic": "Märchen und Sagen", "question": "Wem gehört in der Sage das Schwert Excalibur?", "answer": "König Artus", "wrong": ["Robin Hood", "Siegfried"] },
+            { "topic": "Bücher", "question": "Wer ist Frankenstein im Roman von Mary Shelley?", "answer": "Der Erschaffer des Monsters", "wrong": ["Das Monster", "Der Diener des Monsters"] },
+            { "topic": "Marken", "question": "Wofür steht das „Bo“ in Haribo?", "answer": "Für Bonn", "wrong": ["Für Bonbon", "Für Bochum"] },
+            { "topic": "Film", "question": "Woraus wurden die Oscars im Zweiten Weltkrieg gemacht, weil Metall knapp war?", "answer": "Aus Gips", "wrong": ["Aus Holz", "Aus Glas"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer68"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Woraus wird Sauerkraut gemacht?", "answer": "Weißkohl", "wrong": ["Steckrüben", "Lauch"] },
+            { "topic": "Erdkunde", "question": "Welcher Fluss fließt durch Wien und Budapest?", "answer": "Donau", "wrong": ["Elbe", "Moldau"] },
+            { "topic": "Serien", "question": "Wie heißt das Mädchen mit den übersinnlichen Kräften in „Stranger Things“?", "answer": "Elfi", "wrong": ["Max", "Nancy"] },
+            { "topic": "Bräuche", "question": "Woraus besteht der riesige Weihnachtsbock in Schweden, der immer wieder angezündet wird?", "answer": "Aus Stroh", "wrong": ["Aus Tannenzweigen", "Aus Wachs"] },
+            { "topic": "Geschichte", "question": "Gegen wen führte Großbritannien 1896 den kürzesten Krieg der Geschichte?", "answer": "Sansibar", "wrong": ["Island", "Hawaii"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer69"
+    },
+    {
+        "questions": [
+            { "topic": "Geschichte", "question": "Welches Volk aus dem Norden fuhr mit Drachenschiffen übers Meer?", "answer": "Die Wikinger", "wrong": ["Die Hunnen", "Die Azteken"] },
+            { "topic": "Märchen und Sagen", "question": "Worin badete Siegfried, um unverwundbar zu werden?", "answer": "In Drachenblut", "wrong": ["In flüssigem Gold", "Im Rhein"] },
+            { "topic": "Internet", "question": "Wie viele Zeichen durfte ein Tweet anfangs höchstens haben?", "answer": "140", "wrong": ["100", "280"] },
+            { "topic": "Serien", "question": "Auf welcher Inselgruppe wurde „Lost“ gedreht?", "answer": "Hawaii", "wrong": ["Fidschi", "Bahamas"] },
+            { "topic": "Essen und Trinken", "question": "Welches Tier frisst die Kaffeekirschen für den teuren Kopi Luwak und scheidet die Bohnen aus?", "answer": "Schleichkatze", "wrong": ["Elefant", "Papagei"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer70"
+    },
+    {
+        "questions": [
+            { "topic": "Marken", "question": "Wie geht der Werbespruch weiter: „Haribo macht Kinder froh …“?", "answer": "„… und Erwachsene ebenso“", "wrong": ["„… und Eltern sowieso“", "„… und zwar einfach so“"] },
+            { "topic": "Märchen und Sagen", "question": "Was für ein Tier ist Zerberus, der Wächter der Unterwelt?", "answer": "Ein Hund", "wrong": ["Eine Schlange", "Ein Löwe"] },
+            { "topic": "Internet", "question": "Mit welcher App wurde TikTok 2018 zusammengelegt?", "answer": "Musical.ly", "wrong": ["Vine", "Snapchat"] },
+            { "topic": "Bauwerke", "question": "Was war das Londoner Museum Tate Modern früher?", "answer": "Ein Kraftwerk", "wrong": ["Ein Bahnhof", "Eine Brauerei"] },
+            { "topic": "Musik", "question": "In welchem Fach hat Queen-Gitarrist Brian May einen Doktortitel?", "answer": "Astrophysik", "wrong": ["Tiermedizin", "Philosophie"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer71"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "Welches Tier ist dafür bekannt, dass es seine Farbe wechselt?", "answer": "Chamäleon", "wrong": ["Krokodil", "Schildkröte"] },
+            { "topic": "Wissenschaft", "question": "Wofür steht in der Formel H₂O das H?", "answer": "Wasserstoff", "wrong": ["Sauerstoff", "Helium"] },
+            { "topic": "Märchen und Sagen", "question": "Woran ließ sich Odysseus fesseln, um den Gesang der Sirenen zu überstehen?", "answer": "An den Mast", "wrong": ["An das Steuerrad", "An einen Felsen"] },
+            { "topic": "Musik", "question": "Welches Instrument spielt man, ohne es zu berühren?", "answer": "Theremin", "wrong": ["Didgeridoo", "Cembalo"] },
+            { "topic": "Spiel und Sport", "question": "Was gewinnt man in Finnland bei der Weltmeisterschaft im Frauentragen?", "answer": "Das Gewicht der Frau in Bier", "wrong": ["Eine Kuh", "Eine Hochzeitsreise"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer72"
+    },
+    {
+        "questions": [
+            { "topic": "Musik", "question": "Wen nennt man den „King of Rock ’n’ Roll“?", "answer": "Elvis Presley", "wrong": ["Johnny Cash", "Freddie Mercury"] },
+            { "topic": "Bräuche", "question": "Was teilte Sankt Martin mit einem Bettler?", "answer": "Seinen Mantel", "wrong": ["Sein Brot", "Sein Pferd"] },
+            { "topic": "Bücher", "question": "Wie nennt Robinson Crusoe seinen Gefährten auf der Insel?", "answer": "Freitag", "wrong": ["Sonntag", "Montag"] },
+            { "topic": "Erdkunde", "question": "Welches Land hieß früher Ceylon?", "answer": "Sri Lanka", "wrong": ["Malaysia", "Kambodscha"] },
+            { "topic": "Serien", "question": "In welcher Stadt wurde die „Lindenstraße“ gedreht?", "answer": "Köln", "wrong": ["München", "Hamburg"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer73"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Worauf kann die Prinzessin im Märchen von Hans Christian Andersen nicht schlafen?", "answer": "Auf einer Erbse", "wrong": ["Auf einem Kieselstein", "Auf einem Strohhalm"] },
+            { "topic": "Bücher", "question": "In wie vielen Tagen reist Phileas Fogg um die Welt?", "answer": "80", "wrong": ["100", "365"] },
+            { "topic": "Erdkunde", "question": "Welches Land in Afrika hat die meisten Einwohner?", "answer": "Nigeria", "wrong": ["Ägypten", "Südafrika"] },
+            { "topic": "Film", "question": "Welcher Regisseur war berühmt dafür, in seinen eigenen Filmen kurz durchs Bild zu laufen?", "answer": "Alfred Hitchcock", "wrong": ["Steven Spielberg", "Stanley Kubrick"] },
+            { "topic": "Internet", "question": "Was filmte die erste Webcam der Welt?", "answer": "Eine Kaffeemaschine", "wrong": ["Ein Aquarium", "Einen Parkplatz"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer74"
+    },
+    {
+        "questions": [
+            { "topic": "Serien", "question": "Welcher Baumeister fragt im Kinderfernsehen: „Können wir das schaffen?“", "answer": "Bob", "wrong": ["Willi", "Paul"] },
+            { "topic": "Bücher", "question": "Wie heißt der Lokomotivführer, mit dem Jim Knopf unterwegs ist?", "answer": "Lukas", "wrong": ["Emil", "Anton"] },
+            { "topic": "Kunst", "question": "Welche Pflanzen aus seinem Garten malte Claude Monet rund 250-mal?", "answer": "Seerosen", "wrong": ["Rosen", "Sonnenblumen"] },
+            { "topic": "Essen und Trinken", "question": "Was bezeichnete das asiatische Wort, von dem „Ketchup“ wohl abstammt?", "answer": "Eine Fischsoße", "wrong": ["Einen Traubensirup", "Ein Zwiebelmus"] },
+            { "topic": "Spiel und Sport", "question": "Wofür gab es bei Olympia von 1928 bis 1948 Medaillen?", "answer": "Für Architektur", "wrong": ["Für Kochen", "Für Schach"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer75"
     }
 ]
