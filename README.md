@@ -66,7 +66,7 @@ Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei 
 
 ## Veröffentlichen
 
-GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live.
+GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Gemergt wird deshalb nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
 
 ## Mehr Dokumentation
 

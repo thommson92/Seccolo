@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 30.12.2026 | Nach `main` wird nur bei grüner CI gemergt, auch nicht mit ausdrücklicher Zustimmung von Thomson. Vor jedem Merge wird ein Review von CodeRabbit angestoßen und jede Anmerkung bearbeitet | Entscheidung von Thomson. PR 31 und 33 wurden gemergt, bevor die Tests fertig waren, und CodeRabbit prüft kleine öffentliche Repos nicht von selbst |
 | 30.12.2026 | 122 Geschichten zu bekannten Ereignissen von der Antike bis 2026 für „Blamieren oder Kassieren“. Holocaust und Terroranschläge kommen nicht vor | Wunsch von Thomson, jede Geschichte einzeln freigegeben |
 | 30.12.2026 | Themen dürfen in mehreren Spielen vorkommen, aber keine Karte verrät die Lösung einer anderen | Entscheidung von Thomson. Die Titanic-Geschichte nannte das Jahr, nach dem „Wann war das?“ fragt |
 | 30.12.2026 | Auf der Startseite lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen. Es läuft ohne Limit, bis jemand auf „Beenden“ tippt | Wunsch von Thomson. Man soll ein Spiel so lange spielen können, wie man möchte |

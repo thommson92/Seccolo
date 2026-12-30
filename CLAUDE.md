@@ -13,6 +13,8 @@ Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-
 ## Regeln
 
 - **`main` ist live.** GitHub Pages veröffentlicht jeden Merge sofort. Änderungen laufen über einen Branch und einen Pull Request.
+- **Gemergt wird nur bei grüner CI.** Der Check `test` muss am letzten Commit des Pull Requests erfolgreich sein. Wartend, abgebrochen oder fehlend zählt nicht als grün. Das gilt auch, wenn Thomson dem Merge schon zugestimmt hat: dann warten und danach mergen.
+- **Vor jedem Merge ein Review von CodeRabbit.** Es startet hier nicht von selbst. Wenn der Pull Request fertig ist, `@coderabbitai review` allein in eine Zeile kommentieren, nach größeren Änderungen erneut. Jede Anmerkung vor dem Merge prüfen: umsetzen oder im Pull Request begründen, warum nicht. Kommt kein Review zustande, Thomson fragen.
 - **Spielernamen nie per `innerHTML` einfügen.** Sie kommen aus der URL, ein präparierter Link könnte sonst fremden Code ausführen. `textContent` oder die Bausteine in `js/view.js` verwenden.
 - **Das Repo ist öffentlich.** Keine Zugangsdaten und keine privaten Angaben committen.
 - **Neue Spielarten zuerst mit Thomson planen,** dann bauen.
