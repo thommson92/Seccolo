@@ -2,11 +2,13 @@
 // quizSteps() greift nicht auf die Seite zu und ist deshalb testbar. Der letzte Schritt ist immer die Auflösung.
 
 import { shuffle } from './deck.js';
-import { addButton, addList, addParagraph, showText } from './view.js';
+import { addButton, addChoices, addList, addParagraph, showText } from './view.js';
 
 const SHOW_SOLUTION = 'Lösung zeigen';
 
 export const countLetters = word => [...word].length;
+
+const countSips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
 
 // Mischt so, dass nicht zufällig schon die richtige Reihenfolge vorgelesen wird
 function shuffleOutOfOrder(items) {
@@ -18,6 +20,7 @@ function shuffleOutOfOrder(items) {
 // Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main (groß),
 // list (mit ordered nummeriert), rules (Spielregel), readerNote (Lösung nur für die Person, die vorliest)
 // und word (ganz unten, damit es niemand zu früh vorliest). button führt zum nächsten Schritt.
+// Mit stakes stehen dort stattdessen Knöpfe für den Einsatz, der die weiteren Schritte bestimmt.
 const QUIZ_GAMES = {
     quizStimmts: card => [{
         title: 'Stimmt’s?',
@@ -85,21 +88,26 @@ const QUIZ_GAMES = {
         rules: 'Wer richtig liegt, verteilt 2 Schlücke. Wer falsch liegt, trinkt 2.'
     }],
 
-    quizZocken: (card, [player]) => [{
-        title: `${player}, zock mit!`,
-        main: `Thema: ${card.topic}`,
-        rules: 'Setze 1 bis 5 Schlücke, bevor du die Frage hörst. Antwortest du richtig, verteilst du so viele Schlücke, ' +
-            'wie du gesetzt hast. Liegst du falsch, trinkst du sie selbst.',
-        button: 'Frage zeigen'
-    }, {
-        title: card.topic,
-        main: card.question,
-        button: SHOW_SOLUTION
-    }, {
-        title: card.answer,
-        main: card.question,
-        rules: 'Richtig: Du verteilst deinen Einsatz. Falsch: Du trinkst ihn.'
-    }],
+    // Die Fragen einer Karte sind nach Schwierigkeit sortiert: Wer mehr setzt, bekommt eine schwerere
+    quizZocken: (card, [player], stake) => {
+        const { question, answer } = card.questions[stake - 1];
+        return [{
+            title: `${player}, zock mit!`,
+            main: `Thema: ${card.topic}`,
+            rules: 'Setze 1 bis 5 Schlücke, bevor du die Frage hörst. Je mehr du setzt, desto schwerer wird sie. ' +
+                'Antwortest du richtig, verteilst du so viele Schlücke, wie du gesetzt hast. Liegst du falsch, trinkst du sie selbst. ' +
+                'Wie viele Schlücke setzt du?',
+            stakes: card.questions.map((_, i) => i + 1)
+        }, {
+            title: `${card.topic} für ${countSips(stake)}`,
+            main: question,
+            button: SHOW_SOLUTION
+        }, {
+            title: answer,
+            main: question,
+            rules: `Richtig: ${player} verteilt ${countSips(stake)}. Falsch: ${player} trinkt ${countSips(stake)}.`
+        }];
+    },
 
     quizBlamieren: (card, [first, second]) => [{
         title: 'Blamieren oder Kassieren!',
@@ -122,17 +130,18 @@ const QUIZ_GAMES = {
 
 export const isQuiz = card => card.category in QUIZ_GAMES;
 
-export const quizSteps = (card, players) => QUIZ_GAMES[card.category](card, players);
+// stake zählt nur bei Spielen mit Einsatz. Bis er gewählt ist, wird nur der erste Schritt gezeigt.
+export const quizSteps = (card, players, stake = 1) => QUIZ_GAMES[card.category](card, players, stake);
 
 export function startQuiz(container, card, { drawn }, onDone) {
-    const steps = quizSteps(card, drawn);
+    let steps = quizSteps(card, drawn);
 
     function addReaderNote(note, className) {
         addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `fst-italic ${className}`);
     }
 
     function showStep(index) {
-        const { title, main, story, question, list, ordered, rules, readerNote, word, button } = steps[index];
+        const { title, main, story, question, list, ordered, rules, readerNote, word, stakes, button } = steps[index];
         container.replaceChildren();
         if (title) showText(container, title);
         if (story) {
@@ -147,7 +156,12 @@ export function startQuiz(container, card, { drawn }, onDone) {
         if (rules && !story) addParagraph(container, rules, 'mt-3 mb-0');
         if (readerNote && !story) addReaderNote(readerNote, 'mt-3 mb-0');
         if (word) addParagraph(container, word, 'fs-3 mt-3 mb-0');
-        if (button) {
+        if (stakes) {
+            addChoices(container, stakes.map(value => ({ label: value, value })), stake => {
+                steps = quizSteps(card, drawn, stake);
+                showStep(index + 1);
+            }, 'stakes');
+        } else if (button) {
             addButton(container, button, () => showStep(index + 1));
         } else {
             onDone();

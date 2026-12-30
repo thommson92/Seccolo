@@ -6,11 +6,11 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `activities`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards2`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
-Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
+Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Ändert sich das Kartenformat, bekommt der Schlüssel in `js/cards.js` eine neue Nummer. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
 Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. „Gespielte Karten vergessen“ auf der Startseite löscht beides und erscheint nur, wenn etwas gemerkt ist. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
 
@@ -87,7 +87,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizSortieren` | Sortieren | Zwei bringen vier Dinge gemeinsam in die richtige Reihenfolge |
 | `quizJahr` | Wann war das? | Zwei schätzen nacheinander ein Jahr, die zuerst ausgeloste Person beginnt |
 | `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes. Es steht ganz unten, damit niemand es vor den Regeln vorliest |
-| `quizZocken` | Zocken | Eine Person setzt Schlücke, bevor sie die Frage zum Thema hört |
+| `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch |
 
 „Finde den Fehler“ und „Blamieren oder Kassieren“ gibt es wegen des Vorlesens erst ab 3 Spielern.

@@ -12,7 +12,7 @@ const cards = await loadAllCards();
 
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
-    'text', 'word', 'topic', 'question', 'answer', 'story', 'items', 'wrong', 'variants',
+    'text', 'word', 'topic', 'question', 'answer', 'questions', 'story', 'items', 'wrong', 'variants',
     'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
@@ -47,7 +47,7 @@ const CONTENT_FIELDS = {
     quizSortieren: ['topic', 'items'],
     quizStimmts: ['question', 'answer'],
     quizWerLuegt: ['topic', 'items', 'wrong', 'answer'],
-    quizZocken: ['topic', 'question', 'answer']
+    quizZocken: ['topic', 'questions']
 };
 
 const countPlaceholders = text => (text.match(/X/g) || []).length;
@@ -69,7 +69,11 @@ test('jede Karte hat einen Inhalt', () => checkCards(card => {
     const isFilled = value => typeof value === 'string' && value.trim() !== '';
     const fields = CONTENT_FIELDS[card.category];
     if (fields) {
-        const missing = fields.filter(field => !(field === 'items' ? card.items?.every(isFilled) : isFilled(card[field])));
+        const isComplete = {
+            items: items => items?.every(isFilled),
+            questions: questions => questions?.every(({ question, answer }) => isFilled(question) && isFilled(answer))
+        };
+        const missing = fields.filter(field => !(isComplete[field] || isFilled)(card[field]));
         return missing.length ? `${missing.join(', ')} fehlt` : null;
     }
     if (!Array.isArray(card.text) || !card.text.every(isFilled)) return 'text muss eine Liste aus Texten sein';
@@ -124,7 +128,7 @@ test('jede ID ist eindeutig', () => {
 
 test('jeder Karteninhalt kommt nur einmal vor', () => {
     // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
-    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.items, card.mission, card.low, card.high]);
+    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.questions, card.items, card.mission, card.low, card.high]);
     assert.deepEqual(findDuplicates(cards.map(content)), []);
 });
 
@@ -138,6 +142,15 @@ test('Quizkarten sind eindeutig lösbar', () => checkCards(card => {
     if (card.category === 'quizJahr' && !/^\d{4}$/.test(card.answer)) return 'answer muss ein Jahr sein';
     if (card.category === 'quizBuchstaben' && countLetters(card.word) >= 30) return 'das Wort hat 30 oder mehr Buchstaben';
 }));
+
+test('beim Zocken gibt es zu jedem Einsatz von 1 bis 5 eine eigene Frage', () => {
+    checkCards(card => {
+        if (card.category === 'quizZocken' && card.questions.length !== 5) return 'questions braucht genau fünf Fragen';
+    });
+    const zocken = cards.filter(card => card.category === 'quizZocken');
+    assert.deepEqual(findDuplicates(zocken.map(card => card.topic)), []);
+    assert.deepEqual(findDuplicates(zocken.flatMap(card => card.questions).map(({ question }) => question)), []);
+});
 
 test('Handyspiele haben gültige Angaben', () => checkCards(card => {
     if (card.category === 'handySkala' && !(card.exampleNumber >= 1 && card.exampleNumber <= 10)) return 'exampleNumber muss von 1 bis 10 gehen';
