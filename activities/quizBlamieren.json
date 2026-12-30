@@ -1,6 +1,6 @@
 [
     {
-        "story": "April 1912, Hafen von Southampton. Das größte Schiff der Welt legt ab, an Bord sind über 2.000 Menschen, sehr feines Porzellan und vermutlich zu wenig warme Unterwäsche. Den Namen des Schiffs kennt jeder, spätestens seit Leonardo DiCaprio am Bug stand und die Arme ausgebreitet hat. Vier Tage läuft alles wunderbar, das Orchester spielt, die Drinks sind kalt. Dann taucht mitten in der Nacht etwas auf, das noch viel kälter ist als die Drinks. Der Rest ist Geschichte, denn ihr eigentliches Ziel hat die Titanic nie erreicht.",
+        "story": "April, Hafen von Southampton. Das größte Schiff der Welt legt ab, an Bord sind über 2.000 Menschen, sehr feines Porzellan und vermutlich zu wenig warme Unterwäsche. Den Namen des Schiffs kennt jeder, spätestens seit im Kino ein junger Mann am Bug stand und die Arme ausgebreitet hat. Vier Tage läuft alles wunderbar, das Orchester spielt, die Drinks sind kalt. Dann taucht mitten in der Nacht etwas auf, das noch viel kälter ist als die Drinks. Der Rest ist Geschichte, denn ihr eigentliches Ziel hat die Titanic nie erreicht.",
         "question": "In welcher Stadt sollte sie ankommen?",
         "answer": "New York",
         "playersNeeded": 2,
@@ -20,7 +20,7 @@
         "id": "quizBlamieren2"
     },
     {
-        "story": "Juli 1969. Millionen Menschen sitzen nachts vor winzigen Fernsehern und starren auf ein Bild, das aussieht wie ein Schneesturm. Ein Mann klettert eine Leiter hinunter, setzt den Fuß in den Staub und sagt einen Satz über einen kleinen Schritt, den er garantiert vorher geübt hat. Seinen Namen lernt jedes Kind in der Schule, und bei jedem Kneipenquiz kommt er dran. Kurz danach steht dort oben eine amerikanische Flagge, obwohl gar kein Wind weht. Bezahlt hat den ganzen Ausflug eine Behörde, deren Logo heute auf T-Shirts gedruckt wird, die man beim Discounter kaufen kann.",
+        "story": "Eine Nacht im Juli. Millionen Menschen sitzen vor winzigen Fernsehern und starren auf ein Bild, das aussieht wie ein Schneesturm. Ein Mann klettert eine Leiter hinunter, setzt den Fuß in den Staub und sagt einen Satz über einen kleinen Schritt, den er garantiert vorher geübt hat. Seinen Namen lernt jedes Kind in der Schule, und bei jedem Kneipenquiz kommt er dran. Kurz danach steht dort oben eine amerikanische Flagge, obwohl gar kein Wind weht. Bezahlt hat den ganzen Ausflug eine Behörde, deren Logo heute auf T-Shirts gedruckt wird, die man beim Discounter kaufen kann.",
         "question": "Wie heißt diese Behörde?",
         "answer": "NASA",
         "playersNeeded": 2,
@@ -90,7 +90,7 @@
         "id": "quizBlamieren9"
     },
     {
-        "story": "Im Jahr 1492 überredet ein Seefahrer das spanische Königspaar, ihm drei Schiffe zu bezahlen. Sein Plan klingt gut, seine Berechnungen sind es nicht. Wochenlang sieht die Mannschaft nur Wasser, das Essen wird schlecht und die Stimmung auch. Dann ruft endlich jemand, dass Land in Sicht ist, und alle jubeln. Der Chef ist sicher, dass er alles richtig gemacht hat, und bleibt auch später dabei. Heute kennt ihn jeder als den Mann, der Amerika entdeckt hat, obwohl dort längst Menschen wohnten und er eigentlich ganz woanders hinwollte.",
+        "story": "Ein Seefahrer überredet das spanische Königspaar, ihm drei Schiffe zu bezahlen. Sein Plan klingt gut, seine Berechnungen sind es nicht. Wochenlang sieht die Mannschaft nur Wasser, das Essen wird schlecht und die Stimmung auch. Dann ruft endlich jemand, dass Land in Sicht ist, und alle jubeln. Der Chef ist sicher, dass er alles richtig gemacht hat, und bleibt auch später dabei. Heute kennt ihn jeder als den Mann, der Amerika entdeckt hat, obwohl dort längst Menschen wohnten und er eigentlich ganz woanders hinwollte.",
         "question": "Wohin wollte Christoph Kolumbus?",
         "answer": "Nach Indien, auch Asien zählt",
         "playersNeeded": 2,
@@ -100,7 +100,7 @@
         "id": "quizBlamieren10"
     },
     {
-        "story": "Er hat halb Europa erobert und sich in Paris einfach selbst zum Kaiser gekrönt, weil ihm das offenbar sonst keiner gut genug konnte. Auf Gemälden steckt seine Hand immer in der Weste, als würde er sein Handy suchen. In Russland wurde es ihm dann zu kalt, und seine Gegner schickten ihn auf die Insel Elba. Dort hielt er es nicht einmal ein Jahr aus, kam zurück und verlor bei Waterloo endgültig. Danach ging es wieder auf eine Insel, diesmal sehr weit weg. Mit Inseln kannte sich Napoleon aber aus, denn auf einer war er auch geboren.",
+        "story": "Er hat halb Europa erobert und sich in Paris einfach selbst zum Kaiser gekrönt, weil ihm das offenbar sonst keiner gut genug konnte. Auf Gemälden steckt seine Hand immer in der Weste, als würde er sein Handy suchen. In Russland wurde es ihm dann zu kalt, und seine Gegner schickten ihn auf die Insel Elba. Dort hielt er es nicht einmal ein Jahr aus, kam zurück und verlor seine letzte Schlacht. Danach ging es wieder auf eine Insel, diesmal sehr weit weg. Mit Inseln kannte sich Napoleon aber aus, denn auf einer war er auch geboren.",
         "question": "Wie heißt seine Geburtsinsel?",
         "answer": "Korsika",
         "playersNeeded": 2,
@@ -140,7 +140,7 @@
         "id": "quizBlamieren14"
     },
     {
-        "story": "Juli 1954, es regnet in Strömen. Elf Männer in schweren Lederschuhen stehen im Finale, und keiner gibt einen Pfennig auf sie. Schon nach acht Minuten liegen sie mit zwei Toren hinten, und in der Vorrunde haben sie gegen denselben Gegner sogar acht Stück kassiert. Zu Hause drängeln sich ganze Straßenzüge vor einem einzigen Radio. Dann schießt Helmut Rahn kurz vor Schluss aus dem Hintergrund, der Reporter verliert die Fassung, und Deutschland ist zum ersten Mal Weltmeister. Vom Wunder von Bern reden alle, vom Verlierer fast niemand.",
+        "story": "Juli 1954, es regnet in Strömen. Elf Männer in schweren Lederschuhen stehen im Finale, und keiner gibt einen Pfennig auf sie. Schon nach acht Minuten liegen sie mit zwei Toren hinten, und in der Vorrunde haben sie gegen denselben Gegner sogar acht Stück kassiert. Zu Hause drängeln sich ganze Straßenzüge vor einem einzigen Radio. Dann fällt kurz vor Schluss ein Schuss aus dem Hintergrund, der Reporter verliert die Fassung, und Deutschland ist zum ersten Mal Weltmeister. Vom Wunder von Bern reden alle, vom Verlierer fast niemand.",
         "question": "Gegen welches Land hat Deutschland dieses Finale gewonnen?",
         "answer": "Ungarn",
         "playersNeeded": 2,
@@ -200,7 +200,7 @@
         "id": "quizBlamieren20"
     },
     {
-        "story": "Atlanta, 1886. Ein Apotheker rührt einen dunklen Sirup zusammen, der gegen Kopfschmerzen und allerlei andere Leiden helfen soll. Geholfen hat er vor allem dem Umsatz. Das Rezept ist bis heute streng geheim, und angeblich kennen es nur wenige Menschen auf der Welt. Inzwischen gibt es das Zeug an fast jeder Tankstelle, im Kino und sehr oft zusammen mit Rum. Im Advent fährt sogar ein roter Lastwagen dafür durchs Fernsehen. Das Coca in Coca-Cola kommt übrigens von den Blättern einer Pflanze aus Südamerika. Mit denen landete am Anfang auch ein Stoff im Glas, bei dem heute der Zoll sehr unentspannt wird.",
+        "story": "Atlanta, vor weit über hundert Jahren. Ein Apotheker rührt einen dunklen Sirup zusammen, der gegen Kopfschmerzen und allerlei andere Leiden helfen soll. Geholfen hat er vor allem dem Umsatz. Das Rezept ist bis heute streng geheim, und angeblich kennen es nur wenige Menschen auf der Welt. Inzwischen gibt es das Zeug an fast jeder Tankstelle, im Kino und sehr oft zusammen mit Rum. Im Advent fährt sogar ein roter Lastwagen dafür durchs Fernsehen. Das Coca in Coca-Cola kommt übrigens von den Blättern einer Pflanze aus Südamerika. Mit denen landete am Anfang auch ein Stoff im Glas, bei dem heute der Zoll sehr unentspannt wird.",
         "question": "Welche Droge war früher in Coca-Cola?",
         "answer": "Kokain",
         "playersNeeded": 2,
@@ -220,7 +220,7 @@
         "id": "quizBlamieren22"
     },
     {
-        "story": "1959 kommt in New York eine Dame auf den Markt, die von Anfang an erwachsen ist. Sie trägt einen gestreiften Badeanzug, hat eine unmögliche Taille und nie schlechte Laune. In den folgenden Jahren wird sie Astronautin, Ärztin und Rennfahrerin, während andere noch über ihre erste Bewerbung nachdenken. Sie besitzt ein Traumhaus und ein Cabrio, und niemand weiß, wie sie das alles bezahlt. 2004 gibt die Herstellerfirma dann ganz offiziell eine Trennung bekannt, als ginge es um echte Promis. Barbie ist plötzlich Single, nach über 40 Jahren Beziehung.",
+        "story": "In New York kommt eine Dame auf den Markt, die von Anfang an erwachsen ist. Sie trägt einen gestreiften Badeanzug, hat eine unmögliche Taille und nie schlechte Laune. In den folgenden Jahren wird sie Astronautin, Ärztin und Rennfahrerin, während andere noch über ihre erste Bewerbung nachdenken. Sie besitzt ein Traumhaus und ein Cabrio, und niemand weiß, wie sie das alles bezahlt. 2004 gibt die Herstellerfirma dann ganz offiziell eine Trennung bekannt, als ginge es um echte Promis. Barbie ist plötzlich Single, nach über 40 Jahren Beziehung.",
         "question": "Wie heißt der Mann, von dem sie sich getrennt hat?",
         "answer": "Ken",
         "playersNeeded": 2,
@@ -230,7 +230,7 @@
         "id": "quizBlamieren23"
     },
     {
-        "story": "Kalifornien, 1976. Zwei junge Männer schrauben im Elternhaus an Computern, erst im Schlafzimmer, dann in der Garage. Einer von ihnen läuft gern barfuß herum und trägt später fast immer den gleichen schwarzen Rollkragenpullover. Ihre Firma benennen sie nach einem Stück Obst, was erst einmal wie ein Witz klingt. Jahre später ist der Barfußmann raus aus seiner eigenen Firma, kommt zurück und verkauft der Welt 2007 ein Telefon fast ohne Tasten. Der große Erfolg von Steve Jobs und Apple begann aber schon sechs Jahre früher mit einem anderen Gerät. Es hatte ein Rädchen in der Mitte und weiße Kopfhörer, und 1.000 Lieder passten damit in die Hosentasche.",
+        "story": "Kalifornien, 1976. Zwei junge Männer schrauben im Elternhaus an Computern, erst im Schlafzimmer, dann in der Garage. Einer von ihnen läuft gern barfuß herum und trägt später fast immer den gleichen schwarzen Rollkragenpullover. Ihre Firma benennen sie nach einem Stück Obst, was erst einmal wie ein Witz klingt. Jahre später ist der Barfußmann raus aus seiner eigenen Firma, kommt zurück und verkauft der Welt ein Telefon fast ohne Tasten. Der große Erfolg von Steve Jobs und Apple begann aber schon sechs Jahre früher mit einem anderen Gerät. Es hatte ein Rädchen in der Mitte und weiße Kopfhörer, und 1.000 Lieder passten damit in die Hosentasche.",
         "question": "Wie heißt dieses Gerät?",
         "answer": "iPod",
         "playersNeeded": 2,
@@ -240,7 +240,7 @@
         "id": "quizBlamieren24"
     },
     {
-        "story": "London, 1928. Ein Forscher fährt in den Urlaub und lässt sein Labor so zurück, wie manche von euch ihre Küche. Als er Anfang September wiederkommt, stehen die Schalen mit Bakterien noch auf dem Tisch, und eine davon sieht richtig eklig aus. Jeder andere hätte sie weggeworfen. Er aber schaut genauer hin und merkt, dass die Bakterien rund um die eklige Stelle alle tot sind. So entdeckt Alexander Fleming aus reiner Schlamperei das Penicillin, das später Millionen Menschen das Leben rettet, und bekommt den Nobelpreis. Ordentliche Leute haben das nicht geschafft.",
+        "story": "London, 1928. Ein Forscher fährt in den Urlaub und lässt sein Labor so zurück, wie manche von euch ihre Küche. Als er Anfang September wiederkommt, stehen die Schalen mit Bakterien noch auf dem Tisch, und eine davon sieht richtig eklig aus. Jeder andere hätte sie weggeworfen. Er aber schaut genauer hin und merkt, dass die Bakterien rund um die eklige Stelle alle tot sind. So entdeckt der Mann aus reiner Schlamperei das Penicillin, das später Millionen Menschen das Leben rettet, und bekommt den Nobelpreis. Ordentliche Leute haben das nicht geschafft.",
         "question": "Was war da in seiner Schale gewachsen?",
         "answer": "Schimmel, auch Pilz zählt",
         "playersNeeded": 2,
@@ -328,5 +328,1205 @@
         "multiStep": false,
         "category": "quizBlamieren",
         "id": "quizBlamieren33"
+    },
+    {
+        "story": "September 1991, ein Ehepaar aus Nürnberg wandert durch die Alpen und kürzt ein Stück ab. Plötzlich liegt da jemand im Eis. Die beiden denken an einen verunglückten Bergsteiger, und die Bergung läuft entsprechend grob ab, unter anderem mit einem Pressluftbohrer. Erst später merkt man, dass der Mann schon über 5.000 Jahre tot ist und trotzdem mehr Tattoos hat als mancher hier am Tisch. Dann streiten sich zwei Länder um ihn, und es wird genau nachgemessen. Ergebnis: Ötzi lag rund 90 Meter neben der Grenze.",
+        "question": "In welchem Land liegt Ötzi heute im Museum?",
+        "answer": "Italien, in Bozen",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren34"
+    },
+    {
+        "story": "Jahrelang gräbt der Brite Howard Carter in Ägypten und findet fast nichts. Sein Geldgeber will schon aufhören, da stolpert man 1922 über eine Treppenstufe im Sand. Dahinter liegt ein Grab, das über 3.000 Jahre fast unberührt war, randvoll mit Gold, Streitwagen und sogar Ersatzunterwäsche. Kurz darauf stirbt der Geldgeber an einem entzündeten Mückenstich, und die Zeitungen erfinden den Fluch des Pharaos. Der Tote selbst wurde schon als Kind König und starb mit etwa 19. Seine goldene Maske mit den blauen Streifen kennt heute jeder, und die Engländer nennen ihn einfach King Tut.",
+        "question": "Wie heißt dieser Pharao mit vollem Namen?",
+        "answer": "Tutanchamun",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren35"
+    },
+    {
+        "story": "Griechenland, vor fast 2.800 Jahren. Alle vier Jahre treffen sich die besten Sportler des Landes, um zu laufen, zu ringen und Scheiben zu werfen. Für den Sieger gibt es keine Medaille, sondern einen Kranz aus Olivenzweigen, den man nicht einmal vernünftig verkaufen kann. Verheiratete Frauen dürfen nicht zuschauen, und das hat vermutlich auch mit dem Dresscode zu tun. Sponsoren hätten bei diesen Olympischen Spielen jedenfalls ein Problem gehabt, denn für ein Logo war auf den Sportlern kein Platz.",
+        "question": "Was trugen die Athleten bei den Wettkämpfen?",
+        "answer": "Nichts, sie waren nackt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren36"
+    },
+    {
+        "story": "Zwei Babys werden in einem Korb auf einem Fluss ausgesetzt, weil ihr böser Großonkel keine Konkurrenz will. Der Korb bleibt am Ufer hängen, und die beiden haben mehr Glück als Verstand. Als sie groß sind, gründen sie eine Stadt und streiten sich sofort darüber, wer der Chef ist. Der eine springt zum Spaß über die Mauer des anderen und überlebt das nicht. So wird die Stadt nach Romulus benannt und nicht nach Remus, sonst würden wir heute nach Rem in den Urlaub fahren. Erwachsen wurden die Zwillinge der Sage nach aber nur, weil ein wildes Tier sie als Babys gesäugt hat.",
+        "question": "Welches Tier war das?",
+        "answer": "Eine Wölfin, Wolf zählt auch",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren37"
+    },
+    {
+        "story": "Er ist Anfang 20, hat den Thron geerbt und will gleich die ganze Welt erobern. Sein Lehrer war der Philosoph Aristoteles, sein Pferd heißt Bukephalos, und Geduld ist nicht seine Stärke. Auf dem Weg nach Persien kommt er in eine Stadt, in der ein alter Wagen steht. Daran ist ein Knoten, der so verworren ist wie Kopfhörerkabel in der Hosentasche. Wer ihn löst, soll über Asien herrschen. Alle haben es mit den Fingern versucht, aber Alexander der Große hat eine deutlich schnellere Idee für den Gordischen Knoten.",
+        "question": "Womit hat er ihn der Legende nach gelöst?",
+        "answer": "Mit dem Schwert, er hat ihn einfach durchgeschlagen",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren38"
+    },
+    {
+        "story": "Ein Feldherr aus Nordafrika hat schon als Kind geschworen, dass er die Römer nicht leiden kann. Als Erwachsener macht er Ernst. Mit dem Schiff wäre es bequem, aber da passen die Römer auf. Also nimmt er den Landweg über Spanien und Frankreich und hat neben Zehntausenden Soldaten auch 37 Elefanten dabei. Die Elefanten hat vorher vermutlich niemand gefragt, denn zwischen Hannibal und Italien liegt noch ein Hindernis, für das man heute wenigstens Winterreifen braucht. Viele Tiere und Soldaten schaffen es nicht, aber er kommt tatsächlich drüben an.",
+        "question": "Welches Gebirge hat Hannibal mit seinen Elefanten überquert?",
+        "answer": "Die Alpen",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren39"
+    },
+    {
+        "story": "Ein König hat den Verdacht, dass sein Goldschmied ihn betrogen hat. In der neuen Krone steckt vielleicht heimlich Silber statt Gold, aber kaputt machen darf man sie zum Prüfen nicht. Also fragt er den klügsten Mann der Stadt. Der steigt in die Badewanne, das Wasser schwappt über, und da macht es klick. Der Legende nach rennt Archimedes splitternackt durch die Straßen und ruft ein griechisches Wort, das „Ich hab’s gefunden“ bedeutet. Bis heute rufen es Forscher, wenn ihnen der große Durchbruch gelingt, und man spricht auch vom Moment mit diesem Namen. Kleiner Tipp: Es fängt an wie das, was Pferde fressen.",
+        "question": "Welches Wort hat Archimedes gerufen?",
+        "answer": "Heureka",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren40"
+    },
+    {
+        "story": "Julius Cäsar kommt nach Ägypten und will dort eigentlich nur kurz nach dem Rechten sehen. Die junge Königin streitet sich gerade mit ihrem Bruder um den Thron und darf nicht in den Palast. Also lässt sie sich der Legende nach in einen Teppich einrollen und direkt vor Cäsars Füße tragen. Das ist als Anmache bis heute unerreicht. Er bleibt länger als geplant, sie fahren zusammen auf dem Nil, und bald gibt es einen Sohn. Angeblich hat sie in Eselsmilch gebadet, und bei Asterix schwärmen alle von ihrer Nase. Im Kino wurde sie von Elizabeth Taylor gespielt.",
+        "question": "Wie heißt diese Königin, in die Cäsar sich verliebt hat?",
+        "answer": "Kleopatra",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren41"
+    },
+    {
+        "story": "Ein junger Germane macht Karriere bei den Römern, bekommt das Bürgerrecht und isst abends mit dem Statthalter Varus am selben Tisch. Varus wird sogar vor ihm gewarnt, glaubt es aber nicht. Dann lockt der nette Tischnachbar drei römische Legionen auf einen Umweg durch schlammiges Gelände, wo hinter jedem Baum ein schlecht gelaunter Germane steht. Danach verlieren die Römer langsam die Lust auf unsere Gegend. Der Sieger heißt Arminius, auf Deutsch auch Hermann. Ein riesiges Denkmal hat er auch bekommen, bei Detmold, mitten in einem Wald.",
+        "question": "Wie heißt dieser Wald, nach dem auch die Schlacht oft benannt wird?",
+        "answer": "Teutoburger Wald",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren42"
+    },
+    {
+        "story": "Kaiser Nero hält sich für einen großen Künstler. Er singt, spielt Leier, und angeblich darf niemand rausgehen, solange er auftritt. Nur sein Zuhause ist ihm nicht schick genug. Er träumt von einem goldenen Palast mit eigenem See, mitten in Rom, doch dort wohnen dummerweise schon Hunderttausende Leute. Im Sommer 64 ist dann plötzlich sehr viel Platz, und Nero fängt sofort an zu bauen. Die Römer reimen sich den Rest zusammen. Beweisen kann es bis heute niemand, und viele Forscher halten ihn sogar für unschuldig. In Filmen steht er trotzdem immer auf dem Balkon, singt und schaut zu, wie es unter ihm immer heißer wird.",
+        "question": "Was soll Nero getan haben, um Platz für seinen Palast zu bekommen?",
+        "answer": "Er soll Rom angezündet haben",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren43"
+    },
+    {
+        "story": "Weihnachten im Jahr 800. Andere bekommen Socken, er bekommt eine Kaiserkrone. Angeblich hat ihn der Papst damit in der Kirche einfach überrascht, was man glauben kann oder auch nicht. Für damalige Verhältnisse ist er ein Riese, über 1,80 Meter groß, und richtig schreiben lernt er trotz fleißiger Übung nie. Seine Lieblingsstadt ist Aachen, dort hat er warme Quellen, einen Palast und einen Thron, der heute noch steht. Er liegt auch in Aachen begraben. Nur zum Kaiser gekrönt wurde Karl der Große eben nicht dort.",
+        "question": "In welcher Stadt wurde Karl der Große zum Kaiser gekrönt?",
+        "answer": "Rom",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren44"
+    },
+    {
+        "story": "Januar 1077, tiefster Winter in Norditalien. König Heinrich der Vierte steht im Büßerhemd vor einer Burg, angeblich barfuß im Schnee, und keiner macht auf. Er hat sich mit Papst Gregor dem Siebten angelegt, der hat ihn aus der Kirche geworfen, und jetzt laufen ihm zu Hause die Fürsten weg. Drinnen sitzt der Papst im Warmen und lässt sich Zeit. Drei Tage geht das so, dann darf Heinrich endlich hinein und bekommt seine Vergebung. Die Burg ist heute nur noch eine Ruine, aber ihr Name lebt weiter. Man benutzt ihn immer dann, wenn jemand richtig kleinlaut um Entschuldigung bitten muss.",
+        "question": "Wie geht die Redewendung „Der Gang nach …“ zu Ende?",
+        "answer": "… Canossa",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren45"
+    },
+    {
+        "story": "Kaiser Friedrich der Erste ist fast 70 und zieht trotzdem noch einmal in einen Kreuzzug. Schlachten, Hunger und Hitze hat er überstanden, da ertrinkt er 1190 in einem Fluss. Zu Hause will das niemand glauben, und so erzählt man sich, er schlafe nur in einem Berg und komme irgendwann zurück. Berühmt ist er unter dem Spitznamen, den ihm die Italiener verpasst haben: Barbarossa. Wer kein Italienisch kann, kommt trotzdem drauf. Der erste Teil steckt auch im Barbier und im Barbershop, und der zweite Teil steht in jeder Pizzeria auf der Weinkarte, beim Vino rosso. Man muss es nur noch zusammensetzen.",
+        "question": "Was heißt Barbarossa auf Deutsch?",
+        "answer": "Rotbart, auch „roter Bart“ zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren46"
+    },
+    {
+        "story": "Mit 17 Jahren fährt er mit Vater und Onkel in den Urlaub und kommt erst nach 24 Jahren wieder. Dazwischen reist er durch halb Asien, lebt am Hof des Mongolenherrschers Kublai Khan und sieht Papiergeld und schwarze Steine, die brennen. Zu Hause glaubt ihm kaum jemand. Er landet im Gefängnis und erzählt dort alles einem Mithäftling, der zum Glück Schriftsteller ist. Dass er die Nudeln aus China mitgebracht hat, stimmt übrigens nicht. Heute ist nach Marco Polo sogar der Flughafen seiner Heimatstadt benannt, und wer dort landet, nimmt am besten gleich ein Boot.",
+        "question": "Aus welcher Stadt kam Marco Polo?",
+        "answer": "Venedig",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren47"
+    },
+    {
+        "story": "Mitte des 14. Jahrhunderts kommt die schlimmste Seuche der Geschichte nach Europa. In wenigen Jahren stirbt ungefähr jeder dritte Mensch. Ärzte geben den Sternen die Schuld, andere der schlechten Luft, und man versucht es mit Kräutern, Essig und Gebeten. Damals entsteht auch die Quarantäne, die kommt vom italienischen Wort für vierzig Tage. Auf die Idee, dass ein Tier etwas damit zu tun hat, kommt jahrhundertelang keiner. Dabei war es überall dabei, auf den Schiffen, in den Kellern und in den Betten. Erst um 1900 versteht man, wie die Pest vom Tier zum Menschen kommt.",
+        "question": "Welches Tier gilt als Überträger der Pest?",
+        "answer": "Die Ratte oder genauer ihr Floh, beides zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren48"
+    },
+    {
+        "story": "Sie ist ein Bauernmädchen, etwa 17 Jahre alt und hört Stimmen. Andere würde man damit nach Hause schicken, sie bekommt eine Rüstung und eine Armee. Sie schneidet sich die Haare kurz, befreit die Stadt Orléans und sorgt dafür, dass ihr König endlich gekrönt wird. Der dankt es ihr, indem er keinen Finger rührt, als sie gefangen genommen wird. Mit 19 wird Jeanne d’Arc als Ketzerin verbrannt, knapp 500 Jahre später heiliggesprochen. Für Frankreich ist sie bis heute eine Nationalheldin, denn sie kämpfte im Hundertjährigen Krieg.",
+        "question": "Gegen welches Land kämpfte Jeanne d’Arc?",
+        "answer": "England",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren49"
+    },
+    {
+        "story": "Er ist der bekannteste Pirat Deutschlands. Um 1400 raubt er auf Nord- und Ostsee die Schiffe der Hanse aus, bis man ihn bei Helgoland erwischt und in Hamburg köpft. Der Legende nach läuft er ohne Kopf noch an elf Kameraden vorbei, um sie zu retten. Auf Rügen spielt man seine Abenteuer jeden Sommer auf einer großen Freilichtbühne nach, und eine Brauerei aus Stralsund hat ihr Bier nach ihm benannt. Das passt, denn er soll einen Vier-Liter-Krug in einem Zug geleert haben. Mit Vornamen heißt er Klaus, und sein Nachname ist Plattdeutsch und bedeutet: Stürz den Becher.",
+        "question": "Wie hieß dieser Pirat der Sage nach?",
+        "answer": "Klaus Störtebeker, der Nachname reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren50"
+    },
+    {
+        "story": "Über tausend Jahre lang ist sie eine der reichsten Städte der Welt, und ihre Mauern gelten als unbezwingbar. Dann kommt ein Sultan, der gerade einmal 21 ist, und bringt eine Kanone mit, die viele Ochsen ziehen müssen. Weil eine Kette den Hafen versperrt, lässt er seine Schiffe einfach über Land schleppen. Im Mai 1453 fällt die Stadt, und das alte Oströmische Reich ist Geschichte. Aus der Hagia Sophia, damals eine Kirche, wird eine Moschee. Konstantinopel gibt es aber immer noch, es steht nur unter einem anderen Namen auf dem Flugticket.",
+        "question": "Wie heißt Konstantinopel heute?",
+        "answer": "Istanbul",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren51"
+    },
+    {
+        "story": "Wer sich über deutsche Großbaustellen aufregt, sollte dieses Gebäude kennen. 1248 legt man den Grundstein, dann läuft es eine Weile, und irgendwann im 16. Jahrhundert ist das Geld alle. Rund 300 Jahre lang steht ein alter Baukran auf dem halben Turm und wird zum Wahrzeichen. Fertig ist die Kirche erst 1880, nach 632 Jahren, und eingerüstet ist sie trotzdem immer irgendwo. Ihre zwei Türme sieht man schon von Weitem, und wer in der Stadt aus dem Hauptbahnhof kommt, läuft praktisch dagegen. Gleich daneben fließt der Rhein, und im Februar ziehen hier Hunderttausende verkleidete Menschen vorbei und rufen Alaaf.",
+        "question": "Wie heißt diese berühmte Kirche?",
+        "answer": "Kölner Dom",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren52"
+    },
+    {
+        "story": "Ingolstadt, vor gut 500 Jahren. Bis dahin kam ins Bier so ziemlich alles, was im Garten wuchs, zum Beispiel Bilsenkraut, von dem man Halluzinationen bekommt. Zwei bayerische Herzöge haben davon genug und schreiben auf, was hineindarf: Gerste, Hopfen und Wasser, sonst nichts. Seitdem sind die Deutschen auf ihr Reinheitsgebot stolzer als auf Goethe. Wer genau hinschaut, merkt aber, dass auf der Liste etwas fehlt, ohne das im Bier überhaupt kein Alkohol entsteht. Die Brauer wussten damals einfach noch nicht so genau, was da in ihrem Bier arbeitet.",
+        "question": "Welche Zutat fehlt im alten Reinheitsgebot?",
+        "answer": "Die Hefe",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren53"
+    },
+    {
+        "story": "Ein Mönch hat die Nase voll. Die Kirche verkauft den Leuten Zettel, mit denen man sich von seinen Sünden freikaufen kann. Also schreibt er 95 Thesen dagegen und soll sie eigenhändig an eine Kirchentür genagelt haben. Der Kaiser erklärt ihn für vogelfrei, doch ein Freund lässt ihn zum Schein entführen und versteckt ihn auf der Wartburg. Dort lässt er sich einen Bart wachsen und übersetzt in nur elf Wochen das Neue Testament ins Deutsche. Nach ihm sind bis heute Kirchen, Straßen und ganze Städte benannt. Und ein berühmter amerikanischer Bürgerrechtler trägt seinen Vor- und Nachnamen, nur mit einem King dahinter.",
+        "question": "Wie heißt dieser Mönch?",
+        "answer": "Martin Luther",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren54"
+    },
+    {
+        "story": "1519 fahren fünf Schiffe in Spanien los und suchen einen neuen Weg zu den Gewürzen. Es gibt Meutereien, Skorbut und irgendwann Leder zum Abendessen. Der Chef ist Portugiese und stirbt unterwegs bei einem Kampf auf den Philippinen. Von rund 240 Männern kommt nach drei Jahren nur ein einziges Schiff mit 18 Mann zurück, aber die haben als Erste die ganze Welt umrundet. Unterwegs durchquerte Ferdinand Magellan auch einen Ozean, der bei seiner Ankunft gerade ungewöhnlich ruhig war. Deshalb gab er ihm einen Namen, der friedlich bedeutet.",
+        "question": "Welcher Ozean ist das?",
+        "answer": "Der Pazifik, auch Stiller Ozean zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren55"
+    },
+    {
+        "story": "Als junger Mann gilt er als sportlich, charmant und gut aussehend. Später braucht er angeblich eine Hebevorrichtung, um noch aufs Pferd zu kommen. Er wünscht sich unbedingt einen Sohn, und weil der Papst seine Scheidung ablehnt, gründet er kurzerhand seine eigene Kirche. Danach geht es in seinem Liebesleben zu wie in einer Dating-Show mit sehr strenger Jury. Englische Schulkinder merken sich das Schicksal seiner Frauen bis heute mit einem Reim, und wer gut zuhört, ist jetzt im Vorteil. Auf Deutsch geht er so: Geschieden, geköpft, gestorben. Geschieden, geköpft, überlebt.",
+        "question": "Wie viele Ehefrauen hatte Heinrich der Achte?",
+        "answer": "6",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren56"
+    },
+    {
+        "story": "Prag, Mai 1618. Die Stimmung in der Burg ist schlecht, es geht um Religion, und wie so oft hört keiner dem anderen zu. Schließlich packen protestantische Adlige zwei kaiserliche Statthalter und werfen sie aus dem Fenster, den Schreiber gleich hinterher. Es geht 17 Meter tief hinunter, aber alle drei überleben. Die einen sagen, die Jungfrau Maria habe geholfen, die anderen tippen auf einen Misthaufen. Der Kaiser versteht jedenfalls keinen Spaß. Was in Prag mit einem offenen Fenster anfängt, verwüstet danach halb Europa.",
+        "question": "Welcher Krieg begann mit dem Prager Fenstersturz?",
+        "answer": "Der Dreißigjährige Krieg",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren57"
+    },
+    {
+        "story": "Rom, 1633. Ein alter Mann kniet vor der Inquisition und muss schwören, dass er Unsinn erzählt hat. Dabei hat Galileo Galilei nur durch sein Fernrohr geschaut und gemerkt, dass sich die Erde um die Sonne dreht und nicht umgekehrt. „Und sie bewegt sich doch“, soll er beim Aufstehen gemurmelt haben. In einem Punkt lag er allerdings selbst daneben. Er war überzeugt, dass die Planeten auf perfekten Kreisen laufen. Sein Kollege Johannes Kepler wusste es schon besser: Die Bahn ist ein kleines bisschen in die Länge gezogen, wie ein Kreis, auf den sich jemand draufgesetzt hat. Dafür gibt es ein Wort aus dem Matheunterricht.",
+        "question": "Wie heißt die Form, in der die Erde um die Sonne kreist?",
+        "answer": "Ellipse",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren58"
+    },
+    {
+        "story": "Lange vor Bitcoin gibt es in den Niederlanden schon einmal einen richtigen Hype. Leute verkaufen Haus und Werkstatt, um etwas zu kaufen, das eigentlich in die Erde gehört. Gehandelt wird gern im Wirtshaus, was die Preise vermutlich nicht vernünftiger macht. Für ein einziges besonders schönes Exemplar zahlt man zeitweise so viel wie für ein Haus an einer Amsterdamer Gracht. Im Februar 1637 kommt dann zu einer Auktion einfach niemand mehr, und die Preise stürzen ab. Es gilt als der erste Börsencrash der Geschichte, und das Produkt gibt es heute für drei Euro im Supermarkt.",
+        "question": "Womit wurde da spekuliert?",
+        "answer": "Mit Tulpen, genauer mit Tulpenzwiebeln",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren59"
+    },
+    {
+        "story": "Dreißig Jahre lang wurde gekämpft, jetzt sind alle pleite und müde. Also trifft man sich zu Friedensverhandlungen. Die dauern rund fünf Jahre, unter anderem weil man sich ständig streitet, wer zuerst durch die Tür gehen darf. Weil Protestanten und Katholiken nicht alle in derselben Stadt sein wollen, verhandelt man gleich in zweien, und ständig reiten Boten hin und her. Die eine Stadt ist Osnabrück. Die andere ist heute berühmt für Studenten, unfassbar viele Fahrräder und den Tatort mit Thiel und Professor Boerne. Ihr Name bedeutet außerdem große Kirche, so eine steht zum Beispiel auch in Ulm.",
+        "question": "In welcher zweiten Stadt wurde der Westfälische Friede verhandelt?",
+        "answer": "Münster",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren60"
+    },
+    {
+        "story": "In England wütet die Pest, die Universität schließt, und ein Student muss nach Hause aufs Land. Während andere im Lockdown Bananenbrot backen, erfindet er einen neuen Teil der Mathematik, zerlegt das Licht in Farben und denkt über den Mond nach. Eines Tages sitzt er im Garten, und etwas fällt herunter. Dass es ihn am Kopf getroffen hat, ist wohl dazuerfunden. Isaac Newton fragt sich aber tatsächlich, warum Dinge immer nach unten fallen und nie zur Seite, und kommt so auf die Schwerkraft. Der Baum im Garten seiner Familie steht angeblich heute noch.",
+        "question": "Was ist da der Geschichte nach vom Baum gefallen?",
+        "answer": "Ein Apfel",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren61"
+    },
+    {
+        "story": "Er wird mit vier Jahren König und bleibt es 72 Jahre lang. Aus einem Jagdschloss macht er einen Palast mit Hunderten Zimmern, und der Adel muss gleich mit einziehen, damit er ihn im Blick hat. Morgens schauen ihm Dutzende Leute beim Aufstehen zu, und es ist eine Ehre, sein Hemd halten zu dürfen. Gebadet wird dafür eher selten. Der Satz „Der Staat bin ich“ passt perfekt zu ihm, auch wenn er ihn wohl nie gesagt hat. Als junger Mann tanzte Ludwig der Vierzehnte in einem Ballett eine ganz bestimmte Rolle, und der Spitzname passt bis heute.",
+        "question": "Welchen Beinamen hat Ludwig der Vierzehnte?",
+        "answer": "Der Sonnenkönig",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren62"
+    },
+    {
+        "story": "Sommer 1683. Ein riesiges osmanisches Heer belagert Wien, und in der Stadt wird langsam sogar das Essen knapp. Im letzten Moment kommt der polnische König mit seinen Reitern den Berg herunter und rettet alle. Die Belagerer fliehen und lassen vieles einfach liegen: Zelte, Kamele und der Legende nach auch Säcke voller komischer Bohnen. Die Wiener halten sie zuerst für Kamelfutter. Ein schlauer Mann weiß es besser, nimmt die Säcke mit und eröffnet damit ein Lokal. Mit Sahne und einem unfreundlichen Kellner ist das in Wien bis heute ein Erfolgsmodell.",
+        "question": "Was soll in den Säcken gewesen sein?",
+        "answer": "Kaffee, also Kaffeebohnen",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren63"
+    },
+    {
+        "story": "Ein junger Apothekerlehrling gibt mit einer Fähigkeit an, die er leider gar nicht hat. Er behauptet, er könne aus billigem Metall etwas sehr Wertvolles machen, das schön glänzt. Das spricht sich herum, und August der Starke, der sächsische Kurfürst mit dem teuren Geschmack, lässt ihn einfach einsperren. Er soll das Kunststück jetzt gefälligst vorführen, am besten gleich barrenweise. Jahrelang mischt und brennt er im Labor herum, und es klappt natürlich nicht. Dafür kommt 1708 etwas anderes heraus, das bis dahin nur die Asiaten konnten: weißes Porzellan. So verdankt Meißen seine berühmte Manufaktur einem Angeber namens Johann Friedrich Böttger.",
+        "question": "Was sollte Böttger eigentlich herstellen?",
+        "answer": "Gold",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren64"
+    },
+    {
+        "story": "Friedrich der Große, König von Preußen, möchte, dass seine Untertanen nicht verhungern. Er hat da etwas aus Südamerika, das billig ist, satt macht und unter der Erde wächst. Die Bauern sind misstrauisch, denn roh schmeckt es scheußlich. 1756 befiehlt er deshalb den Anbau. Der Legende nach lässt er die Felder sogar von Soldaten bewachen, damit die Leute neugierig werden und klauen. Das hat funktioniert: Heute essen wir es gekocht, gebraten, als Püree, als Chips aus der Tüte und nachts um drei rot-weiß aus der Pappschale. In Potsdam legen Besucher es dem König bis heute aufs Grab.",
+        "question": "Um welches Gemüse geht es?",
+        "answer": "Die Kartoffel",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren65"
+    },
+    {
+        "story": "Philadelphia, im heißen Sommer 1776. Dreizehn Kolonien haben genug davon, Steuern an den König in London zu zahlen, und aus Protest haben sie ihm schon Hunderte Kisten Tee ins Hafenbecken gekippt. Jetzt wollen sie sich endgültig trennen, und zwar schriftlich. Thomas Jefferson schreibt den Text, Benjamin Franklin verbessert ihn, und der arme Jefferson leidet, weil danach auch noch alle anderen darin herumstreichen. Im Musical und im Kino sieht das deutlich flotter aus. Die Unabhängigkeitserklärung feiern die Amerikaner bis heute jedes Jahr mit Grillen, Paraden und sehr viel Feuerwerk.",
+        "question": "An welchem Tag feiern die Amerikaner ihre Unabhängigkeit?",
+        "answer": "Am 4. Juli",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren66"
+    },
+    {
+        "story": "Versailles, September 1783. Zwei Brüder, deren Familie Papier herstellt, haben einen riesigen bunten Ballon gebaut, den sie mit heißer Luft füllen. Der König und eine gewaltige Menschenmenge schauen zu. Weil niemand weiß, ob man da oben überhaupt atmen kann, traut man sich nicht, gleich Menschen hineinzusetzen. Also gibt es drei Testpassagiere, die sich nicht beschweren können. Der Flug mit dem Ballon der Brüder Montgolfier dauert etwa acht Minuten, alle drei überleben, und einer soll danach ganz entspannt etwas gefressen haben.",
+        "question": "Eines von dreien reicht: Welche Tiere flogen mit?",
+        "answer": "Ein Schaf, eine Ente und ein Hahn",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren67"
+    },
+    {
+        "story": "Paris, 14. Juli 1789. Das Brot ist zu teuer, der König zu reich, und eine wütende Menge marschiert zu einem düsteren Gebäude mit acht Türmen. Vor den Fenstern sind Gitter, die Mauern sind meterdick. Wer den König geärgert hat, landete hier oft ohne jedes Urteil, sogar der Schriftsteller Voltaire hat schon ein paar Monate darin gewohnt, und zwar nicht freiwillig. Die Menge stürmt das Gebäude, befreit aber nur sieben Leute, mehr waren gerade nicht da. Damit beginnt die Französische Revolution, und die Franzosen feiern den Sturm auf die Bastille bis heute als Nationalfeiertag.",
+        "question": "Was für ein Gebäude war die Bastille damals?",
+        "answer": "Ein Gefängnis, auch Festung zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren68"
+    },
+    {
+        "story": "Napoleon hat halb Europa erobert, doch dann läuft es nicht mehr. Der Winter in Russland kostet ihn seine Armee, bei Leipzig verliert er die riesige Völkerschlacht, und man schickt ihn auf eine Insel. Dort büxt er aus, marschiert nach Paris und ist plötzlich wieder Kaiser. Das geht rund hundert Tage gut. Im Juni 1815 treffen ihn Briten und Preußen auf einem matschigen Feld in Belgien, und diesmal ist endgültig Schluss. Bis heute sagt man, jemand habe das erlebt, wenn er so richtig untergeht. Und 1974 gewinnen vier Schweden mit einem Lied, das genauso heißt, den Eurovision Song Contest und werden als ABBA weltberühmt.",
+        "question": "Wie heißt der Ort dieser letzten Schlacht?",
+        "answer": "Waterloo",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren69"
+    },
+    {
+        "story": "Napoleon ist besiegt, und in Wien trifft sich ganz Europa, um die Landkarte neu zu zeichnen. Es kommen Kaiser, Könige, Fürsten und sehr viele Leute, die sich nur durchfuttern wollen. Tagsüber wird verhandelt, nachts gibt es Bälle, und zwar monatelang. Ein Fürst spottet: Der Kongress tanzt, aber er kommt nicht vorwärts. Besonders beliebt ist ein Tanz, den viele skandalös finden, weil sich die Paare dabei tatsächlich anfassen und eng im Kreis drehen. Nach dem Wiener Kongress tanzt ihn halb Europa, und heute lernt man ihn in jeder Tanzschule.",
+        "question": "Welcher Tanz ist das?",
+        "answer": "Der Walzer",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren70"
+    },
+    {
+        "story": "Mannheim, 1817. Ein badischer Beamter setzt sich auf ein Gestell aus Holz mit zwei Rädern und stößt sich mit den Füßen vom Boden ab. Die Leute lachen, aber er ist schneller als die Postkutsche. Praktisch ist das Ding auch, denn anders als ein Pferd frisst es nichts und macht keinen Dreck. Weil die Straßen so schlecht sind, fährt man damit gern auf dem Gehweg, was schnell verboten wird. Da hat sich bis heute nichts geändert. Karl Drais stirbt arm und wird verspottet, doch aus seiner Draisine wurde später mit Pedalen etwas, das fast jeder von uns im Keller hat.",
+        "question": "Was wurde daraus?",
+        "answer": "Das Fahrrad",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren71"
+    },
+    {
+        "story": "Heiligabend 1818, ein kleines Dorf bei Salzburg. Der Hilfspfarrer hat ein Gedicht dabei, und der Dorflehrer soll dazu schnell noch eine Melodie schreiben, am besten bis heute Abend. Bei solchen Abgabefristen kommt sonst nur Murks heraus, aber der Mann liefert. Bei der Messe singen die beiden „Stille Nacht“ zum ersten Mal, heute kennt man das Lied in über 300 Sprachen. Die Orgel spielt dabei nicht mit. Angeblich war sie kaputt, und einer Legende nach waren Mäuse schuld. Also begleitet der Pfarrer das Weihnachtslied auf einem Instrument, das man eher vom Lagerfeuer kennt.",
+        "question": "Auf welchem Instrument wurde „Stille Nacht“ zuerst begleitet?",
+        "answer": "Auf der Gitarre",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren72"
+    },
+    {
+        "story": "Am 7. Dezember 1835 dampft in Franken die erste deutsche Eisenbahn los. Der Lokführer kommt extra aus England und verdient mehr als der Direktor. Die Lok heißt Adler, die Strecke ist ganze sechs Kilometer lang, und trotzdem haben die Leute Angst vor der Geschwindigkeit von rund 30 Sachen. Transportiert werden bald auch zwei Fässer Bier, denn man setzt Prioritäten. Verspätung hat der erste Zug angeblich nicht, das kam erst später. Los ging es in Nürnberg, und am Ziel wartet die Nachbarstadt, mit der sich die Nürnberger bis heute herzlich nicht leiden können, vor allem beim Fußball.",
+        "question": "In welche Stadt fuhr die erste deutsche Eisenbahn von Nürnberg aus?",
+        "answer": "Fürth",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren73"
+    },
+    {
+        "story": "Ein junger Engländer hat das Medizinstudium abgebrochen, weil er kein Blut sehen kann. Pfarrer will er auch nicht so richtig werden. Also macht er, was viele in dieser Lage tun, und geht erst mal auf Weltreise. Fast fünf Jahre ist er auf der Beagle unterwegs und seekrank. 1835 kommt er zu einer Inselgruppe im Pazifik, reitet dort auf Riesenschildkröten und sammelt kleine Vögel, die von Insel zu Insel andere Schnäbel haben. Aus solchen Beobachtungen macht Charles Darwin später die Evolutionstheorie und verdirbt es sich gründlich mit der Kirche.",
+        "question": "Wie heißen diese Inseln, die Darwin berühmt gemacht hat?",
+        "answer": "Galapagos-Inseln",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren74"
+    },
+    {
+        "story": "1848 wird in ganz Deutschland demonstriert, die Leute wollen Freiheit und ein vereintes Land. Tatsächlich wird ein Parlament gewählt, und Hunderte Abgeordnete treffen sich in der Frankfurter Paulskirche. Am Ende bieten sie dem König von Preußen die Kaiserkrone an, und der lehnt beleidigt ab. Eine Sache ist trotzdem geblieben. Auf den Barrikaden und in der Kirche wehen Fahnen in den Farben, die schon Freiwillige im Kampf gegen Napoleon an der Uniform trugen: dunkler Stoff, farbige Aufschläge, glänzende Messingknöpfe. Die Kaiser wollten davon später nichts wissen, aber heute hängt genau diese Fahne bei jeder Fußball-WM am Balkon.",
+        "question": "Welche drei Farben hatte diese Fahne?",
+        "answer": "Schwarz, Rot und Gold",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren75"
+    },
+    {
+        "story": "Er wird in Trier geboren, trägt einen Bart, in dem man ein Brötchen verstecken könnte, und kann mit Geld überhaupt nicht umgehen. Ausgerechnet er schreibt die berühmtesten Bücher über Kapital. 1848 erscheint in London ein dünnes Heft, das mit einem Gespenst anfängt, das in Europa umgeht. Karl Marx hat das Kommunistische Manifest aber nicht allein geschrieben. Sein bester Freund hilft mit und bezahlt ihm jahrelang die Miete. Das Geld dafür kommt ausgerechnet aus der Textilfabrik der Familie, der Freund ist nämlich selbst Unternehmer.",
+        "question": "Wie heißt dieser Freund und Mitautor von Karl Marx?",
+        "answer": "Friedrich Engels",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren76"
+    },
+    {
+        "story": "Wer weit weg von jemandem wohnt, muss im 19. Jahrhundert einen Brief schreiben und warten. 1861 zeigt der hessische Lehrer Philipp Reis in Frankfurt einen Apparat, der das ändern könnte. Einer spricht in der einen Ecke hinein, ein anderer hört ihn weit entfernt über einen Draht. 15 Jahre später baut Alexander Graham Bell in Amerika eine bessere Version, meldet sie zum Patent an und wird damit steinreich. Früher hing das Ding an einer Schnur im Flur, und die Eltern schimpften über die Rechnung. Heute hat jeder hier am Tisch eines in der Tasche, und benutzt wird es für alles, nur kaum noch für seinen eigentlichen Zweck.",
+        "question": "Welche Erfindung ist das?",
+        "answer": "Das Telefon",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren77"
+    },
+    {
+        "story": "April 1865 in Washington. Der Bürgerkrieg ist praktisch gewonnen, die Sklaverei steht vor dem Ende, und der Präsident gönnt sich mit seiner Frau einen freien Abend. Er ist 1,93 Meter groß, und mit Zylinder passt er durch kaum eine Tür. Sein Leibwächter soll in der Pause etwas trinken gegangen sein. Der Mörder John Wilkes Booth kennt sich im Gebäude bestens aus, weil er dort beruflich zu tun hat. Er wartet ab, bis gerade besonders laut gelacht wird, und schießt. Abraham Lincoln stirbt am nächsten Morgen.",
+        "question": "Wo war Lincoln, als auf ihn geschossen wurde?",
+        "answer": "Im Theater",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren78"
+    },
+    {
+        "story": "1867 machen die USA einen Immobilienkauf, für den der Außenminister zu Hause ausgelacht wird. Sieben Millionen Dollar gibt er für ein riesiges Gebiet aus, in dem es hauptsächlich Eis und schlecht gelaunte Bären gibt. Die Zeitungen spotten über seinen Kühlschrank. Dann findet man dort erst Gold und später Unmengen Öl. Umgerechnet hat ein Quadratkilometer keine fünf Dollar gekostet, dafür bekommt man heute nicht einmal ein Bier in New York. Der Verkäufer war froh über das Geld und ärgert sich vermutlich bis heute. Alaska grenzt zwar an Kanada, aber Kanada hat es nicht verkauft.",
+        "question": "Von welchem Land haben die USA Alaska gekauft?",
+        "answer": "Russland",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren79"
+    },
+    {
+        "story": "Ein Schwede arbeitet mit einem Stoff, der bei der kleinsten Erschütterung in die Luft fliegt. Bei einem Unglück stirbt sogar sein Bruder. Er sucht nach einer sicheren Lösung, tüftelt unter anderem in der Nähe von Hamburg weiter und wird mit dem Ergebnis steinreich. Jahre später stirbt ein anderer Bruder, und eine Zeitung verwechselt die beiden. So liest er angeblich seinen eigenen Nachruf, und der ist nicht nett. Vielleicht vermacht Alfred Nobel deshalb sein Vermögen einer Stiftung, die seit 1901 jedes Jahr den Nobelpreis vergibt.",
+        "question": "Welche Erfindung hat Alfred Nobel reich gemacht?",
+        "answer": "Dynamit",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren80"
+    },
+    {
+        "story": "Januar 1871, ein Schloss bei Paris. Deutschland wird zum Kaiserreich ausgerufen, und zwar ausgerechnet im Wohnzimmer des besiegten Gegners. Eingefädelt hat das Otto von Bismarck, ein Mann mit Schnauzbart, Pickelhaube und beachtlichem Appetit. Der Einzige, der sich nicht freut, ist der neue Kaiser. Er wäre viel lieber einfach König von Preußen geblieben, hat am Vorabend geweint und ist beim Fest so sauer, dass er Bismarck nicht einmal die Hand gibt. Dabei wird er später 90 Jahre alt und bekommt in halb Deutschland Denkmäler.",
+        "question": "Wie hieß dieser erste Kaiser des neuen Reichs?",
+        "answer": "Wilhelm der Erste, Wilhelm reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren81"
+    },
+    {
+        "story": "Ein junger Mann aus einem Dorf in Franken wandert mit 18 nach Amerika aus. In San Francisco suchen damals alle nach Gold, aber richtig reich wird er, weil er den Goldsuchern Stoffe und Kleidung verkauft. Dann schreibt ihm ein Schneider, dass bei den Arbeitern ständig die Hosentaschen ausreißen und dass er sie jetzt mit Nieten festmacht. 1873 melden die beiden das zum Patent an, und die Jeans ist geboren. Getragen wird sie heute von Cowboys, Rockstars und mindestens einer Person in diesem Raum. Bei vielen hängt hinten an der Tasche ein kleines rotes Fähnchen, darauf steht bis heute sein Vorname.",
+        "question": "Wie heißt dieser Mann mit Vor- und Nachnamen?",
+        "answer": "Levi Strauss",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren82"
+    },
+    {
+        "story": "Er ist menschenscheu, schläft am Tag und fährt nachts mit einem goldenen Schlitten durch die Berge. Regieren findet er langweilig, bauen dafür großartig. Schloss Neuschwanstein sieht aus wie bei Disney, nur dass Disney es sich hier abgeschaut hat. Als das Geld weg ist, erklärt man Ludwig den Zweiten von Bayern für verrückt und setzt ihn ab. Wenige Tage später macht er einen Abendspaziergang mit seinem Psychiater, und beide werden tot im Wasser gefunden. Der See liegt südlich von München, heute stehen dort die Villen der Millionäre und Fußballprofis. Sein Name fängt an wie ein Vogel, der gern in Schwärmen fliegt.",
+        "question": "In welchem See starb Ludwig der Zweite?",
+        "answer": "Im Starnberger See",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren83"
+    },
+    {
+        "story": "August 1888. Carl Benz hat ein Auto erfunden, aber keiner will es kaufen. Da nimmt seine Frau die Sache in die Hand. Früh am Morgen schnappt sie sich die beiden Söhne und den Wagen, ohne ihm Bescheid zu sagen, und fährt von Mannheim zu ihrer Mutter nach Pforzheim. Unterwegs repariert Bertha Benz den Motor mit Hutnadel und Strumpfband. Dann geht der Sprit aus, und eine Tankstelle ist noch nicht erfunden. Zum Glück bekommt man den Treibstoff damals in kleinen Flaschen als Mittel gegen Flecken. Sie kauft ihn in einem Geschäft, in dem man sonst Hustensaft und Pillen holt und heute gern die Umschau mitnimmt.",
+        "question": "In was für einem Geschäft hat Bertha Benz getankt?",
+        "answer": "In einer Apotheke",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren84"
+    },
+    {
+        "story": "Mitten in Paris wächst ein Gestell aus 18.000 Eisenteilen in den Himmel, und die feinen Leute sind entsetzt. Künstler schreiben einen Protestbrief und nennen das Ding eine scheußliche Säule aus Blech. Der Schriftsteller Maupassant soll oft im Restaurant im Turm gegessen haben, weil man ihn nur von dort nicht sehen musste. Heute machen vor dem Eiffelturm jeden Tag Menschen Heiratsanträge. Gebaut wurde er aber als Eingangstor für eine riesige Veranstaltung, bei der alle Länder ihre neuesten Erfindungen zeigen. Die gibt es bis heute alle paar Jahre in einer anderen Stadt. Im Jahr 2000 war sie in Hannover, da nannte man sie Expo.",
+        "question": "Für welche Veranstaltung wurde der Eiffelturm gebaut?",
+        "answer": "Für die Weltausstellung, auch Expo zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren85"
+    },
+    {
+        "story": "Fast 20 Jahre lang ist er Reichskanzler, erfindet nebenbei die Krankenversicherung und trinkt nach eigenen Angaben gern reichlich Champagner. Dann kommt ein neuer Kaiser, jung, laut und überzeugt, dass er alles besser kann. 1890 muss der alte Mann gehen, und eine berühmte Karikatur zeigt ihn als Lotsen, der von Bord geht. Danach schreibt er beleidigt seine Memoiren. Nach Otto von Bismarck sind Straßen, Türme, Schiffe, eine ganze Inselgruppe und sogar eine Stadt in Amerika benannt. Und dann gibt es ihn noch in sauer eingelegt, mit Zwiebeln im Brötchen, was bei Kater helfen soll.",
+        "question": "Welches Tier ist nach Bismarck benannt?",
+        "answer": "Der Hering, also der Bismarckhering",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren86"
+    },
+    {
+        "story": "In Brandenburg rennt ein Mann mit selbst gebauten Flügeln aus Weidenholz und Baumwolle einen Hügel hinunter und springt. Die Bauern halten ihn für verrückt, aber er fliegt tatsächlich, erst 25 Meter weit und später 250. 1896 stürzt Otto Lilienthal ab und stirbt, doch er gilt bis heute als der erste Mensch, der immer wieder erfolgreich geflogen ist. Abgeschaut hat er sich das schon als Junge auf den Wiesen in Vorpommern, bei einem großen Vogel mit langen roten Beinen. Der baut sein Nest gern auf Schornsteinen, klappert mit dem Schnabel und liefert angeblich die Babys.",
+        "question": "Welchen Vogel hat Lilienthal sich zum Vorbild genommen?",
+        "answer": "Den Storch",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren87"
+    },
+    {
+        "story": "Mit 15 verlobt, mit 16 Kaiserin von Österreich, und die Schwiegermutter wohnt gleich nebenan. Man kann verstehen, dass sie lieber verreist. Ihre Haare reichen fast bis zu den Füßen und brauchen täglich Stunden, dazu turnt sie an Ringen und hält eisern Diät. 1898 wird sie am Genfer See von einem Mann angerempelt und mit einer Feile verletzt. Ihr Korsett ist so eng geschnürt, dass sie den Stich erst gar nicht bemerkt und noch aufs Schiff geht, dann bricht sie zusammen. Eigentlich hieß sie Elisabeth, aber so nennt sie keiner. Jedes Jahr an Weihnachten läuft sie im Fernsehen, gespielt von Romy Schneider und verliebt in ihren Franz.",
+        "question": "Unter welchem Spitznamen kennt man diese Kaiserin?",
+        "answer": "Sisi, auch Sissi zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren88"
+    },
+    {
+        "story": "Ein windiger Strand in North Carolina, Dezember 1903. Zwei Brüder haben ein Flugzeug aus Holz und Stoff gebaut, mit einem selbst gebauten Motor, und werfen eine Münze, wer zuerst darf. Dann hebt es ab und fliegt zwölf Sekunden lang. Das reicht heute nicht einmal, um den Gurt zu schließen, und Tomatensaft gab es auch nicht. Trotzdem gelten Orville und Wilbur Wright seitdem als die Erfinder des Motorflugs. Studiert haben sie nie. Ihr Geld verdienen sie mit einem eigenen Laden, in dem sie etwas mit zwei Rädern verkaufen und reparieren.",
+        "question": "Was haben die Brüder Wright in ihrem Laden verkauft?",
+        "answer": "Fahrräder",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren89"
+    },
+    {
+        "story": "Detroit, 1908. Autos sind bisher ein Spielzeug für Reiche. Ein Bauernsohn will das ändern und baut ein einfaches, robustes Auto für jedermann, das Model T, von den Leuten Tin Lizzie genannt. Richtig billig wird es, als er in seiner Fabrik das Fließband einführt. Statt über zwölf Stunden dauert die Montage eines Autos bald nur noch gut anderthalb. Seinen Arbeitern zahlt er so viel, dass sie sich selbst eines kaufen können. Man kann das Auto in jeder Farbe haben, sagt er, solange sie schwarz ist. Sein Nachname steht bis heute in einem blauen Oval auf Autos, viele davon kamen aus Köln.",
+        "question": "Wie heißt dieser Autobauer?",
+        "answer": "Henry Ford, der Nachname reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren90"
+    },
+    {
+        "story": "Zwei Teams wollen als Erste zum Südpol. Der britische Kapitän Robert Scott setzt auf Ponys und Motorschlitten, was sich in der Antarktis als mäßige Idee entpuppt. Der andere setzt auf Hunde und Ski und hat seiner Mannschaft erst unterwegs verraten, dass es gar nicht zum Nordpol geht. Als Scott im Januar 1912 endlich ankommt, steht dort schon ein Zelt mit einer fremden Flagge und einem höflichen Brief. Auf dem Rückweg erfriert er mit seinen Leuten. Der Sieger heißt Roald Amundsen und kam aus einem Land, in dem man das Skifahren praktisch schon vor dem Laufen lernt.",
+        "question": "Aus welchem Land kam Amundsen?",
+        "answer": "Norwegen",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren91"
+    },
+    {
+        "story": "28. Juni 1914. Der österreichische Thronfolger Franz Ferdinand besucht mit seiner Frau eine Stadt auf dem Balkan. Am Vormittag wirft ein Attentäter eine Bombe auf sein Auto, aber sie verfehlt ihn. Später nimmt sein Fahrer aus Versehen die falsche Straße und muss anhalten. Genau dort steht zufällig ein zweiter Attentäter, der 19-jährige Gavrilo Princip. Er schießt zweimal, der Thronfolger und seine Frau sterben. Österreich gibt Serbien die Schuld und erklärt den Krieg, und nach wenigen Wochen kämpft halb Europa im Ersten Weltkrieg. Die Stadt ist heute die Hauptstadt von Bosnien und Herzegowina, und ihr Name fängt an wie ein Mädchenname.",
+        "question": "In welcher Stadt wurde Franz Ferdinand erschossen?",
+        "answer": "Sarajevo",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren92"
+    },
+    {
+        "story": "Weihnachten 1914 an der Westfront. Deutsche und Briten liegen sich in den Schützengräben gegenüber, manchmal keine hundert Meter voneinander entfernt. An Heiligabend stellen die Deutschen Kerzen auf und singen, und von drüben kommt Applaus. Am nächsten Morgen klettern die Ersten hinaus, geben sich die Hand und tauschen Zigaretten und Schnaps. An einigen Stellen machen sie sogar etwas, das Deutsche und Engländer bis heute gern gegeneinander machen. Die Pfosten sind zwei Mützen auf dem Boden, einen Schiedsrichter gibt es nicht, und ein Soldat berichtet später, die Deutschen hätten 3:2 gewonnen, ganz ohne Elfmeterschießen.",
+        "question": "Was haben die Soldaten da miteinander gemacht?",
+        "answer": "Fußball gespielt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren93"
+    },
+    {
+        "story": "Russland, 1917. Der Zar ist gestürzt, die Leute haben Hunger und wollen endlich Frieden. Da kommt ein Mann mit Glatze und Spitzbart im Zug aus der Schweiz angereist. Das deutsche Kaiserreich hilft ihm sogar bei der Fahrt, weil es hofft, dass er dort richtig Ärger macht. Das klappt besser als gedacht. Seine Leute stürzen in der Oktoberrevolution die Regierung, und er gründet später die Sowjetunion. Seit seinem Tod liegt er einbalsamiert am Roten Platz in Moskau, und man kann ihn besichtigen. In Deutschland kennt man ihn auch aus einem Kinofilm mit Daniel Brühl über das Ende der DDR. Darin sagt ihm schon der Titel Good Bye.",
+        "question": "Wie heißt dieser Revolutionär?",
+        "answer": "Lenin",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren94"
+    },
+    {
+        "story": "Der 11.11. um 11 Uhr ist für viele der Beginn des Karnevals. 1918 hat dieser Termin eine ganz andere Bedeutung. In Deutschland hungern die Menschen, in Kiel meutern die Matrosen, und der Kaiser ist gerade in die Niederlande geflohen. Am frühen Morgen sitzen deutsche und französische Vertreter in einem Eisenbahnwagen, der in einem Wald bei Compiègne steht, und unterschreiben ein Papier. Ab 11 Uhr schweigen die Waffen, nach mehr als vier Jahren und Millionen Toten. In Großbritannien und Frankreich gedenkt man an diesem Tag bis heute der Gefallenen, viele Briten tragen dann eine rote Mohnblume am Mantel.",
+        "question": "Was ging am 11. November 1918 zu Ende?",
+        "answer": "Der Erste Weltkrieg",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren95"
+    },
+    {
+        "story": "Deutschland hat den Ersten Weltkrieg mit Schulden bezahlt und verloren. Dann besetzen Franzosen das Ruhrgebiet, die Arbeiter dort streiken, und der Staat bezahlt ihnen weiter Lohn. Weil er kein Geld hat, druckt er einfach welches, und zwar immer mehr. Im Herbst 1923 kostet ein Brot Milliarden, und wer mittags seinen Lohn bekommt, rennt sofort los, weil er abends viel weniger wert ist. Geld wird in Wäschekörben transportiert, Kinder basteln Drachen daraus. Im November kommt endlich eine neue Währung und beendet den Spuk. Hinten heißt sie weiter Mark. Und vorne steht das, wovon man lebt, wenn man mit 67 nicht mehr arbeiten muss.",
+        "question": "Wie hieß diese neue Währung von 1923?",
+        "answer": "Rentenmark",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren96"
+    },
+    {
+        "story": "Um 1900 wandern Millionen Italiener nach Amerika aus, und mit ihnen kommt auch die sizilianische Mafia. Richtig reich wird die Unterwelt, als die USA 1920 den Alkohol verbieten. Getrunken wird trotzdem, nur eben heimlich, und einer in Chicago verdient daran Millionen. Seine Leute tragen Nadelstreifen und Maschinenpistolen, angeblich im Geigenkasten. Am Valentinstag 1929 werden sieben Männer einer rivalisierenden Bande erschossen, und jeder ahnt, wer dahintersteckt. Nachweisen kann ihm das niemand. 1931 kommt Al Capone dann doch noch für viele Jahre ins Gefängnis, und zwar wegen etwas, das man eher dem Chef eines Fußballvereins zutrauen würde.",
+        "question": "Wofür wurde Al Capone verurteilt?",
+        "answer": "Wegen Steuerhinterziehung",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren97"
+    },
+    {
+        "story": "Mai 1937, in Deutschland regieren seit vier Jahren die Nazis. Ihr ganzer Stolz ist das größte Luftschiff der Welt, mit Hakenkreuzen auf den Heckflossen. Benannt ist es nach Paul von Hindenburg, dem Reichspräsidenten, der Hitler 1933 zum Kanzler ernannt hat. Als die Hindenburg nach der Fahrt über den Atlantik bei New York landen will, fängt der Wasserstoff im Inneren Feuer. Nach gut einer halben Minute ist alles vorbei, 36 Menschen sterben, und ein Radioreporter weint ins Mikrofon. Solche Luftschiffe nennt man bis heute nach dem Grafen vom Bodensee, der sie groß gemacht hat. Auch eine Rockband nannte sich so, mit einem Led davor.",
+        "question": "Wie nennt man solche Luftschiffe?",
+        "answer": "Zeppelin",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren98"
+    },
+    {
+        "story": "Ein Landsitz in England, mitten im Zweiten Weltkrieg. Tausende Leute arbeiten dort und dürfen nicht einmal ihrer Familie sagen, woran. Einer der Klügsten fährt mit Gasmaske Fahrrad, weil er Heuschnupfen hat, und kettet seinen Kaffeebecher an die Heizung. Alan Turing baut eine Maschine, die eine andere Maschine schlagen soll, nämlich die, mit der die Deutschen ihre Funksprüche verschlüsseln. Das gelingt, und der Krieg dauert dadurch vermutlich kürzer. Im Kino hat ihn Benedict Cumberbatch gespielt. Der Name der deutschen Maschine ist das griechische Wort für Rätsel, und in den Neunzigern nannte sich auch ein Musikprojekt mit singenden Mönchen so.",
+        "question": "Wie hieß die deutsche Maschine, deren Code Turing geknackt hat?",
+        "answer": "Enigma",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren99"
+    },
+    {
+        "story": "6. Juni 1944, der D-Day. Mehr als 150.000 Soldaten überqueren an einem einzigen Tag den Ärmelkanal, es ist die größte Landung vom Meer aus, die es je gab. Vorher haben die Alliierten monatelang getrickst, mit aufblasbaren Panzern, falschen Funksprüchen und sogar einem Doppelgänger des Generals Montgomery. Die Deutschen erwarten sie deshalb an der engsten Stelle, bei Calais. Feldmarschall Rommel ist gar nicht da, er feiert zu Hause den Geburtstag seiner Frau. Gelandet wird aber weiter westlich, an Stränden mit Decknamen wie Omaha und Utah. Die Gegend ist sonst für Camembert und Apfelschnaps bekannt.",
+        "question": "In welcher französischen Region war der D-Day?",
+        "answer": "In der Normandie",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren100"
+    },
+    {
+        "story": "20. Juli 1944. Ein deutscher Offizier fliegt morgens von Berlin nach Ostpreußen, zu einer Besprechung in Hitlers Hauptquartier, der Wolfsschanze. Er hat im Krieg ein Auge, eine Hand und zwei Finger verloren. In seiner Aktentasche steckt eine Bombe. Die Tasche stellt er unter den Kartentisch, lässt sich ans Telefon rufen und geht. Es knallt, vier Menschen sterben, aber Hitler überlebt. Der Umsturz scheitert, und der Offizier wird noch in derselben Nacht erschossen. Heute gilt er als Symbol des Widerstands, in vielen Städten ist eine Straße nach ihm benannt. Im Film „Operation Walküre“ hat ihn Tom Cruise gespielt, mit Augenklappe.",
+        "question": "Wie heißt dieser Offizier?",
+        "answer": "Claus Schenk Graf von Stauffenberg, Stauffenberg reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren101"
+    },
+    {
+        "story": "Im Juni 1948 sperrt die Sowjetunion alle Straßen und Schienen nach West-Berlin. Zwei Millionen Menschen sitzen fest, ohne Kohle und mit wenig Essen. Die Amerikaner und Briten bringen also alles mit dem Flugzeug, fast ein Jahr lang, zeitweise landet alle paar Minuten eine Maschine. Ein Pilot bekommt Mitleid mit den Kindern am Zaun und wirft Süßigkeiten an kleinen Fallschirmen aus Taschentüchern ab. Damit sie ihn erkennen, wackelt er vorher mit den Flügeln. Bald machen das viele, und die Berliner geben den Flugzeugen der Luftbrücke einen Spitznamen, der nach Kuchen klingt.",
+        "question": "Wie nannten die Berliner diese Flugzeuge?",
+        "answer": "Rosinenbomber",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren102"
+    },
+    {
+        "story": "September 1949. Eine Frau steht an ihrem Imbiss, es regnet, und Kunden kommen auch keine. Aus Langeweile rührt sie Tomatenmark mit allerlei Gewürzen zusammen und kippt die Soße über eine gebratene Wurst. Zehn Jahre später lässt Herta Heuwer sich ihre Soße sogar schützen, das Rezept nimmt sie mit ins Grab. Heute essen die Deutschen Hunderte Millionen Currywürste im Jahr, besonders gern nachts um drei. Hamburg behauptet zwar, dort sei sie zuerst erfunden worden, und im Ruhrgebiet hat Herbert Grönemeyer ihr ein Lied gewidmet. An Herta Heuwers alter Straßenecke hängt aber die Gedenktafel.",
+        "question": "In welcher Stadt stand die Bude von Herta Heuwer?",
+        "answer": "Berlin",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren103"
+    },
+    {
+        "story": "Mai 1953. Zwei Männer stehen als Erste auf dem Gipfel des Mount Everest, essen Pfefferminzkuchen und bleiben eine Viertelstunde. Der eine ist der Sherpa Tenzing Norgay, der andere ein Bienenzüchter aus Neuseeland. Es gibt nur ein Gipfelfoto, und darauf ist Tenzing zu sehen, weil der Neuseeländer sich nicht knipsen lassen wollte. Das würde heute niemandem mehr passieren. Die Queen schlägt ihn trotzdem zum Ritter, und in seiner Heimat ist er auf dem Fünf-Dollar-Schein. Mit Vornamen heißt er Edmund. Sein Nachname ist zugleich der Vorname einer Amerikanerin, die 2016 gegen Donald Trump verloren hat.",
+        "question": "Wie heißt der Neuseeländer mit Nachnamen?",
+        "answer": "Hillary, also Edmund Hillary",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren104"
+    },
+    {
+        "story": "Montgomery in Alabama, Dezember 1955. Eine schwarze Näherin sitzt nach Feierabend im Bus. Damals gelten im Süden der USA getrennte Bereiche für Schwarze und Weiße, und als ein Weißer keinen Platz findet, soll sie aufstehen. Sie sagt einfach Nein und wird verhaftet. Daraufhin fahren die Schwarzen der Stadt über ein Jahr lang nicht mehr mit dem Bus, bis die Trennung verboten wird. Angeführt wird der Boykott von einem jungen Pfarrer namens Martin Luther King. Sie wird zur Heldin der Bürgerrechtsbewegung. Ihr Vorname ist auch eine Farbe, und ihr Nachname klingt wie mehrere Grünanlagen auf einmal.",
+        "question": "Wie heißt diese Frau?",
+        "answer": "Rosa Parks",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren105"
+    },
+    {
+        "story": "November 1957. Die Sowjetunion will der Welt zeigen, wer im All die Nase vorn hat. Für einen Menschen ist die Sache noch zu gefährlich, also soll ein Tier fliegen. Die Amerikaner setzen bei ihren Raketentests auf Affen, die Russen haben eine andere Idee. Sie suchen ihre Kandidatin auf den Straßen von Moskau, weil die dort lebenden Tiere Kälte und Hunger gewohnt sind. Sie ist klein, brav, frisst Futter aus einer Art Gelee und umkreist als erstes Lebewesen die Erde. Ein Rückflug war leider nie geplant. Ihr Name wird weltberühmt, sie heißt Laika, und das bedeutet auf Russisch ungefähr Kläffer.",
+        "question": "Was für ein Tier war Laika?",
+        "answer": "Ein Hund",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren106"
+    },
+    {
+        "story": "Februar 1964, New York. Vier junge Männer aus Liverpool steigen aus dem Flugzeug, und Tausende kreischende Mädchen warten schon. Zwei Tage später treten sie im Fernsehen auf, und 73 Millionen Amerikaner schauen zu. Die Eltern sind entsetzt, vor allem über die Frisuren, die für damalige Verhältnisse als lang gelten. In Deutschland nennt man sie Pilzköpfe. Bei den Konzerten ist das Gekreische so laut, dass die Band sich selbst nicht mehr hört. Sie singen vom gelben U-Boot, von gestern und davon, dass Liebe alles ist, was man braucht. Mit Vornamen heißen sie John, Paul, George und Ringo.",
+        "question": "Wie heißt diese Band?",
+        "answer": "Die Beatles",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren107"
+    },
+    {
+        "story": "Ost-Berlin, an einem Tag im Juni. Der Staatschef der DDR gibt eine Pressekonferenz, er hat einen Spitzbart und spricht mit hoher Stimme sächsisch. Eine Journalistin fragt nach der Grenze am Brandenburger Tor. Er antwortet, dass die Bauarbeiter der Hauptstadt mit dem Wohnungsbau voll ausgelastet sind. Dann sagt Walter Ulbricht einen Satz, nach dem ihn eigentlich niemand gefragt hat und der mit „Niemand hat die Absicht“ beginnt. Zwei Monate später, in der Nacht zum 13. August, rollen die Bauarbeiter dann doch an. Der Satz gilt heute als eine der dreistesten Lügen der deutschen Geschichte.",
+        "question": "Wie geht der Satz „Niemand hat die Absicht …“ weiter?",
+        "answer": "… eine Mauer zu errichten",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren108"
+    },
+    {
+        "story": "In der Nacht zum 17. Februar 1962 drückt ein Orkan die Nordsee in die Elbe, und in Hamburg brechen die Deiche. Zehntausende werden obdachlos, mehr als 300 Menschen sterben. Der Polizeisenator übernimmt das Kommando, brüllt Leute an, die im Weg stehen, und holt die Bundeswehr mit Hubschraubern. Durfte er das überhaupt, fragt man sich später, und er sagt, ins Grundgesetz habe er in dieser Nacht nicht geschaut. Die Sturmflut macht ihn in ganz Deutschland bekannt. Zwölf Jahre später wird er Bundeskanzler, und geraucht hat er danach sogar in Talkshows, wo es sonst keiner durfte.",
+        "question": "Wie hieß dieser Hamburger Senator?",
+        "answer": "Helmut Schmidt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren109"
+    },
+    {
+        "story": "Juni 1963. Der amerikanische Präsident besucht Deutschland, und Hunderttausende jubeln ihm vor dem Rathaus Schöneberg zu. Kurz vor der Rede hat er sich auf einem Zettel ein paar deutsche Wörter in Lautschrift notiert, damit nichts schiefgeht. Seitdem erzählt man sich in Amerika gern, er habe sich dabei versehentlich als Gebäck mit Marmelade bezeichnet. Das stimmt nicht, alle haben ihn richtig verstanden, und in dieser Stadt heißt das Gebäck sowieso Pfannkuchen. John F. Kennedy wird keine fünf Monate später in Dallas erschossen, aber den Satz aus dieser Rede kennt hier bis heute jeder.",
+        "question": "Welchen Satz sagte Kennedy auf Deutsch?",
+        "answer": "Ich bin ein Berliner",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren110"
+    },
+    {
+        "story": "WM-Finale 1966 in London, England gegen Deutschland. Nach 90 Minuten steht es 2:2, es geht in die Verlängerung. Dann schießt der Engländer Geoff Hurst. Der Ball knallt an die Unterkante der Latte, springt nach unten und wieder heraus. Keiner kann sicher sagen, ob er hinter der Linie war. Der Schiedsrichter hat es nicht gesehen und fragt seinen Linienrichter. Der nickt, das Tor zählt, und Deutschland verliert am Ende 2:4. Darüber wird bis heute gestritten. Jedes Mal, wenn ein Ball so von der Latte auf die Linie springt, benutzen Reporter denselben Begriff. Er kommt vom Namen des Londoner Stadions, in dem das Finale stattfand.",
+        "question": "Wie nennt man so ein Tor?",
+        "answer": "Wembley-Tor",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren111"
+    },
+    {
+        "story": "August 1969. Ein Milchbauer im Bundesstaat New York vermietet seine Wiese für ein Festival. Die Veranstalter rechnen mit 50.000 Leuten am Tag, am Ende kommen über 400.000. Der Zaun wird nicht rechtzeitig fertig, also ist der Eintritt plötzlich frei. Es gibt zu wenig Klos, zu wenig Essen, viel Regen, noch mehr Schlamm und Dinge zu rauchen, über die wir hier nicht reden. Woodstock selbst liegt übrigens fast 70 Kilometer entfernt. Ganz zum Schluss, am Montagmorgen, sind die meisten schon weg. Da zerlegt ein Gitarrist auf seiner Gitarre die amerikanische Nationalhymne, dass es klingt wie ein Bombenangriff.",
+        "question": "Wie heißt dieser Gitarrist?",
+        "answer": "Jimi Hendrix",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren112"
+    },
+    {
+        "story": "April 1970, der dritte Flug zur Landung auf dem Mond. Die Fernsehsender übertragen kaum noch, weil sich die Leute längst langweilen. Dann explodiert ein Sauerstofftank, und langweilig ist es ab da nicht mehr. Die drei Astronauten retten sich in die Landefähre und basteln aus Schläuchen, Pappe und Klebeband einen Luftfilter. Sie kommen lebend zurück, auch ohne Mondspaziergang, und Tom Hanks spielt das Ganze später im Kino. Der berühmteste Satz von Apollo 13 wird bis heute bei jeder Panne zitiert. Er ging an die Bodenstation, und die ist nicht in Cape Canaveral, wo die Rakete gestartet ist.",
+        "question": "In welcher Stadt saß die Bodenstation von Apollo 13?",
+        "answer": "In Houston. „Houston, wir haben ein Problem“",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren113"
+    },
+    {
+        "story": "7. Dezember 1970. Ein deutscher Bundeskanzler besucht das Denkmal für den Aufstand im jüdischen Ghetto. Er legt einen Kranz nieder und zupft die Schleife zurecht, so weit läuft alles nach Protokoll. Dann sinkt er plötzlich auf die Knie und bleibt so, etwa eine halbe Minute lang. Es wird ganz still, man hört nur noch die Kameras. Selbst seine engsten Mitarbeiter haben davon nichts gewusst. Ein Jahr später bekommt Willy Brandt den Friedensnobelpreis. Sein Kniefall ist bis heute eines der bekanntesten Bilder der deutschen Geschichte.",
+        "question": "In welcher Stadt war der Kniefall von Willy Brandt?",
+        "answer": "Warschau",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren114"
+    },
+    {
+        "story": "Washington, 1972. Nachts bemerkt ein Wachmann im Watergate-Gebäude ein Stück Klebeband an einer Tür. Er ruft die Polizei, und die erwischt fünf Einbrecher in Anzügen, die gerade die Partei der Demokraten verwanzen wollen. Zwei junge Reporter graben weiter, treffen einen geheimen Informanten in der Tiefgarage, und die Spur führt bis ins Weiße Haus. Der Präsident beteuert, er sei kein Gauner. Dummerweise hat er in seinem eigenen Büro alles auf Tonband aufgenommen. 1974 tritt er als bisher einziger US-Präsident zurück und winkt noch einmal vom Hubschrauber.",
+        "question": "Welcher Präsident trat wegen Watergate zurück?",
+        "answer": "Richard Nixon",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren115"
+    },
+    {
+        "story": "November 1973. Einige arabische Länder drehen den Ölhahn zu, und das Benzin wird teuer. Die Bundesregierung muss sparen und erlässt ein Verbot, bei dem heute das halbe Land auf die Barrikaden ginge. Vier Sonntage lang gilt es, und die Leute machen das Beste daraus. Familien spazieren über die Autobahn, Kinder fahren dort Rollschuh, und manche holen sogar Pferdekutschen heraus. Ausnahmen gibt es für Ärzte, Polizei und Taxis. Gebracht hat es beim Sparen eher wenig, aber die Fotos aus der Ölkrise sind bis heute legendär.",
+        "question": "Was war an diesen vier Sonntagen verboten?",
+        "answer": "Autofahren",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren116"
+    },
+    {
+        "story": "April 1983. Ein großes Magazin lädt zur Pressekonferenz und verkündet eine Weltsensation: Man habe die geheimen Tagebücher von Adolf Hitler. Über neun Millionen Mark hat das gekostet. In den Bänden stehen Sätze über Blähungen und Mundgeruch, und auf dem Einband klebt ein F statt ein A, weil dem Fälscher das passende A fehlte. Geschrieben hat das alles Konrad Kujau in seiner Werkstatt, und alt gemacht hat er das Papier mit Tee. Nach wenigen Tagen fliegt der Schwindel auf, und die Chefredaktion muss gehen. Der Film „Schtonk!“ macht daraus später eine Komödie.",
+        "question": "Welches Magazin ist auf die Hitler-Tagebücher reingefallen?",
+        "answer": "Der Stern",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren117"
+    },
+    {
+        "story": "Nachts läuft im Atomkraftwerk Tschernobyl ein Sicherheitstest, und ausgerechnet dabei explodiert der Reaktor. Die Behörden sagen erst einmal nichts. Alarm schlägt man in Schweden, weil dort in einem Kraftwerk plötzlich die Schuhe eines Mitarbeiters strahlen. In Deutschland werden Spielplätze gesperrt, Milch und Salat weggeworfen, und Pilze und Wildschweine aus Bayern sind zum Teil bis heute belastet. Rund um den Reaktor ist noch immer Sperrgebiet, die Stadt Prypjat steht leer, und in den Wäldern leben jetzt Wölfe und Wildpferde. Die nächste Millionenstadt ist nur gut hundert Kilometer entfernt, es ist die Hauptstadt Kiew.",
+        "question": "In welchem heutigen Land liegt Tschernobyl?",
+        "answer": "In der Ukraine",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren118"
+    },
+    {
+        "story": "Mai 1987, mitten im Kalten Krieg. Ein 18-Jähriger aus Wedel bei Hamburg mietet sich ein kleines Sportflugzeug und meldet in Helsinki einen Flug nach Stockholm an. Dann biegt er falsch ab, und zwar mit voller Absicht. Die mächtigste Luftabwehr der Welt sieht ihn sogar, hält ihn aber für harmlos. Stunden später dreht er Runden über einer Hauptstadt, landet auf einer Brücke und rollt bis neben eine sehr bekannte Kirche mit bunten Zwiebeltürmen. Er gibt Autogramme, dann wird er verhaftet. Mathias Rust sitzt über ein Jahr im Gefängnis, und auch der Verteidigungsminister ist seinen Job los.",
+        "question": "In welcher Stadt ist Mathias Rust gelandet?",
+        "answer": "In Moskau, am Roten Platz",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren119"
+    },
+    {
+        "story": "Herbst 1989 in der DDR. Jeden Montag nach dem Friedensgebet gehen in Leipzig Menschen auf die Straße, erst ein paar Hundert, dann Zehntausende. Am 9. Oktober stehen Polizei und Kampfgruppen bereit, und viele haben Angst, dass geschossen wird. Doch 70.000 Leute kommen, tragen Kerzen und rufen: Keine Gewalt. Die Polizei zieht sich zurück, und einen Monat später ist die Mauer offen. Der bekannteste Ruf dieser Demos besteht aus vier kurzen Wörtern und erklärt der Regierung, wer hier eigentlich das Sagen hat. Später tauschen die Leute ein einziges Wort aus und fordern damit die Einheit. Dann heißt es: Wir sind ein Volk.",
+        "question": "Wie hieß der Ruf ursprünglich?",
+        "answer": "Wir sind das Volk",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren120"
+    },
+    {
+        "story": "Silvester 1989, Berlin, eiskalt. Die Grenze ist seit ein paar Wochen offen, und am Brandenburger Tor feiern Hunderttausende die Party ihres Lebens. Über den Köpfen schwebt ein Mann an einem Kran, trägt eine Lederjacke voller blinkender Lämpchen und einen Schal mit Klaviertasten. Die Leute werfen Böller, und er singt tapfer weiter. Bekannt ist er bis dahin vor allem durch ein sprechendes Auto, und die roten Badehosen kommen gerade erst. Bis heute wird gewitzelt, David Hasselhoff habe die Mauer ganz allein zu Fall gebracht. Sein Lied war in dem Jahr wochenlang auf Platz eins.",
+        "question": "Welches Lied sang David Hasselhoff da?",
+        "answer": "Looking for Freedom",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren121"
+    },
+    {
+        "story": "Er ist Anwalt, boxt gern und kämpft gegen einen Staat, in dem Schwarze nicht einmal auf derselben Parkbank sitzen dürfen wie Weiße. Dafür kommt er ins Gefängnis, zum großen Teil auf einer kleinen Insel vor Kapstadt, und schuftet im Steinbruch. Weltweit singen Musiker für seine Freilassung, und 1990 ist es endlich so weit. Statt Rache will er Versöhnung. Vier Jahre später wird er mit 75 der erste schwarze Präsident Südafrikas, tanzt auf Bühnen und trägt sehr bunte Hemden. Die Apartheid ist vorbei, aber für Nelson Mandela hatte sie fast ein Drittel seines Lebens gekostet.",
+        "question": "Zwei daneben ist okay: Wie viele Jahre saß Mandela im Gefängnis?",
+        "answer": "27 Jahre",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren122"
+    },
+    {
+        "story": "Schottland in den Neunzigern. Ein Lamm kommt zur Welt, und eigentlich ist das dort nichts Besonderes. Dieses hier hat aber keinen Vater, dafür drei Mütter, denn es ist die Kopie eines anderen Schafs. Die ganze Welt diskutiert, ob bald auch Menschen geklont werden, und Diktatoren und Eltern von Musterschülern werden hellhörig. Entstanden ist das Schaf aus einer Zelle aus dem Euter. Die Forscher finden das lustig und denken bei der Oberweite an eine berühmte Sängerin. So bekommt das Klonschaf den Namen Dolly, und angeblich fühlte sich die Sängerin sogar geehrt.",
+        "question": "Nach welcher Sängerin wurde Dolly benannt?",
+        "answer": "Dolly Parton",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren123"
+    },
+    {
+        "story": "1996 beschließen Fachleute, dass Deutsch einfacher werden soll. Danach streitet das Land zehn Jahre lang. Zeitungen steigen wieder aus, Schriftsteller protestieren, und Eltern ziehen vor Gericht. Aus daß wird dass, der Delphin darf auch Delfin sein, und bei Ketchup traut sich niemand an die neue Schreibweise mit sch. Einfacher ist es am Ende vor allem für Lehrer, die jetzt einen guten Grund für den Rotstift haben. Eine Regel der Rechtschreibreform sagt: Wenn bei zusammengesetzten Wörtern drei gleiche Buchstaben aufeinandertreffen, bleiben alle stehen.",
+        "question": "Wie viele F hat seitdem das Wort Schifffahrt?",
+        "answer": "3",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren124"
+    },
+    {
+        "story": "Eine Neujahrsnacht, kurz nach Mitternacht. Vor den Geldautomaten stehen Schlangen, weil alle die neuen Scheine sehen wollen. Schon vorher konnte man bei der Bank ein Tütchen mit Münzen kaufen, das viele bis heute ungeöffnet in der Schublade haben. In der Kneipe kostet das Bier plötzlich gefühlt genau so viel wie vorher, nur eben in der neuen Währung. Es entsteht das Wort Teuro. Jahrelang rechnen die Deutschen im Kopf alles um und seufzen dabei laut. Noch heute liegen Milliarden an altem Geld irgendwo unter Matratzen, und die Bundesbank tauscht es immer noch in Euro um.",
+        "question": "Ungefähr reicht: Wie viele D-Mark war ein Euro wert?",
+        "answer": "Etwa 2 Mark, genau 1,95583",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren125"
+    },
+    {
+        "story": "April 2005. Über der Sixtinischen Kapelle steigt Rauch auf, und keiner kann sagen, ob der jetzt weiß oder grau ist. Dann läuten die Glocken, und auf dem Balkon steht ein Mann aus dem oberbayerischen Marktl am Inn. Es ist der erste deutsche Papst seit fast 500 Jahren. Joseph Ratzinger nennt sich Benedikt der Sechzehnte, trägt rote Schuhe und trinkt gern Fanta. Am nächsten Tag erscheint eine der berühmtesten Schlagzeilen der deutschen Pressegeschichte. „Wir sind Papst“, steht da riesengroß, und sogar Evangelische fühlen sich kurz mitgemeint.",
+        "question": "Welche Zeitung titelte „Wir sind Papst“?",
+        "answer": "Die Bild",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren126"
+    },
+    {
+        "story": "Sommer 2006, die Fußball-WM der Männer findet in Deutschland statt, und vier Wochen lang scheint die Sonne. An jedem Auto flattert ein Fähnchen, auf den Fanmeilen liegen sich Fremde in den Armen, und selbst Leute ohne Ahnung von Abseits haben Farbe im Gesicht. Jens Lehmann zieht gegen Argentinien einen Zettel aus dem Stutzen und hält zwei Elfmeter. Dann kommt das Halbfinale in Dortmund, und in den letzten zwei Minuten der Verlängerung bricht einem ganzen Land das Herz. Den dritten Platz feiern die Deutschen trotzdem wie einen Titel. Im Finale verliert der Franzose Zinédine Zidane die Nerven und rammt einem Gegner den Kopf in die Brust.",
+        "question": "Welches Land wurde bei der WM 2006 Weltmeister?",
+        "answer": "Italien",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren127"
+    },
+    {
+        "story": "April 2010. Ein Vulkan bricht aus, und auf einmal ist der Himmel über Europa leer. Tagelang fliegt fast nichts mehr, weil die Asche den Triebwerken schadet. Rund zehn Millionen Reisende sitzen fest, manche zahlen Tausende Euro für ein Taxi quer durch Europa. Angela Merkel kommt aus Amerika nur auf Umwegen über Portugal und Italien nach Hause, die letzten Stunden im Bus. Am meisten leiden aber die Nachrichtensprecher, denn der Vulkan heißt Eyjafjallajökull. Die Einheimischen verkaufen später T-Shirts darüber und baden wieder in ihren heißen Quellen.",
+        "question": "In welchem Land liegt dieser Vulkan?",
+        "answer": "Island",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren128"
+    },
+    {
+        "story": "8. Juli 2014, Halbfinale der Fußball-WM. In der Kneipe geht jemand kurz aufs Klo, und als er wiederkommt, hat er drei Tore verpasst. Zur Halbzeit steht es 5:0, und die Spieler haben in der Kabine angeblich vereinbart, den Gegner nicht auch noch vorzuführen. Miroslav Klose wird an diesem Abend WM-Rekordtorschütze, Toni Kroos trifft doppelt, und auf der Tribüne weinen erwachsene Männer in Gelb. Am Ende heißt es 7:1, und ein ganzes Land steht unter Schock. Fünf Tage später wird Deutschland gegen Argentinien Weltmeister, aber über das Halbfinale redet man fast noch lieber.",
+        "question": "Gegen welches Land gewann Deutschland 7:1?",
+        "answer": "Brasilien",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren129"
+    },
+    {
+        "story": "März 2020. Ein Virus geht um die Welt, Schulen und Kneipen machen zu, und die Leute stehen auf dem Balkon und klatschen. Man lernt Wörter wie Inzidenz, backt Brot und trifft seine Freunde am Bildschirm, oft ohne Hose. In den Supermärkten sind manche Regale wie leer gefegt. Mehl und Nudeln werden knapp, was man noch verstehen kann. Aber die Deutschen hamstern vor allem etwas, das gegen Corona überhaupt nicht hilft. Konditoren backen daraus sogar Torten in genau dieser Form, während die Franzosen angeblich lieber Rotwein gebunkert haben.",
+        "question": "Was haben die Deutschen in der Corona-Zeit am meisten gehamstert?",
+        "answer": "Klopapier",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren130"
+    },
+    {
+        "story": "Juni 2012, die Einladungen sind verschickt, die Würstchen quasi schon bestellt. Vier Wochen vor der Eröffnung sagt man die große Party ab, weil der Brandschutz nicht funktioniert. Danach geht es weiter wie in einer schlechten Comedyserie. Rolltreppen sind zu kurz, Türen falsch nummeriert, und das Licht lässt sich nicht ausschalten. Jeden Tag fährt ein leerer Zug in den Bahnhof, damit der nicht schimmelt. Als dort 2020 endlich geflogen wird, ist Corona, und kaum jemand will weg. Benannt ist der Hauptstadtflughafen BER übrigens nach einem früheren Bundeskanzler und Friedensnobelpreisträger.",
+        "question": "Nach wem ist der Flughafen BER benannt?",
+        "answer": "Willy Brandt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren131"
+    },
+    {
+        "story": "Er ist jung, adelig, trägt viel Gel im Haar und gilt als nächster Kanzler. Als Verteidigungsminister reist er mit seiner Frau sogar für eine Talkshow nach Afghanistan. Dann fällt im Februar 2011 jemandem auf, dass große Teile seiner Doktorarbeit abgeschrieben sind. Er nennt den Vorwurf abstrus, doch im Internet suchen Freiwillige Seite für Seite nach geklauten Stellen und finden sehr viele. Der Doktortitel ist nach einer Woche weg, das Ministeramt kurz darauf auch. Spötter nennen ihn Doktor Googleberg. Sein echter Nachname klingt fast genau wie der des Mannes, der den Buchdruck erfunden hat.",
+        "question": "Wie heißt dieser Minister?",
+        "answer": "Karl-Theodor zu Guttenberg, der Nachname reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren132"
+    },
+    {
+        "story": "Oktober 2012. Ein Österreicher steht in einem Raumanzug auf einer winzigen Plattform, unter ihm sind 39 Kilometer Luft. Hochgebracht hat ihn ein riesiger Heliumballon. Millionen Menschen schauen live im Internet zu, und die meisten bekommen schon auf dem Sofa Höhenangst. Dann springt Felix Baumgartner. Mehr als vier Minuten fällt er, wird dabei schneller als der Schall und landet am Ende sauber auf den Füßen. Bezahlt hat das ein Getränkehersteller aus seiner Heimat, der damit wohl die teuerste Dosenwerbung aller Zeiten bekommen hat. Der Werbespruch der Firma passt perfekt, da geht es nämlich um Flügel.",
+        "question": "Welche Firma hat den Sprung bezahlt?",
+        "answer": "Red Bull",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren133"
+    },
+    {
+        "story": "Juni 2013, ein Hotelzimmer in Hongkong. Ein blasser Mann mit Brille, noch keine 30, trifft sich heimlich mit Journalisten. Er hat für den amerikanischen Geheimdienst NSA gearbeitet und Tausende geheime Dokumente dabei. Darin steht, dass die Amerikaner praktisch die ganze Welt überwachen, Mails, Chats und Telefonate. Später kommt sogar heraus, dass auch das Handy von Angela Merkel dabei war. Für die einen ist er ein Held, für die anderen ein Verräter. Er flieht, hängt wochenlang im Moskauer Flughafen fest und lebt seitdem in Russland. Sein Nachname fängt mit dem englischen Wort für Schnee an.",
+        "question": "Wie heißt dieser Mann?",
+        "answer": "Edward Snowden, der Nachname reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren134"
+    },
+    {
+        "story": "Berlin, Juni 2013. US-Präsident Barack Obama ist zu Besuch und steht neben Angela Merkel auf der Pressekonferenz. Ein Journalist fragt nach der Überwachung durch die Geheimdienste. Die Kanzlerin überlegt kurz und sagt dann einen Satz, über den Deutschland noch Jahre später lacht: Das ist für uns alle Neuland. Es geht dabei um etwas, das zu diesem Zeitpunkt schon fast jeder jeden Tag benutzt. Noch am selben Tag machen sich Tausende genau dort über sie lustig, wovon sie gesprochen hat. Und wer in Deutschland auf dem Dorf wohnt, wartet mancherorts bis heute auf ein Glasfaserkabel dafür.",
+        "question": "Was war für Angela Merkel Neuland?",
+        "answer": "Das Internet",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren135"
+    },
+    {
+        "story": "September 2015. In den USA fliegt auf, dass ein deutscher Autokonzern jahrelang getrickst hat. In seinen Dieselautos steckt eine Software, die merkt, wenn der Wagen gerade auf dem Prüfstand steht. Dann sind die Abgase vorbildlich sauber. Auf der Straße kommt bis zu 40-mal so viel giftiges Stickoxid heraus wie erlaubt. Weltweit sind rund elf Millionen Autos betroffen, der Chef tritt zurück, und die Sache kostet am Ende über 30 Milliarden. Die Firma sitzt in Niedersachsen, stellt in der eigenen Metzgerei auch Currywurst her und ist nach dem Auto benannt, das sie einmal für das ganze Volk bauen sollte.",
+        "question": "Welcher Konzern war das?",
+        "answer": "Volkswagen, auch VW zählt",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren136"
+    },
+    {
+        "story": "Juni 2016. Die Briten dürfen über eine große Frage abstimmen, und kaum jemand rechnet mit einer Überraschung. Durch das Land fährt ein roter Bus, auf dem eine Zahl steht, die nicht stimmt. Am Morgen danach reibt sich ganz Europa die Augen, denn 52 Prozent haben für die Trennung gestimmt. Der Premierminister tritt zurück, danach verhandelt eine Frau verzweifelt weiter, und nach ihr kommt ein Mann mit sehr zerzausten blonden Haaren. Erst nach dreieinhalb Jahren ist die Scheidung von der EU durch. Seitdem braucht man für London wieder einen Reisepass. Der Name dafür ist ein Kunstwort aus den englischen Wörtern für britisch und Ausgang.",
+        "question": "Wie nennt man diesen Austritt?",
+        "answer": "Brexit",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren137"
+    },
+    {
+        "story": "Stockholm, August 2018. Eine 15-Jährige geht nicht zur Schule, sondern setzt sich mit einem selbst gemalten Schild vor das Parlament. Am ersten Tag ist sie ganz allein. Ein Jahr später demonstrieren freitags Millionen Jugendliche auf der ganzen Welt, und Erwachsene streiten beim Abendessen, ob man dafür den Unterricht schwänzen darf. Zu einer Konferenz nach New York reist sie mit dem Segelboot, weil Fliegen nicht infrage kommt. Dort fragt sie die Politiker wütend: How dare you. Sie trägt lange Zöpfe und eine gelbe Regenjacke, und alle nennen sie beim Vornamen.",
+        "question": "Wie heißt diese Klimaaktivistin?",
+        "answer": "Greta Thunberg, der Vorname reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren138"
+    },
+    {
+        "story": "Paris, 15. April 2019. Am frühen Abend steigt Rauch über der Stadt auf, und Tausende bleiben auf den Brücken stehen, manche singen und beten. Eine über 800 Jahre alte Kirche brennt. Der Dachstuhl aus Hunderten Eichen ist verloren, und der spitze Turm in der Mitte stürzt vor laufenden Kameras ein. Die beiden berühmten Haupttürme kann die Feuerwehr retten. Schon am nächsten Tag sind Hunderte Millionen Euro Spenden zugesagt, und Ende 2024 wird die Kirche wieder eröffnet. Die Disney-Fans machten sich natürlich vor allem Sorgen um einen: den Glöckner Quasimodo.",
+        "question": "Wie heißt diese Kirche?",
+        "answer": "Notre-Dame",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren139"
+    },
+    {
+        "story": "März 2021. Ein Containerschiff, 400 Meter lang, fährt durch eine schmale Wasserstraße in Ägypten. Dann kommt ein Sandsturm, das Schiff stellt sich quer und steckt fest, vorne im einen Ufer, hinten im anderen. Sechs Tage lang geht nichts mehr, und mehr als 400 Schiffe stehen im Stau. Um die Welt geht ein Foto, auf dem ein einzelner kleiner Bagger versucht, den Riesen freizuschaufeln. So fühlt sich für viele der Montagmorgen an. Lieferungen verspäten sich, und die Ever Given wird zum Internetwitz. Ohne diese Abkürzung zwischen Mittelmeer und Rotem Meer müssten Schiffe um ganz Afrika herumfahren.",
+        "question": "Wie heißt dieser Kanal?",
+        "answer": "Suezkanal",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren140"
+    },
+    {
+        "story": "Dezember 2021, vor dem Verteidigungsministerium in Berlin. Angela Merkel wird nach 16 Jahren als Kanzlerin verabschiedet, mit Fackeln, Stahlhelmen und Militärkapelle. Drei Lieder durfte sie sich wünschen. Eines davon ist ein Schlager aus der DDR, gesungen von Nina Hagen, und die Soldaten müssen ihn mit ernster Miene spielen. Darin macht eine junge Frau mit ihrem Freund Michael Urlaub auf der Insel Hiddensee. Am Strand ist es traumhaft, aber sie ist stinksauer auf ihn, denn er hat etwas Wichtiges zu Hause liegen lassen. Jetzt glaubt ihnen später niemand, wie blau das Meer und wie grün die Wiesen waren. Auf den Urlaubsfotos ist nämlich alles schwarz-weiß.",
+        "question": "Was hat Michael in dem Lied vergessen?",
+        "answer": "Den Farbfilm",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren141"
+    },
+    {
+        "story": "Sommer 2022. Alles wird teurer, also hat die Bundesregierung eine Idee. Drei Monate lang darf man mit einem einzigen billigen Ticket durch ganz Deutschland fahren, in jedem Bus, jeder Straßenbahn und jedem Regionalzug. Etwa 52 Millionen Stück werden verkauft. Die Züge sind so voll, dass man fremde Menschen sehr gut kennenlernt. Und auf der reichen Insel Sylt kampieren wochenlang Punks mit Dosenbier vor den Boutiquen, weil sie sich die Anreise jetzt leisten können. Später gibt es einen Nachfolger, das Deutschlandticket, das kostete zum Start aber schon 49 Euro.",
+        "question": "Wie viel Euro kostete das Ticket im Sommer 2022 pro Monat?",
+        "answer": "9 Euro",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren142"
+    },
+    {
+        "story": "September 2022. Queen Elizabeth ist gestorben, und ganz London steht an, um sich an ihrem Sarg zu verabschieden. Die Schlange ist kilometerlang, manche warten bis zu 24 Stunden. Einige Prominente und Politiker dürfen einfach vorbeigehen. Ein Weltstar will das nicht und stellt sich nachts um zwei mit Schiebermütze hinten an, weil er denkt, dass dann weniger los ist. Da hat er sich getäuscht, er steht mehr als zwölf Stunden. Irgendwann erkennen ihn die Leute, und am Sarg kommen ihm die Tränen. Früher war er Kapitän der englischen Nationalmannschaft, und halb Europa wollte seine Frisur haben. Verheiratet ist er mit einem Spice Girl.",
+        "question": "Welcher Weltstar stand da in der Schlange?",
+        "answer": "David Beckham",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren143"
+    },
+    {
+        "story": "Hollywood, März 2022. Bei der Oscar-Verleihung macht der Komiker Chris Rock einen Witz über die kurzen Haare von Jada Pinkett Smith. Ihr Mann Will Smith lacht erst noch mit. Dann steht er auf, geht auf die Bühne, verpasst Chris Rock vor laufender Kamera eine Ohrfeige und setzt sich wieder hin. Im Saal halten das viele zuerst für einen Sketch. Rausgeworfen wird er nicht, und das wird schnell peinlich. Denn ungefähr eine Stunde später muss Will Smith noch einmal auf dieselbe Bühne, und diesmal wird er sogar aufgerufen. Er weint, entschuldigt sich und redet minutenlang. Auf dem Heimweg hat er einen kleinen goldenen Mann dabei.",
+        "question": "Warum wurde Will Smith an diesem Abend noch auf die Bühne gerufen?",
+        "answer": "Er gewann selbst einen Oscar, als bester Hauptdarsteller. „Oscar gewonnen“ reicht",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren144"
+    },
+    {
+        "story": "Dezember 2022, eine Fußball-WM kurz vor Weihnachten, mitten in der Wüste. Deutschland ist da schon lange wieder zu Hause, Vorrunde, reden wir nicht darüber. Im Finale führt Argentinien gegen Frankreich 2:0, dann trifft Kylian Mbappé zweimal in zwei Minuten. Nach der Verlängerung steht es 3:3, und es gibt Elfmeterschießen. Argentinien gewinnt, und der Kapitän hat endlich den einen Titel, der ihm noch gefehlt hat. Zur Siegerehrung hängt man ihm einen schwarzen Umhang um. Er ist 1,70 Meter groß, trägt die Nummer 10, und sein ewiger Rivale heißt Cristiano Ronaldo.",
+        "question": "Wie heißt dieser Kapitän?",
+        "answer": "Lionel Messi",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren145"
+    },
+    {
+        "story": "Ende November stellt eine Firma aus San Francisco ein kleines Textfeld ins Internet, ganz ohne Werbung. Nach fünf Tagen hat es eine Million Nutzer, nach ein paar Wochen reden alle davon. Es schreibt Bewerbungen, Liebesbriefe und Hausaufgaben, und Lehrer wundern sich, warum plötzlich niemand mehr Rechtschreibfehler macht. Manchmal erfindet es auch einfach etwas und klingt dabei sehr überzeugend, wie mancher hier nach dem dritten Bier. Inzwischen fragen viele es sogar nach Beziehungstipps. Der hintere Teil des Namens sind drei Buchstaben, der vordere Teil ist das englische Wort für plaudern.",
+        "question": "Wie heißt dieses Programm?",
+        "answer": "ChatGPT",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren146"
+    },
+    {
+        "story": "Herbst 2024. In deutschen Innenstädten stehen Menschen stundenlang Schlange, und zwar für eine Tafel Schokolade. Sie ist nach Dubai benannt, wo es das höchste Gebäude der Welt und sehr viele Influencer gibt. Auf TikTok beißen alle vor der Kamera hinein, weil es so schön knackt. Das liegt an den dünnen Teigfäden in der Füllung, die Engelshaar heißen. Eine einzige Tafel kostet zeitweise 15 Euro, und Gerichte streiten darüber, ob sie wirklich aus Dubai kommen muss. Die wichtigste Zutat der Füllung wird durch den Hype sogar weltweit knapp. Sie ist grün, man kennt sie als Eissorte, und beim Knabbern muss man erst die Schale aufbrechen.",
+        "question": "Womit ist die Dubai-Schokolade gefüllt?",
+        "answer": "Mit Pistazie",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren147"
+    },
+    {
+        "story": "6. November 2024. Am Morgen erfährt die Welt, dass Donald Trump wieder Präsident wird. Deutschland denkt, das reicht für einen Tag, aber am Abend tritt Olaf Scholz vor die Kameras. Er wirft seinen Finanzminister Christian Lindner raus, und damit ist seine Koalition am Ende. Monatelang hatten sich die drei Parteien nur noch gestritten, vor allem ums Geld. Im Februar darauf wird neu gewählt. Den Spitznamen hatte das Bündnis von den Farben der Parteien, Rot, Gelb und Grün. Das gleiche Ding steht an jeder Kreuzung, und dort funktioniert es meistens besser.",
+        "question": "Welchen Spitznamen hatte diese Koalition?",
+        "answer": "Die Ampel",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren148"
+    },
+    {
+        "story": "Paris, ein Sonntagmorgen im Oktober 2025. Männer in Warnwesten parken einen Möbelaufzug vor einem Museum, fahren damit gemütlich zu einem Balkon im ersten Stock und schneiden das Fenster auf. Drinnen sind längst Besucher. Nach nicht einmal acht Minuten sind sie auf Motorrollern wieder weg, mit Kronjuwelen für 88 Millionen Euro. Eine Krone verlieren sie auf der Flucht. Der deutsche Hersteller des Aufzugs macht daraus sofort Werbung: Wenn es mal wieder schnell gehen muss. Peinlich ist es vor allem für das Museum, denn es ist das meistbesuchte der Welt, und vor dem Eingang steht eine große Pyramide aus Glas.",
+        "question": "Wie heißt dieses Museum?",
+        "answer": "Louvre",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren149"
+    },
+    {
+        "story": "April 2026. Zum ersten Mal seit über 50 Jahren fliegen wieder Menschen zum Mond. Die vier Astronauten der Mission Artemis 2 landen dort nicht, sondern fliegen einmal um ihn herum. Dabei sind sie weiter von der Erde weg als jeder Mensch vor ihnen, über 400.000 Kilometer. Die Rakete funktioniert, der Computer auch, aber unterwegs streikt ein Gerät, das alle vier mehrmals am Tag brauchen. Eine Leitung nach draußen ist zugefroren. Die Lösung der NASA: Das ganze Raumschiff wird gedreht, bis die Sonne auf die Leitung scheint und sie auftaut. Bis dahin heißt es für die Crew: einhalten oder Beutel benutzen.",
+        "question": "Was war an Bord kaputt?",
+        "answer": "Die Toilette",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren150"
+    },
+    {
+        "story": "12. August 2026, halb neun am Abend. Auf einer Insel im Mittelmeer schauen Zehntausende mit Pappbrillen in dieselbe Richtung. Dann schiebt sich der Mond komplett vor die Sonne, und für gut anderthalb Minuten wird es dunkel. Die Vögel werden leise, und es wird spürbar kühler. Eine totale Sonnenfinsternis gab es hier zuletzt im Jahr 1905. Straßen sind gesperrt, und über 2.000 Einsatzkräfte sind unterwegs. Allein an einem Strand stehen rund 60.000 Menschen. Dort schaut man abends normalerweise eher tief ins Glas als in den Himmel, und gesungen wird meistens auf Deutsch. Manche nennen die Insel auch das 17. Bundesland.",
+        "question": "Auf welcher Insel war das?",
+        "answer": "Mallorca",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren151"
+    },
+    {
+        "story": "Februar 2026, Olympische Winterspiele in Italien. Im olympischen Dorf bei Cortina wohnen die Sportler auf engem Raum zusammen, und vieles ist dort gratis. Die Veranstalter haben auch 10.000 Stück von einer kleinen Sache bereitgelegt, die in jede Hosentasche passt. Das soll für die ganzen Spiele reichen. Laut einem Sportler ist nach drei Tagen alles weg, und es muss dringend Nachschub kommen. Ein Sprecher des Olympischen Komitees nimmt es locker und verweist auf den Valentinstag. Im Wettkampf hilft das Ding niemandem, nach Feierabend dafür umso mehr. Verteilt wird es bei Olympia seit den Achtzigern, damals aus Angst vor Aids.",
+        "question": "Was war im olympischen Dorf ausgegangen?",
+        "answer": "Die Kondome",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren152"
+    },
+    {
+        "story": "Oktober 2026. In Deutschland nehmen Menschen Abschied, und manche fahren dafür extra noch einmal zum Drive-in. Nach 37 Jahren fliegt bei McDonald’s ein Klassiker aus dem festen Angebot. In den USA gab es ihn zuletzt nur noch für kurze Zeit, und Fans fuhren dafür durch das halbe Land. In Deutschland lag er dagegen das ganze Jahr auf der Karte. Das Brötchen ist länglich, dazu gibt es Zwiebeln, Gurken und so viel Barbecuesoße, dass man danach eine neue Hose braucht. Das Fleisch ist vom Schwein und so gepresst, dass es aussieht, als wären noch Knochen drin. Es sind aber keine drin, obwohl der Name nach Rippchen klingt.",
+        "question": "Welcher Burger wurde da verabschiedet?",
+        "answer": "Der McRib",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren153"
     }
 ]
