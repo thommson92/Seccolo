@@ -1,16 +1,10 @@
 // Einstellungen der Browser-Tests in tests/browser/. Mit SECCOLO_URL laufen sie gegen eine veröffentlichte Seite.
 
 import { defineConfig, devices } from '@playwright/test';
+import './tests/zufall.js'; // Legt die Zahl für den wiederholbaren Zufall fest, bevor die Testprozesse starten
 
 const LOCAL_URL = 'http://localhost:5510/';
 const liveUrl = process.env.SECCOLO_URL;
-
-// Von dieser Zahl hängen alle ausgelosten Karten und Namen ab. Ein Fehlschlag lässt sich mit
-// SECCOLO_SEED=<Zahl aus der Ausgabe> genau nachstellen. Über process.env bekommen alle Testprozesse dieselbe.
-if (!process.env.SECCOLO_SEED) {
-    process.env.SECCOLO_SEED = String(Math.floor(Math.random() * 1e6));
-    console.log(`SECCOLO_SEED=${process.env.SECCOLO_SEED}`);
-}
 
 export default defineConfig({
     testDir: 'tests/browser',

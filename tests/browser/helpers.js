@@ -1,21 +1,9 @@
 // Bausteine für die Browser-Tests: ein Handy, das auf Fehler achtet, und ein Spieler, der sich durch jede Karte tippt
 
 import { expect, test as base } from '@playwright/test';
+import { SEED, seedRandom } from '../zufall.js';
 
 export const NAMES = ['Anna', 'Ben', 'Clara', 'David', 'Emma', 'Finn'];
-
-const SEED = Number(process.env.SECCOLO_SEED);
-
-// Ersetzt den Zufall im Browser durch eine wiederholbare Folge (Mulberry32)
-function seedRandom(seed) {
-    let state = seed;
-    Math.random = () => {
-        state = (state + 0x6D2B79F5) | 0;
-        let mixed = Math.imul(state ^ (state >>> 15), 1 | state);
-        mixed = (mixed + Math.imul(mixed ^ (mixed >>> 7), 61 | mixed)) ^ mixed;
-        return ((mixed ^ (mixed >>> 14)) >>> 0) / 2 ** 32;
-    };
-}
 
 // openPhone() öffnet ein Handy mit eigenem Speicher. Am Ende darf keins davon einen Fehler gemeldet haben,
 // außer der Test erwartet ihn mit { allowErrors: true }.

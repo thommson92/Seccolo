@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | ESLint prüft den Code bei jedem Pull Request, auch die Regel gegen `innerHTML`. Der Zufall in den Tests hängt an einer Zahl und lässt sich wiederholen | Vorschlag von Claude, von Thomson freigegeben. Seltene Fehlschläge ließen sich vorher nicht nachstellen |
 | 31.12.2026 | Browser-Tests mit Playwright bei jedem Pull Request, dazu eine Prüfung der Live-Seite nach jedem Release. Playwright ist das erste Entwicklungspaket, das Spiel bleibt ohne Pakete und ohne Build | Vorschlag von Claude, von Thomson freigegeben. Den Ablauf im Browser prüfte vorher nur eine Klickliste von Hand |
 | 31.12.2026 | Neue Verteilung: Schätzfragen sind eine eigene Kategorie für alle, Abstimmungen gibt es auch zu zweit, eine Tischaufgabe auch ohne Tischmodus. Dafür weniger einfache Trinkkarten und weniger Aufgaben für eine Person und für drei | Entscheidung von Thomson. Jede Kategorie soll für 50 Runden ohne doppelte Karte reichen, auch zu zweit |
 | 31.12.2026 | 80 neue Schätzfragen, von Thomson einzeln ausgewählt. Zahlen, die sich ändern, nennen immer ihren Datenstand | Wunsch von Thomson |

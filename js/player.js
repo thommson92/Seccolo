@@ -18,6 +18,7 @@ const playerInputs = document.getElementById('playerInputs');
 for (let i = 1; i <= playerCount; i++) {
     const inputGroup = document.createElement('div');
     inputGroup.className = 'mb-3';
+    // eslint-disable-next-line no-restricted-syntax -- i ist immer eine Zahl, Namen kommen erst unten über value dazu
     inputGroup.innerHTML = `
         <label for="player${i}" class="form-label">Spieler ${i}:</label>
         <input type="text" class="form-control" id="player${i}" name="player${i}" required>

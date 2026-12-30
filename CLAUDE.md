@@ -2,7 +2,7 @@
 
 Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
 
-Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-Generator als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete im Spiel. Nur die Browser-Tests brauchen Playwright als Entwicklungspaket. Automatisch getestet werden Karten, Spiellogik und der Ablauf im Browser, nicht das Aussehen.
+Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-Generator als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete im Spiel. Nur die Prüfungen brauchen Playwright und ESLint als Entwicklungspakete. Automatisch getestet werden Karten, Spiellogik und der Ablauf im Browser, nicht das Aussehen.
 
 ## Vor der Arbeit lesen
 
@@ -28,11 +28,12 @@ Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-
 
 ```sh
 npm test                      # Karten und Rundenaufbau prüfen, ohne Installation
-npm ci && npm run test:browser # Ablauf im Browser prüfen, Einrichtung siehe README.md
+npm ci && npm run lint        # Code mit ESLint prüfen
+npm run test:browser          # Ablauf im Browser prüfen, Einrichtung siehe README.md
 python3 -m http.server 5500   # Seite lokal starten
 ```
 
-Vor einem Pull Request müssen `npm test` und `npm run test:browser` grün sein. Die Browser-Tests in `tests/browser/` spielen ganze Runden, jedes einzelne Spiel, Zurückblättern, „Spieler ändern“, das Weitergeben an ein anderes Handy und den Spielfortschritt durch, und die Browser-Konsole muss dabei frei von Fehlern bleiben. Ein neuer Ablauf oder Knopf bekommt dort einen Test.
+Vor einem Pull Request müssen `npm test`, `npm run lint` und `npm run test:browser` grün sein. Schlägt ein Test nur manchmal fehl, ihn mit der Zahl `SECCOLO_SEED` aus der Ausgabe nachstellen und die Ursache beheben, nicht einfach neu starten. Die Browser-Tests in `tests/browser/` spielen ganze Runden, jedes einzelne Spiel, Zurückblättern, „Spieler ändern“, das Weitergeben an ein anderes Handy und den Spielfortschritt durch, und die Browser-Konsole muss dabei frei von Fehlern bleiben. Ein neuer Ablauf oder Knopf bekommt dort einen Test.
 
 Was die Tests nicht sehen, von Hand prüfen: das Aussehen der geänderten Stellen auf Handygröße (http://localhost:5500/) sowie Ton, Vibration und den Scan des QR-Codes auf einem echten Handy.
 
