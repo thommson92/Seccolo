@@ -6,7 +6,7 @@ Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards3`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards4`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
@@ -31,13 +31,14 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
 | `sprichwort`, `categories`, `aufdieEins` | je 1 |
 | `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
-| `singlePlayerActivity` | 3, am Tisch 1. In jeder zweiten Runde ist eine davon `falscheAntwort` |
+| `singlePlayerActivity` | 2, am Tisch ab drei Spielern 1. In jeder zweiten Runde ist eine davon `falscheAntwort` |
 | `allDrink`, `allPlayerActivity` | je 2 |
-| `single` | 3 bei zwei Spielern, sonst 1. Am Tisch jeweils eine weniger |
-| `doublePlayerActivity` | 3 bei zwei Spielern, sonst 2 |
-| `vote` | keine bei zwei Spielern, sonst 1 |
-| `tripplePlayerActivity` | keine bei zwei Spielern, sonst 2 |
-| `tableActivity` | 3 am Tisch, sonst keine |
+| `single` | 1, am Tisch zu zweit keine |
+| `doublePlayerActivity` | 2 |
+| `schaetzfrage` | 2 bei zwei Spielern, sonst 1 |
+| `vote` | 1. Zu zweit nur Abstimmungen zwischen zwei Antworten, mit eigener Regel (`adaptRule()`) |
+| `tripplePlayerActivity` | keine bei zwei Spielern, sonst 1 |
+| `tableActivity` | 2 am Tisch, sonst 1 |
 
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
 
@@ -101,6 +102,8 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch |
 
+**Schätzfragen** (Kategorie `schaetzfrage`) laufen ebenfalls über `js/quiz.js`, zählen aber als kurze Karte und nicht zu den sechs Quizspielen einer Runde. Die ausgeloste Person schätzt zuerst, danach reihum alle anderen. Zu zweit verteilt nur, wer näher dran ist. Steht in der Karte `asOf`, erscheint der Datenstand bei Frage und Lösung.
+
 **Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
 
 - **Richtig:** Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dieser Person, bis die nächste richtig liegt.
@@ -124,7 +127,7 @@ Kein Browser kann den Speicher eines anderen lesen. Das QR-Symbol in der Kopfzei
 
 - **Inhalt:** Namen in Sitzreihenfolge, die übrigen Angaben aus dem Link zum Spiel (zum Beispiel `mode=tisch`), `playedIds`, `usedOptions` und `playerHistory`. Neue Angaben im Link zum Spiel werden ohne Änderung mitgenommen.
 - **Datenschutz:** Der Code steht hinter dem `#`, der Browser schickt ihn beim Öffnen nicht an den Server. Wer den Link hat, kann die Namen lesen.
-- **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten. Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen, dazu bis zu 100 für eine angefangene Runde.
+- **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten, bei den Karten für etwa eine Runde (`ORDERED_CARDS`). Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen, dazu bis zu 100 für eine angefangene Runde.
 - **Verschiedene Kartenstände:** Ein Fingerabdruck der Karten steht im Code. Passt er nicht, weil gerade etwas veröffentlicht wurde, kommen nur Namen und Angaben an, und die Startseite weist darauf hin.
 - **Fehler:** Eine Prüfsumme erkennt abgeschnittene oder veränderte Links. Wer den Aufbau des Codes ändert, erhöht `FORMAT`.
 
@@ -138,8 +141,8 @@ Knöpfe innerhalb einer Karte immer mit `addButton()`, `addChoices()` oder `addC
 
 Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler, bei einzelnen Spielen teils mindestens 3. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
 
-- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
-- **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.
+- **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine Schätzfrage, Abstimmungen über Personen gegen andere Abstimmungen sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommt die Dreieraufgabe zurück, soweit sie in der Runde fehlt. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
+- **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung über Personen, kommt die nächste. Bei den anderen Abstimmungen wechselt nur die Regel.
 - **Reihenfolge:** Neue Spieler kommen ans Ende der Liste, das Handy erreicht sie bei Imposter also zuletzt. Beim Auslosen starten sie mit der niedrigsten Anzahl an Nennungen in der Runde.
 - **Link:** Die Namen in der URL werden mitgeändert. Nach einem Neuladen beginnt eine neue Runde mit den aktuellen Spielern.
 

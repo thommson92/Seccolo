@@ -18,7 +18,7 @@ const MAX_PLAYERS = 12;
 
 // Nur für die neuesten Einträge wird die Reihenfolge übertragen, das hält den Code kurz.
 // Sie zählt erst, wenn eine Kategorie durchgespielt ist und ihre ältesten Karten zurückkommen.
-const ORDERED_CARDS = 60; // Etwa zwei Runden
+const ORDERED_CARDS = 31; // Eine Runde
 const ORDERED_OPTIONS = 15;
 const ORDERED_PLAYERS = 4; // Pro Kategorie
 const ORDERED_STARTERS = 2;
