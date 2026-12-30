@@ -150,6 +150,8 @@ function goForward() {
         startNextRound();
         return;
     } else {
+        // Frühere Karten sind nur zum Ansehen: Der Wurf bleibt stehen, der Knopf zum Werfen verschwindet
+        activityContainer.querySelector('.coin-action')?.remove();
         pastCards.push(captureCard());
         if (pastCards.length > MAX_PAST_CARDS) pastCards.shift();
         showNextCard();
