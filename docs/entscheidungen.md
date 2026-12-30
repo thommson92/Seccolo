@@ -4,6 +4,8 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 30.12.2026 | Feature-Branches werden zuerst nach `dev` gemergt, ein Release ist ein Pull Request von `dev` nach `main`. CodeRabbit prüft nur den Release | Vorschlag von Thomson. Das kostenlose Kontingent von CodeRabbit reicht nur für etwa ein Review pro Stunde |
+| 30.12.2026 | Gemergt wird nur bei grüner CI, auch nicht mit ausdrücklicher Zustimmung von Thomson. Für `main` erzwingt GitHub das | Entscheidung von Thomson. PR 31 und 33 wurden gemergt, bevor die Tests fertig waren |
 | 30.12.2026 | Das Quizspiel heißt „Wer wird Promillionär?“. **Vor einer Veröffentlichung als App, zum Beispiel für das iPhone, neu entscheiden** | Entscheidung von Thomson. Der Name liegt nah am geschützten „Wer wird Millionär?“ und könnte dann Namensrechte verletzen |
 | 30.12.2026 | Schwierigkeit der ersten 125 Fragen: Fragen, für die man ein bestimmtes Buch, einen Film oder eine Serie kennen muss, sind selten leicht und gehören meist eine Stufe höher | Thomson hat alle Fragen durchgesehen und 19 davon höher eingestuft oder gestrichen |
 | 30.12.2026 | Neues Quizspiel „Wer wird Promillionär?“ mit fünf Stufen, ohne Joker. Hört jemand auf, verteilt die Person den Topf, die zuletzt richtig lag. Aufhören geht erst ab Stufe 3 | Gemeinsam mit Thomson entwickelt, Vorbild ist „Wer wird Millionär?“ |

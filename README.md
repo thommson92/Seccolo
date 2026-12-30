@@ -64,11 +64,11 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request und auf `main` aus.
+Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
 
 ## Veröffentlichen
 
-GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live.
+GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Neue Funktionen kommen deshalb zuerst nach `dev`. Ein Release ist ein Pull Request von `dev` nach `main`, gemergt wird er nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
 
 ## Mehr Dokumentation
 
