@@ -1,10 +1,13 @@
 // Macht den Zufall in den Tests wiederholbar: Von einer Zahl hängt ab, welche Karten und Namen ausgelost werden.
-// Sie steht am Anfang der Ausgabe. SECCOLO_SEED=<Zahl> npm test stellt genau diesen Lauf nach.
+// Sie steht in der Ausgabe, bei npm test für jede Testdatei eine eigene. SECCOLO_SEED=<Zahl> npm test stellt genau
+// diesen Lauf nach.
+
+import path from 'node:path';
 
 if (!process.env.SECCOLO_SEED) {
-    // In process.env, damit alle Testprozesse dieselbe Zahl bekommen
+    // In process.env, damit alle Prozesse der Browser-Tests dieselbe Zahl bekommen
     process.env.SECCOLO_SEED = String(Math.floor(Math.random() * 1e6));
-    console.log(`SECCOLO_SEED=${process.env.SECCOLO_SEED}`);
+    console.log(`SECCOLO_SEED=${process.env.SECCOLO_SEED} (${path.basename(process.argv[1])})`);
 }
 
 export const SEED = Number(process.env.SECCOLO_SEED);

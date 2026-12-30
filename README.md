@@ -44,6 +44,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/phonegames.js` | Tabu, Geheime Zahl, Wer bin ich?, Geheimauftrag und Falsche Antwort |
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
 | `js/dice.js` | Mäxchen und Böse Sechs |
+| `js/throwing.js` | Aussehen und Bewegung von Würfel und Münze |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |
 | `js/timer.js`, `js/sound.js` | Countdown und Töne |
@@ -84,7 +85,7 @@ npm run test:browser
 
 Spielt ganze Runden, jedes einzelne Spiel, das Zurückblättern, „Spieler ändern“, den Wechsel auf ein anderes Handy und den Spielfortschritt im Browser durch. Jeder Fehler in der Browser-Konsole lässt den Test scheitern. Ein neues Spiel in `js/games.js` ist von selbst dabei.
 
-Karten und Namen werden in allen Tests bei jedem Lauf anders ausgelost. Am Anfang der Ausgabe steht dafür eine Zahl, mit der sich ein Fehlschlag nachstellen lässt: `SECCOLO_SEED=123 npm test` oder `SECCOLO_SEED=123 npm run test:browser`.
+Karten und Namen werden in allen Tests bei jedem Lauf anders ausgelost. In der Ausgabe steht dafür eine Zahl, bei `npm test` für jede Testdatei eine eigene. Damit lässt sich ein Fehlschlag nachstellen: `SECCOLO_SEED=123 npm test` oder `SECCOLO_SEED=123 npm run test:browser`.
 
 GitHub führt alle drei Prüfungen bei jedem Pull Request sowie auf `dev` und `main` aus. Nach jedem Release wartet der Ablauf „Live-Seite“, bis alle Dateien der neuen Version online sind, und spielt dort die ersten Karten. Er lässt sich unter „Actions“ auch von Hand starten.
 
