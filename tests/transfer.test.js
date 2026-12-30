@@ -55,6 +55,26 @@ test('auf dem nächsten Handy kommt keine Karte doppelt', () => {
     }
 });
 
+test('eine angefangene Runde geht auf dem anderen Handy genau so weiter', () => {
+    for (let i = 0; i < 200; i++) {
+        const state = playRounds(1);
+        const cardsLeft = createRound(cards, { playerCount: 8 }).slice(i % 31);
+        const round = {
+            cards: cardsLeft,
+            mentions: [3, 4, 3, 5, 3, 3, 4, 3],
+            rulePlayers: ['Li'],
+            missionPlayers: i % 2 ? ['Thomas'] : null,
+            nextPlayers: i % 3 ? ['X', 'Jürgen'] : []
+        };
+        const received = readCode(createCode({ ...state, round }, cards), cards).progress.round;
+        assert.deepEqual(received, { ...round, mentions: [0, 1, 0, 2, 0, 0, 1, 0] });
+    }
+});
+
+test('ohne angefangene Runde beginnt eine neue', () => {
+    assert.equal(readCode(createCode(playRounds(1), cards), cards).progress.round, null);
+});
+
 test('ein unvollständiger oder veränderter Code wird abgelehnt', () => {
     const code = createCode(playRounds(2), cards);
     const swapped = (code[50] === 'A' ? 'B' : 'A');
@@ -74,7 +94,9 @@ test('bei anderen Karten kommen nur Spieler und Einstellungen an', () => {
 test('der Code bleibt kurz genug für einen gut lesbaren QR-Code', () => {
     const names = Array.from({ length: 12 }, (_, i) => `Maximilian${i}`);
     for (const rounds of [1, 5, 15, 40]) {
-        const { length } = createCode(playRounds(rounds, names), cards);
-        assert.ok(length < 1000, `${rounds} Runden: ${length} Zeichen`);
+        const { length } = createCode({ ...playRounds(rounds, names), round: {
+            cards: createRound(cards, { playerCount: 12 }), mentions: names.map(() => 1), rulePlayers: names, missionPlayers: null, nextPlayers: null
+        } }, cards);
+        assert.ok(length < 1100, `${rounds} Runden: ${length} Zeichen`);
     }
 });

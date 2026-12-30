@@ -32,6 +32,9 @@ export const settings = createStored('settings', null, 'sessionStorage');
 // Eingetippte Namen in der Reihenfolge der Felder, leere Felder als ''
 export const names = createStored('names', [], 'sessionStorage');
 
+// Rest einer angefangenen Runde von einem anderen Handy, bis js/game.js ihn übernommen hat: { players, round }
+export const startedRound = createStored('startedRound', null, 'sessionStorage');
+
 const mergeLists = (newer, older = []) => [...new Set([...newer, ...older])];
 
 // Übernimmt den Stand eines anderen Handys. Er gilt als neuer als der eigene, der aber erhalten bleibt.

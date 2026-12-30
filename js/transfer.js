@@ -5,8 +5,13 @@
 // in einem QR-Code besonders wenig Platz. Karten stehen nicht mit ihrer ID im Code, sondern mit ihrer Stelle
 // in der Kartenliste. Ein Fingerabdruck der Liste stellt sicher, dass beide Handys dieselbe haben.
 
+import { formOf, toForm } from './deck.js';
+
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
-const FORMAT = 1; // Erhöhen, wenn sich der Aufbau des Codes ändert
+const FORMAT = 2; // Erhöhen, wenn sich der Aufbau des Codes ändert
+
+const CARD_FORMS = ['normal', 'bomb', 'end'];
+const MAX_MENTIONS = 31;
 
 const MIN_PLAYERS = 2;
 const MAX_PLAYERS = 12;
@@ -101,8 +106,43 @@ const historyKeys = categories => categories.flatMap(category => [
     { key: `${category}:first`, limit: ORDERED_STARTERS }
 ]);
 
+// Der Rest einer angefangenen Runde: kommende Karten, wie oft jede Person schon genannt wurde (mentions, in der
+// Reihenfolge von players) und wer in einer laufenden Trinkregel, einem Geheimauftrag oder dem nächsten Spiel steht
+const PLAYER_LISTS = ['rulePlayers', 'missionPlayers', 'nextPlayers'];
+
+function writeRound(writer, { cards, mentions, ...lists }, players, ids) {
+    writer.number(cards.length, 6);
+    for (const card of cards) {
+        writer.number(ids.indexOf(card.id), bitsFor(ids.length));
+        writer.number(CARD_FORMS.indexOf(formOf(card)), 2);
+    }
+    const lowest = Math.min(...mentions); // Es zählt nur der Unterschied
+    mentions.forEach(count => writer.number(Math.min(count - lowest, MAX_MENTIONS), 5));
+    for (const key of PLAYER_LISTS) {
+        const present = (lists[key] || []).filter(name => players.includes(name));
+        writer.number(lists[key] ? 1 : 0, 1);
+        writer.number(present.length, 4);
+        present.forEach(name => writer.number(players.indexOf(name), 4));
+    }
+}
+
+function readRound(reader, players, allCards) {
+    const cards = Array.from({ length: reader.number(6) }, () => {
+        const card = allCards[reader.number(bitsFor(allCards.length))];
+        return toForm(card, CARD_FORMS[reader.number(2)]);
+    });
+    const round = { cards, mentions: players.map(() => reader.number(5)) };
+    for (const key of PLAYER_LISTS) {
+        const known = reader.number(1) === 1;
+        const names = Array.from({ length: reader.number(4) }, () => players[reader.number(4)]);
+        round[key] = known ? names : null;
+    }
+    return round;
+}
+
+// round ist der Rest einer angefangenen Runde oder null, dann beginnt auf dem anderen Handy eine neue.
 // settings sind die übrigen Angaben aus dem Link zum Spiel, zum Beispiel "mode=tisch"
-export function createCode({ players, settings, playedIds, usedOptions, playerHistory }, cards) {
+export function createCode({ players, settings, playedIds, usedOptions, playerHistory, round = null }, cards) {
     const { ids, options, categories, fingerprint } = describeCards(cards);
     const writer = createWriter();
     writer.number(players.length, 4);
@@ -116,6 +156,8 @@ export function createCode({ players, settings, playedIds, usedOptions, playerHi
         writer.number(recent.length, 3);
         recent.forEach(i => writer.number(i, 4));
     }
+    writer.number(round ? 1 : 0, 1);
+    if (round) writeRound(writer, round, players, ids);
 
     const body = writer.bits.padEnd(Math.ceil(writer.bits.length / 5) * 5, '0');
     const header = createWriter();
@@ -152,5 +194,6 @@ export function readCode(code, cards) {
         const names = Array.from({ length: reader.number(3) }, () => players[reader.number(4)]).filter(Boolean);
         if (names.length > 0) playerHistory[key] = names;
     }
-    return { players, settings, progress: { playedIds, usedOptions, playerHistory } };
+    const round = reader.number(1) === 1 ? readRound(reader, players, cards) : null;
+    return { players, settings, progress: { playedIds, usedOptions, playerHistory, round } };
 }

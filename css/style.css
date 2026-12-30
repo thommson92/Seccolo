@@ -131,8 +131,12 @@
     gap: 0.5rem;
     margin-bottom: 1rem;
 }
+.game-header h1 {
+    flex: 0 1 6.5rem; /* Auf schmalen Handys wird der Schriftzug kleiner, damit die Knöpfe passen */
+}
 .game-header .wordmark {
-    width: 6.5rem;
+    display: block;
+    width: 100%;
     color: var(--seccolo-green);
     --eye-color: #212529;
 }
@@ -185,6 +189,7 @@
 .qr-code {
     width: 100%;
     max-width: 24rem;
+    display: block;
     margin: 1rem auto 0;
     border-radius: 0.75rem;
     background-color: #fff;
@@ -224,6 +229,9 @@
     --bs-btn-disabled-border-color: transparent;
     --bs-btn-focus-shadow-rgb: 143, 188, 143;
     min-height: 2.75rem;
+}
+.btn-icon {
+    --bs-btn-padding-x: 0.6rem;
 }
 .btn-group .btn {
     min-height: 3.25rem;
