@@ -18,10 +18,29 @@ function shuffleOutOfOrder(items) {
 }
 
 // Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main (groß),
-// list (mit ordered nummeriert), rules (Spielregel), readerNote (Lösung nur für die Person, die vorliest)
-// und word (ganz unten, damit es niemand zu früh vorliest). button führt zum nächsten Schritt.
+// asOf (Datenstand der Lösung), list (mit ordered nummeriert), rules (Spielregel),
+// readerNote (Lösung nur für die Person, die vorliest) und word (ganz unten, damit es niemand zu früh vorliest).
+// button führt zum nächsten Schritt.
 // Mit stakes stehen dort stattdessen Knöpfe für den Einsatz, der die weiteren Schritte bestimmt.
 const QUIZ_GAMES = {
+    // Die einzige kurze Karte hier, zählt deshalb nicht zu QUIZ_CATEGORIES
+    schaetzfrage: (card, [first], stake, playerCount) => [{
+        title: 'Schätzfrage!',
+        main: card.question,
+        asOf: card.asOf,
+        rules: playerCount === 2
+            ? `${first} schätzt zuerst, danach die andere Person.`
+            : `${first} schätzt zuerst, danach reihum alle anderen.`,
+        button: SHOW_SOLUTION
+    }, {
+        title: card.answer,
+        main: card.question,
+        asOf: card.asOf,
+        rules: playerCount === 2
+            ? 'Wer näher dran ist, verteilt 3 Schlücke.'
+            : 'Wer am nächsten dran ist, verteilt 3 Schlücke. Wer am weitesten daneben liegt, trinkt 2.'
+    }],
+
     quizStimmts: card => [{
         title: 'Stimmt’s?',
         main: card.question,
@@ -131,17 +150,19 @@ const QUIZ_GAMES = {
 export const isQuiz = card => card.category in QUIZ_GAMES;
 
 // stake zählt nur bei Spielen mit Einsatz. Bis er gewählt ist, wird nur der erste Schritt gezeigt.
-export const quizSteps = (card, players, stake = 1) => QUIZ_GAMES[card.category](card, players, stake);
+export const quizSteps = (card, drawn, { stake = 1, playerCount = 3 } = {}) =>
+    QUIZ_GAMES[card.category](card, drawn, stake, playerCount);
 
-export function startQuiz(container, card, { drawn }, onDone) {
-    let steps = quizSteps(card, drawn);
+export function startQuiz(container, card, { drawn, players }, onDone) {
+    const playerCount = players.length;
+    let steps = quizSteps(card, drawn, { playerCount });
 
     function addReaderNote(note, className) {
         addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `fst-italic ${className}`);
     }
 
     function showStep(index) {
-        const { title, main, story, question, list, ordered, rules, readerNote, word, stakes, button } = steps[index];
+        const { title, main, asOf, story, question, list, ordered, rules, readerNote, word, stakes, button } = steps[index];
         container.replaceChildren();
         if (title) showText(container, title);
         if (story) {
@@ -152,13 +173,14 @@ export function startQuiz(container, card, { drawn }, onDone) {
             addParagraph(container, question, 'quiz-story fw-bold mb-0');
         }
         if (main) addParagraph(container, main, 'fs-5 mt-3 mb-0');
+        if (asOf) addParagraph(container, `Stand: ${asOf}`, 'mt-2 mb-0');
         if (list) addList(container, list, ordered);
         if (rules && !story) addParagraph(container, rules, 'mt-3 mb-0');
         if (readerNote && !story) addReaderNote(readerNote, 'mt-3 mb-0');
         if (word) addParagraph(container, word, 'fs-3 mt-3 mb-0');
         if (stakes) {
             addChoices(container, stakes.map(value => ({ label: value, value })), stake => {
-                steps = quizSteps(card, drawn, stake);
+                steps = quizSteps(card, drawn, { stake, playerCount });
                 showStep(index + 1);
             }, 'stakes');
         } else if (button) {

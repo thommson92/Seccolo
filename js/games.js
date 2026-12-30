@@ -30,6 +30,7 @@ export const GAME_GROUPS = [
             { id: 'stimmts', label: 'Stimmt’s?', categories: ['quizStimmts'] },
             { id: 'fehler', label: 'Finde den Fehler', categories: ['quizWerLuegt'], minPlayers: 3 },
             { id: 'sortieren', label: 'Sortieren', categories: ['quizSortieren'] },
+            { id: 'schaetzen', label: 'Schätzfragen', categories: ['schaetzfrage'] },
             { id: 'jahr', label: 'Wann war das?', categories: ['quizJahr'] },
             { id: 'buchstaben', label: 'Buchstaben zählen', categories: ['quizBuchstaben'] },
             { id: 'zocken', label: 'Zocken', categories: ['quizZocken'] },
@@ -40,7 +41,7 @@ export const GAME_GROUPS = [
     {
         label: 'Reden und Raten',
         games: [
-            { id: 'abstimmung', label: 'Abstimmungen', categories: ['vote'], minPlayers: 3 },
+            { id: 'abstimmung', label: 'Abstimmungen', categories: ['vote'] },
             { id: 'alledie', label: 'Alle, die …', categories: ['allDrink'] },
             { id: 'aufdieeins', label: 'Auf die 1', categories: ['aufdieEins'] },
             { id: 'falscheantwort', label: 'Falsche Antwort', categories: ['falscheAntwort'] },

@@ -6,7 +6,6 @@
         "duoText": "Pizza oder Pasta?",
         "thumbs": ["Pizza", "Pasta"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote0"
@@ -18,7 +17,6 @@
         "duoText": "Berge oder Strand?",
         "thumbs": ["Berge", "Strand"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote1"
@@ -29,7 +27,6 @@
         ],
         "thumbs": ["Blind", "Taub"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote2"
@@ -40,7 +37,6 @@
         ],
         "thumbs": ["Wolf", "Wildschwein"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote3"
@@ -52,7 +48,6 @@
         "duoText": "Mehr Freizeit oder mehr Gehalt?",
         "thumbs": ["Mehr Freizeit", "Mehr Gehalt"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote4"
@@ -63,7 +58,6 @@
         ],
         "thumbs": ["Junge", "Mädchen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote5"
@@ -75,7 +69,6 @@
         "duoText": "Vodka Bull oder Jacky Cola?",
         "thumbs": ["Vodka Bull", "Jacky Cola"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote6"
@@ -87,7 +80,6 @@
         "duoText": "Für immer flüstern oder für immer schreien?",
         "thumbs": ["Für immer flüstern", "Für immer schreien"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote7"
@@ -98,7 +90,6 @@
         ],
         "thumbs": ["Niemals duschen", "Niemals Zähne putzen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote8"
@@ -109,7 +100,6 @@
         ],
         "thumbs": ["Zombie-Apokalypse", "Mittelalter"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote9"
@@ -120,7 +110,6 @@
         ],
         "thumbs": ["Jeden Tag ein neuer Job", "Für immer derselbe Job"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote10"
@@ -131,7 +120,6 @@
         ],
         "thumbs": ["Immer Muskelkater", "Immer Sonnenbrand"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote11"
@@ -143,7 +131,6 @@
         "duoText": "Immer hungrig oder immer müde?",
         "thumbs": ["Immer hungrig", "Immer müde"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote12"
@@ -154,7 +141,6 @@
         ],
         "thumbs": ["Ohne Waschmaschine", "Ohne Spülmaschine"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote13"
@@ -166,7 +152,6 @@
         "duoText": "Gedanken lesen oder fliegen können?",
         "thumbs": ["Gedanken lesen", "Fliegen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote14"
@@ -178,7 +163,6 @@
         "duoText": "Unter Wasser atmen oder im Dunkeln sehen?",
         "thumbs": ["Unter Wasser atmen", "Im Dunkeln sehen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote15"
@@ -190,7 +174,6 @@
         "duoText": "Reise in die Vergangenheit oder in die Zukunft?",
         "thumbs": ["Vergangenheit", "Zukunft"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote16"
@@ -213,7 +196,6 @@
         ],
         "thumbs": ["Kino", "McDonalds"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": true,
         "category": "vote",
         "id": "vote18"
@@ -226,7 +208,6 @@
         "duoText": "Superman oder Spiderman?",
         "thumbs": ["Superman", "Spiderman"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": true,
         "category": "vote",
         "id": "vote19"
@@ -237,7 +218,6 @@
         ],
         "thumbs": ["Besseres Gehör", "Im Dunkeln sehen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote20"
@@ -249,7 +229,6 @@
         "duoText": "Nike oder Adidas?",
         "thumbs": ["Nike", "Adidas"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote21"
@@ -260,7 +239,6 @@
         ],
         "thumbs": ["Alle Sprachen sprechen", "Mit Tieren sprechen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote22"
@@ -271,7 +249,6 @@
         ],
         "thumbs": ["Nie wieder Alkohol", "Nie wieder Internet"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote23"
@@ -282,7 +259,6 @@
         ],
         "thumbs": ["Schmutz", "Geile Kombination"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote24"
@@ -293,7 +269,6 @@
         ],
         "thumbs": ["Browserverlauf", "Gehalt"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote25"
@@ -304,7 +279,6 @@
         ],
         "thumbs": ["Einmalig 1 Million", "Monatlich 10.000 €"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote26"
@@ -316,7 +290,6 @@
         "duoText": "Mayo oder Ketchup?",
         "thumbs": ["Mayo", "Ketchup"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote27"
@@ -328,7 +301,6 @@
         "duoText": "Kampf gegen einen Bären oder einen Gorilla?",
         "thumbs": ["Bär", "Gorilla"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote28"
@@ -340,7 +312,6 @@
         "duoText": "Horrorfilm oder Actionfilm?",
         "thumbs": ["Horrorfilm", "Actionfilm"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote29"
@@ -351,7 +322,6 @@
         ],
         "thumbs": ["Immer das Gleiche essen", "Nie wieder dasselbe essen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote30"
@@ -362,7 +332,6 @@
         ],
         "thumbs": ["Barfuß", "Skischuhe"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote31"
@@ -373,7 +342,6 @@
         ],
         "thumbs": ["Vergangenheit", "Zukunft"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote32"
@@ -384,7 +352,6 @@
         ],
         "thumbs": ["Vor dem Frühstück", "Nach dem Frühstück"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote33"
@@ -396,7 +363,6 @@
         "duoText": "Joko oder Klaas?",
         "thumbs": ["Joko", "Klaas"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote34"
@@ -408,7 +374,6 @@
         "duoText": "Ständig frieren oder ständig schwitzen?",
         "thumbs": ["Ständig frieren", "Ständig schwitzen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote35"
@@ -420,7 +385,6 @@
         "duoText": "Nie wieder feiern oder nie wieder chillen?",
         "thumbs": ["Nie wieder feiern", "Nie wieder chillen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote36"
@@ -431,7 +395,6 @@
         ],
         "thumbs": ["10 Enten in Menschengröße", "100 Menschen in Entengröße"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote37"
@@ -442,7 +405,6 @@
         ],
         "thumbs": ["Nur rückwärts gehen", "Nur hüpfen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote38"
@@ -453,7 +415,6 @@
         ],
         "thumbs": ["Nie wieder Bett", "Nie wieder Couch"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote39"
@@ -466,7 +427,6 @@
         "duoText": "1 Jahr Knast oder einsame Insel?",
         "thumbs": ["Knast", "Einsame Insel"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": true,
         "category": "vote",
         "id": "vote40"
@@ -511,7 +471,6 @@
         "duoText": "Kaffee oder Tee?",
         "thumbs": ["Kaffee", "Tee"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote44"
@@ -523,7 +482,6 @@
         "duoText": "Hund oder Katze?",
         "thumbs": ["Hund", "Katze"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote45"
@@ -535,7 +493,6 @@
         "duoText": "Bier oder Wein?",
         "thumbs": ["Bier", "Wein"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote46"
@@ -547,7 +504,6 @@
         "duoText": "Netflix-Abend oder Clubnacht?",
         "thumbs": ["Netflix-Abend", "Clubnacht"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote47"
@@ -559,7 +515,6 @@
         "duoText": "Süß oder salzig?",
         "thumbs": ["Süß", "Salzig"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote48"
@@ -571,7 +526,6 @@
         "duoText": "Döner oder Burger?",
         "thumbs": ["Döner", "Burger"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote49"
@@ -583,7 +537,6 @@
         "duoText": "Android oder iPhone?",
         "thumbs": ["Android", "iPhone"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote50"
@@ -595,7 +548,6 @@
         "duoText": "Nie wieder Käse oder nie wieder Schokolade?",
         "thumbs": ["Nie wieder Käse", "Nie wieder Schokolade"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote51"
@@ -607,7 +559,6 @@
         "duoText": "Immer 10 Minuten zu spät oder immer 1 Stunde zu früh?",
         "thumbs": ["10 Minuten zu spät", "1 Stunde zu früh"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote52"
@@ -619,7 +570,6 @@
         "duoText": "Nur noch Sprachnachrichten oder nur noch Briefe?",
         "thumbs": ["Sprachnachricht", "Brief"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote53"
@@ -631,7 +581,6 @@
         "duoText": "Unsichtbar sein oder die Zeit anhalten können?",
         "thumbs": ["Unsichtbar sein", "Zeit anhalten"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote54"
@@ -643,7 +592,6 @@
         "duoText": "Nur noch kalt duschen oder nur noch kalt essen?",
         "thumbs": ["Kalt duschen", "Kalt essen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote55"
@@ -655,7 +603,6 @@
         "duoText": "Eine Woche ohne Handy oder eine Woche ohne Bett?",
         "thumbs": ["Ohne Handy", "Ohne Bett"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote56"
@@ -667,7 +614,6 @@
         "duoText": "Todestag oder Todesursache kennen?",
         "thumbs": ["Todestag", "Todesursache"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote57"
@@ -679,7 +625,6 @@
         "duoText": "Berühmt und pleite oder reich und unbekannt?",
         "thumbs": ["Berühmt und pleite", "Reich und unbekannt"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote58"
@@ -691,7 +636,6 @@
         "duoText": "Jeden Tag der gleiche Song oder nie wieder Musik?",
         "thumbs": ["Immer der gleiche Song", "Nie wieder Musik"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote59"
@@ -703,7 +647,6 @@
         "duoText": "Für immer Sommer oder für immer Winter?",
         "thumbs": ["Für immer Sommer", "Für immer Winter"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote60"
@@ -715,7 +658,6 @@
         "duoText": "Urlaub mit den Eltern oder mit dem Chef?",
         "thumbs": ["Urlaub mit den Eltern", "Urlaub mit dem Chef"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote61"
@@ -727,7 +669,6 @@
         "duoText": "Beim Singen oder beim Tanzen gefilmt werden?",
         "thumbs": ["Beim Singen", "Beim Tanzen"],
         "playersNeeded": 0,
-        "minPlayers": 3,
         "multiStep": false,
         "category": "vote",
         "id": "vote62"

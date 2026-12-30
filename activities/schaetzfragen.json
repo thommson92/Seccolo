@@ -1,0 +1,830 @@
+[
+    {
+        "question": "Wie viele Zacken hat ein normaler Kronkorken?",
+        "answer": "21 Zacken",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble32"
+    },
+    {
+        "question": "Wie viele Maß Bier wurden auf dem Oktoberfest 2026 getrunken?",
+        "answer": "Rund 6,7 Millionen Maß",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble33"
+    },
+    {
+        "question": "Wie hoch ist der Eiffelturm mit Antennen?",
+        "answer": "330 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble34"
+    },
+    {
+        "question": "Wie hoch ist die Zugspitze?",
+        "answer": "2.962 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble35"
+    },
+    {
+        "question": "Wie viel wiegt ein Mann in Deutschland im Durchschnitt?",
+        "answer": "86,5 kg",
+        "asOf": "2025",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble45"
+    },
+    {
+        "question": "Wie viele Stufen hat die Treppe im Berliner Fernsehturm?",
+        "answer": "986 Stufen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble46"
+    },
+    {
+        "question": "Wie hoch ist die Freiheitsstatue mit Sockel?",
+        "answer": "Rund 93 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble47"
+    },
+    {
+        "question": "Wie lang war die Titanic?",
+        "answer": "269 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble48"
+    },
+    {
+        "question": "Wie tief ist der Bodensee an der tiefsten Stelle?",
+        "answer": "251 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble49"
+    },
+    {
+        "question": "Wie hoch ist der Mount Everest?",
+        "answer": "8.849 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble50"
+    },
+    {
+        "question": "Wie viele Goldbären stellt Haribo weltweit pro Tag her?",
+        "answer": "Etwa 160 Millionen",
+        "asOf": "2020",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesDouble51"
+    },
+    {
+        "question": "Wie viele Tasten hat ein modernes Klavier?",
+        "answer": "88 Tasten",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple19"
+    },
+    {
+        "question": "Wie viele Stufen führen im Eiffelturm bis zur zweiten Etage?",
+        "answer": "674 Stufen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple20"
+    },
+    {
+        "question": "Wie hoch ist der Kölner Dom?",
+        "answer": "Rund 157 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple21"
+    },
+    {
+        "question": "Wie groß ist eine Frau in Deutschland im Durchschnitt?",
+        "answer": "1,66 Meter",
+        "asOf": "2025",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple37"
+    },
+    {
+        "question": "Wie hoch ist der Berliner Fernsehturm?",
+        "answer": "368 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple38"
+    },
+    {
+        "question": "Wie hoch ist der Burj Khalifa in Dubai?",
+        "answer": "828 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple39"
+    },
+    {
+        "question": "Wie hoch ist der Schiefe Turm von Pisa?",
+        "answer": "Rund 56 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple40"
+    },
+    {
+        "question": "Wie lang war der größte vermessene Blauwal?",
+        "answer": "33,6 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple41"
+    },
+    {
+        "question": "Wie lang ist der Rhein?",
+        "answer": "Rund 1.233 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple42"
+    },
+    {
+        "question": "Wie weit ist der Mond im Mittel von der Erde entfernt?",
+        "answer": "Rund 384.400 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "activitiesTripple43"
+    },
+    {
+        "question": "Wie viele Knochen hat ein erwachsener Mensch?",
+        "answer": "206, nach der üblichen Zählung",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen1"
+    },
+    {
+        "question": "Wie viele Muskeln hat ein Mensch?",
+        "answer": "Rund 640",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen2"
+    },
+    {
+        "question": "Wie oft schlägt dein Herz an einem Tag?",
+        "answer": "Rund 100.000 Mal",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen3"
+    },
+    {
+        "question": "Wie viel wiegt das Gehirn eines Erwachsenen in Gramm?",
+        "answer": "Rund 1.400 Gramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen4"
+    },
+    {
+        "question": "Wie lang ist der Dünndarm eines Erwachsenen?",
+        "answer": "Etwa 5 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen5"
+    },
+    {
+        "question": "Wie groß war der größte Mensch, der je gemessen wurde, in Zentimetern?",
+        "answer": "272 Zentimeter. Robert Wadlow aus den USA, gemessen 1940",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen6"
+    },
+    {
+        "question": "Wie alt wurde der älteste Mensch, dessen Alter belegt ist?",
+        "answer": "122 Jahre. Jeanne Calment aus Frankreich, gestorben 1997",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen7"
+    },
+    {
+        "question": "Wie schwer war das größte Blauwalherz, das je gewogen wurde, in Kilogramm?",
+        "answer": "Knapp 200 Kilogramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen8"
+    },
+    {
+        "question": "Wie viele Beine hat der Tausendfüßer mit den meisten Beinen?",
+        "answer": "1.306. Entdeckt wurde er 2021 in Australien",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen9"
+    },
+    {
+        "question": "Wie viele Zähne hat ein erwachsener Hund?",
+        "answer": "42",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen10"
+    },
+    {
+        "question": "Wie schnell ist eine Weinbergschnecke, in Metern pro Stunde?",
+        "answer": "Etwa 4 Meter pro Stunde",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen11"
+    },
+    {
+        "question": "Wie viele Flügelschläge schafft ein Kolibri pro Sekunde höchstens?",
+        "answer": "Bis zu 78",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen12"
+    },
+    {
+        "question": "Wie viele Blüten besuchen Bienen für ein Kilo Honig?",
+        "answer": "Drei bis vier Millionen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen13"
+    },
+    {
+        "question": "Wie viele Katzen leben in deutschen Haushalten?",
+        "answer": "15,7 Millionen",
+        "asOf": "2025",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen14"
+    },
+    {
+        "question": "Wie viele Hunde leben in deutschen Haushalten?",
+        "answer": "10 Millionen",
+        "asOf": "2025",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen15"
+    },
+    {
+        "question": "Wie tief kann ein Kaiserpinguin tauchen, in Metern?",
+        "answer": "564 Meter, gemessen 1994",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen16"
+    },
+    {
+        "question": "Wie schnell wird ein Gepard auf kurzer Strecke höchstens?",
+        "answer": "Rund 100 km/h",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen17"
+    },
+    {
+        "question": "Wie viele Stunden schläft ein Koala am Tag?",
+        "answer": "Bis zu 20 Stunden",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen18"
+    },
+    {
+        "question": "Wie viel wiegt ein Straußenei in Gramm?",
+        "answer": "Im Schnitt rund 1.400 Gramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen19"
+    },
+    {
+        "question": "Wie lang ist die Zunge einer Giraffe in Zentimetern?",
+        "answer": "45 bis 50 Zentimeter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen20"
+    },
+    {
+        "question": "Wie viele Eier legt eine Bienenkönigin im Sommer an einem Tag?",
+        "answer": "Bis zu 2.000",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen21"
+    },
+    {
+        "question": "Wie viele Currywürste werden in Deutschland pro Jahr gegessen?",
+        "answer": "Mehr als 800 Millionen",
+        "asOf": "2019",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen22"
+    },
+    {
+        "question": "Wie viele Stück Würfelzucker stecken in einem Liter Cola?",
+        "answer": "Rund 36",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen23"
+    },
+    {
+        "question": "Wie viele Hotdogs hat der Rekordhalter in zehn Minuten gegessen?",
+        "answer": "83. Joey Chestnut im September 2024",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen24"
+    },
+    {
+        "question": "Wie viele Big Macs hat der Rekordhalter in seinem Leben gegessen?",
+        "answer": "35.000. Donald Gorske aus den USA",
+        "asOf": "März 2025",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen25"
+    },
+    {
+        "question": "Wie schwer war der schwerste Kürbis der Welt in Kilogramm?",
+        "answer": "1.431,5 Kilogramm",
+        "asOf": "Oktober 2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen26"
+    },
+    {
+        "question": "Wie viel Prozent einer Salatgurke sind Wasser?",
+        "answer": "Rund 97 Prozent",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen27"
+    },
+    {
+        "question": "Wie viele Liter Milch braucht man für ein Kilo Emmentaler?",
+        "answer": "Etwa 12 Liter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen28"
+    },
+    {
+        "question": "Wie viel Prozent Alkohol muss Wodka in der EU mindestens haben?",
+        "answer": "37,5 Prozent",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen29"
+    },
+    {
+        "question": "Wie viel Bar Druck herrschen in einer Flasche Champagner?",
+        "answer": "5 bis 6 Bar, etwa dreimal so viel wie im Autoreifen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen30"
+    },
+    {
+        "question": "Wie viele Monate muss Parmesan mindestens reifen?",
+        "answer": "12 Monate",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen31"
+    },
+    {
+        "question": "Wie viele Kilokalorien hat ein Liter Pils?",
+        "answer": "Rund 420",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen32"
+    },
+    {
+        "question": "Wie viele Menschen leben in Deutschland?",
+        "answer": "83,2 Millionen",
+        "asOf": "30. September 2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen33"
+    },
+    {
+        "question": "Wie viele Kilometer Autobahn gibt es in Deutschland?",
+        "answer": "Rund 13.260 Kilometer",
+        "asOf": "1. Januar 2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen34"
+    },
+    {
+        "question": "Wie lang ist die A7, die längste Autobahn Deutschlands?",
+        "answer": "Rund 960 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen35"
+    },
+    {
+        "question": "Wie viele Meter unter dem Meeresspiegel liegt der tiefste Punkt Deutschlands, den man betreten kann?",
+        "answer": "Rund 3,5 Meter, in Schleswig-Holstein",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen36"
+    },
+    {
+        "question": "Wie viele Stufen muss man auf den Turm des Kölner Doms steigen?",
+        "answer": "533",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen37"
+    },
+    {
+        "question": "Wie viele Menschen besuchten Schloss Neuschwanstein im Jahr 2025?",
+        "answer": "Rund 1,1 Millionen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen38"
+    },
+    {
+        "question": "Wie viele Sitzplätze hat der längste ICE?",
+        "answer": "918",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen39"
+    },
+    {
+        "question": "Wie lang ist der längste ICE in Metern?",
+        "answer": "Rund 375 Meter",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen40"
+    },
+    {
+        "question": "Wie viele Stichwörter hat der Duden?",
+        "answer": "Rund 151.000",
+        "asOf": "2024",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen41"
+    },
+    {
+        "question": "Wie viele Paragrafen hat das Bürgerliche Gesetzbuch, wenn man nach der letzten Nummer geht?",
+        "answer": "2.385",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen42"
+    },
+    {
+        "question": "Wie viele Gramm wiegt eine 1-Euro-Münze?",
+        "answer": "7,5 Gramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen43"
+    },
+    {
+        "question": "Wie viele Folgen hatte die „Lindenstraße“?",
+        "answer": "1.758",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen44"
+    },
+    {
+        "question": "Wie viele Menschen waren 2026 auf dem Oktoberfest?",
+        "answer": "Rund 7,4 Millionen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen45"
+    },
+    {
+        "question": "Wie viele Maßkrüge nahmen Ordner auf dem Oktoberfest 2026 Krugdieben wieder ab?",
+        "answer": "Rund 105.000",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen46"
+    },
+    {
+        "question": "Wie hoch ist der höchste Baum der Welt?",
+        "answer": "Rund 116 Meter, ein Mammutbaum in Kalifornien",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen47"
+    },
+    {
+        "question": "Wie lang ist die Chinesische Mauer mit allen Abschnitten?",
+        "answer": "21.196 Kilometer",
+        "asOf": "2012",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen48"
+    },
+    {
+        "question": "Wie lang ist der Äquator?",
+        "answer": "Rund 40.075 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen49"
+    },
+    {
+        "question": "Wie tief ist die tiefste Stelle im Meer?",
+        "answer": "Rund 11.000 Meter, im Marianengraben",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen50"
+    },
+    {
+        "question": "Über wie viele Zeitzonen erstreckt sich Russland?",
+        "answer": "11",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen51"
+    },
+    {
+        "question": "Wie viele Länder hat Afrika?",
+        "answer": "54",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen52"
+    },
+    {
+        "question": "Wie viele Länder sind Mitglied der Vereinten Nationen?",
+        "answer": "193",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen53"
+    },
+    {
+        "question": "Wie viel Prozent der Erdoberfläche sind von Meer bedeckt?",
+        "answer": "Rund 71 Prozent",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen54"
+    },
+    {
+        "question": "Wie kalt war es am kältesten Tag, der je auf der Erde gemessen wurde?",
+        "answer": "Minus 89,2 Grad. Gemessen 1983 in der Antarktis",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen55"
+    },
+    {
+        "question": "Bei wie viel Grad kocht Wasser auf dem Gipfel des Mount Everest?",
+        "answer": "Bei rund 70 Grad",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen56"
+    },
+    {
+        "question": "Wie viele Kilometer war die Berliner Mauer insgesamt lang?",
+        "answer": "155 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen57"
+    },
+    {
+        "question": "Wie hoch war die Cheops-Pyramide ursprünglich?",
+        "answer": "Rund 146 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen58"
+    },
+    {
+        "question": "Wie viele Jahre war Elizabeth II. Königin?",
+        "answer": "70 Jahre",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen59"
+    },
+    {
+        "question": "Wie viele Tage war die erste Mondlandung unterwegs, vom Start bis zurück auf die Erde?",
+        "answer": "Gut 8 Tage",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen60"
+    },
+    {
+        "question": "Wie viele Menschen haben bisher den Mond betreten?",
+        "answer": "12",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen61"
+    },
+    {
+        "question": "Wie schnell fuhr der schnellste Zug der Welt bei seinem Rekord?",
+        "answer": "603 km/h. Eine Magnetschwebebahn in Japan im Jahr 2015",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen62"
+    },
+    {
+        "question": "Wie viele Erdtage dauert ein Jahr auf dem Mars?",
+        "answer": "687 Tage",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen63"
+    },
+    {
+        "question": "Wie hoch fliegt die Raumstation ISS über der Erde?",
+        "answer": "Rund 400 Kilometer",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen64"
+    },
+    {
+        "question": "Wie oft umrundet die Raumstation ISS an einem Tag die Erde?",
+        "answer": "15 bis 16 Mal",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen65"
+    },
+    {
+        "question": "Wie viele Passagiere dürfen höchstens in einen Airbus A380?",
+        "answer": "853",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen66"
+    },
+    {
+        "question": "Wie viele Meter legt Schall in einer Sekunde zurück?",
+        "answer": "Rund 343 Meter, bei 20 Grad",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen67"
+    },
+    {
+        "question": "Wie viele Folgen hat „Friends“?",
+        "answer": "236",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen68"
+    },
+    {
+        "question": "Wie viele Folgen hat „Game of Thrones“?",
+        "answer": "73",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen69"
+    },
+    {
+        "question": "Wie viele Folgen hat „Breaking Bad“?",
+        "answer": "62",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen70"
+    },
+    {
+        "question": "Wie viele Oscars gewann der Film „Titanic“?",
+        "answer": "11",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen71"
+    },
+    {
+        "question": "Wie oft wurden die Harry-Potter-Bücher weltweit verkauft?",
+        "answer": "Mehr als 600 Millionen Mal",
+        "asOf": "2026",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen72"
+    },
+    {
+        "question": "Wie viele farbige Felder hat ein klassischer Zauberwürfel?",
+        "answer": "54",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen73"
+    },
+    {
+        "question": "Eins zu wie viel stehen die Chancen auf den Jackpot bei „6 aus 49“ mit Superzahl?",
+        "answer": "Eins zu rund 140 Millionen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen74"
+    },
+    {
+        "question": "Was ergeben alle Zahlen auf einem Roulettetisch zusammen?",
+        "answer": "666",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen75"
+    },
+    {
+        "question": "Wie schnell war Usain Bolt bei seinem Weltrekord in der Spitze?",
+        "answer": "Rund 44,7 km/h, im Jahr 2009",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen76"
+    },
+    {
+        "question": "Wie breit ist ein Fußballtor?",
+        "answer": "7,32 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen77"
+    },
+    {
+        "question": "Wie weit geht der Weltrekord im Weitsprung der Männer?",
+        "answer": "8,95 Meter. Mike Powell im Jahr 1991",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen78"
+    },
+    {
+        "question": "Wie weit steht man beim Darts vom Board entfernt?",
+        "answer": "2,37 Meter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen79"
+    },
+    {
+        "question": "Wie hoch ist ein Tennisnetz in der Mitte, in Zentimetern?",
+        "answer": "91,4 Zentimeter",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen80"
+    }
+]
