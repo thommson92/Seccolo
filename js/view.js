@@ -1,6 +1,8 @@
 // Bausteine für die Anzeige. Texte immer nur als reinen Text einfügen, nie per innerHTML:
 // Spielernamen kommen aus der URL und könnten sonst fremdes HTML oder JavaScript einschleusen.
 
+import { createCoin } from './throwing.js';
+
 // Ersetzt den bisherigen Inhalt durch eine Überschrift
 export function showText(container, text) {
     const heading = document.createElement('h3');
@@ -68,9 +70,11 @@ export function addButton(container, label, onClick) {
     container.appendChild(action);
 }
 
-// Münzwurf, beliebig oft. Die kurze Pause zeigt, dass neu geworfen wurde, auch wenn zweimal dasselbe fällt
+// Münzwurf, beliebig oft. Die Münze dreht sich bei jedem Wurf, auch wenn zweimal dasselbe fällt
 export function addCoin(container) {
-    const result = addParagraph(container, '', 'coin mt-3 mb-0');
+    const { coin, flip } = createCoin();
+    container.appendChild(coin);
+    const result = addParagraph(container, '', 'coin-result mt-2 mb-0');
     result.setAttribute('role', 'status');
     const action = document.createElement('div');
     action.className = 'card-action coin-action';
@@ -80,12 +84,13 @@ export function addCoin(container) {
     button.className = 'btn btn-primary w-100';
     button.addEventListener('click', () => {
         button.disabled = true;
-        result.textContent = '…';
-        setTimeout(() => {
-            result.textContent = Math.random() < 0.5 ? 'Kopf' : 'Zahl';
+        result.textContent = '';
+        const isHeads = Math.random() < 0.5;
+        flip(isHeads, () => {
+            result.textContent = isHeads ? 'Kopf' : 'Zahl';
             button.textContent = 'Nochmal werfen';
             button.disabled = false;
-        }, 700);
+        });
     });
     action.appendChild(button);
     container.appendChild(action);

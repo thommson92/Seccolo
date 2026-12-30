@@ -1,12 +1,10 @@
 // Würfelspiele Mäxchen und Böse Sechs. Aufruf und onDone wie in js/minigames.js beschrieben.
 // CLAIMS, rollDie(), toClaim(), higherClaims() und isLie() greifen nicht auf die Seite zu und sind testbar.
 
+import { addRollingDice } from './throwing.js';
 import { addButton, addChoices, addParagraph, passPhoneTo, showText } from './view.js';
 
 export const rollDie = () => 1 + Math.floor(Math.random() * 6);
-
-const DICE_FACES = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
-const addDice = (container, dice) => addParagraph(container, dice.map(die => DICE_FACES[die - 1]).join(' '), 'dice mb-0');
 
 // --- Mäxchen ---
 
@@ -40,7 +38,7 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
             const dice = [rollDie(), rollDie()];
             roll = toClaim(...dice);
             showText(container, `Dein Wurf: ${claimLabel(roll)}`);
-            addDice(container, dice);
+            addRollingDice(container, dice);
             addParagraph(container, `Was sagst du an? Du darfst lügen. Danach geht das Handy an ${next()}.`, 'mt-3 mb-0');
             addChoices(container, higherClaims(claim).map(value => ({ label: claimLabel(value), value })), value => {
                 claim = value;
@@ -104,18 +102,25 @@ export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
             return;
         }
         showText(container, `Gesammelt: ${sips(collected)}`);
-        addDice(container, [die]);
+        addRollingDice(container, [die]);
         addParagraph(container, `${player}, traust du dich noch einmal?`, 'mt-3 mb-0');
         addChoices(container, [{ label: 'Weiterzocken', value: true }, { label: 'Aufhören', value: false }], goOn => {
             if (goOn) rollOnce();
-            else showEnd('Gut gezockt!', die, `${player} verteilt ${sips(collected)}.`);
+            else showStop();
         });
     }
 
+    // Nach dem letzten Wurf. "Weiter" erscheint erst, wenn der Würfel liegt, sonst verrät es das Ende
     function showEnd(title, die, text) {
         showText(container, title);
-        addDice(container, [die]);
+        addRollingDice(container, [die], onDone);
         addParagraph(container, text, 'fs-5 mt-3 mb-0');
+    }
+
+    // Freiwillig aufgehört, es wird also nicht noch einmal gewürfelt
+    function showStop() {
+        showText(container, 'Gut gezockt!');
+        addParagraph(container, `${player} verteilt ${sips(collected)}.`, 'fs-5 mt-3 mb-0');
         onDone();
     }
 
