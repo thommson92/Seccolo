@@ -77,7 +77,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
-| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 153 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
@@ -90,7 +90,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.356 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

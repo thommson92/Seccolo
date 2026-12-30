@@ -1528,5 +1528,25 @@
         "multiStep": false,
         "category": "quizBlamieren",
         "id": "quizBlamieren153"
+    },
+    {
+        "story": "August 1936. Die Nazis wollen mit den Olympischen Spielen der ganzen Welt zeigen, wie überlegen die Deutschen angeblich sind. Dann kommt der schwarze Sprinter Jesse Owens aus den USA und macht ihnen einen Strich durch die Rechnung. Er gewinnt viermal Gold, und das Publikum jubelt ihm zu. Der deutsche Weitspringer Luz Long geht sogar vor allen Zuschauern Arm in Arm mit ihm. Zu Hause in Amerika darf Owens trotzdem nicht überall im Bus vorne sitzen. Das Stadion von damals steht noch heute. Jedes Jahr findet dort das Finale im DFB-Pokal statt, und bis zum Brandenburger Tor ist es nicht weit.",
+        "question": "In welcher Stadt fanden diese Olympischen Spiele statt?",
+        "answer": "Berlin",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren154"
+    },
+    {
+        "story": "Frühjahr 2026. Ein Buckelwal verirrt sich in die Ostsee und strandet vor einem Badeort in der Nähe von Lübeck. Wochenlang schaut ganz Deutschland zu. Bagger graben eine Rinne, der Wal schwimmt los, nimmt die falsche Richtung und strandet wieder. Fachleute geben ihn auf, private Helfer machen weiter und bringen ihn mit einem riesigen Lastkahn in die Nordsee. Zwei Wochen später wird er leider tot vor einer dänischen Insel gefunden. Dort stellt sich heraus, dass der berühmte Wal ein Weibchen war. Dabei hatten ihm alle einen Jungennamen gegeben, abgeleitet von dem Badeort, vor dem er lag: Timmendorfer Strand.",
+        "question": "Wie wurde der Wal genannt?",
+        "answer": "Timmy",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizBlamieren",
+        "id": "quizBlamieren155"
     }
 ]
