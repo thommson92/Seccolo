@@ -5,6 +5,7 @@
 import { QUIZ_CATEGORIES } from './deck.js';
 import { startBoeseSechs, startMaexchen } from './dice.js';
 import { startDrawing } from './drawing.js';
+import { startHotPot } from './hotpot.js';
 import { startFalscheAntwort, startMission, startMissionEnd, startScale, startTaboo, startWhoAmI } from './phonegames.js';
 import { startQuiz } from './quiz.js';
 import { createAudio, playExplosion, playTick } from './sound.js';
@@ -123,7 +124,8 @@ const MINIGAMES = {
     geheimauftrag: startMission,
     geheimauftragEnde: startMissionEnd,
     falscheAntwort: startFalscheAntwort,
-    ...Object.fromEntries(QUIZ_CATEGORIES.map(category => [category, startQuiz]))
+    ...Object.fromEntries(QUIZ_CATEGORIES.map(category => [category, startQuiz])),
+    quizTopf: startHotPot
 };
 
 export const isMinigame = card => card.category in MINIGAMES;

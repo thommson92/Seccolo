@@ -82,6 +82,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
 | `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
+| `quizTopf.json` | `quizTopf` | „Der heiße Topf“, je Karte fünf Fragen mit steigender Stufe | 25 |
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
@@ -90,7 +91,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.383 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -107,7 +108,7 @@ Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
   | `geheimauftrag` | `mission` |
   | `falscheAntwort` | `items` mit allen Fragen, `itemsShown` mit der Anzahl pro Karte |
 
-- **Quizkarten** haben statt `text` nur den Inhalt, die Spielregeln stehen in `js/quiz.js`:
+- **Quizkarten** haben statt `text` nur den Inhalt, die Spielregeln stehen in `js/quiz.js`, für `quizTopf` in `js/hotpot.js`:
 
   | Kategorie | Angaben |
   | --- | --- |
@@ -117,9 +118,21 @@ Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
   | `quizJahr` | `question` und als `answer` das Jahr |
   | `quizBuchstaben` | `word` mit weniger als 30 Buchstaben. Gezählt wird automatisch |
   | `quizZocken` | `topic` und in `questions` genau fünf Fragen mit `question` und `answer`, von der leichtesten (Einsatz 1) zur schwersten (Einsatz 5). Jedes Thema kommt nur einmal vor |
+  | `quizTopf` | In `questions` genau fünf Fragen von Stufe 1 bis 5 mit `topic`, `question`, `answer` und zwei falschen Antworten in `wrong`. Jedes Thema kommt pro Karte nur einmal vor, denn vor der Frage sieht man nur das Thema. Es darf die Lösung nicht verraten |
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
+- **Schwierigkeitsstufen** gelten für `quizTopf` und als Anhaltspunkt für `quizZocken`. Vorbild sind die Geldbeträge bei „Wer wird Millionär?“:
+
+  | Stufe | Geldbetrag | Wer weiß das? |
+  | --- | --- | --- |
+  | 1 | 50 bis 300 € | Fast alle |
+  | 2 | 500 bis 2.000 € | Die meisten |
+  | 3 | 4.000 bis 16.000 € | Etwa die Hälfte |
+  | 4 | 32.000 bis 64.000 € | Einzelne in der Runde |
+  | 5 | 125.000 € bis 1 Million | Kaum jemand |
+
+- **Fragen aus Quizify:** Die Fragen in `quizTopf.json` stammen zum größten Teil aus [Quizify](https://github.com/mholzi/quizify) (MIT-Lizenz, Kopie in `vendor/quizify/LICENSE`), ausgewählt, umformuliert und neu eingestuft. Lösungen dort sind nicht immer richtig, vor dem Übernehmen prüfen. Keine Fragen aus „Wer wird Millionär?“ selbst übernehmen, sie sind urheberrechtlich geschützt.
 - **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.

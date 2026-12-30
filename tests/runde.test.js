@@ -109,6 +109,7 @@ function forManyChanges(from, to, check) {
     }
 }
 
+const categories = cards => cards.map(card => card.category);
 const countCategory = (cards, category) => cards.filter(card => card.category === category).length;
 
 for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
@@ -133,7 +134,7 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
         }));
 }
 
-// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf der Quizspiele,
+// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf Quizspiele in eine Runde,
 // deshalb darf dort eins doppelt vorkommen
 function assertGames(round, playerCount) {
     for (const games of [QUIZ_CATEGORIES, PHONE_CATEGORIES]) {
@@ -143,6 +144,9 @@ function assertGames(round, playerCount) {
         assert.ok(new Set(categories).size >= minimum, categories.join());
     }
     assert.ok(countCategory(round, 'bombe') + countCategory(round, 'imposter') <= 1, 'Bombe und Imposter in einer Runde');
+    const stakes = ['quizTopf', 'quizZocken'].filter(category => categories(round).includes(category));
+    assert.ok(stakes.length <= 1, 'Heißer Topf und Zocken in einer Runde');
+    assert.ok(countCategory(round, 'quizTopf') <= 1, 'zweimal Heißer Topf in einer Runde');
 }
 
 test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRounds((round, { playerCount, tableMode }) => {

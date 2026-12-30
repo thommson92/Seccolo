@@ -17,14 +17,16 @@ const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 
 const QUIZ_COUNT = 6;
 const PHONE_COUNT = 6;
 export const QUIZ_CATEGORIES = [
-    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
+    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizTopf', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
     'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
 ];
 
-// Davon kommt pro Runde höchstens eins vor
-const RIVALS = ['bombe', 'imposter'];
+// Von jedem Paar kommt pro Runde höchstens eins vor. Bei Topf und Zocken geht es beide Male um Fragen,
+// die mit der Zahl der Schlücke schwerer werden.
+const RIVALS = [['bombe', 'imposter'], ['quizTopf', 'quizZocken']];
+const areRivals = (a, b) => RIVALS.some(pair => pair.includes(a) && pair.includes(b));
 
 // Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
 const FOLLOW_UPS = { drinkRules: 'drinkRuleFinished', geheimauftrag: 'geheimauftragEnde' };
@@ -203,12 +205,13 @@ export const fitsPlayers = (card, playerCount) =>
     playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
 
 // Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
-// zu wenige verschiedene gibt: Zu zweit passen nur fünf der sieben Quizspiele.
+// zu wenige verschiedene gibt: Zu zweit passen nur fünf verschiedene Quizspiele in eine Runde.
 export function drawGames(categories, cards, count) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
-    const [, surplusRival] = shuffled.filter(category => RIVALS.includes(category));
-    const games = shuffled.filter(category => category !== surplusRival);
+    const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
+    // Das erste Spiel kommt als erstes doppelt vor. Der heiße Topf dauert dafür zu lange
+    if (games[0] === 'quizTopf') games.push(games.shift());
     return games.length === 0 ? [] : Array.from({ length: count }, (_, i) => games[i % games.length]);
 }
 
@@ -355,7 +358,7 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     // Ein Quiz- oder Handyspiel durch ein anderes ersetzen, möglichst eins, das in dieser Runde noch nicht vorkommt
     function replaceGame(index, games) {
         const others = adapted.filter((_, i) => i !== index).map(card => card.category);
-        const hasRival = category => RIVALS.includes(category) && others.some(other => RIVALS.includes(other));
+        const hasRival = category => others.some(other => areRivals(category, other));
         const allowed = games.filter(category => !hasRival(category));
         const unused = allowed.filter(category => !others.includes(category));
         const fitting = allCards.filter(fits);

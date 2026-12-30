@@ -10,8 +10,9 @@ const quizCards = (await loadAllCards()).filter(isQuiz);
 const stepsOf = card => quizSteps(card, ['Mia', 'Tom'].slice(0, card.playersNeeded));
 const textOf = step => JSON.stringify(step);
 
+// Der heiße Topf hat einen eigenen Ablauf in js/hotpot.js
 test('die Kategorien in js/deck.js und js/quiz.js stimmen überein', () => {
-    assert.deepEqual([...new Set(quizCards.map(card => card.category))].sort(), [...QUIZ_CATEGORIES].sort());
+    assert.deepEqual([...new Set(quizCards.map(card => card.category)), 'quizTopf'].sort(), [...QUIZ_CATEGORIES].sort());
 });
 
 test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', () => {
