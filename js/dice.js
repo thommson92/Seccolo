@@ -1,7 +1,7 @@
-// Würfelspiele Mäxchen und Böse Sechs. Aufruf und onDone wie in js/minigames.js beschrieben.
-// CLAIMS, rollDie(), toClaim(), higherClaims() und isLie() greifen nicht auf die Seite zu und sind testbar.
+// Mäxchen und Böse Sechs, das auch mit Münze geht. Aufruf und onDone wie in js/minigames.js beschrieben.
+// CLAIMS, rollDie(), toClaim(), higherClaims(), isLie(), coinPot() und coinLoss() greifen nicht auf die Seite zu und sind testbar.
 
-import { addRollingDice } from './throwing.js';
+import { addRollingDice, createCoin } from './throwing.js';
 import { addButton, addChoices, addParagraph, passPhoneTo, showText } from './view.js';
 
 export const rollDie = () => 1 + Math.floor(Math.random() * 6);
@@ -81,11 +81,29 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, starter, 'anfangen', askForRoll));
 }
 
-// --- Böse Sechs ---
+// --- Böse Sechs, mit Würfel oder Münze ---
 
 const MAX_ROLLS = 5;
+const MAX_TOSSES = 3;
+const COIN_SIDES = ['Kopf', 'Zahl'];
+
+// So viele Schlücke gibt es nach dem ersten, zweiten und dritten richtigen Tipp zu verteilen
+export const coinPot = hits => 2 ** hits;
+// Ein falscher Tipp kostet das bisher Gesammelte, beim ersten Wurf den Einsatz von 2 Schlücken
+export const coinLoss = hits => coinPot(Math.max(1, hits));
 
 export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
+    showText(container, `Böse Sechs oder Münzwurf! ${player} ist dran`);
+    addParagraph(container, `🎲 Würfel: Jeder Wurf ohne 6 bringt 1 Schluck zum Verteilen, höchstens ${MAX_ROLLS} Würfe. ` +
+        'Bei einer 6 trinkst du alles Gesammelte selbst.', 'mt-3');
+    addParagraph(container, `🪙 Münze: Tippe auf Kopf oder Zahl. Richtig bringt ${coinPot(1)} Schlücke zum Verteilen, ` +
+        `jeder weitere Treffer verdoppelt, höchstens ${MAX_TOSSES} Würfe. Bei einem falschen Tipp trinkst du selbst.`);
+    addParagraph(container, 'Nach jedem Wurf entscheidest du: weiterzocken oder aufhören und verteilen. Womit zockst du?', 'mb-0');
+    addChoices(container, [{ label: 'Würfel', value: playDie }, { label: 'Münze', value: playCoin }],
+        play => play(container, player, onDone));
+}
+
+function playDie(container, player, onDone) {
     let collected = 0;
 
     function rollOnce() {
@@ -124,13 +142,53 @@ export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
         onDone();
     }
 
-    showText(container, `Böse Sechs! ${player} ist dran`);
-    addParagraph(container, 'Würfle, so oft du dich traust! Jeder Wurf ohne 6 bringt dir 1 Schluck zum Verteilen. ' +
-        'Kommt eine 6, trinkst du alle gesammelten Schlücke selbst.', 'mt-3');
-    addParagraph(container, 'Nach jedem Wurf entscheidest du: weiterzocken oder aufhören und verteilen. ' +
-        `Nach höchstens ${MAX_ROLLS} Würfen ist Schluss.`);
-    addParagraph(container, 'Ihr braucht keinen Würfel, das Handy würfelt für dich.', 'mb-0');
-    addButton(container, 'Würfeln', rollOnce);
+    rollOnce();
+}
+
+function playCoin(container, player, onDone) {
+    const { coin, flip } = createCoin(); // Dieselbe Münze für alle Würfe, sie bleibt mit der letzten Seite nach oben liegen
+    let hits = 0;
+
+    function askForSide() {
+        showText(container, `${player}, Kopf oder Zahl?`);
+        addParagraph(container, `Richtig: ${sips(coinPot(hits + 1))} zum Verteilen. Falsch: Du trinkst ${sips(coinLoss(hits))}.`, 'mt-3 mb-0');
+        addChoices(container, COIN_SIDES.map(side => ({ label: side, value: side })), toss);
+    }
+
+    function toss(guess) {
+        const side = COIN_SIDES[Math.floor(Math.random() * COIN_SIDES.length)];
+        showText(container, `Dein Tipp: ${guess}`);
+        container.appendChild(coin);
+        flip(side === 'Kopf', () => showSide(side, side === guess));
+    }
+
+    function showSide(side, isRight) {
+        if (!isRight) {
+            showEnd(`${side}, daneben!`, `${player} trinkt ${sips(coinLoss(hits))}.`);
+            return;
+        }
+        hits++;
+        if (hits === MAX_TOSSES) {
+            showEnd(`${side}, geschafft!`, `Dreimal richtig: ${player} verteilt ${sips(coinPot(hits))}.`);
+            return;
+        }
+        showText(container, `${side}, richtig! Gesammelt: ${sips(coinPot(hits))}`);
+        container.appendChild(coin);
+        addParagraph(container, `${player}, traust du dich noch einmal?`, 'mt-3 mb-0');
+        addChoices(container, [{ label: 'Weiterzocken', value: true }, { label: 'Aufhören', value: false }], goOn => {
+            if (goOn) askForSide();
+            else showEnd('Gut gezockt!', `${player} verteilt ${sips(coinPot(hits))}.`);
+        });
+    }
+
+    function showEnd(title, text) {
+        showText(container, title);
+        container.appendChild(coin);
+        addParagraph(container, text, 'fs-5 mt-3 mb-0');
+        onDone();
+    }
+
+    askForSide();
 }
 
 const sips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
