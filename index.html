@@ -17,20 +17,28 @@
 
     <main class="page-content">
         <div id="handoverMessage" class="alert alert-secondary d-none" role="status"></div>
-        <form id="startForm" action="./html/player.html" method="get">
+        <form id="startForm" action="./html/player.html" method="get" autocomplete="off">
             <!-- Schieberegler für Spieleranzahl -->
-            <div class="text-center mb-4">
+            <div class="text-center mb-3">
                 <label for="playerRange">Wie viele seid ihr?</label>
                 <p id="playerCount" class="player-count">2 Spieler</p>
                 <input type="range" class="form-range" id="playerRange" name="players" min="2" max="12" value="2">
             </div>
 
             <p class="text-center mb-2">Wo spielt ihr?</p>
-            <div class="btn-group w-100 mb-4" role="group" aria-label="Wo spielt ihr?">
+            <div class="btn-group w-100 mb-3" role="group" aria-label="Wo spielt ihr?">
                 <input type="radio" class="btn-check" name="mode" id="modeRoom" value="platz" checked>
                 <label class="btn btn-outline-primary" for="modeRoom">Mit Platz</label>
                 <input type="radio" class="btn-check" name="mode" id="modeTable" value="tisch">
                 <label class="btn btn-outline-primary" for="modeTable">Am Tisch</label>
+            </div>
+
+            <div class="text-center mb-4">
+                <label for="gameSelect" class="mb-2">Was spielt ihr?</label>
+                <select id="gameSelect" name="game" class="form-select">
+                    <option value="">Klassisch (bunt gemischt)</option>
+                    <!-- Die einzelnen Spiele ergänzt js/index.js -->
+                </select>
             </div>
             <button type="submit" class="btn btn-main w-100">Weiter</button>
             <button id="forgetButton" type="button" class="btn btn-link link-secondary w-100 mt-2 d-none">Gespielte Karten vergessen</button>

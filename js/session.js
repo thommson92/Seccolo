@@ -1,18 +1,19 @@
 // Merkt sich im Browser, was schon gespielt wurde und wer dabei dran war, auch über mehrere Abende.
 // Andere Handys und Browser wissen davon nichts, dafür gibt es js/handover.js.
+// Nur die Einstellungen der Startseite gelten bloß, bis der Tab geschlossen wird.
 // Die Listen beginnen mit den neuesten Einträgen.
 
-function createStored(key, emptyValue) {
+function createStored(key, emptyValue, storage = 'localStorage') {
     return {
         load() {
             try {
-                return JSON.parse(localStorage.getItem(key)) ?? emptyValue;
+                return JSON.parse(window[storage].getItem(key)) ?? emptyValue;
             } catch {
                 return emptyValue; // Unlesbar gespeichert, sonst ließe sich nie wieder ein Spiel starten
             }
         },
-        save: value => localStorage.setItem(key, JSON.stringify(value)),
-        clear: () => localStorage.removeItem(key)
+        save: value => window[storage].setItem(key, JSON.stringify(value)),
+        clear: () => window[storage].removeItem(key)
     };
 }
 
@@ -24,6 +25,9 @@ export const playerHistory = createStored('playerHistory', {});
 
 // Inhalte, die schon in einer Textlücke wie "{kategorie}" standen
 export const usedOptions = createStored('usedOptions', []);
+
+// Einstellungen der Startseite: { players: '4', mode: 'tisch', game: 'imposter' }, vor dem ersten „Weiter“ null
+export const settings = createStored('settings', null, 'sessionStorage');
 
 const mergeLists = (newer, older = []) => [...new Set([...newer, ...older])];
 
