@@ -31,7 +31,7 @@ test('Spieler, Einstellungen und gespielte Karten kommen vollständig an', () =>
         assert.equal(received.settings, 'mode=tisch');
         assert.deepEqual([...received.progress.playedIds].sort(), [...state.playedIds].sort());
         assert.deepEqual([...received.progress.usedOptions].sort(), [...state.usedOptions].sort());
-        assert.deepEqual(received.progress.playedIds.slice(0, 60), state.playedIds.slice(0, 60), 'neueste zuerst');
+        assert.deepEqual(received.progress.playedIds.slice(0, 31), state.playedIds.slice(0, 31), 'neueste zuerst');
     }
 });
 

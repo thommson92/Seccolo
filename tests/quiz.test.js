@@ -12,7 +12,17 @@ const textOf = step => JSON.stringify(step);
 
 // „Wer wird Promillionär?“ hat einen eigenen Ablauf in js/promillionaer.js
 test('die Kategorien in js/deck.js und js/quiz.js stimmen überein', () => {
-    assert.deepEqual([...new Set(quizCards.map(card => card.category)), 'quizPromillionaer'].sort(), [...QUIZ_CATEGORIES].sort());
+    assert.deepEqual([...new Set(quizCards.map(card => card.category)), 'quizPromillionaer'].sort(), [...QUIZ_CATEGORIES, 'schaetzfrage'].sort());
+});
+
+test('Schätzfragen zeigen den Datenstand auf beiden Seiten und zu zweit eine eigene Regel', () => {
+    for (const card of quizCards.filter(card => card.category === 'schaetzfrage')) {
+        assert.ok(stepsOf(card).every(step => step.asOf === card.asOf), card.id);
+    }
+    const card = quizCards.find(card => card.category === 'schaetzfrage');
+    const rulesFor = playerCount => quizSteps(card, ['Mia'], { playerCount }).map(step => step.rules).join(' ');
+    assert.ok(!/am nächsten|alle/.test(rulesFor(2)));
+    assert.ok(/am nächsten/.test(rulesFor(3)));
 });
 
 test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', () => {
@@ -46,7 +56,7 @@ test('beim Zocken bestimmt der Einsatz die Frage und die Schlücke', () => {
     for (const card of quizCards.filter(card => card.category === 'quizZocken')) {
         assert.deepEqual(stepsOf(card)[0].stakes, [1, 2, 3, 4, 5], card.id);
         card.questions.forEach(({ question, answer }, i) => {
-            const [, asked, solution] = quizSteps(card, ['Mia'], i + 1);
+            const [, asked, solution] = quizSteps(card, ['Mia'], { stake: i + 1 });
             const sips = i === 0 ? '1 Schluck' : `${i + 1} Schlücke`;
             assert.equal(asked.main, question, card.id);
             assert.ok(asked.title.endsWith(sips), card.id);

@@ -6,9 +6,9 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 
 ## So läuft ein Spiel
 
-1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu. Unter „Was spielt ihr?“ lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen, zum Beispiel nur Imposter. Es läuft, bis ihr auf „Beenden“ tippt.
+1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen mehr Tischkarten dazu. Unter „Was spielt ihr?“ lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen, zum Beispiel nur Imposter. Es läuft, bis ihr auf „Beenden“ tippt.
 2. Namen eingeben. Jeder Name darf nur einmal vorkommen.
-3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
+3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Schätzfragen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Acht Quizspiele, zum Beispiel „Stimmt’s?“, „Wer wird Promillionär?“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
@@ -54,7 +54,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |
-| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der die Fragen für „Wer wird Promillionär?“ stammen |
+| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der viele Fragen für „Wer wird Promillionär?“ und einige Schätzfragen stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
