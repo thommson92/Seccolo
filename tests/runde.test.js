@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
+    adaptRound, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
     hasThreeWordGamesInARow, mergePlayedIds, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
     rememberPlayers, replacePlaceholders, shuffle
 } from '../js/deck.js';
@@ -62,6 +62,16 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 });
 
 // Fehlt eine Kategorie in categoryCounts(), erscheinen ihre Karten nie
+test('der Heiße Topf kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
+    const available = cards.filter(card => !['quizJahr', 'quizSortieren', 'quizWerLuegt'].includes(card.category));
+    for (let i = 0; i < REPEATS; i++) {
+        const games = drawGames(QUIZ_CATEGORIES, available, 6);
+        assert.equal(games.length, 6);
+        assert.ok(games.filter(category => category === 'quizTopf').length <= 1, games.join());
+    }
+    assert.deepEqual(drawGames(['quizTopf'], cards, 3), ['quizTopf', 'quizTopf', 'quizTopf']);
+});
+
 test('jede Kategorie kommt im Spiel vor', () => {
     const played = new Set();
     forManyRounds(round => round.forEach(card => played.add(card.category)));

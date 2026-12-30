@@ -69,7 +69,7 @@
             { "topic": "Märchen und Sagen", "question": "Wie heißt der Zauberer, der König Artus berät?", "answer": "Merlin", "wrong": ["Gandalf", "Dumbledore"] },
             { "topic": "Spiel und Sport", "question": "Wen traf Zinédine Zidane im WM-Finale 2006 mit einem Kopfstoß?", "answer": "Marco Materazzi", "wrong": ["Fabio Cannavaro", "Gennaro Gattuso"] },
             { "topic": "Musik", "question": "Aus welcher Stadt kommt der Grunge?", "answer": "Seattle", "wrong": ["Detroit", "Boston"] },
-            { "topic": "Kunst", "question": "Welchen Alltagsgegenstand stellte Marcel Duchamp 1917 als Kunst aus?", "answer": "Ein Urinal", "wrong": ["Eine Badewanne", "Einen Kühlschrank"] },
+            { "topic": "Kunst", "question": "Welchen Alltagsgegenstand reichte Marcel Duchamp 1917 als Kunstwerk für eine Ausstellung ein?", "answer": "Ein Urinal", "wrong": ["Eine Badewanne", "Einen Kühlschrank"] },
             { "topic": "Serien", "question": "Wofür warb 1941 der erste offizielle Werbespot im US-Fernsehen?", "answer": "Für eine Uhr", "wrong": ["Für Zigaretten", "Für Seife"] }
         ],
         "playersNeeded": 1,
@@ -171,7 +171,7 @@
     {
         "questions": [
             { "topic": "Bücher", "question": "Wogegen kämpft Don Quijote, weil er sie für Riesen hält?", "answer": "Windmühlen", "wrong": ["Kirchtürme", "Brücken"] },
-            { "topic": "Geschichte", "question": "Wem gelang 1903 der erste gesteuerte Motorflug?", "answer": "Den Brüdern Wright", "wrong": ["Otto Lilienthal", "Charles Lindbergh"] },
+            { "topic": "Geschichte", "question": "Welches Volk baute Machu Picchu?", "answer": "Die Inka", "wrong": ["Die Maya", "Die Azteken"] },
             { "topic": "Erdkunde", "question": "Welche ist die größte Insel im Mittelmeer?", "answer": "Sizilien", "wrong": ["Sardinien", "Zypern"] },
             { "topic": "Musik", "question": "Auf wie viel Hertz ist der Kammerton a heute festgelegt?", "answer": "440", "wrong": ["400", "480"] },
             { "topic": "Kunst", "question": "In welcher Stadt hängt Raffaels „Sixtinische Madonna“ mit den zwei Engeln?", "answer": "Dresden", "wrong": ["Rom", "München"] }
@@ -237,7 +237,7 @@
         "questions": [
             { "topic": "Kunst", "question": "Was fehlt der berühmten Statue der Venus von Milo?", "answer": "Die Arme", "wrong": ["Die Nase", "Die Füße"] },
             { "topic": "Märchen und Sagen", "question": "Wie heißt das geflügelte Pferd der griechischen Sage?", "answer": "Pegasus", "wrong": ["Sleipnir", "Bukephalos"] },
-            { "topic": "Geschichte", "question": "Welche Blume löste im 17. Jahrhundert in den Niederlanden eine Spekulationsblase aus?", "answer": "Die Tulpe", "wrong": ["Die Rose", "Die Hyazinthe"] },
+            { "topic": "Geschichte", "question": "Welcher römische Kaiser wollte angeblich sein Pferd zum Konsul machen?", "answer": "Caligula", "wrong": ["Nero", "Augustus"] },
             { "topic": "Internet", "question": "Was zeigt das erste Video, das auf YouTube hochgeladen wurde?", "answer": "Einen Mann im Zoo", "wrong": ["Eine Katze am Klavier", "Eine Hochzeit"] },
             { "topic": "Erdkunde", "question": "Welcher Berggipfel ist am weitesten vom Mittelpunkt der Erde entfernt?", "answer": "Chimborazo", "wrong": ["Mount Everest", "Kilimandscharo"] }
         ],
@@ -275,7 +275,7 @@
     {
         "questions": [
             { "topic": "Bauwerke", "question": "In welcher Stadt steht die Elbphilharmonie?", "answer": "Hamburg", "wrong": ["Bremen", "Köln"] },
-            { "topic": "Film", "question": "Welche Figur wurde 1928 mit dem Film „Steamboat Willie“ berühmt?", "answer": "Micky Maus", "wrong": ["Bugs Bunny", "Donald Duck"] },
+            { "topic": "Film", "question": "Wie heißt der Horrorclown aus „Es“?", "answer": "Pennywise", "wrong": ["Beetlejuice", "Chucky"] },
             { "topic": "Internet", "question": "Welches Wort kürte das Oxford Dictionary 2013 zum Wort des Jahres?", "answer": "Selfie", "wrong": ["YOLO", "Hashtag"] },
             { "topic": "Kunst", "question": "In welcher Stadt ist Leonardo da Vincis „Abendmahl“ zu sehen?", "answer": "Mailand", "wrong": ["Florenz", "Rom"] },
             { "topic": "Musik", "question": "Unter welchem Namen traten Led Zeppelin zuerst auf?", "answer": "The New Yardbirds", "wrong": ["The Lead Balloons", "The Golden Gods"] }
@@ -301,8 +301,8 @@
     {
         "questions": [
             { "topic": "Märchen und Sagen", "question": "An welcher Körperstelle war der Held Achilles verwundbar?", "answer": "An der Ferse", "wrong": ["Am Knie", "An der Schulter"] },
-            { "topic": "Geschichte", "question": "Wie traten die Sportler im antiken Olympia an?", "answer": "Nackt", "wrong": ["In Leinentüchern", "In Rüstung"] },
-            { "topic": "Tiere", "question": "Welches Tier macht würfelförmige Haufen?", "answer": "Wombat", "wrong": ["Känguru", "Kaninchen"] },
+            { "topic": "Geschichte", "question": "Wer war der letzte Staatschef der Sowjetunion?", "answer": "Michail Gorbatschow", "wrong": ["Boris Jelzin", "Leonid Breschnew"] },
+            { "topic": "Tiere", "question": "Welches ist das größte Nagetier der Welt?", "answer": "Wasserschwein", "wrong": ["Biber", "Stachelschwein"] },
             { "topic": "Film", "question": "Wie nannte die Filmcrew den mechanischen Hai aus „Der weiße Hai“?", "answer": "Bruce", "wrong": ["Larry", "Steven"] },
             { "topic": "Wissenschaft", "question": "Welcher Astronom verlor bei einem Duell einen Teil seiner Nase?", "answer": "Tycho Brahe", "wrong": ["Johannes Kepler", "Galileo Galilei"] }
         ],

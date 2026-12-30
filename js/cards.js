@@ -10,8 +10,8 @@ export const CARD_FILES = [
     'tischkarten.json', 'vote.json'
 ];
 
-// Bei einem geänderten Kartenformat hochzählen, sonst nutzt ein offener Tab nach dem Update alte Karten
-const CARD_STORAGE_KEY = 'cards2';
+// Bei einem geänderten Kartenformat oder einer neuen Datei hochzählen, sonst nutzt ein offener Tab nach dem Update alte Karten
+const CARD_STORAGE_KEY = 'cards3';
 
 // Lädt alle Kartendateien gleichzeitig. Fehlt eine, bleiben die übrigen spielbar.
 export async function loadCards(folder) {

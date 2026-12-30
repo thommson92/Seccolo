@@ -210,9 +210,14 @@ export function drawGames(categories, cards, count) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
     const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
-    // Das erste Spiel kommt als erstes doppelt vor. Der heiße Topf dauert dafür zu lange
-    if (games[0] === 'quizTopf') games.push(games.shift());
-    return games.length === 0 ? [] : Array.from({ length: count }, (_, i) => games[i % games.length]);
+    // Der heiße Topf dauert zu lange, um neben anderen Spielen doppelt vorzukommen
+    const others = games.filter(category => category !== 'quizTopf');
+    const repeatable = others.length > 0 ? others : games;
+    const drawn = games.slice(0, count);
+    while (repeatable.length > 0 && drawn.length < count) {
+        drawn.push(repeatable[(drawn.length - games.length) % repeatable.length]);
+    }
+    return drawn;
 }
 
 // Wie viele Personen eine Karte neu auslost. Manche Spiele losen in größeren Gruppen eine mehr aus,
