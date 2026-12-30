@@ -2,7 +2,7 @@
 
 import { getCards } from './cards.js';
 import {
-    adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
+    adaptRound, adaptRule, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
     replacePlaceholders
 } from './deck.js';
 import { adaptGameRound, drawGameCards, readGame } from './games.js';
@@ -86,7 +86,14 @@ let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
     shownText = text;
-    showText(activityContainer, replacePlaceholders(text, cardPlayers));
+    showText(activityContainer, replacePlaceholders(adaptRule(text, players.length), cardPlayers));
+}
+
+// Textkarte noch einmal anzeigen, nachdem sich die Spieler geändert haben
+function refreshCardText(card) {
+    showCardText(shownText);
+    if (card.thumbs && shownText !== card.text[1]) addThumbs(activityContainer, card.thumbs);
+    if (card.coin) addCoin(activityContainer);
 }
 
 // Lücken im Text füllen und merken, was schon dran war, auch über mehrere Runden
@@ -185,11 +192,18 @@ function applyPlayerChange() {
     rememberGroup();
 }
 
+// Eine Abstimmung hat zu zweit eine andere Regel
+function refreshRule() {
+    const card = round[visibleIndex()];
+    if (card.category === 'vote') refreshCardText(card);
+}
+
 export function addPlayer(name) {
     // Wer später kommt, startet mit der niedrigsten Anzahl, sonst käme die Person ständig dran
     mentions.set(name, Math.min(...mentions.values()));
     players.push(name);
     applyPlayerChange();
+    if (shownText !== null) refreshRule();
 }
 
 export function removePlayer(name) {
@@ -204,14 +218,15 @@ export function removePlayer(name) {
         return;
     }
 
+    refreshRule();
+
     // Steht die Person auf der sichtbaren Karte, springt jemand anderes ein
     const position = cardPlayers.indexOf(name);
     if (position === -1) return;
     const substitute = drawSubstitute();
     if (substitute !== undefined) {
         cardPlayers[position] = substitute;
-        showCardText(shownText);
-        if (visibleCard.coin) addCoin(activityContainer);
+        refreshCardText(visibleCard);
         return;
     }
 

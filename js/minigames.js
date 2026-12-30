@@ -125,7 +125,8 @@ const MINIGAMES = {
     geheimauftragEnde: startMissionEnd,
     falscheAntwort: startFalscheAntwort,
     ...Object.fromEntries(QUIZ_CATEGORIES.map(category => [category, startQuiz])),
-    quizPromillionaer: startPromillionaer
+    quizPromillionaer: startPromillionaer,
+    schaetzfrage: startQuiz
 };
 
 export const isMinigame = card => card.category in MINIGAMES;

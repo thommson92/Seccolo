@@ -4,6 +4,8 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Neue Verteilung: Schätzfragen sind eine eigene Kategorie für alle, Abstimmungen gibt es auch zu zweit, eine Tischaufgabe auch ohne Tischmodus. Dafür weniger einfache Trinkkarten und weniger Aufgaben für eine Person und für drei | Entscheidung von Thomson. Jede Kategorie soll für 50 Runden ohne doppelte Karte reichen, auch zu zweit |
+| 31.12.2026 | 80 neue Schätzfragen, von Thomson einzeln ausgewählt. Zahlen, die sich ändern, nennen immer ihren Datenstand | Wunsch von Thomson |
 | 30.12.2026 | Releases haben Versionen als Tag und GitHub-Release, beginnend mit `v1.0.0` für den Stand vom 30.12.2026. Die Nummer steht nur dort, nicht zusätzlich in einer Datei | Wunsch von Thomson. Eine zweite Stelle könnte abweichen |
 | 30.12.2026 | Münzwurf als Knopf unter einer Textkarte (Feld `coin`) statt als eigene Spielart | Wunsch von Thomson. So lässt sich beliebig oft werfen, und niemand braucht eine echte Münze |
 | 30.12.2026 | Jede Kategorie soll für mindestens 50 Runden ohne doppelte Karte reichen, auch zu zweit. Neue Karten kommen in Paketen, zuerst 90 Tischaufgaben | Wunsch von Thomson, jede Karte einzeln freigegeben. Zu zweit am Tisch kam die erste doppelte Karte schon nach 7 Runden |
