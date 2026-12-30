@@ -8,7 +8,7 @@ const SHOW_SOLUTION = 'Lösung zeigen';
 
 export const countLetters = word => [...word].length;
 
-const countSips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
+export const countSips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
 
 // Mischt so, dass nicht zufällig schon die richtige Reihenfolge vorgelesen wird
 function shuffleOutOfOrder(items) {
