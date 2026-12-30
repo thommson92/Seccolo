@@ -77,7 +77,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
-| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 33 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
@@ -90,7 +90,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -117,9 +117,10 @@ Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
   | `quizJahr` | `question` und als `answer` das Jahr |
   | `quizBuchstaben` | `word` mit weniger als 30 Buchstaben. Gezählt wird automatisch |
   | `quizZocken` | `topic` und in `questions` genau fünf Fragen mit `question` und `answer`, von der leichtesten (Einsatz 1) zur schwersten (Einsatz 5). Jedes Thema kommt nur einmal vor |
-  | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte |
+  | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
+- **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`. Soll die Kategorie auch einzeln spielbar sein, kommt sie zusätzlich in `GAME_GROUPS` in `js/games.js`.
