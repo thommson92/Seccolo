@@ -279,7 +279,7 @@
     },
     {
         "text": [
-            "Duell! X sagt ein bekanntes Wort rückwärts, aber kein Palindrom wie „Rentner“. X, du hast einen Versuch, es zu erraten. Richtig: Die andere Person trinkt 2 Schlücke. Falsch: Du trinkst 2."
+            "Duell! X sagt einen bekannten Begriff rückwärts, aber kein Palindrom wie „Anna“. X, du hast einen Versuch, ihn zu erraten. Richtig: Die andere Person trinkt 2 Schlücke. Falsch: Du trinkst 2."
         ],
         "playersNeeded": 2,
         "multiStep": false,
