@@ -6,13 +6,15 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards2`, Spielerzahl und Spielort als `?players=4&mode=tisch` (oder `mode=platz`) |
-| 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch` |
-| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `sessionStorage` unter `playedIds` |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards2`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
+| 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Ändert sich das Kartenformat, bekommt der Schlüssel in `js/cards.js` eine neue Nummer. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt, bis der Tab geschlossen wird, auch nach „Beenden“ oder einem Neuladen mitten in der Runde. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. „Gespielte Karten vergessen“ auf der Startseite löscht beides und erscheint nur, wenn etwas gemerkt ist. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
+
+Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
 Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
@@ -45,6 +47,14 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 
 `addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 31 Karten.
 
+## Einzelne Spiele
+
+Statt einer gemischten Runde lässt sich auf der Startseite ein einzelnes Spiel wählen, zum Beispiel nur Imposter. Es hat kein Ende: Karten kommen, bis jemand auf „Beenden“ tippt. Die Liste `GAME_GROUPS` steht in `js/games.js`, ihre Kennungen (`id`) stehen im Link. Die Regeln für gemischte Runden (Verteilung, leichter Einstieg, Abstände) gelten hier nicht, `needsSpace` und `minPlayers` schon.
+
+- **Aufbau:** `drawGameCards()` zieht jeweils 20 Karten (`BATCH_SIZE`) der Kategorien des Spiels, zuerst ungespielte. Sind sie gespielt, holt `showNextCard()` die nächsten 20. „Quiz gemischt“ und „Handyspiele gemischt“ gehen ihre Kategorien reihum durch. Hat ein Spiel zu wenige Karten, zum Beispiel Mäxchen mit einer, kommen sie mehrmals.
+- **Spielerzahl:** `minPlayers` im Spiel ist die kleinste erlaubte Zahl. Der Regler auf der Startseite beginnt dort, und der Dialog „Spieler ändern“ lässt nicht weniger zu. `adaptGameRound()` tauscht kommende Karten, die nicht mehr passen, gegen andere desselben Spiels.
+- **Nicht einzeln wählbar:** Trinkregeln und Geheimauftrag, weil sie andere Karten dazwischen brauchen, und die einfachen Trinkkarten (`single`).
+
 ## So wird eine Karte angezeigt
 
 `showNextCard()` in `js/game.js` lost Spieler aus und ersetzt jedes große `X` im Text der Reihe nach durch einen Namen. Karten mit `multiStep: true` zeigen beim ersten Klick `text[0]` und beim nächsten `text[1]`, mit denselben Spielern in derselben Reihenfolge.
@@ -53,7 +63,7 @@ Beim Auslosen nimmt `pickPlayers()` in `js/deck.js` zuerst die Personen, die in 
 
 Bei Gleichstand kommt dran, wer bei dieser Kategorie am längsten nicht dran war, auch in früheren Runden. Weil gegen Ende eines Durchgangs nur noch wenige Personen zur Wahl stehen, spielt `drawPlayersFor()` vor jeder Karte den Rest der Runde bis zu 200-mal durch (`DRAW_ATTEMPTS`) und nimmt die Auslosung mit den wenigsten Wiederholungen. Quiz- und Handyspiele zählen dabei dreifach (`LONG_CARD_WEIGHT`). Ganz ausschließen lassen sich Wiederholungen in kleinen Gruppen nicht. An erster Stelle steht, wer dort am längsten nicht vorne war. So wechselt zum Beispiel bei Tabu auch zu zweit, wer erklärt.
 
-Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `sessionStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
+Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. Welche Inhalte schon dran waren, steht in `localStorage` unter `usedOptions`. Mehr dazu in [karten.md](karten.md).
 
 Am Ende einer Trinkregel erscheinen dieselben Namen wie am Anfang (`rulePlayers` in `js/game.js`). Spielt niemand davon mehr mit, entfällt die Karte.
 
@@ -86,7 +96,17 @@ Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen 
 
 ## Zurückblättern
 
-Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der bisherigen Karte in `pastCards` auf. Der Pfeil neben „Weiter“ ruft `goBack()` auf und zeigt sie wieder an, „Weiter“ führt zurück bis zur aktuellen Karte. Am Spielstand ändert das nichts. Es werden die Elemente selbst aufgehoben, keine Kopien, damit Zeichnungen und die Knöpfe eines noch nicht begonnenen Spiels erhalten bleiben. Sobald in einem Spiel mit eigenem Ablauf der erste Knopf gedrückt ist, verschwindet der Pfeil bis zur Auflösung. Spiele dürfen deshalb vor dem ersten Tippen keine Zeit starten. Nach einem Neuladen ist die Liste leer.
+Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der bisherigen Karte in `pastCards` auf. Der Pfeil neben „Weiter“ ruft `goBack()` auf und zeigt sie wieder an, „Weiter“ führt zurück bis zur aktuellen Karte. Am Spielstand ändert das nichts. Es werden die Elemente selbst aufgehoben, keine Kopien, damit Zeichnungen und die Knöpfe eines noch nicht begonnenen Spiels erhalten bleiben. Sobald in einem Spiel mit eigenem Ablauf der erste Knopf gedrückt ist, verschwindet der Pfeil bis zur Auflösung. Spiele dürfen deshalb vor dem ersten Tippen keine Zeit starten. Aufgehoben werden die letzten 40 Karten (`MAX_PAST_CARDS`). Nach einem Neuladen ist die Liste leer.
+
+## Auf einem anderen Handy weiterspielen
+
+Kein Browser kann den Speicher eines anderen lesen. Am Ende einer gemischten Runde zeigt `showHandover()` in `js/handover.js` deshalb einen QR-Code und denselben Link zum Kopieren oder Teilen. Bei einzelnen Spielen gibt es ihn nicht, weil sie kein Ende haben. Er führt zur Startseite, dort liest `receiveHandover()` ihn aus, ergänzt den eigenen Spielstand und startet sofort eine Runde.
+
+- **Inhalt:** Namen in Sitzreihenfolge, die übrigen Angaben aus dem Link zum Spiel (zum Beispiel `mode=tisch`), `playedIds`, `usedOptions` und `playerHistory`. Neue Angaben im Link zum Spiel werden ohne Änderung mitgenommen.
+- **Datenschutz:** Der Code steht hinter dem `#`, der Browser schickt ihn beim Öffnen nicht an den Server. Wer den Link hat, kann die Namen lesen.
+- **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten. Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen.
+- **Verschiedene Kartenstände:** Ein Fingerabdruck der Karten steht im Code. Passt er nicht, weil gerade etwas veröffentlicht wurde, kommen nur Namen und Angaben an, und die Startseite weist darauf hin.
+- **Fehler:** Eine Prüfsumme erkennt abgeschnittene oder veränderte Links. Wer den Aufbau des Codes ändert, erhöht `FORMAT`.
 
 ## Aufbau der Seiten und Vollbild auf dem iPhone
 
@@ -96,7 +116,7 @@ Knöpfe innerhalb einer Karte immer mit `addButton()` oder `addChoices()` aus `j
 
 ## Spieler während des Spiels ändern
 
-Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
+Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern“ (`js/playerlist.js`). Er ruft `addPlayer()` und `removePlayer()` in `js/game.js` auf, Änderungen gelten sofort. Es bleiben immer 2 bis 12 Spieler, bei einzelnen Spielen teils mindestens 3. Während eines Spiels mit eigenem Ablauf und beim Zurückblättern ist der Knopf ausgeblendet.
 
 - **Kommende Karten:** `adaptRound()` in `js/deck.js` tauscht beim Wechsel auf 2 Spieler die Dreieraufgabe gegen eine einfache Trinkkarte, die Abstimmung gegen eine Zweieraufgabe sowie Quiz- und Handyspiele für mindestens drei gegen andere derselben Art. Beim Wechsel auf 3 kommen Dreieraufgabe und Abstimmung zurück, soweit sie in der Runde fehlen. Länge der Runde und Position von Trinkregel oder Geheimauftrag bleiben gleich.
 - **Sichtbare Karte:** Steht die entfernte Person darauf, springt jemand anderes ein. Reichen die Spieler für die Karte nicht mehr, zum Beispiel zu zweit bei einer Abstimmung, kommt die nächste.
@@ -105,6 +125,8 @@ Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern�
 
 ## Bekannte Einschränkungen
 
-Stand 26.12.2026.
+Stand 29.12.2026.
 
+- **Der QR-Code öffnet den normalen Browser,** auch wenn Seccolo auf dem Home-Bildschirm liegt. Beide haben getrennte Speicher.
+- **Den QR-Code gibt es nur am Ende einer Runde,** nicht nach „Beenden“ mittendrin.
 - **Textkarten mit Zeitangabe haben keinen Timer.** Die Gruppe muss selbst stoppen.

@@ -63,5 +63,7 @@ document.getElementById('playerForm').addEventListener('submit', event => {
     const queryParams = new URLSearchParams();
     names.forEach((name, index) => queryParams.append(`player${index + 1}`, name));
     if (tableMode) queryParams.append('mode', 'tisch');
+    // Einzeln gewähltes Spiel weitergeben, geprüft wird es in js/games.js
+    if (urlParams.get('game')) queryParams.append('game', urlParams.get('game'));
     window.location.href = `game.html?${queryParams.toString()}`;
 });

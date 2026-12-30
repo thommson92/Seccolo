@@ -93,12 +93,12 @@
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath d='M0 0H400V14C340 44 290 40 220 22S80 4 0 30Z' fill='%238FBC8F'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 .hero-logo {
-    width: clamp(7rem, 24vh, 12rem);
+    width: clamp(5rem, 15vh, 10rem);
 }
 /* Im Vollbild braucht der obere Rand mehr Platz, die Startseite soll trotzdem ohne Scrollen passen */
 @media (display-mode: standalone) {
     .hero-logo {
-        width: clamp(6rem, 17vh, 9rem);
+        width: clamp(4.5rem, 10vh, 7rem);
     }
 }
 .hero .wordmark {
@@ -181,6 +181,15 @@
     min-height: 3.25rem;
 }
 
+/* QR-Code zum Weiterspielen auf einem anderen Handy, möglichst groß und immer dunkel auf weiß */
+.qr-code {
+    width: 100%;
+    max-width: 24rem;
+    margin: 1rem auto 0;
+    border-radius: 0.75rem;
+    background-color: #fff;
+}
+
 /* Knöpfe */
 .btn {
     --bs-btn-border-radius: 0.9rem;
@@ -219,8 +228,14 @@
 .btn-group .btn {
     min-height: 3.25rem;
 }
-.form-control {
+.form-control,
+.form-select {
     min-height: 3rem;
+}
+.form-select {
+    border-radius: 0.9rem;
+    text-align: center;
+    text-align-last: center;
 }
 
 /* Dialog "Spieler ändern" */
@@ -385,7 +400,8 @@
     width: 1.75rem;
     height: 1.75rem;
 }
-.form-control:focus {
+.form-control:focus,
+.form-select:focus {
     border-color: var(--seccolo-green);
     box-shadow: var(--seccolo-focus-ring);
 }
