@@ -1,0 +1,149 @@
+[
+    {
+        "word": "bestellt ein Bier",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel1"
+    },
+    {
+        "word": "entschuldigt sich beim eigenen Glas",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel2"
+    },
+    {
+        "word": "macht der Person rechts einen Heiratsantrag",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel3"
+    },
+    {
+        "word": "verkauft der Runde ein leeres Glas",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel4"
+    },
+    {
+        "word": "sagt das Wetter für morgen an",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel5"
+    },
+    {
+        "word": "beschwert sich über das Essen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel6"
+    },
+    {
+        "word": "hält eine Rede auf das letzte Getränk",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel7"
+    },
+    {
+        "word": "macht mit dem eigenen Handy Schluss",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel8"
+    },
+    {
+        "word": "erfindet eine Ausrede fürs Zuspätkommen",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel9"
+    },
+    {
+        "word": "begrüßt die Runde an Bord eines Flugzeugs",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel10"
+    },
+    {
+        "word": "erklärt, wie man eine Banane schält",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel11"
+    },
+    {
+        "word": "gesteht, den letzten Keks gegessen zu haben",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel12"
+    },
+    {
+        "word": "bewundert die Schuhe der Person links",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel13"
+    },
+    {
+        "word": "ruft ein Taxi",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel14"
+    },
+    {
+        "word": "bedankt sich für einen Filmpreis",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel15"
+    },
+    {
+        "word": "warnt vor einem gefährlichen Hamster",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel16"
+    },
+    {
+        "word": "eröffnet feierlich den Abend",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel17"
+    },
+    {
+        "word": "beichtet einen Strafzettel",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel18"
+    },
+    {
+        "word": "lobt das Getränk der Person links",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel19"
+    },
+    {
+        "word": "feuert ein leeres Glas an",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel20"
+    },
+    {
+        "word": "erzählt vom letzten Zahnarztbesuch",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel21"
+    }
+]

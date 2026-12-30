@@ -20,7 +20,11 @@ export const GAME_GROUPS = [
             { id: 'werbinich', label: 'Wer bin ich?', categories: ['handyWerBinIch'] },
             { id: 'montagsmaler', label: 'Montagsmaler', categories: ['handyMalen'] },
             { id: 'maexchen', label: 'Mäxchen', categories: ['handyMaexchen'], minPlayers: 3 },
-            { id: 'boesesechs', label: 'Böse Sechs oder Münzwurf', categories: ['handyBoeseSechs'] }
+            { id: 'boesesechs', label: 'Böse Sechs oder Münzwurf', categories: ['handyBoeseSechs'] },
+            { id: 'gluecksrad', label: 'Glücksrad', categories: ['handyGluecksrad'] },
+            { id: 'wuerfelblock', label: 'Würfelblock', categories: ['handyWuerfelblock'] },
+            { id: 'huetchen', label: 'Hütchenspiel', categories: ['handyHuetchen'] },
+            { id: 'wortwuerfel', label: 'Wortwürfel', categories: ['handyWortwuerfel'] }
         ]
     },
     {

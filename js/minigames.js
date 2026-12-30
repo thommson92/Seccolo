@@ -2,14 +2,18 @@
 // Jedes Spiel bekommt den Container, die Karte und { drawn, players }: die ausgelosten Personen und alle in
 // Sitzreihenfolge. Es ruft onDone auf, sobald es normal weitergehen darf.
 
+import { startWuerfelblock } from './blocks.js';
 import { QUIZ_CATEGORIES } from './deck.js';
 import { startBoeseSechs, startMaexchen } from './dice.js';
 import { startDrawing } from './drawing.js';
 import { startPromillionaer } from './promillionaer.js';
 import { startFalscheAntwort, startMission, startMissionEnd, startScale, startTaboo, startWhoAmI } from './phonegames.js';
 import { startQuiz } from './quiz.js';
+import { startHuetchenspiel } from './shellgame.js';
 import { createAudio, playExplosion, playTick } from './sound.js';
 import { addButton, addList, addParagraph, passPhoneTo, showText } from './view.js';
+import { startGluecksrad } from './wheel.js';
+import { startWortwuerfel } from './wordroll.js';
 
 // --- Bombe ---
 
@@ -116,11 +120,15 @@ const MINIGAMES = {
     bombe: startBomb,
     imposter: startImposter,
     handyBoeseSechs: startBoeseSechs,
+    handyGluecksrad: startGluecksrad,
+    handyHuetchen: startHuetchenspiel,
     handyMaexchen: startMaexchen,
     handyMalen: startDrawing,
     handySkala: startScale,
     handyVerboten: startTaboo,
     handyWerBinIch: startWhoAmI,
+    handyWortwuerfel: startWortwuerfel,
+    handyWuerfelblock: startWuerfelblock,
     geheimauftrag: startMission,
     geheimauftragEnde: startMissionEnd,
     falscheAntwort: startFalscheAntwort,

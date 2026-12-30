@@ -510,6 +510,186 @@ summary.progress-row::after {
 .die-face-4 { transform: rotateY(-90deg) translateZ(calc(var(--die-size) / 2)); }
 .die-face-5 { transform: rotateX(-90deg) translateZ(calc(var(--die-size) / 2)); }
 .die-face-6 { transform: rotateY(180deg) translateZ(calc(var(--die-size) / 2)); }
+
+/* Glücksrad */
+.wheel {
+    position: relative;
+    width: min(100%, 20rem, 45vh);
+    margin: 1.75rem auto 0;
+}
+.wheel-disc {
+    display: block;
+    width: 100%;
+}
+.wheel-label {
+    font-size: 17px;
+    font-weight: 700;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+.wheel-pointer {
+    position: absolute;
+    top: -0.9rem;
+    left: calc(50% - 0.9rem);
+    width: 1.8rem;
+    height: 2rem;
+    background-color: #a85f58;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+/* Würfelblock: Die ganze Fläche ist ein Knopf, damit man überall tippen kann */
+.block-stage {
+    --jump: 4.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    min-height: 19rem;
+    margin-top: 1rem;
+    padding: 1.25rem 0 0;
+    border: 0;
+    border-bottom: 0.6rem solid #8FBC8F;
+    border-radius: 0.9rem 0.9rem 0 0;
+    background: none;
+    color: inherit;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+.block-stage:focus-visible {
+    outline: 3px solid var(--seccolo-green-dark);
+}
+.block-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin-top: auto;
+}
+.block {
+    height: 5rem;
+    padding: 0 0.3rem;
+    border: 0.25rem solid #a98f4e;
+    border-radius: 0.75rem;
+    background-color: #d6bf80;
+    box-shadow: inset 0 -0.35rem 0 rgba(95, 79, 38, 0.25);
+    color: #5f4f26;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 4.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    overflow-wrap: normal;
+}
+.block:last-child {
+    font-size: 2.2rem;
+}
+.block-spinning {
+    animation: block-float 0.8s ease-in-out infinite;
+}
+@keyframes block-float {
+    50% { transform: translateY(-0.35rem) rotate(1.5deg); }
+}
+.block-stopped {
+    border-color: var(--seccolo-green-dark);
+    background-color: var(--seccolo-green);
+    color: #212529;
+}
+.block-mascot {
+    width: calc(100% / 3);
+    margin-top: calc(var(--jump) - 0.5rem);
+    transition: transform 0.35s ease-in-out;
+}
+.mascot {
+    display: block;
+    width: 4.5rem;
+    margin: 0 auto -0.4rem;
+}
+
+/* Hütchenspiel */
+.cups {
+    position: relative;
+    height: 9.5rem;
+    margin: 5rem 0 1.5rem;
+}
+.cup {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: calc(100% / 3);
+    height: 100%;
+    padding: 0 0.35rem;
+    border: 0;
+    background: none;
+    -webkit-tap-highlight-color: transparent;
+}
+.cup:focus-visible {
+    outline: 3px solid var(--seccolo-green-dark);
+}
+.cup-shell {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: min(100% - 0.7rem, 8.5rem);
+    max-height: 100%;
+    transform: translateX(-50%);
+    transition: transform 0.35s ease-out;
+}
+.cup-up .cup-shell {
+    transform: translate(-50%, -4.5rem);
+}
+.cup-ball {
+    position: absolute;
+    bottom: 0.4rem;
+    left: calc(50% - 1.4rem);
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #d99a94, #a85f58 60%);
+}
+
+/* Wortwürfel */
+.word-dice {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+.word-label {
+    margin-bottom: 0.15rem;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+.word-window {
+    perspective: 40rem;
+}
+.word-cube {
+    --word-height: 4.25rem;
+    position: relative;
+    height: var(--word-height);
+    transform-style: preserve-3d;
+}
+.word-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border: 0.15rem solid var(--seccolo-green-dark);
+    border-radius: 0.6rem;
+    background-color: #dfeadf;
+    color: #212529;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.25;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.word-face-0 { transform: translateZ(calc(var(--word-height) / 2)); }
+.word-face-1 { transform: rotateX(90deg) translateZ(calc(var(--word-height) / 2)); }
+.word-face-2 { transform: rotateX(180deg) translateZ(calc(var(--word-height) / 2)); }
+.word-face-3 { transform: rotateX(270deg) translateZ(calc(var(--word-height) / 2)); }
+
 .choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));

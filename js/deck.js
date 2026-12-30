@@ -20,12 +20,13 @@ export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
-    'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
+    'bombe', 'imposter', 'handyBoeseSechs', 'handyGluecksrad', 'handyHuetchen', 'handyMaexchen', 'handyMalen', 'handySkala',
+    'handyVerboten', 'handyWerBinIch', 'handyWortwuerfel', 'handyWuerfelblock'
 ];
 
 // Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
-// die mit der Zahl der Schlücke schwerer werden.
-const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken']];
+// die mit der Zahl der Schlücke schwerer werden, bei Glücksrad und Würfelblock beide Male nur um Glück.
+const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken'], ['handyGluecksrad', 'handyWuerfelblock']];
 // Kommt auch beim Anpassen an eine neue Spielerzahl kein zweites Mal in eine Runde
 const ONCE_PER_ROUND = ['bombe', 'imposter', 'quizPromillionaer'];
 const areRivals = (a, b) => a !== b && RIVALS.some(pair => pair.includes(a) && pair.includes(b));

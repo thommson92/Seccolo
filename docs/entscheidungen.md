@@ -4,6 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Vier neue Handyspiele: Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel, einzeln wählbar und in der gemischten Runde. Von Glücksrad und Würfelblock kommt pro Runde höchstens eins vor | Auswahl von Thomson aus 18 Vorschlägen. Die Begrenzung ist Vorschlag von Claude, beide sind reines Glück |
+| 31.12.2026 | Würfelblock: 0 bis 6 Schlücke, im Schnitt 2,5. Bei 0 hatte die Person Glück oder Pech | Vorgabe von Thomson |
+| 31.12.2026 | Hütchenspiel mit einem Versuch statt mehrerer Runden | Vorgabe von Thomson: nüchtern 80 bis 90 % Treffer, betrunken etwa 50 %. Mit mehreren Runden wäre das kaum einzustellen |
 | 31.12.2026 | Böse Sechs geht wahlweise mit Würfel oder Münze, die ausgeloste Person entscheidet. Keine eigene Kategorie, damit die Verteilung der Runde gleich bleibt | Wunsch von Thomson, Zocken auch mit Münzwurf. Wahl auf der Startkarte und Regel sind Vorschlag von Claude |
 | 31.12.2026 | Würfel und Münze sind gezeichnet und drehen sich bei jedem Wurf gut eine Sekunde lang, das Ergebnis erscheint erst danach | Wunsch von Thomson. Fiel zweimal dasselbe, sah es aus, als wäre gar nicht geworfen worden |
 | 31.12.2026 | Neue Verteilung: Schätzfragen sind eine eigene Kategorie für alle, Abstimmungen gibt es auch zu zweit, eine Tischaufgabe auch ohne Tischmodus. Dafür weniger einfache Trinkkarten und weniger Aufgaben für eine Person und für drei | Entscheidung von Thomson. Jede Kategorie soll für 50 Runden ohne doppelte Karte reichen, auch zu zweit |

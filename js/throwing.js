@@ -10,7 +10,7 @@ const DIE_TURNS = { 1: [0, 0], 2: [-90, 0], 3: [0, -90], 4: [0, 90], 5: [90, 0],
 // Felder eines Rasters aus 3 mal 3, auf denen ein Auge sitzt
 const PIPS = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
 
-function createElement(className, ...children) {
+export function createElement(className, ...children) {
     const element = document.createElement('div');
     element.className = className;
     element.append(...children);
@@ -18,7 +18,7 @@ function createElement(className, ...children) {
 }
 
 // Dreht das Element von einer Stellung in die andere. Wer am Gerät weniger Bewegung eingestellt hat, sieht nur ein Einblenden
-function turn(element, from, to, options) {
+export function turn(element, from, to, options) {
     element.style.transform = to;
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     element.animate(calm ? { opacity: [0, 0, 1] } : { transform: [from, to] }, options);
