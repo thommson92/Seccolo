@@ -432,5 +432,32 @@
         "multiStep": false,
         "category": "single",
         "id": "single48"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal etwas vom Boden gegessen hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single49"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du beim Autofahren laut schimpfst, ansonsten verteile sie. Fährst du nicht Auto, verteile auch."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single50"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn dein Bett heute ungemacht ist, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single51"
     }
 ]

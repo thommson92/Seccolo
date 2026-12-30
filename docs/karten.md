@@ -61,7 +61,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
 | `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 98 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 124 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 43 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
@@ -87,12 +87,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `single.json` | `single` | Trinkkarten für eine Person | 48 |
+| `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.563 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.592 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
