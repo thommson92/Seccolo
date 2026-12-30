@@ -329,7 +329,7 @@
             { "topic": "Erdkunde", "question": "Welches ist das kleinste Land der Welt?", "answer": "Vatikanstadt", "wrong": ["Monaco", "San Marino"] },
             { "topic": "Tiere", "question": "Welcher Vogel kann seinen Kopf fast ganz herumdrehen?", "answer": "Eule", "wrong": ["Papagei", "Storch"] },
             { "topic": "Musik", "question": "Womit ist der Bogen einer Geige traditionell bespannt?", "answer": "Mit Pferdehaar", "wrong": ["Mit Seide", "Mit Schafdarm"] },
-            { "topic": "Kunst", "question": "Aus welchem Land kam Edvard Munch, der Maler von „Der Schrei“?", "answer": "Norwegen", "wrong": ["Dänemark", "Niederlande"] },
+            { "topic": "Kunst", "question": "Aus welchem Land kam der Maler Edvard Munch?", "answer": "Norwegen", "wrong": ["Dänemark", "Niederlande"] },
             { "topic": "Film", "question": "Wofür bekam Stanley Kubrick seinen einzigen Oscar?", "answer": "Für Spezialeffekte", "wrong": ["Für die beste Regie", "Für das beste Drehbuch"] }
         ],
         "playersNeeded": 1,
