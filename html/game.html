@@ -14,6 +14,9 @@
     <header class="game-header">
         <h1 class="mb-0 me-auto"><svg class="wordmark" viewBox="0 -800 4048 1000" role="img" aria-label="Seccolo"><use href="../img/schriftzug.svg#wordmark"/></svg></h1>
         <button id="playersButton" type="button" class="btn btn-quiet" aria-label="Spieler ändern" data-bs-toggle="modal" data-bs-target="#playersModal" disabled>Spieler</button>
+        <button id="handoverButton" type="button" class="btn btn-quiet btn-icon" aria-label="Auf anderes Handy übertragen" data-bs-toggle="modal" data-bs-target="#handoverModal" disabled>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13 13h3v3h-3zM18 13h3v3h-3zM15.5 16h3v3h-3zM13 18.5h2.5V21H13zM18.5 18.5H21V21h-2.5z" fill="currentColor"/></svg>
+        </button>
         <a id="quitButton" href="../index.html" class="btn btn-quiet">Beenden</a>
     </header>
 
@@ -51,6 +54,20 @@
                 </div>
                 <div class="modal-footer">
                     <button type="button" class="btn btn-primary w-100" data-bs-dismiss="modal">Weiterspielen</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="handoverModal" class="modal fade" tabindex="-1" aria-labelledby="handoverModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="handoverModalTitle" class="modal-title fs-5">Auf anderes Handy übertragen</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Schließen"></button>
+                </div>
+                <div id="handoverContent" class="modal-body text-center">
+                    <!-- QR-Code und Link ergänzt js/handover.js beim Öffnen -->
                 </div>
             </div>
         </div>
