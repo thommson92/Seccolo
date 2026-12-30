@@ -31,7 +31,7 @@
             { "topic": "Serien", "question": "In welchem Land spielt die Serie „Squid Game“?", "answer": "Südkorea", "wrong": ["Japan", "Thailand"] },
             { "topic": "Spiel und Sport", "question": "Wie hieß der WM-Ball von 2010, über den viele Torhüter schimpften?", "answer": "Jabulani", "wrong": ["Brazuca", "Teamgeist"] },
             { "topic": "Film", "question": "Was fehlt Gromit, dem Hund aus „Wallace & Gromit“, im Gesicht?", "answer": "Der Mund", "wrong": ["Die Nase", "Die Augenbrauen"] },
-            { "topic": "Erdkunde", "question": "Welches Land hat keine offizielle Hauptstadt?", "answer": "Nauru", "wrong": ["Tuvalu", "Monaco"] }
+            { "topic": "Erdkunde", "question": "Welches Land hat keine offizielle Hauptstadt?", "answer": "Nauru", "wrong": ["Tuvalu", "Malta"] }
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -54,7 +54,7 @@
     {
         "questions": [
             { "topic": "Essen und Trinken", "question": "Was ist die Hauptzutat von Marzipan?", "answer": "Mandeln", "wrong": ["Haselnüsse", "Cashewkerne"] },
-            { "topic": "Musik", "question": "Welcher Komponist war am Ende seines Lebens taub?", "answer": "Beethoven", "wrong": ["Mozart", "Bach"] },
+            { "topic": "Musik", "question": "Welcher Sänger machte den Moonwalk weltberühmt?", "answer": "Michael Jackson", "wrong": ["Prince", "Elvis Presley"] },
             { "topic": "Erdkunde", "question": "Welche ist die größte Insel im Mittelmeer?", "answer": "Sizilien", "wrong": ["Sardinien", "Zypern"] },
             { "topic": "Kunst", "question": "In welcher Stadt ist Leonardo da Vincis „Abendmahl“ zu sehen?", "answer": "Mailand", "wrong": ["Florenz", "Rom"] },
             { "topic": "Märchen und Sagen", "question": "Womit wird der nordische Gott Baldur getötet?", "answer": "Mit einem Mistelzweig", "wrong": ["Mit einem Eiszapfen", "Mit einem Feuerstein"] }
@@ -327,9 +327,9 @@
     {
         "questions": [
             { "topic": "Erdkunde", "question": "Welches ist das kleinste Land der Welt?", "answer": "Vatikanstadt", "wrong": ["Monaco", "San Marino"] },
-            { "topic": "Essen und Trinken", "question": "Aus welcher Stadt kommen die Printen?", "answer": "Aachen", "wrong": ["Nürnberg", "Dresden"] },
+            { "topic": "Tiere", "question": "Welcher Vogel kann seinen Kopf fast ganz herumdrehen?", "answer": "Eule", "wrong": ["Papagei", "Storch"] },
             { "topic": "Musik", "question": "Womit ist der Bogen einer Geige traditionell bespannt?", "answer": "Mit Pferdehaar", "wrong": ["Mit Seide", "Mit Schafdarm"] },
-            { "topic": "Spiel und Sport", "question": "Wie schwer ist ein Curlingstein ungefähr?", "answer": "20 Kilo", "wrong": ["8 Kilo", "35 Kilo"] },
+            { "topic": "Kunst", "question": "Aus welchem Land kam Edvard Munch, der Maler von „Der Schrei“?", "answer": "Norwegen", "wrong": ["Dänemark", "Niederlande"] },
             { "topic": "Film", "question": "Wofür bekam Stanley Kubrick seinen einzigen Oscar?", "answer": "Für Spezialeffekte", "wrong": ["Für die beste Regie", "Für das beste Drehbuch"] }
         ],
         "playersNeeded": 1,
@@ -340,7 +340,7 @@
     {
         "questions": [
             { "topic": "Geschichte", "question": "Wie heißen die Schriftzeichen der alten Ägypter?", "answer": "Hieroglyphen", "wrong": ["Runen", "Keilschrift"] },
-            { "topic": "Bauwerke", "question": "Welche Dresdner Kirche wurde nach dem Krieg erst 2005 wieder geweiht?", "answer": "Frauenkirche", "wrong": ["Kreuzkirche", "Hofkirche"] },
+            { "topic": "Bücher", "question": "In welcher Stadt spielt „Romeo und Julia“?", "answer": "Verona", "wrong": ["Venedig", "Rom"] },
             { "topic": "Wissenschaft", "question": "Welches Tier klebte 1947 als erster echter „Bug“ in einem Computer?", "answer": "Motte", "wrong": ["Kakerlake", "Spinne"] },
             { "topic": "Märchen und Sagen", "question": "Wer verwandelt die Gefährten von Odysseus in Schweine?", "answer": "Kirke", "wrong": ["Medusa", "Kalypso"] },
             { "topic": "Serien", "question": "Aus welchem Stoff wurde der erste Kermit genäht?", "answer": "Aus einem alten Mantel", "wrong": ["Aus einem Vorhang", "Aus einem Badeanzug"] }
@@ -352,7 +352,7 @@
     },
     {
         "questions": [
-            { "topic": "Tiere", "question": "Was fressen Koalas fast ausschließlich?", "answer": "Eukalyptusblätter", "wrong": ["Bambus", "Gras"] },
+            { "topic": "Tiere", "question": "Welches Tier hat den längsten Hals?", "answer": "Giraffe", "wrong": ["Kamel", "Schwan"] },
             { "topic": "Erdkunde", "question": "Welches Land ist komplett von Südafrika umschlossen?", "answer": "Lesotho", "wrong": ["Simbabwe", "Botswana"] },
             { "topic": "Bücher", "question": "Welche Tiere übernehmen in „Farm der Tiere“ die Macht?", "answer": "Die Schweine", "wrong": ["Die Pferde", "Die Hunde"] },
             { "topic": "Märchen und Sagen", "question": "Wie viele Beine hat Odins Pferd Sleipnir?", "answer": "8", "wrong": ["6", "12"] },
@@ -368,7 +368,7 @@
             { "topic": "Musik", "question": "Wer sang „99 Luftballons“?", "answer": "Nena", "wrong": ["Nicole", "Helene Fischer"] },
             { "topic": "Geschichte", "question": "In welcher Stadt starb Prinzessin Diana?", "answer": "Paris", "wrong": ["London", "Monaco"] },
             { "topic": "Bücher", "question": "Wie heißt das Reich in „Die unendliche Geschichte“?", "answer": "Phantásien", "wrong": ["Nimmerland", "Narnia"] },
-            { "topic": "Essen und Trinken", "question": "Was bezeichnete das asiatische Wort, von dem „Ketchup“ wohl abstammt?", "answer": "Eine Fischsoße", "wrong": ["Einen Traubensirup", "Ein Zwiebelmus"] },
+            { "topic": "Serien", "question": "Woraus bestand das blaue Crystal Meth am Set von „Breaking Bad“?", "answer": "Zucker", "wrong": ["Glas", "Salz"] },
             { "topic": "Kunst", "question": "Wer malte „Der Garten der Lüste“ voller bizarrer Wesen?", "answer": "Hieronymus Bosch", "wrong": ["Pieter Bruegel der Ältere", "Albrecht Dürer"] }
         ],
         "playersNeeded": 1,
@@ -381,7 +381,7 @@
             { "topic": "Bräuche", "question": "Welches Tier aus Marzipan soll an Silvester Glück bringen?", "answer": "Schwein", "wrong": ["Hase", "Eule"] },
             { "topic": "Geschichte", "question": "Wie hieß das Raumfahrtprogramm, das Menschen auf den Mond brachte?", "answer": "Apollo", "wrong": ["Sojus", "Challenger"] },
             { "topic": "Märchen und Sagen", "question": "Was blieb in der Büchse der Pandora zurück?", "answer": "Die Hoffnung", "wrong": ["Die Liebe", "Die Angst"] },
-            { "topic": "Spiel und Sport", "question": "Woher hat die Frisbeescheibe ihren Namen?", "answer": "Von einer Bäckerei", "wrong": ["Von ihrem Erfinder", "Von einem Strand"] },
+            { "topic": "Wissenschaft", "question": "Welche Säure greift sogar Glas an?", "answer": "Flusssäure", "wrong": ["Salzsäure", "Schwefelsäure"] },
             { "topic": "Kunst", "question": "Welcher Maler musste aus Rom fliehen, weil er einen Mann getötet hatte?", "answer": "Caravaggio", "wrong": ["Raffael", "Tizian"] }
         ],
         "playersNeeded": 1,
@@ -391,7 +391,7 @@
     },
     {
         "questions": [
-            { "topic": "Tiere", "question": "Welches Landtier läuft am schnellsten?", "answer": "Gepard", "wrong": ["Löwe", "Pferd"] },
+            { "topic": "Tiere", "question": "Welcher Vogel kann nicht fliegen, aber sehr schnell laufen?", "answer": "Strauß", "wrong": ["Storch", "Papagei"] },
             { "topic": "Wissenschaft", "question": "Wie heißt die Schrift aus Punkten, die Blinde ertasten können?", "answer": "Brailleschrift", "wrong": ["Morseschrift", "Keilschrift"] },
             { "topic": "Märchen und Sagen", "question": "Welcher Kobold spukt der Sage nach auf Schiffen?", "answer": "Klabautermann", "wrong": ["Rübezahl", "Rumpelstilzchen"] },
             { "topic": "Film", "question": "Womit machen Geräuschemacher beim Film Knochenbrüche nach?", "answer": "Mit Sellerie", "wrong": ["Mit Knäckebrot", "Mit Bleistiften"] },
@@ -420,7 +420,7 @@
             { "topic": "Erdkunde", "question": "Welcher Fluss fließt durch Paris?", "answer": "Seine", "wrong": ["Themse", "Donau"] },
             { "topic": "Märchen und Sagen", "question": "Wer verwandelt in der griechischen Sage jeden zu Stein, der sie ansieht?", "answer": "Medusa", "wrong": ["Aphrodite", "Helena"] },
             { "topic": "Film", "question": "Welche Farbe sticht im schwarz-weißen Film „Schindlers Liste“ heraus?", "answer": "Rot", "wrong": ["Blau", "Gelb"] },
-            { "topic": "Bauwerke", "question": "Was war das Londoner Museum Tate Modern früher?", "answer": "Ein Kraftwerk", "wrong": ["Ein Bahnhof", "Eine Brauerei"] },
+            { "topic": "Kunst", "question": "Wer malte „Der Kuss“ mit viel Blattgold?", "answer": "Gustav Klimt", "wrong": ["Salvador Dalí", "Edvard Munch"] },
             { "topic": "Musik", "question": "Welches Lied spielten zwei Astronauten 1965 im Weltall mit Mundharmonika und Glöckchen?", "answer": "„Jingle Bells“", "wrong": ["„Happy Birthday“", "„Yesterday“"] }
         ],
         "playersNeeded": 1,
@@ -471,7 +471,7 @@
         "questions": [
             { "topic": "Erdkunde", "question": "Welcher Kontinent ist fast komplett von Eis bedeckt?", "answer": "Antarktis", "wrong": ["Asien", "Nordamerika"] },
             { "topic": "Film", "question": "Wer spielt den kleinen Kevin in „Kevin – Allein zu Haus“?", "answer": "Macaulay Culkin", "wrong": ["Elijah Wood", "Daniel Radcliffe"] },
-            { "topic": "Wissenschaft", "question": "Welche Säure greift sogar Glas an?", "answer": "Flusssäure", "wrong": ["Salzsäure", "Schwefelsäure"] },
+            { "topic": "Musik", "question": "Welche Sängerin nennt man „Queen of Soul“?", "answer": "Aretha Franklin", "wrong": ["Whitney Houston", "Tina Turner"] },
             { "topic": "Serien", "question": "Wofür stehen die Buchstaben ALF beim Außerirdischen aus der Fernsehserie?", "answer": "Alien Life Form", "wrong": ["Alien Landed Friend", "Another Little Friend"] },
             { "topic": "Essen und Trinken", "question": "Nach wem ist das Dessert „Pavlova“ benannt?", "answer": "Nach einer Balletttänzerin", "wrong": ["Nach einer Zarin", "Nach einer Opernsängerin"] }
         ],
@@ -483,7 +483,7 @@
     {
         "questions": [
             { "topic": "Wissenschaft", "question": "Was ist die Sonne?", "answer": "Ein Stern", "wrong": ["Ein Planet", "Ein Komet"] },
-            { "topic": "Kunst", "question": "Welcher Maler schnitt sich ein Ohr ab?", "answer": "Vincent van Gogh", "wrong": ["Pablo Picasso", "Claude Monet"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele Karten hat ein Skatblatt?", "answer": "32", "wrong": ["52", "36"] },
             { "topic": "Internet", "question": "Wofür steht die Abkürzung USB?", "answer": "Universal Serial Bus", "wrong": ["United System Board", "Ultra Speed Base"] },
             { "topic": "Serien", "question": "Was hatten die Hunde gemeinsam, die im Film und Fernsehen die Hündin Lassie spielten?", "answer": "Sie waren Rüden", "wrong": ["Sie waren taub", "Sie waren Geschwister"] },
             { "topic": "Bauwerke", "question": "Welche Göttin lenkt den Wagen auf dem Brandenburger Tor?", "answer": "Victoria", "wrong": ["Athene", "Diana"] }
@@ -496,7 +496,7 @@
     {
         "questions": [
             { "topic": "Internet", "question": "Was macht man mit dem Programm Photoshop?", "answer": "Bilder bearbeiten", "wrong": ["Musik mischen", "Rechnungen schreiben"] },
-            { "topic": "Spiel und Sport", "question": "Wie viele Spieler hat ein Volleyballteam in der Halle auf dem Feld?", "answer": "6", "wrong": ["5", "7"] },
+            { "topic": "Kunst", "question": "Welche berühmte Statue schuf Michelangelo?", "answer": "David", "wrong": ["Der Denker", "Venus von Milo"] },
             { "topic": "Essen und Trinken", "question": "Welches Getränk geht auf ein Stärkungsmittel aus Thailand zurück?", "answer": "Red Bull", "wrong": ["Fanta", "Tonic Water"] },
             { "topic": "Geschichte", "question": "Womit hielten die Inka Zahlen fest?", "answer": "Mit Knoten in Schnüren", "wrong": ["Mit Kerben in Knochen", "Mit Farben auf Muscheln"] },
             { "topic": "Erdkunde", "question": "In welchem Land ist der französische Präsident nebenbei auch Fürst?", "answer": "Andorra", "wrong": ["Monaco", "Liechtenstein"] }
@@ -521,7 +521,7 @@
     },
     {
         "questions": [
-            { "topic": "Kunst", "question": "Mit welchen Blumen in einer Vase wurde Vincent van Gogh berühmt?", "answer": "Sonnenblumen", "wrong": ["Tulpen", "Gänseblümchen"] },
+            { "topic": "Märchen und Sagen", "question": "Womit lockt der Rattenfänger von Hameln die Ratten aus der Stadt?", "answer": "Mit einer Flöte", "wrong": ["Mit einer Trommel", "Mit einer Spur aus Käse"] },
             { "topic": "Bräuche", "question": "Was tragen Mädchen in Schweden am Luciatag auf dem Kopf?", "answer": "Einen Kranz mit Kerzen", "wrong": ["Eine Krone aus Stroh", "Ein Rentiergeweih"] },
             { "topic": "Erdkunde", "question": "Welches Land ist das einzige Großherzogtum der Welt?", "answer": "Luxemburg", "wrong": ["Monaco", "Liechtenstein"] },
             { "topic": "Bücher", "question": "Wie heißt die erfundene Freundin, an die Anne Frank ihr Tagebuch schrieb?", "answer": "Kitty", "wrong": ["Margot", "Emma"] },
@@ -534,9 +534,9 @@
     },
     {
         "questions": [
-            { "topic": "Bauwerke", "question": "In welcher Stadt steht das Kolosseum?", "answer": "Rom", "wrong": ["Athen", "Neapel"] },
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht Big Ben?", "answer": "London", "wrong": ["Dublin", "Edinburgh"] },
             { "topic": "Märchen und Sagen", "question": "Was brachte Prometheus den Menschen?", "answer": "Das Feuer", "wrong": ["Das Rad", "Die Schrift"] },
-            { "topic": "Kunst", "question": "Aus welchem Land kam Edvard Munch, der Maler von „Der Schrei“?", "answer": "Norwegen", "wrong": ["Dänemark", "Niederlande"] },
+            { "topic": "Essen und Trinken", "question": "Aus welcher Stadt kommen die Printen?", "answer": "Aachen", "wrong": ["Nürnberg", "Dresden"] },
             { "topic": "Internet", "question": "Woher kommt der Begriff „Spam“ für lästige E-Mails?", "answer": "Aus einem Sketch von Monty Python", "wrong": ["Aus einem Song der Beatles", "Aus einer Folge der „Simpsons“"] },
             { "topic": "Musik", "question": "Welchen Beruf hatte der Komponist Antonio Vivaldi außerdem?", "answer": "Priester", "wrong": ["Arzt", "Anwalt"] }
         ],
@@ -575,7 +575,7 @@
         "questions": [
             { "topic": "Märchen und Sagen", "question": "Welches Tier gehört nicht zu den Bremer Stadtmusikanten?", "answer": "Das Pferd", "wrong": ["Der Hahn", "Die Katze"] },
             { "topic": "Bücher", "question": "Wie heißt der Geizhals in der Weihnachtsgeschichte von Charles Dickens?", "answer": "Ebenezer Scrooge", "wrong": ["Oliver Twist", "David Copperfield"] },
-            { "topic": "Serien", "question": "Woraus bestand das blaue Crystal Meth am Set von „Breaking Bad“?", "answer": "Zucker", "wrong": ["Glas", "Salz"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele Spieler hat ein Volleyballteam in der Halle auf dem Feld?", "answer": "6", "wrong": ["5", "7"] },
             { "topic": "Musik", "question": "Auf wie viel Hertz ist der Kammerton a heute festgelegt?", "answer": "440", "wrong": ["400", "480"] },
             { "topic": "Geschichte", "question": "Welcher Präsident trat an Silvester 1999 überraschend zurück?", "answer": "Boris Jelzin", "wrong": ["Bill Clinton", "Nelson Mandela"] }
         ],
@@ -601,7 +601,7 @@
         "questions": [
             { "topic": "Essen und Trinken", "question": "Was sind Rosinen eigentlich?", "answer": "Getrocknete Weintrauben", "wrong": ["Getrocknete Pflaumen", "Getrocknete Kirschen"] },
             { "topic": "Musik", "question": "Welche Band zeigte auf einem Albumcover ein nacktes Baby unter Wasser?", "answer": "Nirvana", "wrong": ["Metallica", "Green Day"] },
-            { "topic": "Kunst", "question": "Wer malte „Der Kuss“ mit viel Blattgold?", "answer": "Gustav Klimt", "wrong": ["Salvador Dalí", "Edvard Munch"] },
+            { "topic": "Bauwerke", "question": "Welche Dresdner Kirche wurde nach dem Krieg erst 2005 wieder geweiht?", "answer": "Frauenkirche", "wrong": ["Kreuzkirche", "Hofkirche"] },
             { "topic": "Erdkunde", "question": "In welchem Land stehen mehr Pyramiden als in Ägypten?", "answer": "Sudan", "wrong": ["Libyen", "Irak"] },
             { "topic": "Tiere", "question": "Welches dieser Tiere hat das größte Erbgut?", "answer": "Lungenfisch", "wrong": ["Blauwal", "Elefant"] }
         ],
@@ -626,7 +626,7 @@
     {
         "questions": [
             { "topic": "Spiel und Sport", "question": "Welche Schachfigur darf über andere hinwegspringen?", "answer": "Springer", "wrong": ["Läufer", "Turm"] },
-            { "topic": "Musik", "question": "Mit welchem Lied gewann ABBA 1974 den Eurovision Song Contest?", "answer": "„Waterloo“", "wrong": ["„Mamma Mia“", "„Dancing Queen“"] },
+            { "topic": "Erdkunde", "question": "In welcher Stadt sitzt die Statue der Kleinen Meerjungfrau?", "answer": "Kopenhagen", "wrong": ["Stockholm", "Oslo"] },
             { "topic": "Geschichte", "question": "Worin wohnte der Philosoph Diogenes der Legende nach?", "answer": "In einem Fass", "wrong": ["In einer Höhle", "In einem Boot"] },
             { "topic": "Wissenschaft", "question": "Welcher Planet würde theoretisch auf Wasser schwimmen?", "answer": "Saturn", "wrong": ["Mars", "Neptun"] },
             { "topic": "Bräuche", "question": "Was verstecken manche Norweger an Heiligabend vor bösen Geistern?", "answer": "Ihre Besen", "wrong": ["Ihre Schuhe", "Ihre Schlüssel"] }
