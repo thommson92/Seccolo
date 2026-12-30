@@ -292,6 +292,16 @@ test('ab 3 Spielern kommen Dreieraufgaben und Abstimmungen in die laufende Runde
         assert.equal(countCategory(adapted, 'vote'), Math.min(1, countCategory(upcoming, 'doublePlayerActivity')));
     }));
 
+test('sinkt die Zahl auf 2, darf Zocken ein zweites Mal vorkommen, Promillionär nicht', () => {
+    const adapt = category => {
+        const available = cards.filter(card => [category, 'quizWerLuegt'].includes(card.category));
+        const round = [category, 'quizWerLuegt'].map(wanted => available.find(card => card.category === wanted));
+        return adaptRound(round, 0, available, { playerCount: 2 }).map(card => card.category);
+    };
+    assert.deepEqual(adapt('quizZocken'), ['quizZocken', 'quizZocken']);
+    assert.equal(adapt('quizPromillionaer').filter(category => category === 'quizPromillionaer').length, 1);
+});
+
 test('sinkt die Zahl auf 2, kommen keine Spiele mehr, die eine dritte Person brauchen', () =>
     forManyChanges(3, 2, ({ nextIndex, adapted }) => {
         const upcoming = adapted.slice(nextIndex);

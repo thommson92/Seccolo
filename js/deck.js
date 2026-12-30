@@ -26,7 +26,9 @@ export const PHONE_CATEGORIES = [
 // Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
 // die mit der Zahl der Schlücke schwerer werden.
 const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken']];
-const areRivals = (a, b) => RIVALS.some(pair => pair.includes(a) && pair.includes(b));
+// Kommt auch beim Anpassen an eine neue Spielerzahl kein zweites Mal in eine Runde
+const ONCE_PER_ROUND = ['bombe', 'imposter', 'quizPromillionaer'];
+const areRivals = (a, b) => a !== b && RIVALS.some(pair => pair.includes(a) && pair.includes(b));
 
 // Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
 const FOLLOW_UPS = { drinkRules: 'drinkRuleFinished', geheimauftrag: 'geheimauftragEnde' };
@@ -382,7 +384,8 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     function replaceGame(index, games) {
         const others = adapted.filter((_, i) => i !== index).map(card => card.category);
         const hasRival = category => others.some(other => areRivals(category, other));
-        const allowed = games.filter(category => !hasRival(category));
+        const isUsedUp = category => ONCE_PER_ROUND.includes(category) && others.includes(category);
+        const allowed = games.filter(category => !hasRival(category) && !isUsedUp(category));
         const unused = allowed.filter(category => !others.includes(category));
         const fitting = allCards.filter(fits);
         const [category] = [...drawGames(unused, fitting, 1), ...drawGames(allowed, fitting, 1)];
