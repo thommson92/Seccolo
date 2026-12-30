@@ -316,6 +316,21 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     return addFollowUps(ordered, drawnCards.filter(isFixed));
 }
 
+// Eine Karte kann in einer Runde auch in anderer Form vorkommen: als Bombe oder als Ende einer Trinkregel oder eines
+// Geheimauftrags. Zusammen mit ihrer ID beschreibt die Form eine Karte vollständig, siehe js/transfer.js.
+export function formOf({ category }) {
+    if (category === 'bombe') return 'bomb';
+    return Object.values(FOLLOW_UPS).includes(category) ? 'end' : 'normal';
+}
+
+export function toForm(card, form) {
+    if (form === 'bomb') return { ...card, category: 'bombe' };
+    if (form === 'normal') return card;
+    const end = { ...card, category: FOLLOW_UPS[card.category] };
+    if (card.text) end.text = [card.text[1]];
+    return end;
+}
+
 // Streut Trinkregel oder Geheimauftrag ein, nie an erster Stelle, und einige Karten später das Ende dazu
 function addFollowUps(cards, starts) {
     const lastPosition = cards.length - FOLLOW_UP_DISTANCE;
@@ -324,10 +339,8 @@ function addFollowUps(cards, starts) {
     const round = [...cards];
     for (const start of starts) {
         const position = 1 + Math.floor(Math.random() * lastPosition);
-        const end = { ...start, category: FOLLOW_UPS[start.category] };
-        if (start.text) end.text = [start.text[1]];
         round.splice(position, 0, start);
-        round.splice(position + FOLLOW_UP_DISTANCE, 0, end);
+        round.splice(position + FOLLOW_UP_DISTANCE, 0, toForm(start, 'end'));
     }
     return round;
 }

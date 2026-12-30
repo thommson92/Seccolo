@@ -110,11 +110,13 @@ Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der
 
 ## Auf einem anderen Handy weiterspielen
 
-Kein Browser kann den Speicher eines anderen lesen. Am Ende einer gemischten Runde zeigt `showHandover()` in `js/handover.js` deshalb einen QR-Code und denselben Link zum Kopieren oder Teilen. Bei einzelnen Spielen gibt es ihn nicht, weil sie kein Ende haben. Er führt zur Startseite, dort liest `receiveHandover()` ihn aus, ergänzt den eigenen Spielstand und startet sofort eine Runde.
+Kein Browser kann den Speicher eines anderen lesen. Das QR-Symbol in der Kopfzeile öffnet deshalb einen Dialog mit einem QR-Code und demselben Link zum Kopieren oder Teilen (`openHandover()` in `js/game.js`, `showHandover()` in `js/handover.js`). Er führt zur Startseite, dort liest `receiveHandover()` ihn aus, ergänzt den eigenen Spielstand und startet das Spiel. Während eines laufenden Spiels mit eigenem Ablauf und beim Zurückblättern ist das Symbol ausgeblendet.
+
+- **Angefangene Runde:** Die kommenden Karten gehen in ihrer Reihenfolge mit, dazu wer wie oft genannt wurde und wer in einer laufenden Trinkregel oder einem Geheimauftrag steht. Die sichtbare Karte spielt die Gruppe auf dem alten Handy zu Ende. Ein Spiel mit eigenem Ablauf, das noch niemand begonnen hat, geht dagegen mit denselben Personen mit. Die Startseite legt den Rest der Runde in `sessionStorage` unter `startedRound` ab, `js/game.js` verbraucht ihn beim Start. Ist keine Karte mehr übrig, beginnt eine neue Runde.
 
 - **Inhalt:** Namen in Sitzreihenfolge, die übrigen Angaben aus dem Link zum Spiel (zum Beispiel `mode=tisch`), `playedIds`, `usedOptions` und `playerHistory`. Neue Angaben im Link zum Spiel werden ohne Änderung mitgenommen.
 - **Datenschutz:** Der Code steht hinter dem `#`, der Browser schickt ihn beim Öffnen nicht an den Server. Wer den Link hat, kann die Namen lesen.
-- **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten. Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen.
+- **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten. Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen, dazu bis zu 100 für eine angefangene Runde.
 - **Verschiedene Kartenstände:** Ein Fingerabdruck der Karten steht im Code. Passt er nicht, weil gerade etwas veröffentlicht wurde, kommen nur Namen und Angaben an, und die Startseite weist darauf hin.
 - **Fehler:** Eine Prüfsumme erkennt abgeschnittene oder veränderte Links. Wer den Aufbau des Codes ändert, erhöht `FORMAT`.
 
@@ -138,5 +140,5 @@ Der Knopf „Spieler“ in der Kopfzeile öffnet den Dialog „Spieler ändern�
 Stand 29.12.2026.
 
 - **Der QR-Code öffnet den normalen Browser,** auch wenn Seccolo auf dem Home-Bildschirm liegt. Beide haben getrennte Speicher.
-- **Den QR-Code gibt es nur am Ende einer Runde,** nicht nach „Beenden“ mittendrin.
+- **Das alte Handy erfährt nichts vom Wechsel.** Spielt dort jemand weiter, laufen beide Runden getrennt.
 - **Textkarten mit Zeitangabe haben keinen Timer.** Die Gruppe muss selbst stoppen.

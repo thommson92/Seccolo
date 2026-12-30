@@ -9,7 +9,7 @@ import { adaptGameRound, drawGameCards, readGame } from './games.js';
 import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { addButton, addThumbs, showText } from './view.js';
+import { addParagraph, addThumbs, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -27,6 +27,7 @@ const activityContainer = document.getElementById('activityContainer');
 const nextButton = document.getElementById('nextButton');
 const previousButton = document.getElementById('previousButton');
 const playersButton = document.getElementById('playersButton');
+const handoverButton = document.getElementById('handoverButton');
 
 // Falls keine Spieler verfügbar, breche sofort ab
 if (players.length === 0) {
@@ -46,6 +47,7 @@ function countPlayers(card, drawn) {
 
 // Lost Spieler für die sichtbare Karte aus
 function drawPlayers() {
+    if (receivedPlayers) return receivedPlayers; // Schon auf dem anderen Handy ausgelost und mitgezählt
     const upcomingCards = round.slice(visibleIndex());
     const drawn = drawPlayersFor(upcomingCards, players, mentions, session.playerHistory.load());
     countPlayers(upcomingCards[0], drawn);
@@ -72,6 +74,7 @@ let finished = false;
 let shownText = null; // Vorlage der sichtbaren Karte, null bei Spielen mit eigenem Ablauf, am Ende einer Trinkregel und am Spielende
 let missionPlayer = null; // Wer den Geheimauftrag dieser Runde hat
 let rulePlayers = []; // Wer in der Trinkregel dieser Runde steht, wird an ihrem Ende noch einmal genannt
+let receivedPlayers = null; // Wer im ersten Spiel steht, wenn die Runde von einem anderen Handy kommt
 let minigame = null; // Spiel mit eigenem Ablauf: 'ready' bis zum ersten Tippen, dann 'running', danach null
 
 // Zurückblättern: schon gezeigte Karten in ihrem letzten Zustand
@@ -105,6 +108,7 @@ function updateControls() {
     previousButton.classList.toggle('invisible', !lookingBack && minigame === 'running');
     previousButton.disabled = lookingBack ? pastIndex === 0 : pastCards.length === 0;
     playersButton.classList.toggle('d-none', lookingBack || minigame !== null);
+    handoverButton.classList.toggle('d-none', lookingBack || minigame === 'running');
 }
 
 function setMinigame(state) {
@@ -179,7 +183,6 @@ function applyPlayerChange() {
         : adaptRound(round, nextIndex, allCards, settings);
     history.replaceState(null, '', gameUrl());
     rememberGroup();
-    if (finished) showEnd(); // Ein sichtbarer QR-Code enthielte noch die alten Namen
 }
 
 export function addPlayer(name) {
@@ -225,7 +228,7 @@ function showEnd() {
     finished = true;
     shownText = null;
     showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
-    addButton(activityContainer, 'Auf anderem Handy weiterspielen', () => showHandover(activityContainer, players, allCards));
+    addParagraph(activityContainer, 'Anderes Handy dran? Tippt oben auf das QR-Symbol.', 'mt-3 mb-0');
     updateControls();
 }
 
@@ -243,6 +246,7 @@ function showMinigame(card) {
     const isMissionEnd = card.category === 'geheimauftragEnde';
     const drawn = isMissionEnd ? [missionPlayer] : drawPlayers();
     if (card.category === 'geheimauftrag') [missionPlayer] = drawn;
+    cardPlayers = drawn;
 
     const shownCard = card.itemsShown ? { ...card, items: drawItems(card) } : card;
     startMinigame(activityContainer, shownCard, { drawn, players }, () => setMinigame(null));
@@ -305,6 +309,38 @@ function showNextCard() {
     updateControls();
 }
 
+// Dialog mit dem QR-Code. Ein Spiel, das noch niemand begonnen hat, geht mit auf das andere Handy,
+// jede andere sichtbare Karte spielt die Gruppe hier zu Ende.
+function openHandover() {
+    const isReady = minigame === 'ready';
+    const cards = round.slice(isReady ? currentIndex - 1 : currentIndex + currentStep);
+    let hint = 'Spielt diese Karte noch hier zu Ende. Das andere Handy macht mit der nächsten weiter.';
+    if (isReady) hint = 'Das andere Handy macht mit genau diesem Spiel weiter.';
+    if (cards.length === 0 && !game) hint = 'Das andere Handy startet eine neue Runde mit euch und lässt weg, was schon dran war.';
+
+    showHandover(document.getElementById('handoverContent'), {
+        players,
+        cards: allCards,
+        hint,
+        round: cards.length === 0 ? null : {
+            cards,
+            mentions: players.map(player => mentions.get(player)),
+            rulePlayers,
+            missionPlayers: missionPlayer === null ? null : [missionPlayer],
+            nextPlayers: isReady ? cardPlayers : null
+        }
+    });
+}
+
+// Setzt eine Runde fort, die auf einem anderen Handy begonnen hat
+function continueRound(received) {
+    round = received.cards;
+    players.forEach((player, i) => mentions.set(player, received.mentions[i]));
+    rulePlayers = received.rulePlayers || [];
+    missionPlayer = received.missionPlayers?.[0] ?? null;
+    receivedPlayers = received.nextPlayers;
+}
+
 function startNextRound() {
     window.location.href = gameUrl();
 }
@@ -324,11 +360,19 @@ async function startGame() {
     }
 
     const settings = { playerCount: players.length, tableMode, playedIds };
-    round = game ? drawGameCards(allCards, game, settings) : createRound(allCards, settings);
+    const started = session.startedRound.load();
+    session.startedRound.clear();
+    if (started?.link === String(new URLSearchParams(window.location.search))) {
+        continueRound(started.round);
+    } else {
+        round = game ? drawGameCards(allCards, game, settings) : createRound(allCards, settings);
+    }
     nextButton.addEventListener('click', goForward);
     previousButton.addEventListener('click', goBack);
     playersButton.disabled = false;
+    handoverButton.disabled = false;
     showNextCard();
+    receivedPlayers = null;
 }
 
 // Ab dem ersten Tippen in einem Spiel laufen Zeiten und Geheimnisse, dann gibt es kein Zurückblättern mehr.
@@ -337,6 +381,7 @@ activityContainer.addEventListener('click', event => {
     if (minigame === 'ready' && event.target.closest('button')) setMinigame('running');
 }, true);
 
+document.getElementById('handoverModal').addEventListener('show.bs.modal', openHandover);
 keepScreenOn();
 rememberGroup();
 startGame();

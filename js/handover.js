@@ -1,11 +1,11 @@
-// Auf einem anderen Handy oder in einem anderen Browser weiterspielen: Am Ende einer Runde zeigt das Handy einen
-// QR-Code mit einem Link zur Startseite. Dort übernimmt receiveHandover() Namen und Spielstand.
+// Auf einem anderen Handy oder in einem anderen Browser weiterspielen: Der Dialog hinter dem QR-Symbol zeigt einen
+// QR-Code mit einem Link zur Startseite. Dort übernimmt receiveHandover() Namen, Spielstand und die angefangene Runde.
 // Der Stand steht hinter dem # und wird deshalb beim Öffnen nicht an den Server geschickt.
 
 import qrcode from '../vendor/qrcode/qrcode.mjs';
 import * as session from './session.js';
 import { createCode, readCode } from './transfer.js';
-import { addParagraph, showText } from './view.js';
+import { addParagraph } from './view.js';
 
 const SVG_NAMESPACE = 'http://www.w3.org/2000/svg';
 const QUIET_ZONE = 4; // So viele Felder Rand braucht ein QR-Code, damit Kameras ihn erkennen
@@ -53,8 +53,8 @@ async function copyLink(button, link) {
     }
 }
 
-// Zeigt QR-Code und Link zum Weiterspielen mit denselben Spielern
-export function showHandover(container, players, cards) {
+// Zeigt QR-Code und Link zum Weiterspielen mit denselben Spielern. round ist der Rest der Runde, siehe js/transfer.js
+export function showHandover(container, { players, cards, round, hint }) {
     const settings = new URLSearchParams(window.location.search);
     [...settings.keys()].filter(key => key.startsWith('player')).forEach(key => settings.delete(key));
 
@@ -63,14 +63,15 @@ export function showHandover(container, players, cards) {
         settings: settings.toString(),
         playedIds: session.playedIds.load(),
         usedOptions: session.usedOptions.load(),
-        playerHistory: session.playerHistory.load()
+        playerHistory: session.playerHistory.load(),
+        round
     }, cards);
     const address = `${new URL('../', window.location.href.split(/[?#]/)[0]).href}#`;
     const link = address + code;
 
-    showText(container, 'Mit der Kamera scannen');
+    container.replaceChildren();
+    addParagraph(container, `Mit der Kamera scannen. ${hint}`, 'mb-0');
     container.appendChild(createQrCode(address, code));
-    addParagraph(container, 'Das andere Handy übernimmt eure Namen und lässt weg, was schon dran war.', 'mt-3 mb-0');
 
     const actions = document.createElement('div');
     actions.className = 'card-action choices';
@@ -85,7 +86,10 @@ export function showHandover(container, players, cards) {
 // Übernimmt auf der Startseite den Stand aus dem Link und startet das Spiel. loading liefert die Karten.
 export async function receiveHandover(loading, message) {
     const code = window.location.hash.slice(1);
-    if (!code) return;
+    if (!code) {
+        session.startedRound.clear(); // Wer ohne Link auf der Startseite ist, beginnt ein neues Spiel
+        return;
+    }
 
     const show = text => {
         message.textContent = text;
@@ -117,7 +121,9 @@ export async function receiveHandover(loading, message) {
     const gameUrl = `./html/game.html?${params}`;
 
     if (received.progress) {
+        const { round } = received.progress;
         session.mergeProgress(received.progress);
+        session.startedRound.save(round && { link: String(params), round });
         window.location.replace(gameUrl);
         return;
     }
