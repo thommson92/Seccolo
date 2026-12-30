@@ -422,16 +422,94 @@ summary.progress-row::after {
     font-weight: bold;
     line-height: 1.2;
 }
+
+/* Münze und Würfel, die Bewegung steht in js/throwing.js */
 .coin {
-    min-height: 1.2em;
+    position: relative;
+    z-index: 1; /* fliegt beim Werfen über den Text */
+    width: 5.5rem;
+    height: 5.5rem;
+    margin: 1.25rem auto 0;
+    perspective: 30rem;
+}
+.coin-disc {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+.coin-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0.35rem solid #a98f4e;
+    border-radius: 50%;
+    background-color: #d6bf80;
+    color: #5f4f26;
     font-size: 3rem;
+    font-weight: bold;
+    line-height: 1;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.coin-tails {
+    transform: rotateX(180deg);
+}
+.coin-result {
+    min-height: 1.2em;
+    font-size: 2.5rem;
     font-weight: bold;
     line-height: 1.2;
 }
 .dice {
-    font-size: 5rem;
-    line-height: 1.2;
+    display: flex;
+    justify-content: center;
+    gap: 2.25rem;
+    padding: 1.75rem 0 1rem;
 }
+/* Solange gewürfelt wird, verrät die Karte das Ergebnis nicht */
+.dice-rolling > :not(.dice) {
+    visibility: hidden;
+}
+.die {
+    --die-size: 5rem;
+    width: var(--die-size);
+    height: var(--die-size);
+    perspective: 30rem;
+}
+.die-cube {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+.die-face {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+    place-items: center;
+    padding: 0.6rem;
+    border: 1px solid #adb5bd;
+    border-radius: 0.6rem;
+    background-color: #e3e7ea;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.die-pip {
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 50%;
+    background-color: #343a40;
+}
+.die-face-1 { transform: translateZ(calc(var(--die-size) / 2)); }
+.die-face-2 { transform: rotateX(90deg) translateZ(calc(var(--die-size) / 2)); }
+.die-face-3 { transform: rotateY(90deg) translateZ(calc(var(--die-size) / 2)); }
+.die-face-4 { transform: rotateY(-90deg) translateZ(calc(var(--die-size) / 2)); }
+.die-face-5 { transform: rotateX(-90deg) translateZ(calc(var(--die-size) / 2)); }
+.die-face-6 { transform: rotateY(180deg) translateZ(calc(var(--die-size) / 2)); }
 .choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));

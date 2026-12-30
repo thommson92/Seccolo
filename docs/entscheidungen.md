@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Würfel und Münze sind gezeichnet und drehen sich bei jedem Wurf gut eine Sekunde lang, das Ergebnis erscheint erst danach | Wunsch von Thomson. Fiel zweimal dasselbe, sah es aus, als wäre gar nicht geworfen worden |
 | 31.12.2026 | Neue Verteilung: Schätzfragen sind eine eigene Kategorie für alle, Abstimmungen gibt es auch zu zweit, eine Tischaufgabe auch ohne Tischmodus. Dafür weniger einfache Trinkkarten und weniger Aufgaben für eine Person und für drei | Entscheidung von Thomson. Jede Kategorie soll für 50 Runden ohne doppelte Karte reichen, auch zu zweit |
 | 31.12.2026 | 80 neue Schätzfragen, von Thomson einzeln ausgewählt. Zahlen, die sich ändern, nennen immer ihren Datenstand | Wunsch von Thomson |
 | 30.12.2026 | Releases haben Versionen als Tag und GitHub-Release, beginnend mit `v1.0.0` für den Stand vom 30.12.2026. Die Nummer steht nur dort, nicht zusätzlich in einer Datei | Wunsch von Thomson. Eine zweite Stelle könnte abweichen |
