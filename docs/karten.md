@@ -88,10 +88,10 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
 | `single.json` | `single` | Trinkkarten für eine Person | 30 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 117 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.408 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.498 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
