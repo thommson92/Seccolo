@@ -16,6 +16,8 @@ Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeig
 
 Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
+Die Namenseingabe merkt sich jede Eingabe sofort in `sessionStorage` unter `names`, auch halb ausgefüllt. Beim Spielstart und nach jeder Änderung über „Spieler“ schreibt `rememberGroup()` in `js/game.js` die aktuellen Spieler und Einstellungen dorthin. Nach „Beenden“ ist deshalb alles für die aktuelle Gruppe vorausgefüllt, auch nach dem Weiterspielen per QR-Code.
+
 Die Namen für `game.html` stehen in der URL und sind damit nicht vertrauenswürdig. Texte werden deshalb nur über `textContent` angezeigt.
 
 ## So entsteht eine Runde

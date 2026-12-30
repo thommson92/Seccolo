@@ -162,6 +162,12 @@ function gameUrl() {
     return `game.html?${params}`;
 }
 
+// Mit diesen Spielern und Einstellungen sind Startseite und Namenseingabe nach "Beenden" vorausgefüllt
+function rememberGroup() {
+    session.names.save(players);
+    session.settings.save({ players: String(players.length), mode: tableMode ? 'tisch' : 'platz', game: game ? game.id : '' });
+}
+
 // Nach jeder Änderung an players: kommende Karten anpassen und den Link aktualisieren,
 // damit die Änderung auch ein Neuladen der Seite übersteht
 function applyPlayerChange() {
@@ -172,6 +178,7 @@ function applyPlayerChange() {
         ? adaptGameRound(round, nextIndex, allCards, game, settings)
         : adaptRound(round, nextIndex, allCards, settings);
     history.replaceState(null, '', gameUrl());
+    rememberGroup();
     if (finished) showEnd(); // Ein sichtbarer QR-Code enthielte noch die alten Namen
 }
 
@@ -331,6 +338,7 @@ activityContainer.addEventListener('click', event => {
 }, true);
 
 keepScreenOn();
+rememberGroup();
 startGame();
 
 // Bestätigung für "Beenden"
