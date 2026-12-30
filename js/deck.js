@@ -233,6 +233,11 @@ const BLANKS = {
     '{variante}': { count: 1, options: card => card.variants || [] }
 };
 
+// Alles auf einer Karte, was in usedOptions stehen kann
+export const optionsOf = card => [
+    card.bombText, card.duoText, ...(card.variants || []), ...(card.itemsShown ? card.items : [])
+].filter(Boolean);
+
 // Füllt die Lücken einer Karte zufällig. usedOptions beginnt mit den zuletzt benutzten Inhalten,
 // damit dieselbe Karte in einer späteren Runde einen anderen Inhalt bekommt.
 export function fillBlanks(card, cards, usedOptions) {

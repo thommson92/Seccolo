@@ -1,6 +1,6 @@
 # Architektur
 
-Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten speichert.
+Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [Spielfortschritt](#spielfortschritt). Es gibt keinen Server, der Daten speichert.
 
 ## Datenfluss
 
@@ -12,9 +12,9 @@ Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten spe
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Ändert sich das Kartenformat, bekommt der Schlüssel in `js/cards.js` eine neue Nummer. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. „Gespielte Karten vergessen“ auf der Startseite löscht beides und erscheint nur, wenn etwas gemerkt ist. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. Beides lässt sich auf der Seite „Spielfortschritt“ zurücksetzen. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
 
-Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
+Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ oder den Fortschrittskreis in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
 Die Namenseingabe merkt sich jede Eingabe sofort in `sessionStorage` unter `names`, auch halb ausgefüllt. Beim Spielstart und nach jeder Änderung über „Spieler“ schreibt `rememberGroup()` in `js/game.js` die aktuellen Spieler und Einstellungen dorthin. Nach „Beenden“ ist deshalb alles für die aktuelle Gruppe vorausgefüllt, auch nach dem Weiterspielen per QR-Code.
 
@@ -48,6 +48,14 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 - Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
 
 `addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 31 Karten.
+
+## Spielfortschritt
+
+Der Kreis oben rechts auf der Startseite füllt sich mit dem Anteil gespielter Karten und führt zu `html/progress.html`. Dort zeigt `js/progresspage.js` die Zahlen je Gruppe und Spiel und setzt sie zurück. Gezählt wird in `js/progress.js`, gespeichert wird dafür nichts zusätzlich:
+
+- **Gruppen:** Sie kommen aus `GAME_GROUPS` in `js/games.js`, ein neues Spiel dort erscheint von selbst. Dazu kommt „Sonstige Karten“ mit dem, was es nur in gemischten Runden gibt (`OTHER_GROUP`). Ein Test prüft, dass keine Kategorie fehlt.
+- **Zählweise:** Bombe und Kategorien nutzen dieselben Karten und zählen gemeinsam. „Falsche Antwort“ zählt ihre Fragen über `usedOptions`. Spiele mit nur einer Karte wie Mäxchen fehlen. Gezählt werden alle Karten, auch solche, die zur Spielerzahl oder zum Spielort nicht passen.
+- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war.
 
 ## Einzelne Spiele
 

@@ -1,7 +1,8 @@
 import { loadCards, storeCards } from './cards.js';
 import { GAME_GROUPS } from './games.js';
 import { receiveHandover } from './handover.js';
-import { forgetProgress, playedIds, settings } from './session.js';
+import { countProgress } from './progress.js';
+import { playedIds, settings, usedOptions } from './session.js';
 
 const startForm = document.getElementById('startForm');
 const playerRange = document.getElementById('playerRange');
@@ -33,10 +34,10 @@ function updateGame() {
 
 gameSelect.addEventListener('change', updateGame);
 
-// Einstellungen beim Tippen auf „Weiter“ merken und bei der Rückkehr zur Startseite wieder einsetzen
-startForm.addEventListener('submit', () => {
-    settings.save(Object.fromEntries(new FormData(startForm)));
-});
+// Einstellungen beim Verlassen der Startseite merken und bei der Rückkehr wieder einsetzen
+const saveSettings = () => settings.save(Object.fromEntries(new FormData(startForm)));
+startForm.addEventListener('submit', saveSettings);
+document.getElementById('progressLink').addEventListener('click', saveSettings);
 
 const savedSettings = settings.load();
 if (savedSettings) {
@@ -56,15 +57,15 @@ const receive = () => receiveHandover(loading, document.getElementById('handover
 receive();
 window.addEventListener('hashchange', receive);
 
-// "Gespielte Karten vergessen" gibt es nur, wenn sich das Handy welche gemerkt hat
-const forgetButton = document.getElementById('forgetButton');
-const updateForgetButton = () => forgetButton.classList.toggle('d-none', playedIds.load().length === 0);
-window.addEventListener('pageshow', updateForgetButton); // Auch beim Zurückgehen aus dem Spiel
-forgetButton.addEventListener('click', () => {
-    if (!confirm('Sollen alle Karten wieder als neu gelten? Seccolo vergisst dann auch, wer welches Spiel schon hatte.')) return;
-    forgetProgress();
-    updateForgetButton();
-});
+// Kreis oben rechts: Der Bogen zeigt, welcher Anteil der Karten schon gespielt ist
+async function updateProgress() {
+    const { cards } = await loading;
+    const { played, count } = countProgress(cards, { playedIds: playedIds.load(), usedOptions: usedOptions.load() });
+    const arc = document.getElementById('progressArc');
+    arc.classList.toggle('d-none', played === 0);
+    arc.setAttribute('stroke-dasharray', `${100 * played / count} 100`);
+}
+window.addEventListener('pageshow', updateProgress); // Auch beim Zurückgehen aus dem Spiel
 
 // Immer das aktuelle Jahr zeigen, das Jahr im HTML gilt nur ohne JavaScript
 document.getElementById('copyrightYear').textContent = new Date().getFullYear();
