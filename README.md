@@ -17,7 +17,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
 6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist, auch an einem anderen Abend. „Gespielte Karten vergessen“ auf der Startseite setzt das zurück.
-7. Für die nächste Runde das Handy wechseln: am Ende auf „Auf anderem Handy weiterspielen“ tippen und den QR-Code scannen. Das andere Handy übernimmt Namen und gespielte Karten.
+7. Auf ein anderes Handy wechseln, mitten im Spiel oder nach einer Runde: oben auf das QR-Symbol tippen und den Code scannen. Das andere Handy übernimmt Namen und gespielte Karten und setzt die angefangene Runde fort.
 
 ## Lokal starten
 
@@ -62,11 +62,11 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request und auf `main` aus.
+Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
 
 ## Veröffentlichen
 
-GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Gemergt wird deshalb nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
+GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Neue Funktionen kommen deshalb zuerst nach `dev`. Ein Release ist ein Pull Request von `dev` nach `main`, gemergt wird er nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
 
 ## Mehr Dokumentation
 
