@@ -3,20 +3,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fitsPlayers, mergePlayedIds } from '../js/deck.js';
-import { adaptGameRound, createGameRound, GAME_GROUPS, readGame } from '../js/games.js';
+import { adaptGameRound, drawGameCards, GAME_GROUPS, readGame } from '../js/games.js';
 import { loadAllCards } from './helpers.js';
 
 const cards = await loadAllCards();
 const ALL_GAMES = GAME_GROUPS.flatMap(group => group.games);
-const gameFor = (id, count) => readGame(new URLSearchParams({ game: id, count }));
+const gameFor = id => readGame(new URLSearchParams({ game: id }));
 
 function forManyRounds(check) {
     for (const { id } of ALL_GAMES) {
-        const game = gameFor(id, 20);
+        const game = gameFor(id);
         for (const playerCount of [game.minPlayers, 3, 12]) {
             for (const tableMode of [false, true]) {
                 const settings = { playerCount, tableMode };
-                for (let i = 0; i < 20; i++) check(createGameRound(cards, game, settings), game, settings);
+                for (let i = 0; i < 20; i++) check(drawGameCards(cards, game, settings), game, settings);
             }
         }
     }
@@ -26,16 +26,13 @@ test('jedes Spiel hat eine eigene Kennung', () => {
     assert.equal(new Set(ALL_GAMES.map(game => game.id)).size, ALL_GAMES.length);
 });
 
-test('der Link bestimmt Spiel und Anzahl, Ungültiges wird abgefangen', () => {
-    assert.equal(gameFor('imposter', 5).count, 5);
-    assert.equal(gameFor('imposter', 'abc').count, 5);
-    assert.equal(gameFor('imposter', 9999).count, 20);
-    assert.equal(gameFor('imposter', -3).count, 1);
-    assert.equal(gameFor('gibtsnicht', 5), null);
+test('der Link bestimmt das Spiel, ohne oder mit unbekanntem Spiel wird gemischt', () => {
+    assert.deepEqual(gameFor('imposter').categories, ['imposter']);
+    assert.equal(gameFor('gibtsnicht'), null);
     assert.equal(readGame(new URLSearchParams()), null);
 });
 
-test('schon mit der kleinsten Spielerzahl ist jede Runde vollständig, alle Karten passen', () => {
+test('schon mit der kleinsten Spielerzahl ist jeder Nachschub vollständig, alle Karten passen', () => {
     forManyRounds((round, game, { playerCount, tableMode }) => {
         assert.equal(round.length, 20, game.id);
         for (const card of round) {
@@ -53,11 +50,11 @@ test('Karten wiederholen sich nur, wenn es zu wenige verschiedene gibt', () => f
     assert.deepEqual(repeated.map(card => card.id), [], game.id);
 }));
 
-test('in der nächsten Runde kommen zuerst neue Karten', () => {
+test('beim Nachziehen kommen zuerst neue Karten', () => {
     const settings = { playerCount: 5 };
-    const first = createGameRound(cards, gameFor('imposter', 20), settings);
+    const first = drawGameCards(cards, gameFor('imposter'), settings);
     const playedIds = mergePlayedIds(first, []);
-    const second = createGameRound(cards, gameFor('imposter', 20), { ...settings, playedIds });
+    const second = drawGameCards(cards, gameFor('imposter'), { ...settings, playedIds });
     assert.ok(second.every(card => !playedIds.includes(card.id)));
 });
 
@@ -68,9 +65,9 @@ test('gemischte Spiele wechseln sich ab', () => forManyRounds((round, game) => {
 
 test('nach einem Wechsel der Spielerzahl passen die kommenden Karten, gespielte bleiben', () => {
     for (const { id } of ALL_GAMES) {
-        const game = gameFor(id, 20);
+        const game = gameFor(id);
         for (let i = 0; i < 50; i++) {
-            const round = createGameRound(cards, game, { playerCount: 5 });
+            const round = drawGameCards(cards, game, { playerCount: 5 });
             const adapted = adaptGameRound(round, 7, cards, game, { playerCount: game.minPlayers });
             assert.equal(adapted.length, 20);
             assert.deepEqual(adapted.slice(0, 7), round.slice(0, 7));
@@ -79,5 +76,20 @@ test('nach einem Wechsel der Spielerzahl passen die kommenden Karten, gespielte 
                 assert.ok(fitsPlayers(card, game.minPlayers), `${id}: ${card.id}`);
             }
         }
+    }
+});
+
+test('auch nach 200 Karten am Stück geht jedes Spiel weiter, ohne dieselbe Kategorie zweimal in Folge', () => {
+    for (const { id } of ALL_GAMES) {
+        const game = gameFor(id);
+        const played = [];
+        while (played.length < 200) {
+            const playedIds = mergePlayedIds([...played].reverse(), []);
+            const next = drawGameCards(cards, game, { playerCount: 5, playedIds }, played.at(-1)?.category);
+            assert.equal(next.length, 20, id);
+            played.push(...next);
+        }
+        if (game.categories.length === 1) continue;
+        assert.ok(played.every((card, i) => i === 0 || card.category !== played[i - 1].category), id);
     }
 });

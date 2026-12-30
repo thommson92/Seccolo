@@ -16,6 +16,7 @@
     </header>
 
     <main class="page-content">
+        <div id="handoverMessage" class="alert alert-secondary d-none" role="status"></div>
         <form id="startForm" action="./html/player.html" method="get" autocomplete="off">
             <!-- Schieberegler für Spieleranzahl -->
             <div class="text-center mb-3">
@@ -35,24 +36,12 @@
             <div class="text-center mb-4">
                 <label for="gameSelect" class="mb-2">Was spielt ihr?</label>
                 <select id="gameSelect" name="game" class="form-select">
-                    <option value="">Bunt gemischt</option>
+                    <option value="">Klassisch (bunt gemischt)</option>
                     <!-- Die einzelnen Spiele ergänzt js/index.js -->
                 </select>
             </div>
-            <div id="countSection" class="d-none">
-                <p class="text-center mb-2">Wie oft hintereinander?</p>
-                <div class="btn-group w-100 mb-4" role="group" aria-label="Wie oft hintereinander?">
-                    <input type="radio" class="btn-check" name="count" id="count3" value="3">
-                    <label class="btn btn-outline-primary" for="count3">3-mal</label>
-                    <input type="radio" class="btn-check" name="count" id="count5" value="5" checked>
-                    <label class="btn btn-outline-primary" for="count5">5-mal</label>
-                    <input type="radio" class="btn-check" name="count" id="count10" value="10">
-                    <label class="btn btn-outline-primary" for="count10">10-mal</label>
-                    <input type="radio" class="btn-check" name="count" id="count20" value="20">
-                    <label class="btn btn-outline-primary" for="count20">20-mal</label>
-                </div>
-            </div>
             <button type="submit" class="btn btn-main w-100">Weiter</button>
+            <button id="forgetButton" type="button" class="btn btn-link link-secondary w-100 mt-2 d-none">Gespielte Karten vergessen</button>
         </form>
     </main>
 

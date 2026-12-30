@@ -3,8 +3,7 @@
 
 import { cardsOf, drawCards, drawGames, fitsPlayers, PHONE_CATEGORIES, QUIZ_CATEGORIES } from './deck.js';
 
-const DEFAULT_COUNT = 5;
-const MAX_COUNT = 20;
+const BATCH_SIZE = 20; // So viele Karten werden auf einmal gezogen, danach folgen die nächsten
 
 // Auswahl auf der Startseite. id steht im Link, categories sind die Kategorien der Karten.
 // Trinkregeln und Geheimaufträge fehlen, weil sie nur neben anderen Karten funktionieren,
@@ -62,24 +61,25 @@ export const GAME_GROUPS = [
     }
 ];
 
-// Liest Spiel und Anzahl aus dem Link. null bedeutet: gemischte Runde
+// Liest das Spiel aus dem Link. null bedeutet: gemischte Runde
 export function readGame(urlParams) {
     const game = GAME_GROUPS.flatMap(group => group.games).find(({ id }) => id === urlParams.get('game'));
-    if (!game) return null;
-    const count = parseInt(urlParams.get('count'), 10) || DEFAULT_COUNT;
-    return { minPlayers: 2, ...game, count: Math.min(Math.max(count, 1), MAX_COUNT) };
+    return game ? { minPlayers: 2, ...game } : null;
 }
 
 const fittingCards = (allCards, { playerCount, tableMode }) =>
     allCards.filter(card => fitsPlayers(card, playerCount) && !(tableMode && card.needsSpace));
 
-// Stellt game.count Karten zusammen. Bei mehreren Kategorien wechseln sie sich reihum ab.
+// Zieht die nächsten Karten. Ein einzelnes Spiel hat kein Ende, js/game.js holt deshalb immer wieder neue.
+// Bei mehreren Kategorien wechseln sie sich reihum ab, lastCategory ist die der letzten Karte davor.
 // Gibt es zu wenige verschiedene Karten, zum Beispiel nur eine für Mäxchen, kommen sie mehrmals vor.
-export function createGameRound(allCards, game, { playerCount, tableMode = false, playedIds = [] }) {
+export function drawGameCards(allCards, game, { playerCount, tableMode = false, playedIds = [] }, lastCategory = null) {
     const cards = fittingCards(allCards, { playerCount, tableMode });
     const drawn = {};
-    return drawGames(game.categories, cards, game.count).map(category => {
-        if (!drawn[category]?.length) drawn[category] = drawCards(cardsOf(category, cards), game.count, playedIds);
+    const order = drawGames(game.categories, cards, BATCH_SIZE);
+    if (order[0] === lastCategory) order.push(order.shift());
+    return order.map(category => {
+        if (!drawn[category]?.length) drawn[category] = drawCards(cardsOf(category, cards), BATCH_SIZE, playedIds);
         return drawn[category].shift();
     });
 }

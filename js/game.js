@@ -5,10 +5,11 @@ import {
     adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
     replacePlaceholders
 } from './deck.js';
-import { adaptGameRound, createGameRound, readGame } from './games.js';
+import { adaptGameRound, drawGameCards, readGame } from './games.js';
+import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { addThumbs, showText } from './view.js';
+import { addButton, addThumbs, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -75,6 +76,7 @@ let minigame = null; // Spiel mit eigenem Ablauf: 'ready' bis zum ersten Tippen,
 
 // Zurückblättern: schon gezeigte Karten in ihrem letzten Zustand
 const pastCards = [];
+const MAX_PAST_CARDS = 40; // Einzelne Spiele haben kein Ende, und Zeichnungen brauchen viel Speicher
 let pastIndex = null; // Welche davon gerade zu sehen ist, null bei der aktuellen Karte
 let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
 
@@ -145,6 +147,7 @@ function goForward() {
         return;
     } else {
         pastCards.push(captureCard());
+        if (pastCards.length > MAX_PAST_CARDS) pastCards.shift();
         showNextCard();
     }
     window.scrollTo(0, 0);
@@ -155,10 +158,7 @@ function gameUrl() {
     const params = new URLSearchParams();
     players.forEach((player, index) => params.append(`player${index + 1}`, player));
     if (tableMode) params.append('mode', 'tisch');
-    if (game) {
-        params.append('game', game.id);
-        params.append('count', game.count);
-    }
+    if (game) params.append('game', game.id);
     return `game.html?${params}`;
 }
 
@@ -172,6 +172,7 @@ function applyPlayerChange() {
         ? adaptGameRound(round, nextIndex, allCards, game, settings)
         : adaptRound(round, nextIndex, allCards, settings);
     history.replaceState(null, '', gameUrl());
+    if (finished) showEnd(); // Ein sichtbarer QR-Code enthielte noch die alten Namen
 }
 
 export function addPlayer(name) {
@@ -217,6 +218,7 @@ function showEnd() {
     finished = true;
     shownText = null;
     showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
+    addButton(activityContainer, 'Auf anderem Handy weiterspielen', () => showHandover(activityContainer, players, allCards));
     updateControls();
 }
 
@@ -242,6 +244,11 @@ function showMinigame(card) {
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
 function showNextCard() {
     activityContainer.classList.remove('bomb-exploded');
+    if (game && currentIndex >= round.length) {
+        // Einzelne Spiele gehen weiter, bis jemand auf "Beenden" tippt
+        const settings = { playerCount: players.length, tableMode, playedIds };
+        round.push(...drawGameCards(allCards, game, settings, round.at(-1)?.category));
+    }
     if (currentIndex >= round.length) {
         showEnd();
         return;
@@ -310,7 +317,7 @@ async function startGame() {
     }
 
     const settings = { playerCount: players.length, tableMode, playedIds };
-    round = game ? createGameRound(allCards, game, settings) : createRound(allCards, settings);
+    round = game ? drawGameCards(allCards, game, settings) : createRound(allCards, settings);
     nextButton.addEventListener('click', goForward);
     previousButton.addEventListener('click', goBack);
     playersButton.disabled = false;

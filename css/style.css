@@ -181,6 +181,15 @@
     min-height: 3.25rem;
 }
 
+/* QR-Code zum Weiterspielen auf einem anderen Handy, möglichst groß und immer dunkel auf weiß */
+.qr-code {
+    width: 100%;
+    max-width: 24rem;
+    margin: 1rem auto 0;
+    border-radius: 0.75rem;
+    background-color: #fff;
+}
+
 /* Knöpfe */
 .btn {
     --bs-btn-border-radius: 0.9rem;
