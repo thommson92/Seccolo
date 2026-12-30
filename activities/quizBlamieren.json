@@ -80,9 +80,9 @@
         "id": "quizBlamieren8"
     },
     {
-        "story": "Es ist der 9. November 1989, Pressekonferenz in Ost-Berlin. Ein Politiker mit müden Augen liest einen Zettel vor, den er selbst noch nie richtig gelesen hat. Es geht um neue Reiseregeln, und ein Journalist will wissen, ab wann die gelten. Der Mann blättert, kratzt sich am Kopf und sagt sinngemäß: ab sofort. Das war so nicht geplant, aber da sind schon Tausende auf dem Weg zur Grenze. In dieser Nacht liegen sich wildfremde Menschen in den Armen, Sekt spritzt auf Motorhauben, und durch die offene Berliner Mauer knattern kleine Autos, die nach Zweitakter riechen.",
-        "question": "Welches Auto fuhren die meisten Menschen in der DDR?",
-        "answer": "Trabant, kurz Trabi",
+        "story": "Es ist der 9. November 1989, Pressekonferenz in Ost-Berlin. Ein Politiker mit müden Augen liest einen Zettel vor, den er selbst noch nie richtig gelesen hat. Es geht um neue Reiseregeln, und ein Journalist will wissen, ab wann die gelten. Der Mann blättert, kratzt sich am Kopf und sagt sinngemäß: ab sofort. Das war so nicht geplant, aber da sind schon Tausende auf dem Weg zur Grenze. In dieser Nacht liegen sich wildfremde Menschen in den Armen, Sekt spritzt auf Motorhauben, und durch die offene Berliner Mauer knattern die Trabis. Der Mann mit dem Zettel hat mit zwei Wörtern Weltgeschichte geschrieben, und zwar aus Versehen.",
+        "question": "Wie heißt dieser Politiker?",
+        "answer": "Günter Schabowski, der Nachname reicht",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
@@ -200,9 +200,9 @@
         "id": "quizBlamieren20"
     },
     {
-        "story": "Atlanta, 1886. Ein Apotheker rührt einen dunklen Sirup zusammen, der gegen Kopfschmerzen und allerlei andere Leiden helfen soll. Geholfen hat er vor allem dem Umsatz. Das Rezept ist bis heute streng geheim, und angeblich kennen es nur wenige Menschen auf der Welt. Inzwischen gibt es das Zeug an fast jeder Tankstelle, im Kino und sehr oft zusammen mit Rum. Im Advent fährt sogar ein roter Lastwagen dafür durchs Fernsehen. Nur ein anderes Getränk versucht seit über hundert Jahren, Coca-Cola vom Thron zu stoßen, sieht genauso aus und steckt in einer blauen Dose.",
-        "question": "Wie heißt dieser ewige Konkurrent?",
-        "answer": "Pepsi",
+        "story": "Atlanta, 1886. Ein Apotheker rührt einen dunklen Sirup zusammen, der gegen Kopfschmerzen und allerlei andere Leiden helfen soll. Geholfen hat er vor allem dem Umsatz. Das Rezept ist bis heute streng geheim, und angeblich kennen es nur wenige Menschen auf der Welt. Inzwischen gibt es das Zeug an fast jeder Tankstelle, im Kino und sehr oft zusammen mit Rum. Im Advent fährt sogar ein roter Lastwagen dafür durchs Fernsehen. Das Coca in Coca-Cola kommt übrigens von den Blättern einer Pflanze aus Südamerika. Mit denen landete am Anfang auch ein Stoff im Glas, bei dem heute der Zoll sehr unentspannt wird.",
+        "question": "Welche Droge war früher in Coca-Cola?",
+        "answer": "Kokain",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
@@ -230,9 +230,9 @@
         "id": "quizBlamieren23"
     },
     {
-        "story": "Kalifornien, 1976. Zwei junge Männer schrauben im Elternhaus an Computern, erst im Schlafzimmer, dann in der Garage. Einer von ihnen läuft gern barfuß herum und trägt später fast immer den gleichen schwarzen Rollkragenpullover. Ihre Firma benennen sie nach einem Stück Obst, was erst einmal wie ein Witz klingt. Jahre später ist der Barfußmann raus aus seiner eigenen Firma, kommt zurück und verkauft der Welt ein Telefon fast ohne Tasten. Bei Apple und Steve Jobs denkt aber jeder auch an den ewigen Rivalen, den Mann mit der Brille, dessen Programme ständig neu gestartet werden mussten.",
-        "question": "Wer ist dieser Gründer von Microsoft?",
-        "answer": "Bill Gates",
+        "story": "Kalifornien, 1976. Zwei junge Männer schrauben im Elternhaus an Computern, erst im Schlafzimmer, dann in der Garage. Einer von ihnen läuft gern barfuß herum und trägt später fast immer den gleichen schwarzen Rollkragenpullover. Ihre Firma benennen sie nach einem Stück Obst, was erst einmal wie ein Witz klingt. Jahre später ist der Barfußmann raus aus seiner eigenen Firma, kommt zurück und verkauft der Welt 2007 ein Telefon fast ohne Tasten. Der große Erfolg von Steve Jobs und Apple begann aber schon sechs Jahre früher mit einem anderen Gerät. Es hatte ein Rädchen in der Mitte und weiße Kopfhörer, und 1.000 Lieder passten damit in die Hosentasche.",
+        "question": "Wie heißt dieses Gerät?",
+        "answer": "iPod",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
