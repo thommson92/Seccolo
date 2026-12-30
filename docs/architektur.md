@@ -114,7 +114,7 @@ Damit sich das Handy nicht sperrt, fordert `js/wakelock.js` während des ganzen 
 
 ## Zurückblättern
 
-Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der bisherigen Karte in `pastCards` auf. Der Pfeil neben „Weiter“ ruft `goBack()` auf und zeigt sie wieder an, „Weiter“ führt zurück bis zur aktuellen Karte. Am Spielstand ändert das nichts. Es werden die Elemente selbst aufgehoben, keine Kopien, damit Zeichnungen und die Knöpfe eines noch nicht begonnenen Spiels erhalten bleiben. Sobald in einem Spiel mit eigenem Ablauf der erste Knopf gedrückt ist, verschwindet der Pfeil bis zur Auflösung. Spiele dürfen deshalb vor dem ersten Tippen keine Zeit starten. Aufgehoben werden die letzten 40 Karten (`MAX_PAST_CARDS`). Nach einem Neuladen ist die Liste leer.
+Beim Tippen auf „Weiter“ hebt `goForward()` in `js/game.js` die Elemente der bisherigen Karte in `pastCards` auf. Der Pfeil neben „Weiter“ ruft `goBack()` auf und zeigt sie wieder an, „Weiter“ führt zurück bis zur aktuellen Karte. Am Spielstand ändert das nichts. Es werden die Elemente selbst aufgehoben, keine Kopien, damit Zeichnungen und die Knöpfe eines noch nicht begonnenen Spiels erhalten bleiben. Sobald in einem Spiel mit eigenem Ablauf der erste Knopf gedrückt ist, verschwindet der Pfeil bis zur Auflösung. Spiele dürfen deshalb vor dem ersten Tippen keine Zeit starten. Aufgehoben werden die letzten 40 Karten (`MAX_PAST_CARDS`). Nach einem Neuladen ist die Liste leer. Bei Karten mit Münzwurf bleibt das Ergebnis stehen, der Knopf zum Werfen fällt weg.
 
 ## Auf einem anderen Handy weiterspielen
 
@@ -132,7 +132,7 @@ Kein Browser kann den Speicher eines anderen lesen. Das QR-Symbol in der Kopfzei
 
 Jede Seite füllt über die Klasse `page` den ganzen Bildschirm. Vom Home-Bildschirm geöffnet liegen Uhrzeit, Home-Strich und runde Ecken über der Seite. Die Abstände dafür stehen als `--edge-top`, `--edge-bottom`, `--edge-left` und `--edge-right` oben in `css/style.css`. Alles, was am Bildschirmrand liegt, muss sie verwenden. Oben zeichnet iOS im Vollbild zusätzlich einen unscharfen Streifen, der etwa 20 Pixel tiefer reicht als der gemeldete Rand. Das gleicht `--top-inset` aus, auf dem `--edge-top` aufbaut. Sie wirken nur mit `viewport-fit=cover` im `viewport`-Tag.
 
-Knöpfe innerhalb einer Karte immer mit `addButton()` oder `addChoices()` aus `js/view.js` erzeugen, dann stehen sie unten auf der Karte. Der Schriftzug `img/schriftzug.svg` nimmt seine Farben von der Seite (`color` und `--eye-color`).
+Knöpfe innerhalb einer Karte immer mit `addButton()`, `addChoices()` oder `addCoin()` (Münzwurf) aus `js/view.js` erzeugen, dann stehen sie unten auf der Karte. Der Schriftzug `img/schriftzug.svg` nimmt seine Farben von der Seite (`color` und `--eye-color`).
 
 ## Spieler während des Spiels ändern
 

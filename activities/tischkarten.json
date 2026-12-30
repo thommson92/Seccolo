@@ -268,5 +268,915 @@
         "multiStep": false,
         "category": "tableActivity",
         "id": "tischkarten27"
+    },
+    {
+        "text": [
+            "Ich sehe was, was du nicht siehst! X sucht sich etwas im Raum aus und nennt nur die Farbe. Die anderen haben zusammen 5 Versuche. Errät es jemand, trinkst du 2 Schlücke, sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten28"
+    },
+    {
+        "text": [
+            "X, erzähle in einem einzigen Satz einen Film so schlecht wie möglich nach, ohne Namen zu nennen. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten29"
+    },
+    {
+        "text": [
+            "X, sage einen Satz, den man in einem bestimmten Beruf ständig sagt. Wer den Beruf zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten30"
+    },
+    {
+        "text": [
+            "X, beschreibe eine berühmte Person mit genau drei Wörtern. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten31"
+    },
+    {
+        "text": [
+            "X, lies die erste Strophe oder irgendeine andere Textpassage eines bekannten Liedes vor wie die Tagesschau, aber ohne den Titel zu sagen. Wer das Lied zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten32"
+    },
+    {
+        "text": [
+            "X, nenne drei Zutaten eines Gerichts. Wer das Gericht zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten33"
+    },
+    {
+        "text": [
+            "X, erkläre einen Gegenstand auf dem Tisch so, als wärst du ein Alien, das ihn zum ersten Mal sieht. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten34"
+    },
+    {
+        "text": [
+            "X, beschreibe ein Land nur mit Klischees. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten35"
+    },
+    {
+        "text": [
+            "X, übersetze einen englischen Filmtitel wörtlich ins Deutsche oder umgekehrt. Wer den richtigen Titel zuerst nennt, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten36"
+    },
+    {
+        "text": [
+            "Blind gefühlt! X, schließ die Augen. Die anderen geben dir etwas vom Tisch in die Hand. Errätst du, was es ist, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten37"
+    },
+    {
+        "text": [
+            "X, sprich einen Satz mit der Stimme einer berühmten Person oder Figur. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten38"
+    },
+    {
+        "text": [
+            "Nur Fragen! X und X, führt ein Gespräch, das nur aus Fragen besteht. Die zuerst genannte Person beginnt. Wer eine Aussage macht oder stockt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten39"
+    },
+    {
+        "text": [
+            "X und X, unterhaltet euch 30 Sekunden lang, ohne das Wort „ich“ zu benutzen. Die zuerst genannte Person beginnt. Wer es sagt, trinkt 2 Schlücke. Jeder muss mindestens viermal dran sein, sonst trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten40"
+    },
+    {
+        "text": [
+            "Alphabet-Gespräch! X und X, jeder Satz beginnt mit dem nächsten Buchstaben des Alphabets, los geht es mit A. Die zuerst genannte Person beginnt. Pro Satz habt ihr 5 Sekunden. Wer es nicht schafft, trinkt 2 Schlücke. Kommt ihr bis K, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten41"
+    },
+    {
+        "text": [
+            "Ein Wort mehr! X und X, führt ein Gespräch. Der erste Satz hat ein Wort, jeder weitere genau eins mehr. Die zuerst genannte Person beginnt. Wer sich verzählt, trinkt 2 Schlücke. Schafft ihr es bis zum Satz mit sieben Wörtern, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten42"
+    },
+    {
+        "text": [
+            "X, lege ein Wort fest, aber nicht „Ja“ oder „Nein“. Die anderen stellen dir 5 Fragen, und du antwortest immer nur mit diesem Wort. Lachst du, trinkst du 2 Schlücke, sonst verteilst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten43"
+    },
+    {
+        "text": [
+            "X und X, beleidigt euch 20 Sekunden lang abwechselnd mit Tiernamen. Wer zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten44"
+    },
+    {
+        "text": [
+            "X und X, siezt euch und macht 30 Sekunden lang höflichen Smalltalk über das Wetter. Wer zuerst lacht oder duzt, trinkt 2 Schlücke. Schafft ihr es beide, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten45"
+    },
+    {
+        "text": [
+            "X, erzähle in genau drei Sätzen von deinem Tag, ohne den Buchstaben „M“ zu benutzen. Du hast eine Minute. Schaffst du es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten46"
+    },
+    {
+        "text": [
+            "X, beschreibe ein Getränk, ohne seinen Namen oder eine Zutat zu nennen. Errät es jemand in 20 Sekunden, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten47"
+    },
+    {
+        "text": [
+            "X und X, führt 30 Sekunden lang ein Telefonat, in dem ihr euch sehr schlecht versteht. Die zuerst genannte Person ruft an. Wer lacht, trinkt 2 Schlücke, auch wenn er nur zuhört."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten48"
+    },
+    {
+        "text": [
+            "X und X, sprecht 20 Sekunden lang gleichzeitig ohne Pause aufeinander ein, jeder über ein anderes Thema. Wer zuerst aufhört oder lacht, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten49"
+    },
+    {
+        "text": [
+            "X, bilde einen Satz aus mindestens fünf Wörtern, die alle mit demselben Buchstaben beginnen. Schaffst du es in 20 Sekunden, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten50"
+    },
+    {
+        "text": [
+            "Assoziationskette! X nennt ein Wort. Reihum sagt jeder sofort das Erste, was ihm dazu einfällt. Wer länger als drei Sekunden braucht oder etwas wiederholt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten51"
+    },
+    {
+        "text": [
+            "Wortschlange! X nennt ein zusammengesetztes Wort wie „Haustür“. Reihum beginnt das nächste mit dem hinteren Teil, zum Beispiel „Türschloss“. Wer nicht weiterweiß, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten52"
+    },
+    {
+        "text": [
+            "Zählt reihum rückwärts von 30 bis 0. Bei jeder Zahl, die durch 3 teilbar ist, wird geklatscht statt gesprochen. X beginnt. Wer patzt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten53"
+    },
+    {
+        "text": [
+            "Teurer! X nennt etwas, das man kaufen kann. Reihum muss alles etwas teurer sein als das davor. Wer nicht weiterweiß oder etwas Billigeres nennt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten54"
+    },
+    {
+        "text": [
+            "Größer! X nennt ein sehr kleines Ding. Reihum muss alles etwas größer sein als das davor. Wer nicht weiterweiß oder etwas Kleineres nennt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten55"
+    },
+    {
+        "text": [
+            "Reihum buchstabiert ihr gemeinsam „Feierabendbier“ rückwärts, jeder einen Buchstaben. X beginnt mit R. Wer patzt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten56"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das er auf eine einsame Insel mitnehmen würde. Es muss mit dem ersten Buchstaben seines Vornamens beginnen. X beginnt. Gespielt wird, bis jemand etwas wiederholt oder nichts mehr weiß. Diese Person trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten57"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder ein Wort, in dem ein Tier steckt, das aber nichts mit dem Tier zu tun hat. „Muskelkater“ gilt, „Katzenfutter“ nicht. X beginnt. Wer nicht weiterweiß, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten58"
+    },
+    {
+        "text": [
+            "Fingerhakeln! X gegen X. Hakt eure Mittelfinger über dem Tisch ein. Wer den anderen über die Tischmitte zieht, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten59"
+    },
+    {
+        "text": [
+            "X und X, haltet eure vollen Gläser mit ausgestrecktem Arm über den Tisch. Wer zuerst absetzt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten60"
+    },
+    {
+        "text": [
+            "X und X, klopft euch mit einer Hand auf den Kopf und kreist gleichzeitig mit der anderen auf dem Bauch. Tauscht nach 10 Sekunden die Hände. Wer zuerst durcheinanderkommt, trinkt 2 Schlücke. Schafft ihr es beide, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten61"
+    },
+    {
+        "text": [
+            "X und X, summt gleichzeitig einen Ton. Wer zuerst Luft holen muss, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten62"
+    },
+    {
+        "text": [
+            "X und X, zeigt auf 3 gleichzeitig 1 bis 5 Finger. Ist die Summe gerade, trinkt die zuerst genannte Person 2 Schlücke, sonst die andere."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten63"
+    },
+    {
+        "text": [
+            "X und X, balanciert jeweils einen Bierdeckel oder ein Handy auf einem Finger. Wer es länger schafft, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten64"
+    },
+    {
+        "text": [
+            "X und X, schaut euch an und zeigt auf 3 gleichzeitig nach oben, unten, links oder rechts. Zeigt ihr in dieselbe Richtung, trinkt ihr beide 1 Schluck. Spielt 3 Runden."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten65"
+    },
+    {
+        "text": [
+            "X und X, zählt gleichzeitig laut: die zuerst genannte Person von 0 bis 10, die andere von 10 bis 0. Wer rauskommt, trinkt 2 Schlücke. Schafft ihr es beide, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten66"
+    },
+    {
+        "text": [
+            "Bluff! X zeigt unter dem Tisch 1 bis 5 Finger und nennt laut eine Zahl, die stimmen kann oder nicht. X sagt, ob es gelogen ist. Danach kommt die Hand auf den Tisch. Wer falsch lag oder ertappt wurde, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten67"
+    },
+    {
+        "text": [
+            "X und X, verhandelt 20 Sekunden lang ohne Worte, wer von euch 3 Schlücke trinkt. Zeigt dann auf 3 auf die Person. Seid ihr euch einig, trinkt sie. Sonst trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten68"
+    },
+    {
+        "text": [
+            "Teilen oder stehlen! X und X, zeigt auf 3 eine offene Hand für teilen oder eine Faust für stehlen. Teilt ihr beide, trinkt niemand. Stehlt ihr beide, trinkt jeder 3 Schlücke. Stiehlt nur eine Person, trinkt die andere 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten69"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig eine Zahl von 1 bis 5. Wer die höhere sagt, trinkt so viele Schlücke wie die niedrigere Zahl. Sagt ihr dieselbe, trinkt ihr beide 3."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten70"
+    },
+    {
+        "text": [
+            "X und X, zählt abwechselnd bis 21. Wer dran ist, sagt die nächste, die nächsten zwei oder die nächsten drei Zahlen. Die zuerst genannte Person beginnt. Wer die 21 sagen muss, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten71"
+    },
+    {
+        "text": [
+            "Alle legen einen Zeigefinger unter einen Bierdeckel, einen Teller oder ein Handy. Hebt es gemeinsam hoch und setzt es wieder ab. Fällt es herunter, trinken alle 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten72"
+    },
+    {
+        "text": [
+            "X und X, nennt auf 3 gleichzeitig eine Eissorte. Sagt ihr in fünf Versuchen einmal dieselbe, verteilt jeder 2 Schlücke, sonst trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten73"
+    },
+    {
+        "text": [
+            "X, erfinde zu einem Gegenstand auf dem Tisch eine dramatische Lebensgeschichte. Nach 20 Sekunden entscheiden die anderen, ob sie gerührt sind. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten74"
+    },
+    {
+        "text": [
+            "X, verkaufe einer anderen Person etwas, das auf dem Tisch steht. Nach 20 Sekunden sagt sie ehrlich, ob sie es kaufen würde. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten75"
+    },
+    {
+        "text": [
+            "X, beschreibe dein Getränk 15 Sekunden lang wie bei einer Weinprobe. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten76"
+    },
+    {
+        "text": [
+            "X, du bist Fremdenführer. Stelle diesen Tisch 20 Sekunden lang als weltberühmte Sehenswürdigkeit vor. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten77"
+    },
+    {
+        "text": [
+            "X, tröste 15 Sekunden lang ein leeres Glas. Lachst du, trinkst du 2 Schlücke, sonst verteilst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten78"
+    },
+    {
+        "text": [
+            "Vorstellungsgespräch! X bewirbt sich als Haustier, X führt das Gespräch und stellt 3 Fragen. Wer von euch zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten79"
+    },
+    {
+        "text": [
+            "Mordverdacht! X und X, beschuldigt euch 20 Sekunden lang gegenseitig, der Mörder zu sein. Danach zeigen alle auf 3 auf die schuldige Person. Wer die meisten Stimmen hat, trinkt 2 Schlücke. Bei Gleichstand trinkt ihr beide 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten80"
+    },
+    {
+        "text": [
+            "X, erkläre einem erfundenen Kind 20 Sekunden lang, was ein Kater nach dem Trinken ist. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten81"
+    },
+    {
+        "text": [
+            "X, trinke einen Schluck, ohne dein Glas mit den Händen zu berühren. Klappt es ohne Kleckern, verteilst du 2 Schlücke, sonst trinkst du 2 weitere."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten82"
+    },
+    {
+        "text": [
+            "X, lass dir von einer anderen Person einen Schluck aus deinem Glas geben. Kleckert sie, trinkt sie 2 Schlücke, sonst verteilt ihr zusammen 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten83"
+    },
+    {
+        "text": [
+            "X, stapele drei Dinge vom Tisch übereinander, die eigentlich nicht zusammenpassen. Hält der Turm 5 Sekunden, verteilst du 2 Schlücke, sonst trinkst du sie. Volle Gläser sind tabu."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten84"
+    },
+    {
+        "text": [
+            "X und X, legt je eine Hand flach auf den Tisch. Legt euch dann abwechselnd gegenseitig etwas Kleines auf den Handrücken. Die zuerst genannte Person beginnt. Wem zuerst etwas herunterfällt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten85"
+    },
+    {
+        "text": [
+            "X und X, werft aus gleicher Entfernung etwas in ein leeres Glas oder einen Becher: zusammengeknülltes Papier, eine Serviette oder etwas anderes. Vielleicht habt ihr ja Tischtennisbälle parat. Jeder hat 3 Würfe. Wer seltener trifft, trinkt 2 Schlücke, bei Gleichstand jeder 1."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten86"
+    },
+    {
+        "text": [
+            "X, strecke die Arme zur Seite, schließ die Augen und führe vor dem Körper die Spitzen beider Zeigefinger zusammen. Treffen sie sich beim ersten Versuch, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten87"
+    },
+    {
+        "text": [
+            "X rät, was X heute als Erstes gegessen oder getrunken hat. Du hast 3 Versuche. Triffst du, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten88"
+    },
+    {
+        "text": [
+            "X und X, nennt auf 3 gleichzeitig, was die andere Person am liebsten trinkt. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten89"
+    },
+    {
+        "text": [
+            "X, zähle drei Dinge auf, die du schon einmal verloren hast. Eins davon ist gelogen. Finden die anderen es im ersten Versuch heraus, trinkst du 2 Schlücke, sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten90"
+    },
+    {
+        "text": [
+            "Das Angebot! X teilt 6 Schlücke auf, einen Teil für sich und einen Teil für X. Nimmt die zweite Person an, trinkt jeder seinen Teil. Lehnt sie ab, trinkt ihr beide 4."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten91"
+    },
+    {
+        "text": [
+            "Vertrauensfrage! X versteckt etwas Kleines in einer Faust und behauptet, in welcher es ist. Das darf gelogen sein. X wählt eine Faust. Ist es darin, trinkt die erste Person 2 Schlücke, sonst die zweite."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten92"
+    },
+    {
+        "text": [
+            "Feigling! X und X, ihr rast aufeinander zu. Ruft auf 3 gleichzeitig „Vollgas“ oder „Ausweichen“. Beide Vollgas: Jeder trinkt 4 Schlücke. Beide ausweichen: Jeder trinkt 1. Sonst trinkt, wer ausweicht, 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten93"
+    },
+    {
+        "text": [
+            "Wer opfert sich? Schließt alle die Augen. X zählt bis 3, dann hebt die Hand, wer freiwillig 2 Schlücke trinkt. Öffnet die Augen. Hat sich niemand gemeldet, trinken alle 4."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten94"
+    },
+    {
+        "text": [
+            "Gemeinschaftskasse! X zählt bis 3, dann zeigt jeder 0 bis 3 Finger. So viele Schlücke trinkt jeder selbst. Sind es zusammen weniger Finger als Personen, trinken alle 3 Schlücke extra."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten95"
+    },
+    {
+        "text": [
+            "X und X, ihr habt euch in Berlin verloren und kein Handy dabei. Sagt auf 3 gleichzeitig, wo ihr aufeinander wartet. Nennt ihr denselben Ort, verteilt jeder 3 Schlücke, sonst trinkt ihr beide 1."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten96"
+    },
+    {
+        "text": [
+            "Lügendetektor! X stellt X drei persönliche Fragen. Genau eine Antwort muss gelogen sein. Wird die Lüge im ersten Versuch erkannt, trinkt die befragte Person 2 Schlücke, sonst die andere."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten97"
+    },
+    {
+        "text": [
+            "Versteigerung! X und X, überbietet euch abwechselnd, wie viele Schlücke ihr trinken würdet, höchstens 5. Die zuerst genannte Person beginnt. Wer am höchsten bietet, trinkt sie und verteilt danach genauso viele."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten98"
+    },
+    {
+        "text": [
+            "X und X, zeigt auf 3 gleichzeitig mit den Fingern, wie betrunken die andere Person ist, von 1 bis 10. Wer die höhere Zahl bekommt, trinkt 3 Schlücke Wasser. Bei gleicher Zahl verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten99"
+    },
+    {
+        "text": [
+            "Überredung! X hat 20 Sekunden, um X zu überzeugen, freiwillig 2 Schlücke zu trinken. Klappt es nicht, trinkt die erste Person 3."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten100"
+    },
+    {
+        "text": [
+            "Kleiner Deal! X soll 3 Schlücke trinken, darf X aber einen Gefallen anbieten, der sofort hier am Tisch erledigt wird. Nimmt die zweite Person an, trinkt sie die 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten101"
+    },
+    {
+        "text": [
+            "Doppelt oder nichts! X soll 2 Schlücke trinken, darf X aber zu einer Runde Schere, Stein, Papier herausfordern. Wer sie verliert, trinkt 4."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten102"
+    },
+    {
+        "text": [
+            "Höchstgebot! X zählt bis 3, dann zeigt jeder 0 bis 5 Finger. Wer allein die meisten zeigt, trinkt so viele Schlücke und bekommt dafür einen Joker: Bis zum Ende der Runde darf die Person einmal nicht trinken. Bei Gleichstand trinken alle mit der höchsten Zahl, und niemand bekommt einen Joker."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten103"
+    },
+    {
+        "text": [
+            "X, stelle eine Ja-Nein-Frage über dich, deren Antwort niemand hier kennt. Alle anderen zeigen auf 3 Daumen hoch für Ja oder runter für Nein. Dann löst du auf. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten104"
+    },
+    {
+        "text": [
+            "Rangliste! X nennt drei Gerichte und ordnet sie im Kopf vom liebsten zum schlechtesten. X rät die Reihenfolge. Stimmt sie, trinkt die erste Person 2 Schlücke, sonst die zweite."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten105"
+    },
+    {
+        "text": [
+            "X, sage drei Sätze, die eine bestimmte berühmte Person niemals sagen würde. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten106"
+    },
+    {
+        "text": [
+            "Ein Stern! X, gib einer berühmten Sehenswürdigkeit eine richtig schlechte Bewertung, ohne sie zu nennen. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten107"
+    },
+    {
+        "text": [
+            "X, erkläre Schritt für Schritt eine alltägliche Tätigkeit wie in einer Bedienungsanleitung, ohne sie zu nennen. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten108"
+    },
+    {
+        "text": [
+            "X, denke an ein Tier und trage seine Kontaktanzeige vor. Wer das Tier zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten109"
+    },
+    {
+        "text": [
+            "X, fasse einen Film als reißerische Schlagzeile zusammen. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten110"
+    },
+    {
+        "text": [
+            "X, erkläre ein bekanntes Sprichwort, ohne ein Wort daraus zu benutzen. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten111"
+    },
+    {
+        "text": [
+            "X, buchstabiere eine bekannte Stadt ohne ihre Vokale, bei Berlin also B, R, L, N. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten112"
+    },
+    {
+        "text": [
+            "Gegenteil! X, ersetze die Wörter in einem Filmtitel durch ihr Gegenteil, zum Beispiel „Langsam und friedlich“ für „Fast & Furious“. Wer den Film zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten113"
+    },
+    {
+        "text": [
+            "X, nenne zu jedem Buchstaben deines Vornamens etwas zu essen oder zu trinken, das damit beginnt. Du hast 20 Sekunden. Schaffst du es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten114"
+    },
+    {
+        "text": [
+            "X, zähle von 50 in Dreierschritten rückwärts bis 20. Du hast 20 Sekunden. Schaffst du es ohne Fehler, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten115"
+    },
+    {
+        "text": [
+            "X buchstabiert den Vornamen von X rückwärts, sofort und im ersten Versuch. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten116"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder ein Wort mit zwei Bedeutungen, zum Beispiel „Bank“ oder „Schloss“. X beginnt. Wer nicht weiterweiß oder etwas wiederholt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten117"
+    },
+    {
+        "text": [
+            "Abgesprochen! X und X, einigt euch laut auf eine Zahl von 1 bis 5 und zeigt sie auf 3 mit den Fingern. Zeigt ihr beide die abgesprochene Zahl, verteilt jeder 2 Schlücke. Zeigt nur eine Person mehr, verteilt sie allein 4. In allen anderen Fällen trinkt jeder 3."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten118"
     }
 ]

@@ -422,6 +422,12 @@ summary.progress-row::after {
     font-weight: bold;
     line-height: 1.2;
 }
+.coin {
+    min-height: 1.2em;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
 .dice {
     font-size: 5rem;
     line-height: 1.2;

@@ -270,5 +270,194 @@
         "multiStep": false,
         "category": "single",
         "id": "single30"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal den Namen von jemandem vergessen und nie nachgefragt hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single31"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du eine Serie heimlich ohne die andere Person weitergeschaut hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single32"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du morgens mehr als einen Wecker brauchst, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single33"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal zurückgewinkt hast, obwohl du gar nicht gemeint warst, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single34"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal einen Witz nicht verstanden und trotzdem gelacht hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single35"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du in dieser Woche unter der Dusche gesungen hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single36"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal schwarzgefahren bist, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single37"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal „Bin gleich da“ geschrieben hast und noch zu Hause warst, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single38"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal an einer Tür gezogen hast, auf der „Drücken“ stand, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single39"
+    },
+    {
+        "text": [
+            "X! Trinke so viele Schlücke, wie du heute Tassen Kaffee getrunken hast, höchstens 5. Hattest du keine, verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single40"
+    },
+    {
+        "text": [
+            "X! Trinke so viele Schlücke, wie du Ringe, Ketten und Armbänder trägst, höchstens 5. Trägst du nichts davon, verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single41"
+    },
+    {
+        "text": [
+            "X! Trinke 1 Schluck für jeden Umzug, den du hinter dir hast, höchstens 5. Bist du noch nie umgezogen, verteile 3."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single42"
+    },
+    {
+        "text": [
+            "Joker! X, du darfst in dieser Runde einmal Schlücke, die du trinken müsstest, an jemand anderen weitergeben."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single43"
+    },
+    {
+        "text": [
+            "Retourkutsche! Wer X als Nächstes Schlücke gibt, trinkt genauso viele mit."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single44"
+    },
+    {
+        "text": [
+            "Spendierhosen! X, verteile bis zu 5 Schlücke. Für jeden verteilten trinkst du auch selbst einen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single45"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke auf jemanden, der heute nicht dabei ist, und sag, auf wen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single46"
+    },
+    {
+        "text": [
+            "X! Sag, wann du zuletzt richtig stolz auf dich warst. Dann verteile 3 Schlücke. Fällt dir nichts ein, trinke 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single47"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du heute lieber auf der Couch geblieben wärst, ansonsten verteile 3."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single48"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du schon mal etwas vom Boden gegessen hast, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single49"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn du beim Autofahren laut schimpfst, ansonsten verteile sie. Fährst du nicht Auto, verteile auch."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single50"
+    },
+    {
+        "text": [
+            "X! Trinke 2 Schlücke, wenn dein Bett heute ungemacht ist, ansonsten verteile sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "single",
+        "id": "single51"
     }
 ]

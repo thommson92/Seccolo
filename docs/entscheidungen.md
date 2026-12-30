@@ -4,6 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 30.12.2026 | Releases haben Versionen als Tag und GitHub-Release, beginnend mit `v1.0.0` für den Stand vom 30.12.2026. Die Nummer steht nur dort, nicht zusätzlich in einer Datei | Wunsch von Thomson. Eine zweite Stelle könnte abweichen |
+| 30.12.2026 | Münzwurf als Knopf unter einer Textkarte (Feld `coin`) statt als eigene Spielart | Wunsch von Thomson. So lässt sich beliebig oft werfen, und niemand braucht eine echte Münze |
+| 30.12.2026 | Jede Kategorie soll für mindestens 50 Runden ohne doppelte Karte reichen, auch zu zweit. Neue Karten kommen in Paketen, zuerst 90 Tischaufgaben | Wunsch von Thomson, jede Karte einzeln freigegeben. Zu zweit am Tisch kam die erste doppelte Karte schon nach 7 Runden |
 | 30.12.2026 | Eigene Seite „Spielfortschritt“ mit gespielten Karten je Spiel, erreichbar über einen kleinen Kreis auf der Startseite. Zurücksetzen geht für alles oder je Gruppe, „Gespielte Karten vergessen“ entfällt | Wunsch von Thomson, Entwurf von ihm freigegeben. Nach einer langen Pause soll man von vorne anfangen können |
 | 30.12.2026 | Feature-Branches werden zuerst nach `dev` gemergt, ein Release ist ein Pull Request von `dev` nach `main`. CodeRabbit prüft nur den Release | Vorschlag von Thomson. Das kostenlose Kontingent von CodeRabbit reicht nur für etwa ein Review pro Stunde |
 | 30.12.2026 | Gemergt wird nur bei grüner CI, auch nicht mit ausdrücklicher Zustimmung von Thomson. Für `main` erzwingt GitHub das | Entscheidung von Thomson. PR 31 und 33 wurden gemergt, bevor die Tests fertig waren |

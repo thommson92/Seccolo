@@ -9,7 +9,7 @@ import { adaptGameRound, drawGameCards, readGame } from './games.js';
 import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { addParagraph, addThumbs, showText } from './view.js';
+import { addCoin, addParagraph, addThumbs, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -150,6 +150,8 @@ function goForward() {
         startNextRound();
         return;
     } else {
+        // Frühere Karten sind nur zum Ansehen: Der Wurf bleibt stehen, der Knopf zum Werfen verschwindet
+        activityContainer.querySelector('.coin-action')?.remove();
         pastCards.push(captureCard());
         if (pastCards.length > MAX_PAST_CARDS) pastCards.shift();
         showNextCard();
@@ -211,6 +213,7 @@ export function removePlayer(name) {
     if (substitute !== undefined) {
         cardPlayers[position] = substitute;
         showCardText(shownText);
+        if (visibleCard.coin) addCoin(activityContainer);
         return;
     }
 
@@ -305,6 +308,7 @@ function showNextCard() {
         if (card.category === 'drinkRules') rulePlayers = cardPlayers;
         showCardText(fillCardText(card));
         if (card.thumbs) addThumbs(activityContainer, card.thumbs);
+        if (card.coin) addCoin(activityContainer);
     }
     updateControls();
 }
