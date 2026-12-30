@@ -70,6 +70,8 @@ Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei 
 
 GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Neue Funktionen kommen deshalb zuerst nach `dev`. Ein Release ist ein Pull Request von `dev` nach `main`, gemergt wird er nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
 
+Jeder Release hat eine Version. Was sich geändert hat, steht unter [Releases](https://github.com/thommson92/Seccolo/releases).
+
 ## Mehr Dokumentation
 
 - [Architektur](docs/architektur.md): Datenfluss, Aufbau einer Runde, bekannte Einschränkungen
