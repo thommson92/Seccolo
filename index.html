@@ -13,6 +13,14 @@
     <header class="hero">
         <img src="./img/logo.svg" alt="" class="hero-logo">
         <h1 class="mb-0"><svg class="wordmark" viewBox="0 -800 4048 1000" role="img" aria-label="Seccolo"><use href="./img/schriftzug.svg#wordmark"/></svg></h1>
+        <a id="progressLink" href="./html/progress.html" class="progress-ring" aria-label="Spielfortschritt ansehen">
+            <!-- Der dunkle Bogen füllt sich, je mehr Karten gespielt sind, siehe js/index.js -->
+            <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="18" r="15" stroke-width="4" stroke-opacity="0.25"/>
+                <circle id="progressArc" cx="18" cy="18" r="15" stroke-width="4" pathLength="100" transform="rotate(-90 18 18)" class="d-none"/>
+                <path d="M12.5 18.5l4 4 7.5-8.5" stroke-width="3"/>
+            </svg>
+        </a>
     </header>
 
     <main class="page-content">
@@ -41,7 +49,6 @@
                 </select>
             </div>
             <button type="submit" class="btn btn-main w-100">Weiter</button>
-            <button id="forgetButton" type="button" class="btn btn-link link-secondary w-100 mt-2 d-none">Gespielte Karten vergessen</button>
         </form>
     </main>
 

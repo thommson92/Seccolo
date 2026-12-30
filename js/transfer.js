@@ -5,6 +5,8 @@
 // in einem QR-Code besonders wenig Platz. Karten stehen nicht mit ihrer ID im Code, sondern mit ihrer Stelle
 // in der Kartenliste. Ein Fingerabdruck der Liste stellt sicher, dass beide Handys dieselbe haben.
 
+import { optionsOf } from './deck.js';
+
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
 const FORMAT = 1; // Erhöhen, wenn sich der Aufbau des Codes ändert
 
@@ -88,9 +90,7 @@ function readList(reader, all) {
 // Alles, worauf sich ein Code beziehen kann, in fester Reihenfolge
 function describeCards(cards) {
     const ids = cards.map(card => card.id);
-    const options = [...new Set(cards.flatMap(card => [
-        card.bombText, card.duoText, ...(card.variants || []), ...(card.itemsShown ? card.items : [])
-    ]).filter(Boolean))];
+    const options = [...new Set(cards.flatMap(optionsOf))];
     const categories = [...new Set([...cards.map(card => card.category), 'bombe'])];
     return { ids, options, categories, fingerprint: checksum([...ids, ...options].join('\n'), 20) };
 }

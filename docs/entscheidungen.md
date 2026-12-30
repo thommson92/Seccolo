@@ -4,12 +4,13 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 30.12.2026 | Eigene Seite „Spielfortschritt“ mit gespielten Karten je Spiel, erreichbar über einen kleinen Kreis auf der Startseite. Zurücksetzen geht für alles oder je Gruppe, „Gespielte Karten vergessen“ entfällt | Wunsch von Thomson, Entwurf von ihm freigegeben. Nach einer langen Pause soll man von vorne anfangen können |
 | 30.12.2026 | 122 Geschichten zu bekannten Ereignissen von der Antike bis 2026 für „Blamieren oder Kassieren“. Holocaust und Terroranschläge kommen nicht vor | Wunsch von Thomson, jede Geschichte einzeln freigegeben |
 | 30.12.2026 | Themen dürfen in mehreren Spielen vorkommen, aber keine Karte verrät die Lösung einer anderen | Entscheidung von Thomson. Die Titanic-Geschichte nannte das Jahr, nach dem „Wann war das?“ fragt |
 | 30.12.2026 | Auf der Startseite lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen. Es läuft ohne Limit, bis jemand auf „Beenden“ tippt | Wunsch von Thomson. Man soll ein Spiel so lange spielen können, wie man möchte |
 | 30.12.2026 | Bei „Blamieren oder Kassieren“ bleibt die Schlussfrage beim Thema der Geschichte. Falsche Fährten sind erlaubt | Wunsch von Thomson. Nach einer langen Geschichte über Apple wurde nach dem Gründer von Microsoft gefragt |
 | 29.12.2026 | Am Rundenende gibt ein QR-Code oder Link Namen und Spielstand an ein anderes Handy weiter, ohne Server | Entscheidung von Thomson. Die Gruppe wechselt zwischen den Runden das Handy, dabei kamen Karten doppelt. Ein Server bräuchte Pflege und mehr Datenschutz |
-| 29.12.2026 | Gespielte Karten dauerhaft in `localStorage` merken, mit Knopf „Gespielte Karten vergessen“ | Teil derselben Entscheidung. Vorher war nach dem Schließen des Tabs alles vergessen |
+| 29.12.2026 | Gespielte Karten dauerhaft in `localStorage` merken, mit Knopf „Gespielte Karten vergessen“ (seit 30.12.2026 auf der Seite „Spielfortschritt“) | Teil derselben Entscheidung. Vorher war nach dem Schließen des Tabs alles vergessen |
 | 29.12.2026 | Bei jedem Spiel kommen zuerst die Personen dran, die dort am längsten nicht dran waren, auch über mehrere Runden. Dass alle pro Runde gleich oft genannt werden, geht vor | Wunsch von Thomson. Dieselbe Person musste zwei Runden hintereinander bei „Blamieren oder Kassieren“ antreten |
 | 28.12.2026 | Beim Zocken richtet sich die Schwierigkeit nach dem Einsatz: Jedes Thema hat fünf Fragen, für 1 Schluck die leichteste, für 5 die schwerste | Wunsch von Thomson. Bei 5 Schlücken kam vorher oft eine leichte Frage |
 | 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten | Wunsch von Thomson |

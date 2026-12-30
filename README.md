@@ -16,7 +16,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
-6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist, auch an einem anderen Abend. „Gespielte Karten vergessen“ auf der Startseite setzt das zurück.
+6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist, auch an einem anderen Abend. Der kleine Kreis oben rechts auf der Startseite zeigt, wie viele Karten schon gespielt sind, und setzt sie auf Wunsch zurück, einzeln je Gruppe oder alle.
 7. Für die nächste Runde das Handy wechseln: am Ende auf „Auf anderem Handy weiterspielen“ tippen und den QR-Code scannen. Das andere Handy übernimmt Namen und gespielte Karten.
 
 ## Lokal starten
