@@ -57,3 +57,22 @@ test('eine Gruppe zurücksetzen lässt die anderen unverändert', () => {
     }
     assert.deepEqual(rest.playerHistory, { quizJahr: ['C'], 'quizJahr:first': ['C'] });
 });
+
+test('das Zurücksetzen behält Einträge und Reihenfolgen anderer Gruppen', () => {
+    const stored = {
+        playedIds: [],
+        // „Tiere“ steht auf einer Karte aus „Aufgaben“ und auf einer aus „Reden und Raten“
+        usedOptions: ['Tiere', 'Automarken', ...falscheAntwort.items.slice(0, 2)],
+        playerHistory: { bombe: ['A'], 'bombe:first': ['A'], vote: ['B'], quizJahr: ['C'] }
+    };
+    const groups = countProgress(cards, NOTHING).groups;
+    const reset = label => forgetCategories(groups.find(group => group.label === label).categories, cards, stored);
+
+    const withoutTalking = reset('Reden und Raten');
+    assert.deepEqual(withoutTalking.usedOptions, ['Tiere']);
+    assert.deepEqual(withoutTalking.playerHistory, { quizJahr: ['C'] });
+
+    const withoutQuiz = reset('Quiz');
+    assert.deepEqual(withoutQuiz.usedOptions, stored.usedOptions);
+    assert.deepEqual(withoutQuiz.playerHistory, { bombe: ['A'], 'bombe:first': ['A'], vote: ['B'] });
+});
