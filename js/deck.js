@@ -192,17 +192,20 @@ export function drawCards(cards, count, playedIds) {
     return [...unplayed, ...oldestFirst].slice(0, count);
 }
 
-function pickBombs(cards, count, playedIds) {
-    return drawCards(cards.filter(card => card.bombText), count, playedIds)
-        .map(card => ({ ...card, category: 'bombe' }));
-}
+// Alle Karten einer Kategorie. Bomben sind Kategorie-Karten mit bombText
+export const cardsOf = (category, cards) => (category === 'bombe'
+    ? cards.filter(card => card.bombText).map(card => ({ ...card, category }))
+    : cards.filter(card => card.category === category));
+
+const pickBombs = (cards, count, playedIds) => drawCards(cardsOf('bombe', cards), count, playedIds);
+
+export const fitsPlayers = (card, playerCount) =>
+    playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
 
 // Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
 // zu wenige verschiedene gibt: Zu zweit passen nur fünf der sieben Quizspiele.
-function drawGames(categories, cards, count) {
-    const available = categories.filter(category =>
-        cards.some(card => (category === 'bombe' ? card.bombText : card.category === category))
-    );
+export function drawGames(categories, cards, count) {
+    const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
     const [, surplusRival] = shuffled.filter(category => RIVALS.includes(category));
     const games = shuffled.filter(category => category !== surplusRival);
@@ -334,7 +337,7 @@ const TWO_PLAYER_SUBSTITUTES = {
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
 // gespielt und bleiben, ebenso Länge der Runde und Position von Trinkregel oder Geheimauftrag.
 export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
-    const fits = card => playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
+    const fits = card => fitsPlayers(card, playerCount);
     const adapted = [...round];
     let changed = false;
 
