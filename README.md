@@ -11,7 +11,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
-   - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
+   - **Quiz:** Acht Quizspiele, zum Beispiel „Stimmt’s?“, „Wer wird Promillionär?“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
    - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
@@ -45,6 +45,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
 | `js/dice.js` | Mäxchen und Böse Sechs |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
+| `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |
 | `js/timer.js`, `js/sound.js` | Countdown und Töne |
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich dauerhaft im Browser, was gespielt wurde und wer bei welchem Spiel dran war, und bis zum Schließen des Tabs die Einstellungen der Startseite und die Namen |
@@ -52,6 +53,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |
+| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der die Fragen für „Wer wird Promillionär?“ stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |

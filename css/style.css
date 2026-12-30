@@ -298,6 +298,9 @@
 .stakes {
     grid-template-columns: repeat(5, 1fr);
 }
+.answers {
+    grid-template-columns: 1fr;
+}
 .choices .btn {
     padding-inline: 0.2rem;
 }
