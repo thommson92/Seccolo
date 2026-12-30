@@ -34,6 +34,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
+| `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text` |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
@@ -60,7 +61,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
 | `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 52 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 98 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 43 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
@@ -86,12 +87,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `single.json` | `single` | Trinkkarten für eine Person | 30 |
+| `single.json` | `single` | Trinkkarten für eine Person | 48 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 117 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.498 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.563 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

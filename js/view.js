@@ -67,3 +67,26 @@ export function addButton(container, label, onClick) {
     action.appendChild(button);
     container.appendChild(action);
 }
+
+// Münzwurf, beliebig oft. Die kurze Pause zeigt, dass neu geworfen wurde, auch wenn zweimal dasselbe fällt
+export function addCoin(container) {
+    const result = addParagraph(container, '', 'coin mt-3 mb-0');
+    result.setAttribute('role', 'status');
+    const action = document.createElement('div');
+    action.className = 'card-action';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Münze werfen';
+    button.className = 'btn btn-primary w-100';
+    button.addEventListener('click', () => {
+        button.disabled = true;
+        result.textContent = '…';
+        setTimeout(() => {
+            result.textContent = Math.random() < 0.5 ? 'Kopf' : 'Zahl';
+            button.textContent = 'Nochmal werfen';
+            button.disabled = false;
+        }, 700);
+    });
+    action.appendChild(button);
+    container.appendChild(action);
+}

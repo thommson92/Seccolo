@@ -13,7 +13,7 @@ const cards = await loadAllCards();
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
     'text', 'word', 'topic', 'question', 'answer', 'questions', 'story', 'items', 'wrong', 'variants',
-    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'playersNeeded',
+    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
 
@@ -111,6 +111,10 @@ test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter hei
     if (card.category !== 'vote') return card.thumbs ? 'thumbs gibt es nur bei Abstimmungen' : null;
     const isAboutPerson = card.text[0].startsWith('Abstimmung! Wer ');
     if (isAboutPerson === Boolean(card.thumbs)) return isAboutPerson ? 'hier wird auf Personen gezeigt, ohne thumbs' : 'thumbs fehlt';
+}));
+
+test('eine Münze gibt es nur auf Textkarten', () => checkCards(card => {
+    if (card.coin !== undefined && (card.coin !== true || !card.text)) return 'coin muss true sein und braucht einen text';
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {
