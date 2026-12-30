@@ -279,7 +279,7 @@
     },
     {
         "text": [
-            "X sagt ein Wort rückwärts, X muss es erraten und hat nur einen Versuch. Klappt es, verteilt ihr zusammen 4 Schlücke. Sonst trinkt ihr beide 2."
+            "Duell! X sagt einen bekannten Begriff rückwärts, aber kein Palindrom wie „Anna“. X, du hast einen Versuch, ihn zu erraten. Richtig: Die andere Person trinkt 2 Schlücke. Falsch: Du trinkst 2."
         ],
         "playersNeeded": 2,
         "multiStep": false,
