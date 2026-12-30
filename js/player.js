@@ -1,5 +1,7 @@
 // Fragt die Namen der Spieler ab und startet das Spiel
 
+import { names as storedNames } from './session.js';
+
 // URL-Parameter lesen
 const urlParams = new URLSearchParams(window.location.search);
 const playerCount = parseInt(urlParams.get('players'), 10);
@@ -22,6 +24,17 @@ for (let i = 1; i <= playerCount; i++) {
     `;
     playerInputs.appendChild(inputGroup);
 }
+
+// Schon eingetippte Namen wieder einsetzen und jede Eingabe sofort merken, auch halb ausgefüllt.
+// Wurde die Spielerzahl kleiner, bleiben die übrigen Namen gemerkt, falls sie wieder größer wird.
+const nameInputs = [...playerInputs.querySelectorAll('input')];
+const savedNames = storedNames.load();
+nameInputs.forEach((input, index) => {
+    input.value = savedNames[index] ?? '';
+});
+playerInputs.addEventListener('input', () => {
+    storedNames.save([...nameInputs.map(input => input.value), ...savedNames.slice(playerCount)]);
+});
 
 // Formular validieren und abschicken
 document.getElementById('playerForm').addEventListener('submit', event => {

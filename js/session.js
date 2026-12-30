@@ -1,6 +1,6 @@
 // Merkt sich im Browser, was schon gespielt wurde und wer dabei dran war, auch über mehrere Abende.
 // Andere Handys und Browser wissen davon nichts, dafür gibt es js/handover.js.
-// Nur die Einstellungen der Startseite gelten bloß, bis der Tab geschlossen wird.
+// Nur die Einstellungen der Startseite und die eingetippten Namen gelten bloß, bis der Tab geschlossen wird.
 // Die Listen beginnen mit den neuesten Einträgen.
 
 function createStored(key, emptyValue, storage = 'localStorage') {
@@ -28,6 +28,9 @@ export const usedOptions = createStored('usedOptions', []);
 
 // Einstellungen der Startseite: { players: '4', mode: 'tisch', game: 'imposter' }, vor dem ersten „Weiter“ null
 export const settings = createStored('settings', null, 'sessionStorage');
+
+// Eingetippte Namen in der Reihenfolge der Felder, leere Felder als ''
+export const names = createStored('names', [], 'sessionStorage');
 
 const mergeLists = (newer, older = []) => [...new Set([...newer, ...older])];
 
