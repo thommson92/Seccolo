@@ -1,6 +1,6 @@
 // Seite „Spielfortschritt“: zeigt, wie viele Karten schon gespielt sind, und setzt sie auf Wunsch zurück
 
-import { getCards } from './cards.js';
+import { getCardsWithStatus } from './cards.js';
 import { countProgress, forgetCategories } from './progress.js';
 import * as session from './session.js';
 
@@ -71,16 +71,22 @@ function showProgress() {
     element('progressBar').replaceChildren(createBar(progress));
     element('progressGroups').replaceChildren(...progress.groups.map(group => createGroup(group, group.label === openGroup)));
 
-    const hasPlayed = progress.played > 0;
+    // Nach dem gemerkten Stand statt nach der Zahl: Spiele wie Mäxchen zählen nicht mit, lassen sich aber zurücksetzen
+    const hasPlayed = Object.values(loadProgress()).some(stored => Object.keys(stored).length > 0);
     element('resetArea').classList.toggle('d-none', !hasPlayed);
     element('nothingPlayed').classList.toggle('d-none', hasPlayed);
     element('progress').classList.remove('d-none');
 }
 
+function describePlayed(played) {
+    if (played === 0) return 'Alle Karten gelten'; // Nur Spiele gespielt, die nicht mitzählen, zum Beispiel Mäxchen
+    return played === 1 ? 'Die gespielte Karte gilt' : `Die ${formatNumber(played)} gespielten Karten gelten`;
+}
+
 function askReset(label, played, reset) {
     confirmReset = reset;
     element('resetModalTitle').textContent = `${label} zurücksetzen?`;
-    element('resetModalText').textContent = `${played === 1 ? 'Die gespielte Karte gilt' : `Die ${formatNumber(played)} gespielten Karten gelten`} dann wieder als neu. Das lässt sich nicht rückgängig machen.`;
+    element('resetModalText').textContent = `${describePlayed(played)} dann wieder als neu. Das lässt sich nicht rückgängig machen.`;
     bootstrap.Modal.getOrCreateInstance(modal).show();
 }
 
@@ -94,8 +100,9 @@ element('confirmResetButton').addEventListener('click', () => {
     bootstrap.Modal.getOrCreateInstance(modal).hide();
 });
 
-cards = await getCards('../activities/');
-if (cards.length > 0) {
+const loaded = await getCardsWithStatus('../activities/');
+cards = loaded.cards;
+if (loaded.complete) { // Sonst wären die Zahlen falsch, und eine Gruppe ließe sich nur teilweise zurücksetzen
     showProgress();
     window.addEventListener('pageshow', showProgress); // Auch beim Zurückgehen aus dem Spiel
 } else {

@@ -59,10 +59,10 @@ window.addEventListener('hashchange', receive);
 
 // Kreis oben rechts: Der Bogen zeigt, welcher Anteil der Karten schon gespielt ist
 async function updateProgress() {
-    const { cards } = await loading;
+    const { cards, complete } = await loading;
     const { played, count } = countProgress(cards, { playedIds: playedIds.load(), usedOptions: usedOptions.load() });
     const arc = document.getElementById('progressArc');
-    arc.classList.toggle('d-none', played === 0);
+    arc.classList.toggle('d-none', !complete || played === 0); // Mit fehlenden Karten wäre der Anteil falsch
     arc.setAttribute('stroke-dasharray', `${100 * played / count} 100`);
 }
 window.addEventListener('pageshow', updateProgress); // Auch beim Zurückgehen aus dem Spiel
