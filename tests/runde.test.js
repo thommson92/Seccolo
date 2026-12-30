@@ -65,11 +65,14 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 test('der Heiße Topf kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
     const available = cards.filter(card => !['quizJahr', 'quizSortieren', 'quizWerLuegt'].includes(card.category));
     for (let i = 0; i < REPEATS; i++) {
-        const games = drawGames(QUIZ_CATEGORIES, available, 6);
+        const games = drawGames(QUIZ_CATEGORIES, available, 6, ['quizTopf']);
         assert.equal(games.length, 6);
         assert.ok(games.filter(category => category === 'quizTopf').length <= 1, games.join());
     }
-    assert.deepEqual(drawGames(['quizTopf'], cards, 3), ['quizTopf', 'quizTopf', 'quizTopf']);
+    // Ohne die Begrenzung, also beim einzelnen Quizspiel, wechseln sich alle gleichmäßig ab
+    const single = drawGames(QUIZ_CATEGORIES, cards, 20);
+    assert.ok(single.every((category, i) => i < 7 || category === single[i - 7]), single.join());
+    assert.deepEqual(drawGames(['quizTopf'], cards, 3, ['quizTopf']), ['quizTopf', 'quizTopf', 'quizTopf']);
 });
 
 test('jede Kategorie kommt im Spiel vor', () => {

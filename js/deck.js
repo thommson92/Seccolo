@@ -206,12 +206,12 @@ export const fitsPlayers = (card, playerCount) =>
 
 // Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
 // zu wenige verschiedene gibt: Zu zweit passen nur fünf verschiedene Quizspiele in eine Runde.
-export function drawGames(categories, cards, count) {
+// Spiele aus once kommen nur doppelt vor, wenn es sonst gar keines gibt.
+export function drawGames(categories, cards, count, once = []) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
     const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
-    // Der heiße Topf dauert zu lange, um neben anderen Spielen doppelt vorzukommen
-    const others = games.filter(category => category !== 'quizTopf');
+    const others = games.filter(category => !once.includes(category));
     const repeatable = others.length > 0 ? others : games;
     const drawn = games.slice(0, count);
     while (repeatable.length > 0 && drawn.length < count) {
@@ -299,7 +299,8 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
-    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
+    // Der heiße Topf dauert zu lange, um in einer Runde zweimal vorzukommen
+    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizTopf']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
     const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
 
     // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
