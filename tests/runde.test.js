@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
+    adaptRound, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
     hasThreeWordGamesInARow, mergePlayedIds, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
     rememberPlayers, replacePlaceholders, shuffle
 } from '../js/deck.js';
@@ -62,6 +62,21 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 });
 
 // Fehlt eine Kategorie in categoryCounts(), erscheinen ihre Karten nie
+test('„Wer wird Promillionär?“ kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
+    const available = cards.filter(card => !['quizJahr', 'quizSortieren', 'quizWerLuegt'].includes(card.category));
+    for (let i = 0; i < REPEATS; i++) {
+        const games = drawGames(QUIZ_CATEGORIES, available, 6, ['quizPromillionaer']);
+        assert.equal(games.length, 6);
+        assert.ok(games.filter(category => category === 'quizPromillionaer').length <= 1, games.join());
+    }
+    const onlyPromillionaire = cards.filter(card => !QUIZ_CATEGORIES.includes(card.category) || card.category === 'quizPromillionaer');
+    assert.equal(countCategory(createRound(onlyPromillionaire, { playerCount: 3 }), 'quizPromillionaer'), 1);
+    // Ohne die Begrenzung, also beim einzelnen Quizspiel, wechseln sich alle gleichmäßig ab
+    const single = drawGames(QUIZ_CATEGORIES, cards, 20);
+    assert.ok(single.every((category, i) => i < 7 || category === single[i - 7]), single.join());
+    assert.deepEqual(drawGames(['quizPromillionaer'], cards, 3, ['quizPromillionaer']), ['quizPromillionaer']);
+});
+
 test('jede Kategorie kommt im Spiel vor', () => {
     const played = new Set();
     forManyRounds(round => round.forEach(card => played.add(card.category)));
@@ -109,6 +124,7 @@ function forManyChanges(from, to, check) {
     }
 }
 
+const categories = cards => cards.map(card => card.category);
 const countCategory = (cards, category) => cards.filter(card => card.category === category).length;
 
 for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
@@ -133,7 +149,7 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
         }));
 }
 
-// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf der Quizspiele,
+// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf Quizspiele in eine Runde,
 // deshalb darf dort eins doppelt vorkommen
 function assertGames(round, playerCount) {
     for (const games of [QUIZ_CATEGORIES, PHONE_CATEGORIES]) {
@@ -143,6 +159,9 @@ function assertGames(round, playerCount) {
         assert.ok(new Set(categories).size >= minimum, categories.join());
     }
     assert.ok(countCategory(round, 'bombe') + countCategory(round, 'imposter') <= 1, 'Bombe und Imposter in einer Runde');
+    const stakes = ['quizPromillionaer', 'quizZocken'].filter(category => categories(round).includes(category));
+    assert.ok(stakes.length <= 1, 'Promillionär und Zocken in einer Runde');
+    assert.ok(countCategory(round, 'quizPromillionaer') <= 1, 'zweimal Promillionär in einer Runde');
 }
 
 test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRounds((round, { playerCount, tableMode }) => {

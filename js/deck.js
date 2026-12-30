@@ -17,14 +17,16 @@ const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 
 const QUIZ_COUNT = 6;
 const PHONE_COUNT = 6;
 export const QUIZ_CATEGORIES = [
-    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
+    'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
     'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
 ];
 
-// Davon kommt pro Runde höchstens eins vor
-const RIVALS = ['bombe', 'imposter'];
+// Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
+// die mit der Zahl der Schlücke schwerer werden.
+const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken']];
+const areRivals = (a, b) => RIVALS.some(pair => pair.includes(a) && pair.includes(b));
 
 // Karten, die einige Positionen später eine zweite Karte auslösen. Beide behalten immer ihre Stelle.
 const FOLLOW_UPS = { drinkRules: 'drinkRuleFinished', geheimauftrag: 'geheimauftragEnde' };
@@ -203,13 +205,18 @@ export const fitsPlayers = (card, playerCount) =>
     playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
 
 // Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
-// zu wenige verschiedene gibt: Zu zweit passen nur fünf der sieben Quizspiele.
-export function drawGames(categories, cards, count) {
+// zu wenige verschiedene gibt: Zu zweit passen nur fünf verschiedene Quizspiele in eine Runde.
+// Spiele aus once kommen nie doppelt vor. Gibt es keine anderen, bleibt die Runde kürzer.
+export function drawGames(categories, cards, count, once = []) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
-    const [, surplusRival] = shuffled.filter(category => RIVALS.includes(category));
-    const games = shuffled.filter(category => category !== surplusRival);
-    return games.length === 0 ? [] : Array.from({ length: count }, (_, i) => games[i % games.length]);
+    const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
+    const repeatable = games.filter(category => !once.includes(category));
+    const drawn = games.slice(0, count);
+    while (repeatable.length > 0 && drawn.length < count) {
+        drawn.push(repeatable[(drawn.length - games.length) % repeatable.length]);
+    }
+    return drawn;
 }
 
 // Wie viele Personen eine Karte neu auslost. Manche Spiele losen in größeren Gruppen eine mehr aus,
@@ -296,7 +303,8 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
-    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
+    // „Wer wird Promillionär?“ dauert zu lange, um in einer Runde zweimal vorzukommen
+    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizPromillionaer']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
     const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
 
     // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
@@ -373,7 +381,7 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     // Ein Quiz- oder Handyspiel durch ein anderes ersetzen, möglichst eins, das in dieser Runde noch nicht vorkommt
     function replaceGame(index, games) {
         const others = adapted.filter((_, i) => i !== index).map(card => card.category);
-        const hasRival = category => RIVALS.includes(category) && others.some(other => RIVALS.includes(other));
+        const hasRival = category => others.some(other => areRivals(category, other));
         const allowed = games.filter(category => !hasRival(category));
         const unused = allowed.filter(category => !others.includes(category));
         const fitting = allCards.filter(fits);

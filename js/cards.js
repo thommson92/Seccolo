@@ -5,13 +5,13 @@ export const CARD_FILES = [
     'activitiesAll.json', 'activitiesDouble.json', 'activitiesTripple.json',
     'activitySingle.json', 'allDrink.json', 'aufDieEins.json', 'categories.json', 'drinkRules.json',
     'falscheAntwort.json', 'geheimauftrag.json', 'handyBoeseSechs.json', 'handyMaexchen.json', 'handyMalen.json',
-    'handySkala.json', 'handyVerboten.json', 'handyWerBinIch.json', 'imposter.json', 'koffer.json', 'quizBlamieren.json', 'quizBuchstaben.json', 'quizJahr.json', 'quizSortieren.json',
+    'handySkala.json', 'handyVerboten.json', 'handyWerBinIch.json', 'imposter.json', 'koffer.json', 'quizBlamieren.json', 'quizBuchstaben.json', 'quizJahr.json', 'quizPromillionaer.json', 'quizSortieren.json',
     'quizStimmts.json', 'quizWerLuegt.json', 'quizZocken.json', 'satzbildung.json', 'single.json', 'sprichwort.json',
     'tischkarten.json', 'vote.json'
 ];
 
-// Bei einem geänderten Kartenformat hochzählen, sonst nutzt ein offener Tab nach dem Update alte Karten
-const CARD_STORAGE_KEY = 'cards2';
+// Bei einem geänderten Kartenformat oder einer neuen Datei hochzählen, sonst nutzt ein offener Tab nach dem Update alte Karten
+const CARD_STORAGE_KEY = 'cards3';
 
 // Lädt alle Kartendateien gleichzeitig. Fehlt eine, bleiben die übrigen spielbar.
 export async function loadCards(folder) {

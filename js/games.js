@@ -33,6 +33,7 @@ export const GAME_GROUPS = [
             { id: 'jahr', label: 'Wann war das?', categories: ['quizJahr'] },
             { id: 'buchstaben', label: 'Buchstaben zählen', categories: ['quizBuchstaben'] },
             { id: 'zocken', label: 'Zocken', categories: ['quizZocken'] },
+            { id: 'promillionaer', label: 'Wer wird Promillionär?', categories: ['quizPromillionaer'] },
             { id: 'blamieren', label: 'Blamieren oder Kassieren', categories: ['quizBlamieren'], minPlayers: 3 }
         ]
     },
