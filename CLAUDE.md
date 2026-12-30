@@ -2,7 +2,7 @@
 
 Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
 
-Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
+Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-Generator als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
 
 ## Vor der Arbeit lesen
 
@@ -27,6 +27,6 @@ npm test                      # Karten und Rundenaufbau prüfen, ohne Installati
 python3 -m http.server 5500   # Seite lokal starten
 ```
 
-http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3 und nur in etwa jeder zweiten Runde), eine davon „Am Tisch“, und danach „Neues Spiel starten“ testen. Dabei einmal zu früheren Karten zurückblättern und auch einmal über „Spieler“ von 3 auf 2 Spieler und zurück wechseln. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3 und nur in etwa jeder zweiten Runde), eine davon „Am Tisch“, und danach „Neues Spiel starten“ und den Link aus „Auf anderem Handy weiterspielen“ in einem zweiten Browser testen. Dabei einmal zu früheren Karten zurückblättern und auch einmal über „Spieler“ von 3 auf 2 Spieler und zurück wechseln. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
 
-Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf in die Liste in `js/minigames.js`, ihr Ablauf nach `js/phonegames.js`, `js/drawing.js` oder `js/dice.js`, Quizspiele nach `js/quiz.js` (mit Test in `tests/quiz.test.js`), der Dialog „Spieler ändern“ nach `js/playerlist.js`, was über eine Runde hinaus gemerkt wird nach `js/session.js`.
+Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf in die Liste in `js/minigames.js`, ihr Ablauf nach `js/phonegames.js`, `js/drawing.js` oder `js/dice.js`, Quizspiele nach `js/quiz.js` (mit Test in `tests/quiz.test.js`), der Dialog „Spieler ändern“ nach `js/playerlist.js`, was über eine Runde hinaus gemerkt wird nach `js/session.js`, das Weitergeben an ein anderes Handy nach `js/handover.js`, der Aufbau des Codes dafür nach `js/transfer.js` (mit Test in `tests/transfer.test.js`).

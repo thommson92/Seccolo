@@ -5,9 +5,10 @@ import {
     adaptRound, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
     replacePlaceholders
 } from './deck.js';
+import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { addThumbs, showText } from './view.js';
+import { addButton, addThumbs, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -165,6 +166,7 @@ function applyPlayerChange() {
         playedIds
     });
     history.replaceState(null, '', gameUrl());
+    if (finished) showEnd(); // Ein sichtbarer QR-Code enthielte noch die alten Namen
 }
 
 export function addPlayer(name) {
@@ -210,6 +212,7 @@ function showEnd() {
     finished = true;
     shownText = null;
     showText(activityContainer, 'Das Spiel ist vorbei! Prost!');
+    addButton(activityContainer, 'Auf anderem Handy weiterspielen', () => showHandover(activityContainer, players, allCards));
     updateControls();
 }
 

@@ -5,6 +5,8 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 30.12.2026 | Bei „Blamieren oder Kassieren“ bleibt die Schlussfrage beim Thema der Geschichte. Falsche Fährten sind erlaubt | Wunsch von Thomson. Nach einer langen Geschichte über Apple wurde nach dem Gründer von Microsoft gefragt |
+| 29.12.2026 | Am Rundenende gibt ein QR-Code oder Link Namen und Spielstand an ein anderes Handy weiter, ohne Server | Entscheidung von Thomson. Die Gruppe wechselt zwischen den Runden das Handy, dabei kamen Karten doppelt. Ein Server bräuchte Pflege und mehr Datenschutz |
+| 29.12.2026 | Gespielte Karten dauerhaft in `localStorage` merken, mit Knopf „Gespielte Karten vergessen“ | Teil derselben Entscheidung. Vorher war nach dem Schließen des Tabs alles vergessen |
 | 29.12.2026 | Bei jedem Spiel kommen zuerst die Personen dran, die dort am längsten nicht dran waren, auch über mehrere Runden. Dass alle pro Runde gleich oft genannt werden, geht vor | Wunsch von Thomson. Dieselbe Person musste zwei Runden hintereinander bei „Blamieren oder Kassieren“ antreten |
 | 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten | Wunsch von Thomson |
 | 27.12.2026 | Bombe oder Imposter und Koffer oder Satzbildung kommen wieder nie zusammen in einer Runde vor | Entscheidung vom 25.12.2026, galt seit den Quiz- und Handyspielen nicht mehr |
@@ -33,7 +35,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | 25.12.2026 | Wortkette als Karte in `activitiesAll.json` mit wechselndem Thema statt eigener Kategorie | Die einzige Karte in `kettenBildung.json` wurde nie geladen. Als eigene Kategorie käme sie in jeder Runde vor |
 | 25.12.2026 | Neues Logo: zwinkerndes Glas in den Farben der App, von Thomson aus drei Entwürfen ausgewählt | Das alte Bild wirkte überladen und passte farblich nicht zur App |
 | 25.12.2026 | Alle Karten haben dieselben Angaben, `endAfterRows` entfällt | Angaben hingen vorher vom Dateinamen ab, `endAfterRows` hatte keine Wirkung |
-| 25.12.2026 | Gespielte Karten in `sessionStorage` statt in der URL | Mit 786 Karten wäre der Link nach vielen Runden zu lang geworden |
+| 25.12.2026 | Gespielte Karten in `sessionStorage` statt in der URL. **Überholt** seit 29.12.2026, jetzt `localStorage` | Mit 786 Karten wäre der Link nach vielen Runden zu lang geworden |
 | 25.12.2026 | Bootstrap als Kopie im Repo, JavaScript als ES-Module | Kein fremder Server nötig, Abhängigkeiten zwischen den Dateien sind sichtbar |
 | 25.12.2026 | 14 weitere Schätzfragen, 6 Karten zum gegenseitigen Einschätzen und 3 weitere Maschinen, von Thomson einzeln ausgewählt | Mehr Abwechslung bei den Schätzspielen |
 | 25.12.2026 | 203 weitere Karten in fünfzehn vorhandenen Kategorien, von Thomson einzeln durchgesehen. Hilfsmittel wie Münzen nur mit Alternative, Einzelheiten wechseln über `{variante}` | Karten wiederholen sich seltener und funktionieren auch in einer Bar |
