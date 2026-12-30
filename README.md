@@ -57,7 +57,11 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der viele Fragen für „Wer wird Promillionär?“ und einige Schätzfragen stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
-| `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/*.test.js` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/browser/`, `playwright.config.js` | Browser-Tests: spielen Seccolo von der Startseite bis zum Rundenende durch |
+| `tests/zufall.js` | Macht den Zufall in allen Tests wiederholbar |
+| `eslint.config.js` | Regeln für ESLint |
+| `package.json`, `package-lock.json` | Befehle für die Tests und die Entwicklungspakete Playwright und ESLint. Das Spiel selbst braucht keine Pakete |
 
 ## Tests
 
@@ -65,7 +69,25 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
+Prüft Karten und Spiellogik und braucht nur Node.js, keine weiteren Pakete.
+
+```sh
+npm ci              # einmalig: Entwicklungspakete installieren
+npm run lint
+```
+
+Sucht mit ESLint nach Tippfehlern, vergessenen Variablen und Namen, die per `innerHTML` in die Seite kämen.
+
+```sh
+npx playwright install --only-shell chromium        # einmalig: Browser dafür laden
+npm run test:browser
+```
+
+Spielt ganze Runden, jedes einzelne Spiel, das Zurückblättern, „Spieler ändern“, den Wechsel auf ein anderes Handy und den Spielfortschritt im Browser durch. Jeder Fehler in der Browser-Konsole lässt den Test scheitern. Ein neues Spiel in `js/games.js` ist von selbst dabei.
+
+Karten und Namen werden in allen Tests bei jedem Lauf anders ausgelost. In der Ausgabe steht dafür eine Zahl, bei `npm test` für jede Testdatei eine eigene. Damit lässt sich ein Fehlschlag nachstellen: `SECCOLO_SEED=123 npm test` oder `SECCOLO_SEED=123 npm run test:browser`.
+
+GitHub führt alle drei Prüfungen bei jedem Pull Request sowie auf `dev` und `main` aus. Nach jedem Release wartet der Ablauf „Live-Seite“, bis alle Dateien der neuen Version online sind, und spielt dort die ersten Karten. Er lässt sich unter „Actions“ auch von Hand starten.
 
 ## Veröffentlichen
 

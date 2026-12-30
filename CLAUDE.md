@@ -2,7 +2,7 @@
 
 Deutschsprachiges Trinkspiel für den Browser, Vorbild ist Picolo. Gespielt wird in einer Gruppe mit einem einzigen Handy, eine Person ist Spielleiter. Live unter https://thommson92.github.io/Seccolo/.
 
-Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-Generator als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete. Automatisch getestet werden die Karten und der Aufbau einer Runde, nicht die Anzeige.
+Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-Generator als Kopie in `vendor/`. Kein Backend, kein Build, keine Pakete im Spiel. Nur die Prüfungen brauchen Playwright und ESLint als Entwicklungspakete. Automatisch getestet werden Karten, Spiellogik und der Ablauf im Browser, nicht das Aussehen.
 
 ## Vor der Arbeit lesen
 
@@ -28,9 +28,15 @@ Reines HTML, CSS und JavaScript (ES-Module) mit Bootstrap 5.3 und einem QR-Code-
 
 ```sh
 npm test                      # Karten und Rundenaufbau prüfen, ohne Installation
+npm ci && npm run lint        # Code mit ESLint prüfen
+npm run test:browser          # Ablauf im Browser prüfen, Einrichtung siehe README.md
 python3 -m http.server 5500   # Seite lokal starten
 ```
 
-http://localhost:5500/ über die Startseite öffnen. Vor einem Pull Request eine ganze Runde mit 2 und eine mit mindestens 3 Spielern durchklicken (Imposter gibt es erst ab 3 und nur in etwa jeder zweiten Runde), eine davon „Am Tisch“, und danach „Neues Spiel starten“ und den Link hinter dem QR-Symbol in einem zweiten Browser testen, auch mitten in einer Runde. Dazu ein einzelnes Spiel spielen, mehr als 20 Karten lang. Dabei einmal zu früheren Karten zurückblättern und auch einmal über „Spieler“ von 3 auf 2 Spieler und zurück wechseln. Zum Schluss den Spielfortschritt über den Kreis auf der Startseite öffnen und eine Gruppe zurücksetzen. Die Browser-Konsole muss dabei frei von Fehlern bleiben.
+Vor einem Pull Request müssen `npm test`, `npm run lint` und `npm run test:browser` grün sein. Schlägt ein Test nur manchmal fehl, ihn mit der Zahl `SECCOLO_SEED` aus der Ausgabe nachstellen und die Ursache beheben, nicht einfach neu starten. Die Browser-Tests in `tests/browser/` spielen ganze Runden, jedes einzelne Spiel, Zurückblättern, „Spieler ändern“, das Weitergeben an ein anderes Handy und den Spielfortschritt durch, und die Browser-Konsole muss dabei frei von Fehlern bleiben. Ein neuer Ablauf oder Knopf bekommt dort einen Test.
+
+Was die Tests nicht sehen, von Hand prüfen: das Aussehen der geänderten Stellen auf Handygröße (http://localhost:5500/) sowie Ton, Vibration und den Scan des QR-Codes auf einem echten Handy.
+
+Nach einem Release muss der Ablauf „Live-Seite“ (`.github/workflows/smoke.yml`) grün sein. Schlägt er fehl, Thomson sofort Bescheid geben.
 
 Karten laden gehört nach `js/cards.js`, Ziehen und Mischen nach `js/deck.js` (mit Test in `tests/runde.test.js`), einzeln wählbare Spiele nach `js/games.js` (mit Test in `tests/spiele.test.js`), Anzeige und Ablauf nach `js/game.js`, Spielarten mit eigenem Ablauf in die Liste in `js/minigames.js`, ihr Ablauf nach `js/phonegames.js`, `js/drawing.js` oder `js/dice.js`, Aussehen und Bewegung von Würfel und Münze nach `js/throwing.js`, Quizspiele nach `js/quiz.js` (mit Test in `tests/quiz.test.js`), „Wer wird Promillionär?“ nach `js/promillionaer.js` (mit Test in `tests/promillionaer.test.js`), das Zählen gespielter Karten nach `js/progress.js` (mit Test in `tests/progress.test.js`), seine Anzeige nach `js/progresspage.js`, der Dialog „Spieler ändern“ nach `js/playerlist.js`, was über eine Runde hinaus gemerkt wird nach `js/session.js`, das Weitergeben an ein anderes Handy nach `js/handover.js`, der Aufbau des Codes dafür nach `js/transfer.js` (mit Test in `tests/transfer.test.js`).
