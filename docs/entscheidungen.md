@@ -11,6 +11,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | 29.12.2026 | Am Rundenende gibt ein QR-Code oder Link Namen und Spielstand an ein anderes Handy weiter, ohne Server | Entscheidung von Thomson. Die Gruppe wechselt zwischen den Runden das Handy, dabei kamen Karten doppelt. Ein Server bräuchte Pflege und mehr Datenschutz |
 | 29.12.2026 | Gespielte Karten dauerhaft in `localStorage` merken, mit Knopf „Gespielte Karten vergessen“ | Teil derselben Entscheidung. Vorher war nach dem Schließen des Tabs alles vergessen |
 | 29.12.2026 | Bei jedem Spiel kommen zuerst die Personen dran, die dort am längsten nicht dran waren, auch über mehrere Runden. Dass alle pro Runde gleich oft genannt werden, geht vor | Wunsch von Thomson. Dieselbe Person musste zwei Runden hintereinander bei „Blamieren oder Kassieren“ antreten |
+| 28.12.2026 | Beim Zocken richtet sich die Schwierigkeit nach dem Einsatz: Jedes Thema hat fünf Fragen, für 1 Schluck die leichteste, für 5 die schwerste | Wunsch von Thomson. Bei 5 Schlücken kam vorher oft eine leichte Frage |
 | 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten | Wunsch von Thomson |
 | 27.12.2026 | Bombe oder Imposter und Koffer oder Satzbildung kommen wieder nie zusammen in einer Runde vor | Entscheidung vom 25.12.2026, galt seit den Quiz- und Handyspielen nicht mehr |
 | 27.12.2026 | Die Bombe explodiert nach 10 bis 30 statt 15 bis 45 Sekunden | Rückmeldung von Thomson, sie dauerte zu lang |

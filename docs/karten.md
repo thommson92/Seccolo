@@ -83,7 +83,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
 | `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
-| `quizZocken.json` | `quizZocken` | „Zocken“, je eine Frage zu einem Thema | 38 |
+| `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
 | `single.json` | `single` | Trinkkarten für eine Person | 30 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
@@ -116,10 +116,10 @@ Stand 30.12.2026: 1.358 Einträge. 21 Karten haben `needsSpace`.
   | `quizSortieren` | `topic` und `items` in der richtigen Reihenfolge. Gemischt wird beim Anzeigen |
   | `quizJahr` | `question` und als `answer` das Jahr |
   | `quizBuchstaben` | `word` mit weniger als 30 Buchstaben. Gezählt wird automatisch |
-  | `quizZocken` | `topic`, `question`, `answer`. Jedes Thema kommt nur einmal vor |
+  | `quizZocken` | `topic` und in `questions` genau fünf Fragen mit `question` und `answer`, von der leichtesten (Einsatz 1) zur schwersten (Einsatz 5). Jedes Thema kommt nur einmal vor |
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
-- **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
+- **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
 - **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
