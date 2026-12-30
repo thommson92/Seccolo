@@ -86,7 +86,10 @@ export function showHandover(container, { players, cards, round, hint }) {
 // Übernimmt auf der Startseite den Stand aus dem Link und startet das Spiel. loading liefert die Karten.
 export async function receiveHandover(loading, message) {
     const code = window.location.hash.slice(1);
-    if (!code) return;
+    if (!code) {
+        session.startedRound.clear(); // Wer ohne Link auf der Startseite ist, beginnt ein neues Spiel
+        return;
+    }
 
     const show = text => {
         message.textContent = text;
@@ -120,7 +123,7 @@ export async function receiveHandover(loading, message) {
     if (received.progress) {
         const { round } = received.progress;
         session.mergeProgress(received.progress);
-        session.startedRound.save(round && { players: received.players, round });
+        session.startedRound.save(round && { link: String(params), round });
         window.location.replace(gameUrl);
         return;
     }

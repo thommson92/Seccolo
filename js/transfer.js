@@ -108,6 +108,8 @@ const historyKeys = categories => categories.flatMap(category => [
 
 // Der Rest einer angefangenen Runde: kommende Karten, wie oft jede Person schon genannt wurde (mentions, in der
 // Reihenfolge von players) und wer in einer laufenden Trinkregel, einem Geheimauftrag oder dem nächsten Spiel steht
+// Wer inzwischen gegangen ist, steht mit Namen im Code: Das Ende der Trinkregel nennt die Person noch oder entfällt.
+const LEFT_PLAYER = 15;
 const PLAYER_LISTS = ['rulePlayers', 'missionPlayers', 'nextPlayers'];
 
 function writeRound(writer, { cards, mentions, ...lists }, players, ids) {
@@ -119,10 +121,14 @@ function writeRound(writer, { cards, mentions, ...lists }, players, ids) {
     const lowest = Math.min(...mentions); // Es zählt nur der Unterschied
     mentions.forEach(count => writer.number(Math.min(count - lowest, MAX_MENTIONS), 5));
     for (const key of PLAYER_LISTS) {
-        const present = (lists[key] || []).filter(name => players.includes(name));
+        const names = lists[key] || [];
         writer.number(lists[key] ? 1 : 0, 1);
-        writer.number(present.length, 4);
-        present.forEach(name => writer.number(players.indexOf(name), 4));
+        writer.number(names.length, 4);
+        for (const name of names) {
+            const index = players.indexOf(name);
+            writer.number(index === -1 ? LEFT_PLAYER : index, 4);
+            if (index === -1) writer.text(name);
+        }
     }
 }
 
@@ -134,7 +140,10 @@ function readRound(reader, players, allCards) {
     const round = { cards, mentions: players.map(() => reader.number(5)) };
     for (const key of PLAYER_LISTS) {
         const known = reader.number(1) === 1;
-        const names = Array.from({ length: reader.number(4) }, () => players[reader.number(4)]);
+        const names = Array.from({ length: reader.number(4) }, () => {
+            const index = reader.number(4);
+            return index === LEFT_PLAYER ? reader.text() : players[index];
+        });
         round[key] = known ? names : null;
     }
     return round;

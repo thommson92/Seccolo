@@ -362,7 +362,7 @@ async function startGame() {
     const settings = { playerCount: players.length, tableMode, playedIds };
     const started = session.startedRound.load();
     session.startedRound.clear();
-    if (started && String(started.players) === String(players)) {
+    if (started?.link === String(new URLSearchParams(window.location.search))) {
         continueRound(started.round);
     } else {
         round = game ? drawGameCards(allCards, game, settings) : createRound(allCards, settings);

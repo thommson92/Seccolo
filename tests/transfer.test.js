@@ -71,6 +71,14 @@ test('eine angefangene Runde geht auf dem anderen Handy genau so weiter', () => 
     }
 });
 
+test('wer die Runde verlassen hat, bleibt in der laufenden Trinkregel stehen', () => {
+    const round = {
+        cards: [], mentions: players.map(() => 0), rulePlayers: ['Gegangen', 'Li'], missionPlayers: ['Auch weg'], nextPlayers: null
+    };
+    const received = readCode(createCode({ ...playRounds(1), round }, cards), cards).progress.round;
+    assert.deepEqual(received, round);
+});
+
 test('ohne angefangene Runde beginnt eine neue', () => {
     assert.equal(readCode(createCode(playRounds(1), cards), cards).progress.round, null);
 });
