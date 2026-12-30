@@ -73,7 +73,7 @@ export function addCoin(container) {
     const result = addParagraph(container, '', 'coin mt-3 mb-0');
     result.setAttribute('role', 'status');
     const action = document.createElement('div');
-    action.className = 'card-action';
+    action.className = 'card-action coin-action';
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = 'Münze werfen';
