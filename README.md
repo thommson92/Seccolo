@@ -12,7 +12,7 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Acht Quizspiele, zum Beispiel „Stimmt’s?“, „Wer wird Promillionär?“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
-   - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
+   - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs, wahlweise mit Würfel oder Münze. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
@@ -43,7 +43,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/minigames.js` | Bombe, Imposter und die Liste aller Spielarten mit eigenem Ablauf |
 | `js/phonegames.js` | Tabu, Geheime Zahl, Wer bin ich?, Geheimauftrag und Falsche Antwort |
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
-| `js/dice.js` | Mäxchen und Böse Sechs |
+| `js/dice.js` | Mäxchen und Böse Sechs mit Würfel oder Münze |
 | `js/throwing.js` | Aussehen und Bewegung von Würfel und Münze |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |

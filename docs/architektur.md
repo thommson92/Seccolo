@@ -86,7 +86,7 @@ Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. 
 
 - **Tabu, Geheime Zahl, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Geheime Zahl“ (Kategorie `handySkala`) wird die Zahl jedes Mal neu ausgelost. Liegt der Tipp mehr als 1 daneben, trinken alle, auch die Person mit der Zahl.
 - **Montagsmaler** (`js/drawing.js`): Zeichenfläche über den ganzen Bildschirm, 45 Sekunden. Bilder werden nicht gespeichert und verlassen das Handy nicht.
-- **Mäxchen, Böse Sechs** (`js/dice.js`): Bei Mäxchen gibt es pro Person nur einen Wurf, die App vergleicht Wurf und Ansage. Nach einem Neuladen beginnt eine neue Runde, ein zweiter Wurf ist also auch so nicht möglich.
+- **Mäxchen, Böse Sechs** (`js/dice.js`): Bei Mäxchen gibt es pro Person nur einen Wurf, die App vergleicht Wurf und Ansage. Nach einem Neuladen beginnt eine neue Runde, ein zweiter Wurf ist also auch so nicht möglich. Bei Böse Sechs wählt die ausgeloste Person auf der Startkarte Würfel (`playDie()`) oder Münze (`playCoin()`). Mit der Münze tippt sie vor jedem Wurf auf Kopf oder Zahl und sammelt 2, 4 und höchstens 8 Schlücke. Ein falscher Tipp kostet das Gesammelte, beim ersten Wurf 2 Schlücke.
 - **Geheimauftrag** (`js/phonegames.js`): Die Runde soll den Auftrag erraten. Wer richtig liegt, entlarvt die Person, wer falsch liegt, trinkt selbst. Das läuft am Tisch, die App erfährt davon nichts. Beim Auflösen nennt die App dieselbe Person. Spielt sie nicht mehr mit, entfällt die Auflösung.
 - **Falsche Antwort** (`js/phonegames.js`): Eine einzige Karte, die jedes Mal fünf andere Fragen zeigt (`items`, `itemsShown`).
 
