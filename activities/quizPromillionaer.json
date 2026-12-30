@@ -652,7 +652,7 @@
     {
         "questions": [
             { "topic": "Geschichte", "question": "Wie hießen die Herrscher im alten Ägypten?", "answer": "Pharaonen", "wrong": ["Zaren", "Sultane"] },
-            { "topic": "Musik", "question": "Welches Duo wurde mit Roboterhelmen berühmt?", "answer": "Daft Punk", "wrong": ["Modern Talking", "Pet Shop Boys"] },
+            { "topic": "Spiel und Sport", "question": "Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?", "answer": "Gelb", "wrong": ["Weiß", "Blau"] },
             { "topic": "Tiere", "question": "Wie viele Beine hat ein Skorpion?", "answer": "8", "wrong": ["6", "10"] },
             { "topic": "Erdkunde", "question": "Zu welchem Land gehört die Osterinsel?", "answer": "Chile", "wrong": ["Ecuador", "Neuseeland"] },
             { "topic": "Wissenschaft", "question": "Wie heißt der größte Mond im Sonnensystem?", "answer": "Ganymed", "wrong": ["Titan", "Europa"] }
@@ -665,8 +665,8 @@
     {
         "questions": [
             { "topic": "Marken", "question": "Welches Tier ist das Logo von Lacoste?", "answer": "Ein Krokodil", "wrong": ["Ein Tiger", "Ein Adler"] },
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht die Akropolis?", "answer": "Athen", "wrong": ["Rom", "Istanbul"] },
             { "topic": "Film", "question": "In welcher Stadt lebt „Die fabelhafte Welt der Amélie“?", "answer": "Paris", "wrong": ["Brüssel", "Marseille"] },
-            { "topic": "Musik", "question": "Welche Sängerin heißt eigentlich Stefani Germanotta?", "answer": "Lady Gaga", "wrong": ["Katy Perry", "Ariana Grande"] },
             { "topic": "Spiel und Sport", "question": "Wie schwer ist ein Curlingstein ungefähr?", "answer": "20 Kilo", "wrong": ["8 Kilo", "35 Kilo"] },
             { "topic": "Bücher", "question": "Welcher Buchstabe fehlt komplett im Roman „Anton Voyls Fortgang“ von Georges Perec?", "answer": "E", "wrong": ["A", "S"] }
         ],
@@ -679,8 +679,8 @@
         "questions": [
             { "topic": "Essen und Trinken", "question": "Aus welchem Land kommt Sushi, wie wir es heute kennen?", "answer": "Japan", "wrong": ["Thailand", "Vietnam"] },
             { "topic": "Tiere", "question": "Wie heißt das Junge vom Wildschwein?", "answer": "Frischling", "wrong": ["Kitz", "Welpe"] },
+            { "topic": "Musik", "question": "Welches Duo wurde mit Roboterhelmen berühmt?", "answer": "Daft Punk", "wrong": ["Modern Talking", "Pet Shop Boys"] },
             { "topic": "Wissenschaft", "question": "Wie viele Chromosomen hat eine Körperzelle des Menschen normalerweise?", "answer": "46", "wrong": ["23", "64"] },
-            { "topic": "Märchen und Sagen", "question": "Welchen Tierkopf hat der ägyptische Totengott Anubis?", "answer": "Schakal", "wrong": ["Falke", "Widder"] },
             { "topic": "Geschichte", "question": "Womit reinigten die Wäschereien im alten Rom die Kleidung?", "answer": "Mit Urin", "wrong": ["Mit Wein", "Mit Olivenöl"] }
         ],
         "playersNeeded": 1,
@@ -820,7 +820,7 @@
     },
     {
         "questions": [
-            { "topic": "Spiel und Sport", "question": "Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?", "answer": "Gelb", "wrong": ["Weiß", "Blau"] },
+            { "topic": "Essen und Trinken", "question": "Woraus wird Popcorn gemacht?", "answer": "Mais", "wrong": ["Reis", "Weizen"] },
             { "topic": "Geschichte", "question": "Wer war der erste Präsident der USA?", "answer": "George Washington", "wrong": ["Abraham Lincoln", "Thomas Jefferson"] },
             { "topic": "Serien", "question": "In welcher Serie verbreitet Lady Whistledown den neuesten Klatsch?", "answer": "„Bridgerton“", "wrong": ["„Downton Abbey“", "„The Crown“"] },
             { "topic": "Tiere", "question": "Welche Farbe hat das Blut eines Oktopus?", "answer": "Blau", "wrong": ["Grün", "Gelb"] },
