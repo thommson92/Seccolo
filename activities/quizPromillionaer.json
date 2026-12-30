@@ -652,7 +652,7 @@
     {
         "questions": [
             { "topic": "Geschichte", "question": "Wie hießen die Herrscher im alten Ägypten?", "answer": "Pharaonen", "wrong": ["Zaren", "Sultane"] },
-            { "topic": "Musik", "question": "Welches Duo trat immer mit Roboterhelmen auf?", "answer": "Daft Punk", "wrong": ["Modern Talking", "Pet Shop Boys"] },
+            { "topic": "Musik", "question": "Welches Duo wurde mit Roboterhelmen berühmt?", "answer": "Daft Punk", "wrong": ["Modern Talking", "Pet Shop Boys"] },
             { "topic": "Tiere", "question": "Wie viele Beine hat ein Skorpion?", "answer": "8", "wrong": ["6", "10"] },
             { "topic": "Erdkunde", "question": "Zu welchem Land gehört die Osterinsel?", "answer": "Chile", "wrong": ["Ecuador", "Neuseeland"] },
             { "topic": "Wissenschaft", "question": "Wie heißt der größte Mond im Sonnensystem?", "answer": "Ganymed", "wrong": ["Titan", "Europa"] }
@@ -716,7 +716,7 @@
     },
     {
         "questions": [
-            { "topic": "Internet", "question": "Welches Tier steckt im Namen des Browsers Firefox?", "answer": "Fuchs", "wrong": ["Wolf", "Luchs"] },
+            { "topic": "Internet", "question": "Welches Tier ist im Logo des Browsers Firefox zu sehen?", "answer": "Fuchs", "wrong": ["Wolf", "Luchs"] },
             { "topic": "Kunst", "question": "Wessen Bild schredderte sich direkt nach der Versteigerung zur Hälfte selbst?", "answer": "Banksy", "wrong": ["Jeff Koons", "Keith Haring"] },
             { "topic": "Film", "question": "Was ist „Wilson“, der einzige Gefährte von Tom Hanks in „Cast Away“?", "answer": "Ein Volleyball", "wrong": ["Ein Hund", "Ein Papagei"] },
             { "topic": "Musik", "question": "Welche Band ließ für ein Albumcover ein aufblasbares Schwein über London schweben?", "answer": "Pink Floyd", "wrong": ["The Rolling Stones", "Genesis"] },
@@ -746,7 +746,7 @@
             { "topic": "Tiere", "question": "Welcher Vogel legt seine Eier in fremde Nester?", "answer": "Kuckuck", "wrong": ["Specht", "Schwalbe"] },
             { "topic": "Film", "question": "Welche Farbe hat die Pille, die Neo in „Matrix“ schluckt?", "answer": "Rot", "wrong": ["Blau", "Grün"] },
             { "topic": "Serien", "question": "Aus welchem Land kommt die Fernsehshow „Big Brother“?", "answer": "Niederlande", "wrong": ["USA", "Schweden"] },
-            { "topic": "Kunst", "question": "Wer malte „Nighthawks“, das Bild mit den einsamen Gästen in einer nächtlichen Bar?", "answer": "Edward Hopper", "wrong": ["Norman Rockwell", "Jackson Pollock"] }
+            { "topic": "Kunst", "question": "Wer malte „Nighthawks“, das Bild mit den einsamen Gästen in einem Diner bei Nacht?", "answer": "Edward Hopper", "wrong": ["Norman Rockwell", "Jackson Pollock"] }
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -785,7 +785,7 @@
             { "topic": "Geschichte", "question": "Welches Volk baute den Limes quer durch das heutige Deutschland?", "answer": "Die Römer", "wrong": ["Die Kelten", "Die Germanen"] },
             { "topic": "Essen und Trinken", "question": "Aus welchem Getreide wird Pumpernickel gebacken?", "answer": "Roggen", "wrong": ["Dinkel", "Hafer"] },
             { "topic": "Tiere", "question": "Von welchem Tier stammt Mohairwolle?", "answer": "Ziege", "wrong": ["Kaninchen", "Alpaka"] },
-            { "topic": "Bräuche", "question": "Wie kommen viele Menschen in Caracas in der Adventszeit morgens zur Messe?", "answer": "Auf Rollschuhen", "wrong": ["Auf Eseln", "Auf Stelzen"] }
+            { "topic": "Bräuche", "question": "Wie kommen die Menschen in Caracas nach altem Brauch in der Weihnachtszeit morgens zur Messe?", "answer": "Auf Rollschuhen", "wrong": ["Auf Eseln", "Auf Stelzen"] }
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -833,7 +833,7 @@
     },
     {
         "questions": [
-            { "topic": "Film", "question": "Welche Farbe haben die Minions?", "answer": "Gelb", "wrong": ["Lila", "Orange"] },
+            { "topic": "Film", "question": "Welche Farbe haben die Minions?", "answer": "Gelb", "wrong": ["Grün", "Orange"] },
             { "topic": "Erdkunde", "question": "Zu welchem Land gehört Grönland politisch?", "answer": "Dänemark", "wrong": ["Norwegen", "Kanada"] },
             { "topic": "Märchen und Sagen", "question": "In welchem Gebirge ist der Berggeist Rübezahl zu Hause?", "answer": "Riesengebirge", "wrong": ["Harz", "Schwarzwald"] },
             { "topic": "Geschichte", "question": "Was war die russische Zarin Katharina die Große von Geburt?", "answer": "Deutsche", "wrong": ["Französin", "Schwedin"] },
@@ -847,7 +847,7 @@
     {
         "questions": [
             { "topic": "Bauwerke", "question": "In welcher Stadt steht der berühmteste schiefe Turm der Welt?", "answer": "Pisa", "wrong": ["Mailand", "Neapel"] },
-            { "topic": "Spiel und Sport", "question": "Wie heißt die teuerste Straße im deutschen Monopoly?", "answer": "Schlossallee", "wrong": ["Parkstraße", "Goethestraße"] },
+            { "topic": "Spiel und Sport", "question": "Wie heißt die teuerste Straße im heutigen deutschen Monopoly?", "answer": "Schlossallee", "wrong": ["Parkstraße", "Goethestraße"] },
             { "topic": "Kunst", "question": "In welcher Stadt ist die Büste der Nofretete ausgestellt?", "answer": "Berlin", "wrong": ["Kairo", "London"] },
             { "topic": "Film", "question": "Wie nennt man es beim Film, wenn Nachtszenen am helllichten Tag gedreht werden?", "answer": "Amerikanische Nacht", "wrong": ["Italienische Nacht", "Polnische Nacht"] },
             { "topic": "Marken", "question": "Was baute Ferruccio Lamborghini, bevor er Sportwagen herstellte?", "answer": "Traktoren", "wrong": ["Flugzeuge", "Nähmaschinen"] }

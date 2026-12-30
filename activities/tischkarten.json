@@ -1168,5 +1168,15 @@
         "multiStep": false,
         "category": "tableActivity",
         "id": "tischkarten117"
+    },
+    {
+        "text": [
+            "Abgesprochen! X und X, einigt euch laut auf eine Zahl von 1 bis 5 und zeigt sie auf 3 mit den Fingern. Zeigt ihr beide die abgesprochene Zahl, verteilt jeder 2 Schlücke. Zeigt nur eine Person mehr, verteilt sie allein 4. In allen anderen Fällen trinkt jeder 3."
+        ],
+        "playersNeeded": 2,
+        "minPlayers": 2,
+        "multiStep": false,
+        "category": "tableActivity",
+        "id": "tischkarten118"
     }
 ]
