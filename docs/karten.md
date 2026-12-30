@@ -117,7 +117,7 @@ Stand 26.12.2026: 1.236 Einträge. 21 Karten haben `needsSpace`.
   | `quizJahr` | `question` und als `answer` das Jahr |
   | `quizBuchstaben` | `word` mit weniger als 30 Buchstaben. Gezählt wird automatisch |
   | `quizZocken` | `topic`, `question`, `answer`. Jedes Thema kommt nur einmal vor |
-  | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes |
+  | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
