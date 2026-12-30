@@ -19,7 +19,7 @@
             { "question": "In welcher Stadt findet das größte Oktoberfest der Welt statt?", "answer": "München" },
             { "question": "Welche Pflanze macht das Bier bitter?", "answer": "Hopfen" },
             { "question": "Aus welcher Stadt kommt die Biermarke Guinness?", "answer": "Dublin" },
-            { "question": "Welche drei Zutaten erlaubte das bayerische Reinheitsgebot ursprünglich für Bier?", "answer": "Wasser, Gerste und Hopfen. Malz statt Gerste zählt auch" },
+            { "question": "Wie heißt das gekeimte und getrocknete Getreide, aus dem Bier gebraut wird?", "answer": "Malz" },
             { "question": "Welche deutsche Stadt ist für ihr Rauchbier bekannt?", "answer": "Bamberg" }
         ],
         "playersNeeded": 1,
@@ -171,7 +171,7 @@
         "topic": "Kunst",
         "questions": [
             { "question": "Wer malte die „Mona Lisa“?", "answer": "Leonardo da Vinci" },
-            { "question": "Welcher Maler schnitt sich ein Ohr ab?", "answer": "Vincent van Gogh" },
+            { "question": "Aus welchem Land stammte der Maler Pablo Picasso?", "answer": "Spanien" },
             { "question": "Wer malte „Der Schrei“?", "answer": "Edvard Munch" },
             { "question": "Wer malte die zerfließenden Uhren?", "answer": "Salvador Dalí" },
             { "question": "Wer malte „Das Mädchen mit dem Perlenohrgehänge“?", "answer": "Jan Vermeer" }
@@ -492,7 +492,7 @@
     {
         "topic": "Leichtathletik",
         "questions": [
-            { "question": "In welcher Disziplin läuft man gut 42 Kilometer?", "answer": "Marathon" },
+            { "question": "Wie viele Personen laufen in einer Sprintstaffel?", "answer": "4" },
             { "question": "Wer hält den Weltrekord der Männer über 100 Meter?", "answer": "Usain Bolt" },
             { "question": "Wie viele Meter hat eine Runde auf der Innenbahn im Stadion?", "answer": "400" },
             { "question": "Mit welcher Disziplin beginnt der Zehnkampf der Männer?", "answer": "100-Meter-Lauf" },
