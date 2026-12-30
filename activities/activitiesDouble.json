@@ -487,5 +487,420 @@
         "multiStep": true,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble51"
+    },
+    {
+        "text": [
+            "Teile und wähle! X nennt eine Zahl von 1 bis 5. X entscheidet, wer von euch so viele Schlücke trinkt."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble52"
+    },
+    {
+        "text": [
+            "Elfmeter! X schießt, X steht im Tor. Zeigt auf 3 gleichzeitig nach links, rechts oder oben. Dieselbe Richtung: Gehalten, der Schütze trinkt 2 Schlücke. Sonst ist es ein Tor, und der Torwart trinkt 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble53"
+    },
+    {
+        "text": [
+            "Schicksalsbund! X und X, bis zum Ende der Runde gehört ihr zusammen: Muss einer von euch trinken, trinkt der andere immer 1 Schluck mit."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble54"
+    },
+    {
+        "text": [
+            "Schuldschein! X trinkt jetzt 2 Schlücke. Dafür muss X dir in dieser Runde einmal 2 Schlücke abnehmen, sobald du es verlangst."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble55"
+    },
+    {
+        "text": [
+            "Geheimnis gegen Geheimnis! X und X, verratet euch nacheinander etwas, das der andere noch nicht weiß. Wer nichts preisgibt, trinkt 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble56"
+    },
+    {
+        "text": [
+            "Glaubst du mir? X erzählt in zwei Sätzen etwas aus der eigenen Schulzeit. X sagt, ob es wahr oder erfunden ist. Wer sich täuschen lässt, trinkt 2 Schlücke, wer erwischt wird, auch."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble57"
+    },
+    {
+        "text": [
+            "Handelt es aus! X und X, zusammen müsst ihr 6 Schlücke trinken. Ihr habt 20 Sekunden, um euch zu einigen, wer wie viele nimmt. Schafft ihr es nicht, trinkt jeder 5."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble58"
+    },
+    {
+        "text": [
+            "Falsche Fährte! X sagt laut an, was es bei Schere, Stein, Papier zeigen wird. Das darf gelogen sein. Dann spielt ihr eine Runde, X gegen dich. Wer verliert, trinkt 3 Schlücke. Bei Gleichstand trinkt jeder 1."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble59"
+    },
+    {
+        "text": [
+            "X, was bestellt X beim Italiener? Du hast zwei Versuche. Triffst du, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble60"
+    },
+    {
+        "text": [
+            "X, welches Schulfach mochte X am liebsten? Du hast zwei Versuche. Triffst du, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble61"
+    },
+    {
+        "text": [
+            "X, wie trinkt X am liebsten Kaffee? Auch „gar nicht“ zählt. Du hast einen Versuch. Triffst du, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble62"
+    },
+    {
+        "text": [
+            "X, nenne den Ort, an dem X geboren wurde. Stimmt er, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble63"
+    },
+    {
+        "text": [
+            "X, welches Sternzeichen hat X? Du hast einen Versuch. Stimmt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble64"
+    },
+    {
+        "text": [
+            "X, was wollte X als Kind werden? Du hast drei Versuche. Triffst du, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble65"
+    },
+    {
+        "text": [
+            "X, sage einen Satz, den X ständig sagt. Erkennt sich die Person wieder, verteilt ihr beide 2 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble66"
+    },
+    {
+        "text": [
+            "X, was würde X bei einem Lottogewinn als Erstes kaufen? Sprecht es auf 3 gleichzeitig aus. Sagt ihr dasselbe, verteilt jeder 3 Schlücke, sonst trinkt ihr beide 1."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble67"
+    },
+    {
+        "text": [
+            "X und X, Strand, Berge oder Stadt? Nennt auf 3 gleichzeitig, was der andere für den Urlaub wählen würde. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble68"
+    },
+    {
+        "text": [
+            "X und X, findet in 20 Sekunden drei Dinge, die ihr beide nicht ausstehen könnt. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble69"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, wer von euch einen Zombie-Angriff länger überlebt. Seid ihr euch einig, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble70"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, wer von euch mehr Geld für Unsinn ausgibt. Seid ihr euch einig, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble71"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, wer von euch zuerst im Gefängnis landen würde. Seid ihr euch einig, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble72"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, wer von euch im Streit zuerst nachgibt. Seid ihr euch einig, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble73"
+    },
+    {
+        "text": [
+            "Zwischen den Zeilen! X denkt an ein Gefühl und sagt nur „Ist schon gut“, und zwar genau so. X hat zwei Versuche, das Gefühl zu erraten. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble74"
+    },
+    {
+        "text": [
+            "Wörterbuch! X erfindet ein Wort. X erklärt sofort, was es bedeutet, und benutzt es in einem Satz. Klappt das in 15 Sekunden, trinkt die erste Person 2 Schlücke, sonst die zweite."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble75"
+    },
+    {
+        "text": [
+            "Herr Ober! X bestellt ein bekanntes Gericht, ohne es zu nennen, zum Beispiel „das Runde mit Käse“. X nimmt die Bestellung auf und hat drei Versuche. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble76"
+    },
+    {
+        "text": [
+            "Arztbesuch! X beschreibt eine erfundene Krankheit, X stellt ernst die Diagnose und verschreibt eine Behandlung. Wer zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble77"
+    },
+    {
+        "text": [
+            "Wetterbericht! X sagt die Laune von X für den Rest des Abends voraus wie im Wetterbericht. Wer von euch zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble78"
+    },
+    {
+        "text": [
+            "Beste Freunde! X und X, nennt auf 3 gleichzeitig eine deutsche Stadt. Sagt ihr in drei Versuchen einmal dieselbe, verteilt jeder 3 Schlücke, sonst trinkt ihr beide 1."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble79"
+    },
+    {
+        "text": [
+            "Polizeikontrolle! X hat etwas Verbotenes im Kofferraum und denkt sich aus, was. X darf fünf Ja-Nein-Fragen stellen und muss dann raten. Klappt es, trinkt der Schmuggler 3 Schlücke, sonst der Polizist 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble80"
+    },
+    {
+        "text": [
+            "Hellsehen! X denkt an eine Farbe, eine Zahl von 1 bis 5 und ein Tier. X schaut tief in die Augen und rät alles nacheinander, jeweils einmal. Für jeden Treffer trinkt die erste Person 2 Schlücke, für jeden Fehler die zweite 1."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble81"
+    },
+    {
+        "text": [
+            "Städtekette! X und X, nennt abwechselnd Städte. Jede beginnt mit dem letzten Buchstaben der vorherigen. Die zuerst genannte Person beginnt. Wer länger als fünf Sekunden braucht, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble82"
+    },
+    {
+        "text": [
+            "X und X, gebt euch abwechselnd Kosenamen, jeder muss neu sein. Die zuerst genannte Person beginnt. Wer lacht oder nicht weiterweiß, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble83"
+    },
+    {
+        "text": [
+            "X und X, nennt abwechselnd Sätze, die beim ersten Date nicht fallen sollten. Die zuerst genannte Person beginnt. Wer lacht oder nicht weiterweiß, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble84"
+    },
+    {
+        "text": [
+            "X und X, nennt abwechselnd Dinge, die der andere besser kann als ihr. Die zuerst genannte Person beginnt. Wer länger als fünf Sekunden braucht, trinkt 2 Schlücke. Nach je vier Dingen verteilt stattdessen jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble85"
+    },
+    {
+        "text": [
+            "X und X, sagt abwechselnd „Blaukraut bleibt Blaukraut und Brautkleid bleibt Brautkleid“, jedes Mal schneller. Die zuerst genannte Person beginnt. Wer sich zuerst verspricht, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble86"
+    },
+    {
+        "text": [
+            "X und X, sagt abwechselnd „Prost“, jedes Mal ein bisschen lauter als der andere. Die zuerst genannte Person beginnt ganz leise. Wer sich nicht mehr lauter traut, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble87"
+    },
+    {
+        "text": [
+            "Verlieren gewinnt! X zeigt fünfmal Schere, Stein oder Papier. X muss jedes Mal sofort das zeigen, was dagegen verliert. Beim ersten Fehler trinkt die zweite Person 2 Schlücke, ohne Fehler verteilt sie 3."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble88"
+    },
+    {
+        "text": [
+            "X und X, haltet euch an den Händen und schließt die Augen. Lasst irgendwann los, ohne euch abzusprechen. Wer zuerst loslässt, trinkt 2 Schlücke. Haltet ihr eine Minute durch, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble89"
+    },
+    {
+        "text": [
+            "Dankesrede! X hat gerade einen Preis gewonnen und dankt 20 Sekunden lang X. Wer von euch zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble90"
+    },
+    {
+        "text": [
+            "Ehegelübde! X und X, versprecht euch abwechselnd feierlich etwas völlig Unsinniges, jeder dreimal. Wer zuerst lacht, trinkt 2 Schlücke. Bleibt ihr beide ernst, verteilt jeder 2."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble91"
+    },
+    {
+        "text": [
+            "X, verrate X, worum du sie oder ihn beneidest, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble92"
+    },
+    {
+        "text": [
+            "X, verrate X, was dich an ihr oder ihm schon einmal genervt hat, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble93"
+    },
+    {
+        "text": [
+            "X, gib X einen Spitznamen, der bis zum Ende der Runde gilt. Wer die Person anders nennt, trinkt 1 Schluck."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble94"
+    },
+    {
+        "text": [
+            "X und X, erzählt euch gegenseitig eine Sache, die ihr noch zusammen erleben wollt. Danach stoßt ihr darauf an und trinkt je 1 Schluck."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble95"
+    },
+    {
+        "text": [
+            "X, erzähle von einem Moment, in dem du auf X stolz warst, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble96"
+    },
+    {
+        "text": [
+            "Doppelt oder nichts! X tippt auf Kopf oder Zahl, X wirft die Münze hier auf dem Handy. Falsch: 2 Schlücke trinken und Ende. Richtig: 2 Schlücke verteilen oder weiterspielen. Jeder weitere Treffer verdoppelt, nach drei Würfen ist Schluss."
+        ],
+        "playersNeeded": 2,
+        "coin": true,
+        "multiStep": false,
+        "category": "doublePlayerActivity",
+        "id": "activitiesDouble97"
     }
 ]
