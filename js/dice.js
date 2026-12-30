@@ -93,12 +93,10 @@ export const coinPot = hits => 2 ** hits;
 export const coinLoss = hits => coinPot(Math.max(1, hits));
 
 export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
-    showText(container, `Böse Sechs oder Münzwurf! ${player} ist dran`);
-    addParagraph(container, `🎲 Würfel: Jeder Wurf ohne 6 bringt 1 Schluck zum Verteilen, höchstens ${MAX_ROLLS} Würfe. ` +
-        'Bei einer 6 trinkst du alles Gesammelte selbst.', 'mt-3');
-    addParagraph(container, `🪙 Münze: Tippe auf Kopf oder Zahl. Richtig bringt ${coinPot(1)} Schlücke zum Verteilen, ` +
-        `jeder weitere Treffer verdoppelt, höchstens ${MAX_TOSSES} Würfe. Bei einem falschen Tipp trinkst du selbst.`);
-    addParagraph(container, 'Nach jedem Wurf entscheidest du: weiterzocken oder aufhören und verteilen. Womit zockst du?', 'mb-0');
+    showText(container, `${player}, Würfel oder Münze?`);
+    addParagraph(container, `🎲 Jeder Wurf ohne 6 bringt 1 Schluck, höchstens ${MAX_ROLLS} Würfe.`, 'mt-3');
+    addParagraph(container, `🪙 Kopf oder Zahl richtig getippt bringt ${coinPot(1)}, dann ${coinPot(2)}, dann ${coinPot(3)} Schlücke.`);
+    addParagraph(container, 'Nach jedem Wurf darfst du aufhören und verteilen. Geht einer schief, trinkst du selbst.', 'mb-0');
     addChoices(container, [{ label: 'Würfel', value: playDie }, { label: 'Münze', value: playCoin }],
         play => play(container, player, onDone));
 }
