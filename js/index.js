@@ -1,5 +1,6 @@
 import { loadCards, storeCards } from './cards.js';
-import { settings } from './session.js';
+import { receiveHandover } from './handover.js';
+import { forgetProgress, playedIds, settings } from './session.js';
 
 const startForm = document.getElementById('startForm');
 const playerRange = document.getElementById('playerRange');
@@ -24,7 +25,23 @@ updatePlayerCount();
 
 // Karten schon hier laden, damit das Spiel später sofort starten kann.
 // Klappt das nicht rechtzeitig, holt game.js es nach.
-loadCards('./activities/').then(storeCards);
+const loading = loadCards('./activities/');
+loading.then(storeCards);
+
+// Link von einem anderen Handy. hashchange, falls die Startseite in diesem Tab schon offen ist
+const receive = () => receiveHandover(loading, document.getElementById('handoverMessage'));
+receive();
+window.addEventListener('hashchange', receive);
+
+// "Gespielte Karten vergessen" gibt es nur, wenn sich das Handy welche gemerkt hat
+const forgetButton = document.getElementById('forgetButton');
+const updateForgetButton = () => forgetButton.classList.toggle('d-none', playedIds.load().length === 0);
+window.addEventListener('pageshow', updateForgetButton); // Auch beim Zurückgehen aus dem Spiel
+forgetButton.addEventListener('click', () => {
+    if (!confirm('Sollen alle Karten wieder als neu gelten? Seccolo vergisst dann auch, wer welches Spiel schon hatte.')) return;
+    forgetProgress();
+    updateForgetButton();
+});
 
 // Immer das aktuelle Jahr zeigen, das Jahr im HTML gilt nur ohne JavaScript
 document.getElementById('copyrightYear').textContent = new Date().getFullYear();
