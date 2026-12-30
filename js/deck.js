@@ -206,13 +206,12 @@ export const fitsPlayers = (card, playerCount) =>
 
 // Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
 // zu wenige verschiedene gibt: Zu zweit passen nur fünf verschiedene Quizspiele in eine Runde.
-// Spiele aus once kommen nur doppelt vor, wenn es sonst gar keines gibt.
+// Spiele aus once kommen nie doppelt vor. Gibt es keine anderen, bleibt die Runde kürzer.
 export function drawGames(categories, cards, count, once = []) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
     const shuffled = shuffle(available);
     const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
-    const others = games.filter(category => !once.includes(category));
-    const repeatable = others.length > 0 ? others : games;
+    const repeatable = games.filter(category => !once.includes(category));
     const drawn = games.slice(0, count);
     while (repeatable.length > 0 && drawn.length < count) {
         drawn.push(repeatable[(drawn.length - games.length) % repeatable.length]);

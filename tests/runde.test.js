@@ -69,10 +69,12 @@ test('der Heiße Topf kommt auch dann nur einmal vor, wenn Kartendateien fehlen'
         assert.equal(games.length, 6);
         assert.ok(games.filter(category => category === 'quizTopf').length <= 1, games.join());
     }
+    const onlyTopf = cards.filter(card => !QUIZ_CATEGORIES.includes(card.category) || card.category === 'quizTopf');
+    assert.equal(countCategory(createRound(onlyTopf, { playerCount: 3 }), 'quizTopf'), 1);
     // Ohne die Begrenzung, also beim einzelnen Quizspiel, wechseln sich alle gleichmäßig ab
     const single = drawGames(QUIZ_CATEGORIES, cards, 20);
     assert.ok(single.every((category, i) => i < 7 || category === single[i - 7]), single.join());
-    assert.deepEqual(drawGames(['quizTopf'], cards, 3, ['quizTopf']), ['quizTopf', 'quizTopf', 'quizTopf']);
+    assert.deepEqual(drawGames(['quizTopf'], cards, 3, ['quizTopf']), ['quizTopf']);
 });
 
 test('jede Kategorie kommt im Spiel vor', () => {
