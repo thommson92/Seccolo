@@ -1,8 +1,8 @@
-// Prüft den Würfel und die Regeln von Mäxchen aus js/dice.js. Starten mit: npm test
+// Prüft den Würfel, die Regeln von Mäxchen und das Zocken mit der Münze aus js/dice.js. Starten mit: npm test
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CLAIMS, higherClaims, isLie, rollDie, toClaim } from '../js/dice.js';
+import { CLAIMS, coinLoss, coinPot, higherClaims, isLie, rollDie, toClaim } from '../js/dice.js';
 
 test('der Würfel ist fair und merkt sich den letzten Wurf nicht', () => {
     const count = 120000;
@@ -43,4 +43,9 @@ test('gelogen ist nur eine Ansage über dem Wurf', () => {
     assert.equal(isLie(11, 65), false);
     assert.equal(isLie(66, 21), true);
     assert.equal(isLie(21, 21), false);
+});
+
+test('beim Zocken mit der Münze verdoppelt jeder Treffer, ein falscher Tipp kostet das Gesammelte', () => {
+    assert.deepEqual([1, 2, 3].map(coinPot), [2, 4, 8]);
+    assert.deepEqual([0, 1, 2].map(coinLoss), [2, 2, 4]);
 });
