@@ -80,7 +80,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
-| `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 25 |
+| `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 50 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
 | `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
@@ -91,7 +91,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 27 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.383 Einträge. 21 Karten haben `needsSpace`.
+Stand 30.12.2026: 1.408 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -131,6 +131,8 @@ Stand 30.12.2026: 1.383 Einträge. 21 Karten haben `needsSpace`.
   | 3 | 4.000 bis 16.000 € | Etwa die Hälfte |
   | 4 | 32.000 bis 64.000 € | Einzelne in der Runde |
   | 5 | 125.000 € bis 1 Million | Kaum jemand |
+
+  Für die Einstufung zählen auch die falschen Antworten: Kommt man per Ausschlussverfahren leicht auf die Lösung, ist die Frage eine Stufe leichter.
 
 - **Fragen aus Quizify:** Die Fragen in `quizPromillionaer.json` stammen zum größten Teil aus [Quizify](https://github.com/mholzi/quizify) (MIT-Lizenz, Kopie in `vendor/quizify/LICENSE`), ausgewählt, umformuliert und neu eingestuft. Lösungen dort sind nicht immer richtig, vor dem Übernehmen prüfen. Keine Fragen aus „Wer wird Millionär?“ selbst übernehmen, sie sind urheberrechtlich geschützt.
 - **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
