@@ -1,0 +1,652 @@
+[
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Was schießt Wilhelm Tell seinem Sohn vom Kopf?", "answer": "Einen Apfel", "wrong": ["Eine Birne", "Eine Nuss"] },
+            { "topic": "Musik", "question": "Welche Sängerin nannte ihre Alben „19“, „21“ und „25“?", "answer": "Adele", "wrong": ["Amy Winehouse", "Dua Lipa"] },
+            { "topic": "Essen und Trinken", "question": "Welche kalte Suppe kommt aus Andalusien?", "answer": "Gazpacho", "wrong": ["Borschtsch", "Minestrone"] },
+            { "topic": "Kunst", "question": "Welchen Alltagsgegenstand reichte Marcel Duchamp 1917 als Kunstwerk für eine Ausstellung ein?", "answer": "Ein Urinal", "wrong": ["Eine Badewanne", "Einen Kühlschrank"] },
+            { "topic": "Tiere", "question": "Welches Säugetier taucht am tiefsten?", "answer": "Cuvier-Schnabelwal", "wrong": ["Pottwal", "See-Elefant"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer1"
+    },
+    {
+        "questions": [
+            { "topic": "Film", "question": "Wie heißt der Bär im „Dschungelbuch“?", "answer": "Balu", "wrong": ["Baghira", "Shir Khan"] },
+            { "topic": "Erdkunde", "question": "Welche zwei Kontinente trennt der Bosporus?", "answer": "Europa und Asien", "wrong": ["Europa und Afrika", "Asien und Afrika"] },
+            { "topic": "Kunst", "question": "Welches Berliner Bauwerk verhüllten Christo und Jeanne-Claude 1995?", "answer": "Den Reichstag", "wrong": ["Das Brandenburger Tor", "Die Siegessäule"] },
+            { "topic": "Wissenschaft", "question": "Auf welchem Planeten steht der größte Vulkan des Sonnensystems?", "answer": "Mars", "wrong": ["Venus", "Jupiter"] },
+            { "topic": "Serien", "question": "Wofür warb 1941 der erste offizielle Werbespot im US-Fernsehen?", "answer": "Für eine Uhr", "wrong": ["Für Zigaretten", "Für Seife"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer2"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "An welcher Körperstelle war der Held Achilles verwundbar?", "answer": "An der Ferse", "wrong": ["Am Knie", "An der Schulter"] },
+            { "topic": "Serien", "question": "In welchem Land spielt die Serie „Squid Game“?", "answer": "Südkorea", "wrong": ["Japan", "Thailand"] },
+            { "topic": "Spiel und Sport", "question": "Wie hieß der WM-Ball von 2010, über den viele Torhüter schimpften?", "answer": "Jabulani", "wrong": ["Brazuca", "Teamgeist"] },
+            { "topic": "Film", "question": "Was fehlt Gromit, dem Hund aus „Wallace & Gromit“, im Gesicht?", "answer": "Der Mund", "wrong": ["Die Nase", "Die Augenbrauen"] },
+            { "topic": "Erdkunde", "question": "Welches Land hat keine offizielle Hauptstadt?", "answer": "Nauru", "wrong": ["Tuvalu", "Malta"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer3"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Welches Land hat die Form eines Stiefels?", "answer": "Italien", "wrong": ["Portugal", "Kroatien"] },
+            { "topic": "Märchen und Sagen", "question": "Worauf reitet der Lügenbaron Münchhausen durch die Luft?", "answer": "Auf einer Kanonenkugel", "wrong": ["Auf einem Adler", "Auf einem Besen"] },
+            { "topic": "Spiel und Sport", "question": "Wen traf Zinédine Zidane im WM-Finale 2006 mit einem Kopfstoß?", "answer": "Marco Materazzi", "wrong": ["Fabio Cannavaro", "Gennaro Gattuso"] },
+            { "topic": "Musik", "question": "Welcher Musiker wohnte im Anwesen „Paisley Park“?", "answer": "Prince", "wrong": ["David Bowie", "Michael Jackson"] },
+            { "topic": "Kunst", "question": "In welcher Stadt hängt Raffaels „Sixtinische Madonna“ mit den zwei Engeln?", "answer": "Dresden", "wrong": ["Rom", "München"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer4"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Was ist die Hauptzutat von Marzipan?", "answer": "Mandeln", "wrong": ["Haselnüsse", "Cashewkerne"] },
+            { "topic": "Musik", "question": "Welcher Sänger machte den Moonwalk weltberühmt?", "answer": "Michael Jackson", "wrong": ["Prince", "Elvis Presley"] },
+            { "topic": "Erdkunde", "question": "Welche ist die größte Insel im Mittelmeer?", "answer": "Sizilien", "wrong": ["Sardinien", "Zypern"] },
+            { "topic": "Kunst", "question": "In welcher Stadt ist Leonardo da Vincis „Abendmahl“ zu sehen?", "answer": "Mailand", "wrong": ["Florenz", "Rom"] },
+            { "topic": "Märchen und Sagen", "question": "Womit wird der nordische Gott Baldur getötet?", "answer": "Mit einem Mistelzweig", "wrong": ["Mit einem Eiszapfen", "Mit einem Feuerstein"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer5"
+    },
+    {
+        "questions": [
+            { "topic": "Film", "question": "Was hüpft im Vorspann der Pixar-Filme herum?", "answer": "Eine Schreibtischlampe", "wrong": ["Ein Staubsauger", "Ein Toaster"] },
+            { "topic": "Essen und Trinken", "question": "Welche Beere gibt dem Gin seinen Geschmack?", "answer": "Wacholderbeere", "wrong": ["Preiselbeere", "Holunderbeere"] },
+            { "topic": "Serien", "question": "Aus welchem Land kommt das Format „Wer wird Millionär?“ ursprünglich?", "answer": "Großbritannien", "wrong": ["USA", "Niederlande"] },
+            { "topic": "Internet", "question": "Was zeigt das erste Video, das auf YouTube hochgeladen wurde?", "answer": "Einen Mann im Zoo", "wrong": ["Eine Katze am Klavier", "Eine Hochzeit"] },
+            { "topic": "Wissenschaft", "question": "Zu welcher Art gehört der größte bekannte Pilz der Welt?", "answer": "Hallimasch", "wrong": ["Riesenbovist", "Fliegenpilz"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer6"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Was wird in der Einheit Scoville gemessen?", "answer": "Schärfe", "wrong": ["Süße", "Koffein"] },
+            { "topic": "Tiere", "question": "Welcher Vogel kann rückwärts fliegen?", "answer": "Kolibri", "wrong": ["Eisvogel", "Mauersegler"] },
+            { "topic": "Film", "question": "Welcher war der erste komplett am Computer animierte Kinofilm?", "answer": "Toy Story", "wrong": ["Shrek", "Findet Nemo"] },
+            { "topic": "Bücher", "question": "Was war der Autor des „Struwwelpeter“ von Beruf?", "answer": "Arzt", "wrong": ["Lehrer", "Pfarrer"] },
+            { "topic": "Internet", "question": "Welche Buchstaben kamen 1969 als erste Nachricht über den Vorläufer des Internets an?", "answer": "LO", "wrong": ["HI", "OK"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer7"
+    },
+    {
+        "questions": [
+            { "topic": "Internet", "question": "Wie heißt die Katze, die durch ihr mürrisches Gesicht zum Meme wurde?", "answer": "Grumpy Cat", "wrong": ["Keyboard Cat", "Nyan Cat"] },
+            { "topic": "Geschichte", "question": "Welches Volk baute Machu Picchu?", "answer": "Die Inka", "wrong": ["Die Maya", "Die Azteken"] },
+            { "topic": "Spiel und Sport", "question": "In welchem Land wurde „Tetris“ erfunden?", "answer": "Sowjetunion", "wrong": ["USA", "Japan"] },
+            { "topic": "Film", "question": "Was diente in der Duschszene von „Psycho“ als Blut?", "answer": "Schokoladensirup", "wrong": ["Rote-Bete-Saft", "Rote Tinte"] },
+            { "topic": "Erdkunde", "question": "Auf der Flagge welches Landes ist ein Sturmgewehr abgebildet?", "answer": "Mosambik", "wrong": ["Simbabwe", "Angola"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer8"
+    },
+    {
+        "questions": [
+            { "topic": "Serien", "question": "Was haben die Teletubbies auf dem Bauch?", "answer": "Einen Bildschirm", "wrong": ["Ein Radio", "Eine Uhr"] },
+            { "topic": "Tiere", "question": "Welcher Käfer galt im alten Ägypten als heilig?", "answer": "Skarabäus", "wrong": ["Marienkäfer", "Hirschkäfer"] },
+            { "topic": "Märchen und Sagen", "question": "Was suchten Jason und die Argonauten?", "answer": "Das Goldene Vlies", "wrong": ["Den Heiligen Gral", "Das Bernsteinzimmer"] },
+            { "topic": "Erdkunde", "question": "Welches Land hat mit seinen Überseegebieten die meisten Zeitzonen?", "answer": "Frankreich", "wrong": ["Russland", "USA"] },
+            { "topic": "Kunst", "question": "In welcher Stadt entstand 1916 die Kunstbewegung Dada?", "answer": "Zürich", "wrong": ["Paris", "Berlin"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer9"
+    },
+    {
+        "questions": [
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht die Elbphilharmonie?", "answer": "Hamburg", "wrong": ["Bremen", "Köln"] },
+            { "topic": "Tiere", "question": "Welches dieser Säugetiere legt Eier?", "answer": "Schnabeltier", "wrong": ["Gürteltier", "Erdferkel"] },
+            { "topic": "Kunst", "question": "Was fehlt der berühmten Statue der Venus von Milo?", "answer": "Die Arme", "wrong": ["Der Kopf", "Die Nase"] },
+            { "topic": "Erdkunde", "question": "Welches Land benannte 2019 seine Hauptstadt um?", "answer": "Kasachstan", "wrong": ["Türkei", "Myanmar"] },
+            { "topic": "Essen und Trinken", "question": "Von welcher Frucht hat die Marmelade ihren Namen?", "answer": "Von der Quitte", "wrong": ["Von der Orange", "Von der Kirsche"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer10"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "Welches Tier baut Dämme in Bächen?", "answer": "Biber", "wrong": ["Otter", "Dachs"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele Löcher hat eine normale Golfrunde?", "answer": "18", "wrong": ["21", "12"] },
+            { "topic": "Bücher", "question": "Wer stiehlt den Menschen in „Momo“ die Zeit?", "answer": "Die grauen Herren", "wrong": ["Die roten Zwerge", "Die schwarzen Ritter"] },
+            { "topic": "Kunst", "question": "Wer malte „Die Geburt der Venus“?", "answer": "Sandro Botticelli", "wrong": ["Raffael", "Tizian"] },
+            { "topic": "Wissenschaft", "question": "Wer schlug 1930 den Namen Pluto für den neu entdeckten Himmelskörper vor?", "answer": "Ein elfjähriges Mädchen", "wrong": ["Walt Disney", "Albert Einstein"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer11"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Wann verwandelt sich ein Werwolf der Sage nach?", "answer": "Bei Vollmond", "wrong": ["Bei Neumond", "Bei einer Sonnenfinsternis"] },
+            { "topic": "Wissenschaft", "question": "Welcher Planet ist nach dem römischen Gott des Meeres benannt?", "answer": "Neptun", "wrong": ["Merkur", "Saturn"] },
+            { "topic": "Bücher", "question": "Wie viele Streiche spielen Max und Moritz?", "answer": "Sieben", "wrong": ["Fünf", "Neun"] },
+            { "topic": "Bauwerke", "question": "Was war das Pariser Kunstmuseum Musée d’Orsay früher?", "answer": "Ein Bahnhof", "wrong": ["Eine Kaserne", "Ein Gefängnis"] },
+            { "topic": "Musik", "question": "Unter welchem Namen traten Led Zeppelin zuerst auf?", "answer": "The New Yardbirds", "wrong": ["The Lead Balloons", "The Golden Gods"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer12"
+    },
+    {
+        "questions": [
+            { "topic": "Marken", "question": "Welche Marke hat den „Swoosh“ als Logo?", "answer": "Nike", "wrong": ["Adidas", "Puma"] },
+            { "topic": "Geschichte", "question": "Wer war der letzte Staatschef der Sowjetunion?", "answer": "Michail Gorbatschow", "wrong": ["Boris Jelzin", "Leonid Breschnew"] },
+            { "topic": "Bücher", "question": "Wie heißt Winnetous weißer Blutsbruder?", "answer": "Old Shatterhand", "wrong": ["Old Surehand", "Buffalo Bill"] },
+            { "topic": "Märchen und Sagen", "question": "Womit wird im ägyptischen Totengericht das Herz eines Toten aufgewogen?", "answer": "Mit einer Feder", "wrong": ["Mit einem Goldbarren", "Mit einem Käfer"] },
+            { "topic": "Musik", "question": "Welche Band hieß anfangs „On a Friday“?", "answer": "Radiohead", "wrong": ["Coldplay", "Muse"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer13"
+    },
+    {
+        "questions": [
+            { "topic": "Spiel und Sport", "question": "Wie viele Felder hat ein Schachbrett?", "answer": "64", "wrong": ["81", "100"] },
+            { "topic": "Märchen und Sagen", "question": "Auf welchem Berg wohnen die griechischen Götter?", "answer": "Olymp", "wrong": ["Parnass", "Ätna"] },
+            { "topic": "Bücher", "question": "In welcher Straße wohnt Sherlock Holmes?", "answer": "Baker Street", "wrong": ["Fleet Street", "Downing Street"] },
+            { "topic": "Kunst", "question": "Was lehnte der Künstler Friedensreich Hundertwasser beim Bauen ab?", "answer": "Gerade Linien", "wrong": ["Pflanzen", "Bunte Farben"] },
+            { "topic": "Wissenschaft", "question": "Welcher Astronom verlor bei einem Duell einen Teil seiner Nase?", "answer": "Tycho Brahe", "wrong": ["Johannes Kepler", "Galileo Galilei"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer14"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Wie heißt der Affe von Pippi Langstrumpf?", "answer": "Herr Nilsson", "wrong": ["Herr Svensson", "Herr Andersson"] },
+            { "topic": "Wissenschaft", "question": "Welches Metall ist bei Raumtemperatur flüssig?", "answer": "Quecksilber", "wrong": ["Blei", "Aluminium"] },
+            { "topic": "Serien", "question": "Welcher Schauspieler spielt Walter White in „Breaking Bad“?", "answer": "Bryan Cranston", "wrong": ["Jon Hamm", "Michael C. Hall"] },
+            { "topic": "Märchen und Sagen", "question": "In welchem Berg schläft der Sage nach Kaiser Barbarossa?", "answer": "Im Kyffhäuser", "wrong": ["Im Brocken", "Im Watzmann"] },
+            { "topic": "Erdkunde", "question": "Wie heißt die Hauptstadt von Myanmar?", "answer": "Naypyidaw", "wrong": ["Rangun", "Mandalay"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer15"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Was ist die Hauptzutat von Guacamole?", "answer": "Avocado", "wrong": ["Gurke", "Erbsen"] },
+            { "topic": "Bücher", "question": "Wogegen kämpft Don Quijote, weil er sie für Riesen hält?", "answer": "Windmühlen", "wrong": ["Kirchtürme", "Brücken"] },
+            { "topic": "Internet", "question": "Wofür steht die Abkürzung PDF?", "answer": "Portable Document Format", "wrong": ["Printable Data File", "Public Digital File"] },
+            { "topic": "Märchen und Sagen", "question": "Wie heißt der einäugige Riese, den Odysseus überlistet?", "answer": "Polyphem", "wrong": ["Laokoon", "Goliath"] },
+            { "topic": "Erdkunde", "question": "Welches Land hat die meisten Inseln?", "answer": "Schweden", "wrong": ["Indonesien", "Philippinen"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer16"
+    },
+    {
+        "questions": [
+            { "topic": "Serien", "question": "Wie heißt der beste Freund von SpongeBob?", "answer": "Patrick", "wrong": ["Thaddäus", "Mr. Krabs"] },
+            { "topic": "Märchen und Sagen", "question": "Welches Wesen mit Stierkopf lebte im Labyrinth auf Kreta?", "answer": "Minotaurus", "wrong": ["Zyklop", "Zentaur"] },
+            { "topic": "Kunst", "question": "Was malte Andy Warhol 1962 in 32 Varianten?", "answer": "Suppendosen", "wrong": ["Cola-Flaschen", "Cornflakes-Packungen"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele rote Kugeln liegen beim Snooker am Anfang auf dem Tisch?", "answer": "15", "wrong": ["21", "10"] },
+            { "topic": "Erdkunde", "question": "Welcher Berggipfel ist am weitesten vom Mittelpunkt der Erde entfernt?", "answer": "Chimborazo", "wrong": ["Mount Everest", "Kilimandscharo"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer17"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Welcher Junge will nie erwachsen werden?", "answer": "Peter Pan", "wrong": ["Oliver Twist", "Tom Sawyer"] },
+            { "topic": "Film", "question": "Wer bekam nach seinem Tod einen Oscar für die Rolle des Jokers?", "answer": "Heath Ledger", "wrong": ["Jack Nicholson", "Joaquin Phoenix"] },
+            { "topic": "Serien", "question": "Welche Hunderasse ist Scooby-Doo?", "answer": "Deutsche Dogge", "wrong": ["Bernhardiner", "Dackel"] },
+            { "topic": "Essen und Trinken", "question": "Was davon ist botanisch eine Beere?", "answer": "Banane", "wrong": ["Erdbeere", "Himbeere"] },
+            { "topic": "Märchen und Sagen", "question": "Welche Tiere ziehen den Wagen des Donnergottes Thor?", "answer": "Ziegenböcke", "wrong": ["Wölfe", "Eber"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer18"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Woraus steigt der Vogel Phönix neu empor?", "answer": "Aus der Asche", "wrong": ["Aus dem Wasser", "Aus einem Vulkan"] },
+            { "topic": "Tiere", "question": "Welche Tiere tanzen ihren Artgenossen vor, wo es Futter gibt?", "answer": "Bienen", "wrong": ["Ameisen", "Schmetterlinge"] },
+            { "topic": "Geschichte", "question": "Welcher römische Kaiser wollte angeblich sein Pferd zum Konsul machen?", "answer": "Caligula", "wrong": ["Nero", "Augustus"] },
+            { "topic": "Serien", "question": "Wer war die Stimme des Pumuckl in der alten Fernsehserie?", "answer": "Hans Clarin", "wrong": ["Otto Waalkes", "Dieter Hallervorden"] },
+            { "topic": "Musik", "question": "Wer komponierte „4'33\"“, ein Stück, in dem kein Ton gespielt wird?", "answer": "John Cage", "wrong": ["Philip Glass", "Igor Strawinsky"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer19"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Wie viele Bücher hat die Harry-Potter-Reihe?", "answer": "7", "wrong": ["6", "8"] },
+            { "topic": "Märchen und Sagen", "question": "Wie heißt das geflügelte Pferd der griechischen Sage?", "answer": "Pegasus", "wrong": ["Sleipnir", "Bukephalos"] },
+            { "topic": "Wissenschaft", "question": "Was davon ist am heißesten?", "answer": "Ein Blitz", "wrong": ["Die Oberfläche der Sonne", "Lava"] },
+            { "topic": "Film", "question": "Wie viel Zeit hat Lola in „Lola rennt“, um 100.000 Mark aufzutreiben?", "answer": "20 Minuten", "wrong": ["60 Minuten", "10 Minuten"] },
+            { "topic": "Essen und Trinken", "question": "Wer machte Tiefkühlkost massentauglich, nachdem er die Inuit beim Fischen gesehen hatte?", "answer": "Clarence Birdseye", "wrong": ["Henry Heinz", "Carl von Linde"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer20"
+    },
+    {
+        "questions": [
+            { "topic": "Musik", "question": "Welches Instrument ist nach seinem Erfinder Adolphe Sax benannt?", "answer": "Saxofon", "wrong": ["Klarinette", "Posaune"] },
+            { "topic": "Internet", "question": "Welches Video wurde als erstes auf YouTube eine Milliarde Mal aufgerufen?", "answer": "„Gangnam Style“", "wrong": ["„Baby“", "„Despacito“"] },
+            { "topic": "Tiere", "question": "Welches ist das größte Nagetier der Welt?", "answer": "Wasserschwein", "wrong": ["Biber", "Stachelschwein"] },
+            { "topic": "Bücher", "question": "Wer schrieb „Der Besuch der alten Dame“?", "answer": "Friedrich Dürrenmatt", "wrong": ["Max Frisch", "Bertolt Brecht"] },
+            { "topic": "Erdkunde", "question": "Welches Land liegt gleichzeitig auf der Nord-, Süd-, Ost- und Westhalbkugel?", "answer": "Kiribati", "wrong": ["Ecuador", "Indonesien"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer21"
+    },
+    {
+        "questions": [
+            { "topic": "Internet", "question": "Womit übergossen sich 2014 Millionen Menschen bei einer Spenden-Challenge?", "answer": "Eiswasser", "wrong": ["Milch", "Ketchup"] },
+            { "topic": "Wissenschaft", "question": "Welches Organ wächst nach, wenn ein Teil davon entfernt wird?", "answer": "Leber", "wrong": ["Niere", "Herz"] },
+            { "topic": "Kunst", "question": "In welcher deutschen Stadt findet die Kunstausstellung documenta statt?", "answer": "Kassel", "wrong": ["Münster", "Karlsruhe"] },
+            { "topic": "Essen und Trinken", "question": "Welche schwäbische Spezialität heißt auch „Herrgottsbescheißerle“?", "answer": "Maultaschen", "wrong": ["Spätzle", "Schupfnudeln"] },
+            { "topic": "Geschichte", "question": "Früher ließen sich Arbeiter in England gegen Geld wecken. Womit klopfte man an ihr Fenster?", "answer": "Mit einem langen Stock", "wrong": ["Mit einer Kirchenglocke", "Mit einem Schneeball"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer22"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "In welchem Gebirge soll der Yeti leben?", "answer": "Himalaya", "wrong": ["Anden", "Alpen"] },
+            { "topic": "Bücher", "question": "Welches Tier will vom kleinen Prinzen gezähmt werden?", "answer": "Der Fuchs", "wrong": ["Die Schlange", "Das Schaf"] },
+            { "topic": "Kunst", "question": "Welcher Bildhauer schuf „Der Denker“?", "answer": "Auguste Rodin", "wrong": ["Michelangelo", "Alberto Giacometti"] },
+            { "topic": "Musik", "question": "Welcher Musiker bekam 2016 den Literaturnobelpreis?", "answer": "Bob Dylan", "wrong": ["Leonard Cohen", "Paul Simon"] },
+            { "topic": "Film", "question": "Wie nannte die Filmcrew den mechanischen Hai aus „Der weiße Hai“?", "answer": "Bruce", "wrong": ["Larry", "Steven"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer23"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Was passiert, wenn Frau Holle ihre Betten ausschüttelt?", "answer": "Es schneit", "wrong": ["Es donnert", "Es wird neblig"] },
+            { "topic": "Essen und Trinken", "question": "Woraus wird Falafel gemacht?", "answer": "Kichererbsen", "wrong": ["Linsen", "Kartoffeln"] },
+            { "topic": "Internet", "question": "Welches Wort kürte das Oxford Dictionary 2013 zum Wort des Jahres?", "answer": "Selfie", "wrong": ["YOLO", "Hashtag"] },
+            { "topic": "Musik", "question": "Wer komponierte die Musik zu Brechts „Dreigroschenoper“?", "answer": "Kurt Weill", "wrong": ["Hanns Eisler", "Richard Strauss"] },
+            { "topic": "Film", "question": "Wie heißt der Oscar offiziell?", "answer": "Academy Award of Merit", "wrong": ["Golden Knight Trophy", "Hollywood Film Prize"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer24"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Wie heißt der Zauberer, der König Artus berät?", "answer": "Merlin", "wrong": ["Gandalf", "Dumbledore"] },
+            { "topic": "Serien", "question": "Was stand in „Game of Thrones“ aus Versehen auf dem Tisch?", "answer": "Ein Kaffeebecher", "wrong": ["Ein Handy", "Eine Coladose"] },
+            { "topic": "Film", "question": "Wie heißt der Horrorclown aus „Es“?", "answer": "Pennywise", "wrong": ["Beetlejuice", "Chucky"] },
+            { "topic": "Tiere", "question": "Welches Tier ist am nächsten mit den Walen verwandt?", "answer": "Flusspferd", "wrong": ["Seehund", "Hai"] },
+            { "topic": "Erdkunde", "question": "In welchen zwei EU-Ländern fährt keine Eisenbahn?", "answer": "Malta und Zypern", "wrong": ["Malta und Luxemburg", "Zypern und Estland"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer25"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Welches ist das kleinste Land der Welt?", "answer": "Vatikanstadt", "wrong": ["Monaco", "San Marino"] },
+            { "topic": "Tiere", "question": "Welcher Vogel kann seinen Kopf fast ganz herumdrehen?", "answer": "Eule", "wrong": ["Papagei", "Storch"] },
+            { "topic": "Musik", "question": "Womit ist der Bogen einer Geige traditionell bespannt?", "answer": "Mit Pferdehaar", "wrong": ["Mit Seide", "Mit Schafdarm"] },
+            { "topic": "Kunst", "question": "Aus welchem Land kam der Maler Edvard Munch?", "answer": "Norwegen", "wrong": ["Dänemark", "Niederlande"] },
+            { "topic": "Film", "question": "Wofür bekam Stanley Kubrick seinen einzigen Oscar?", "answer": "Für Spezialeffekte", "wrong": ["Für die beste Regie", "Für das beste Drehbuch"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer26"
+    },
+    {
+        "questions": [
+            { "topic": "Geschichte", "question": "Wie heißen die Schriftzeichen der alten Ägypter?", "answer": "Hieroglyphen", "wrong": ["Runen", "Keilschrift"] },
+            { "topic": "Bücher", "question": "In welcher Stadt spielt „Romeo und Julia“?", "answer": "Verona", "wrong": ["Venedig", "Rom"] },
+            { "topic": "Wissenschaft", "question": "Welches Tier klebte 1947 als erster echter „Bug“ in einem Computer?", "answer": "Motte", "wrong": ["Kakerlake", "Spinne"] },
+            { "topic": "Märchen und Sagen", "question": "Wer verwandelt die Gefährten von Odysseus in Schweine?", "answer": "Kirke", "wrong": ["Medusa", "Kalypso"] },
+            { "topic": "Serien", "question": "Aus welchem Stoff wurde der erste Kermit genäht?", "answer": "Aus einem alten Mantel", "wrong": ["Aus einem Vorhang", "Aus einem Badeanzug"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer27"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "Welches Tier hat den längsten Hals?", "answer": "Giraffe", "wrong": ["Kamel", "Schwan"] },
+            { "topic": "Erdkunde", "question": "Welches Land ist komplett von Südafrika umschlossen?", "answer": "Lesotho", "wrong": ["Simbabwe", "Botswana"] },
+            { "topic": "Bücher", "question": "Welche Tiere übernehmen in „Farm der Tiere“ die Macht?", "answer": "Die Schweine", "wrong": ["Die Pferde", "Die Hunde"] },
+            { "topic": "Märchen und Sagen", "question": "Wie viele Beine hat Odins Pferd Sleipnir?", "answer": "8", "wrong": ["6", "12"] },
+            { "topic": "Geschichte", "question": "Was war im alten Rom ein Vomitorium?", "answer": "Ein Ausgang im Amphitheater", "wrong": ["Ein Raum zum Erbrechen", "Eine öffentliche Toilette"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer28"
+    },
+    {
+        "questions": [
+            { "topic": "Musik", "question": "Wer sang „99 Luftballons“?", "answer": "Nena", "wrong": ["Nicole", "Helene Fischer"] },
+            { "topic": "Geschichte", "question": "In welcher Stadt starb Prinzessin Diana?", "answer": "Paris", "wrong": ["London", "Monaco"] },
+            { "topic": "Bücher", "question": "Wie heißt das Reich in „Die unendliche Geschichte“?", "answer": "Phantásien", "wrong": ["Nimmerland", "Narnia"] },
+            { "topic": "Serien", "question": "Woraus bestand das blaue Crystal Meth am Set von „Breaking Bad“?", "answer": "Zucker", "wrong": ["Glas", "Salz"] },
+            { "topic": "Kunst", "question": "Wer malte „Der Garten der Lüste“ voller bizarrer Wesen?", "answer": "Hieronymus Bosch", "wrong": ["Pieter Bruegel der Ältere", "Albrecht Dürer"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer29"
+    },
+    {
+        "questions": [
+            { "topic": "Bräuche", "question": "Welches Tier aus Marzipan soll an Silvester Glück bringen?", "answer": "Schwein", "wrong": ["Hase", "Eule"] },
+            { "topic": "Geschichte", "question": "Wie hieß das Raumfahrtprogramm, das Menschen auf den Mond brachte?", "answer": "Apollo", "wrong": ["Sojus", "Challenger"] },
+            { "topic": "Märchen und Sagen", "question": "Was blieb in der Büchse der Pandora zurück?", "answer": "Die Hoffnung", "wrong": ["Die Liebe", "Die Angst"] },
+            { "topic": "Wissenschaft", "question": "Welche Säure greift sogar Glas an?", "answer": "Flusssäure", "wrong": ["Salzsäure", "Schwefelsäure"] },
+            { "topic": "Kunst", "question": "Welcher Maler musste aus Rom fliehen, weil er einen Mann getötet hatte?", "answer": "Caravaggio", "wrong": ["Raffael", "Tizian"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer30"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "Welcher Vogel kann nicht fliegen, aber sehr schnell laufen?", "answer": "Strauß", "wrong": ["Storch", "Papagei"] },
+            { "topic": "Wissenschaft", "question": "Wie heißt die Schrift aus Punkten, die Blinde ertasten können?", "answer": "Brailleschrift", "wrong": ["Morseschrift", "Keilschrift"] },
+            { "topic": "Märchen und Sagen", "question": "Welcher Kobold spukt der Sage nach auf Schiffen?", "answer": "Klabautermann", "wrong": ["Rübezahl", "Rumpelstilzchen"] },
+            { "topic": "Film", "question": "Womit machen Geräuschemacher beim Film Knochenbrüche nach?", "answer": "Mit Sellerie", "wrong": ["Mit Knäckebrot", "Mit Bleistiften"] },
+            { "topic": "Internet", "question": "Welche Firma registrierte 1985 die erste Internetadresse mit .com?", "answer": "Symbolics", "wrong": ["IBM", "Apple"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer31"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Was geschieht mit allem, was König Midas berührt?", "answer": "Es wird zu Gold", "wrong": ["Es wird zu Stein", "Es wird zu Eis"] },
+            { "topic": "Tiere", "question": "Was ist ein Seepferdchen?", "answer": "Ein Fisch", "wrong": ["Ein Krebs", "Eine Schnecke"] },
+            { "topic": "Bräuche", "question": "Was isst man in Spanien um Mitternacht zum Jahreswechsel?", "answer": "Zwölf Weintrauben", "wrong": ["Zwölf Oliven", "Zwölf Mandeln"] },
+            { "topic": "Essen und Trinken", "question": "Welche Frucht darf man in Singapur nicht mit in die U-Bahn nehmen?", "answer": "Durian", "wrong": ["Jackfrucht", "Papaya"] },
+            { "topic": "Bücher", "question": "Welches riesige Werk begannen die Brüder Grimm neben ihren Märchen?", "answer": "Ein Wörterbuch", "wrong": ["Einen Weltatlas", "Eine Bibelübersetzung"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer32"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Welcher Fluss fließt durch Paris?", "answer": "Seine", "wrong": ["Themse", "Donau"] },
+            { "topic": "Märchen und Sagen", "question": "Wer verwandelt in der griechischen Sage jeden zu Stein, der sie ansieht?", "answer": "Medusa", "wrong": ["Aphrodite", "Helena"] },
+            { "topic": "Film", "question": "Welche Farbe sticht im schwarz-weißen Film „Schindlers Liste“ heraus?", "answer": "Rot", "wrong": ["Blau", "Gelb"] },
+            { "topic": "Kunst", "question": "Wer malte „Der Kuss“ mit viel Blattgold?", "answer": "Gustav Klimt", "wrong": ["Salvador Dalí", "Edvard Munch"] },
+            { "topic": "Musik", "question": "Welches Lied spielten zwei Astronauten 1965 im Weltall mit Mundharmonika und Glöckchen?", "answer": "„Jingle Bells“", "wrong": ["„Happy Birthday“", "„Yesterday“"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer33"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Was verliert Aschenputtel auf der Treppe?", "answer": "Einen Schuh", "wrong": ["Einen Ring", "Eine Krone"] },
+            { "topic": "Erdkunde", "question": "In welchem Meer kann man wegen des vielen Salzes nicht untergehen?", "answer": "Totes Meer", "wrong": ["Rotes Meer", "Schwarzes Meer"] },
+            { "topic": "Bauwerke", "question": "Welcher Architekt machte die Sagrada Família in Barcelona zu seinem Lebenswerk?", "answer": "Antoni Gaudí", "wrong": ["Pablo Picasso", "Le Corbusier"] },
+            { "topic": "Tiere", "question": "Was macht ein Clownfisch-Männchen oft, wenn sein Weibchen stirbt?", "answer": "Es wird selbst zum Weibchen", "wrong": ["Es hört auf zu fressen", "Es verliert seine Farbe"] },
+            { "topic": "Film", "question": "Welche Zeichenfolge ist in fast jedem Pixar-Film versteckt?", "answer": "A113", "wrong": ["B612", "C3PO"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer34"
+    },
+    {
+        "questions": [
+            { "topic": "Spiel und Sport", "question": "In welcher Sportart schlägt man einen Federball?", "answer": "Badminton", "wrong": ["Tennis", "Squash"] },
+            { "topic": "Marken", "question": "Was stellt die Firma her, die die Michelin-Sterne an Restaurants vergibt?", "answer": "Reifen", "wrong": ["Kochtöpfe", "Kühlschränke"] },
+            { "topic": "Tiere", "question": "Von welchem Tier stammten die angeblichen Einhorn-Hörner, die im Mittelalter verkauft wurden?", "answer": "Narwal", "wrong": ["Nashorn", "Schwertfisch"] },
+            { "topic": "Film", "question": "Welches Stück von Shakespeare gilt als Vorbild für „Der König der Löwen“?", "answer": "„Hamlet“", "wrong": ["„Macbeth“", "„Othello“"] },
+            { "topic": "Märchen und Sagen", "question": "Wie heißen die beiden Raben von Odin?", "answer": "Hugin und Munin", "wrong": ["Geri und Freki", "Skalli und Hati"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer35"
+    },
+    {
+        "questions": [
+            { "topic": "Geschichte", "question": "Wer betrat 1969 als erster Mensch den Mond?", "answer": "Neil Armstrong", "wrong": ["Buzz Aldrin", "John Glenn"] },
+            { "topic": "Essen und Trinken", "question": "Was heißt „Tiramisu“ wörtlich?", "answer": "Zieh mich hoch", "wrong": ["Süße Sünde", "Küss mich"] },
+            { "topic": "Musik", "question": "In welcher Stadt entstand der Grunge?", "answer": "Seattle", "wrong": ["Detroit", "Boston"] },
+            { "topic": "Wissenschaft", "question": "Ab wie vielen Personen haben mit über 50 Prozent Wahrscheinlichkeit zwei am selben Tag Geburtstag?", "answer": "23", "wrong": ["100", "183"] },
+            { "topic": "Bücher", "question": "Welches Gebäck weckt bei Marcel Proust Kindheitserinnerungen?", "answer": "Madeleine", "wrong": ["Croissant", "Macaron"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer36"
+    },
+    {
+        "questions": [
+            { "topic": "Erdkunde", "question": "Welcher Kontinent ist fast komplett von Eis bedeckt?", "answer": "Antarktis", "wrong": ["Asien", "Nordamerika"] },
+            { "topic": "Film", "question": "Wer spielt den kleinen Kevin in „Kevin – Allein zu Haus“?", "answer": "Macaulay Culkin", "wrong": ["Elijah Wood", "Daniel Radcliffe"] },
+            { "topic": "Musik", "question": "Welche Sängerin nennt man „Queen of Soul“?", "answer": "Aretha Franklin", "wrong": ["Whitney Houston", "Tina Turner"] },
+            { "topic": "Serien", "question": "Wofür stehen die Buchstaben ALF beim Außerirdischen aus der Fernsehserie?", "answer": "Alien Life Form", "wrong": ["Alien Landed Friend", "Another Little Friend"] },
+            { "topic": "Essen und Trinken", "question": "Nach wem ist das Dessert „Pavlova“ benannt?", "answer": "Nach einer Balletttänzerin", "wrong": ["Nach einer Zarin", "Nach einer Opernsängerin"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer37"
+    },
+    {
+        "questions": [
+            { "topic": "Wissenschaft", "question": "Was ist die Sonne?", "answer": "Ein Stern", "wrong": ["Ein Planet", "Ein Komet"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele Karten hat ein Skatblatt?", "answer": "32", "wrong": ["52", "36"] },
+            { "topic": "Internet", "question": "Wofür steht die Abkürzung USB?", "answer": "Universal Serial Bus", "wrong": ["United System Board", "Ultra Speed Base"] },
+            { "topic": "Serien", "question": "Was hatten die Hunde gemeinsam, die im Film und Fernsehen die Hündin Lassie spielten?", "answer": "Sie waren Rüden", "wrong": ["Sie waren taub", "Sie waren Geschwister"] },
+            { "topic": "Bauwerke", "question": "Welche Göttin lenkt den Wagen auf dem Brandenburger Tor?", "answer": "Victoria", "wrong": ["Athene", "Diana"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer38"
+    },
+    {
+        "questions": [
+            { "topic": "Internet", "question": "Was macht man mit dem Programm Photoshop?", "answer": "Bilder bearbeiten", "wrong": ["Musik mischen", "Rechnungen schreiben"] },
+            { "topic": "Kunst", "question": "Welche berühmte Statue schuf Michelangelo?", "answer": "David", "wrong": ["Der Denker", "Venus von Milo"] },
+            { "topic": "Essen und Trinken", "question": "Welches Getränk geht auf ein Stärkungsmittel aus Thailand zurück?", "answer": "Red Bull", "wrong": ["Fanta", "Tonic Water"] },
+            { "topic": "Geschichte", "question": "Womit hielten die Inka Zahlen fest?", "answer": "Mit Knoten in Schnüren", "wrong": ["Mit Kerben in Knochen", "Mit Farben auf Muscheln"] },
+            { "topic": "Erdkunde", "question": "In welchem Land ist der französische Präsident nebenbei auch Fürst?", "answer": "Andorra", "wrong": ["Monaco", "Liechtenstein"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer39"
+    },
+    {
+        "questions": [
+            { "topic": "Musik", "question": "Wer sang „Last Christmas“?", "answer": "Wham!", "wrong": ["Take That", "Queen"] },
+            { "topic": "Märchen und Sagen", "question": "In welcher Stadt erledigten die Heinzelmännchen nachts die Arbeit?", "answer": "Köln", "wrong": ["Hamburg", "München"] },
+            { "topic": "Spiel und Sport", "question": "Worauf warf man beim ersten Basketballspiel 1891?", "answer": "Auf Pfirsichkörbe", "wrong": ["Auf Milcheimer", "Auf Fischernetze"] },
+            { "topic": "Tiere", "question": "Welches Tier hat Fingerabdrücke, die unseren zum Verwechseln ähnlich sehen?", "answer": "Koala", "wrong": ["Waschbär", "Faultier"] },
+            { "topic": "Essen und Trinken", "question": "Welche Frucht steckt als Vorfahre sowohl in der Orange als auch in der Grapefruit?", "answer": "Pampelmuse", "wrong": ["Zitrone", "Limette"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer40"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Womit lockt der Rattenfänger von Hameln die Ratten aus der Stadt?", "answer": "Mit einer Flöte", "wrong": ["Mit einer Trommel", "Mit einer Spur aus Käse"] },
+            { "topic": "Bräuche", "question": "Was tragen Mädchen in Schweden am Luciatag auf dem Kopf?", "answer": "Einen Kranz mit Kerzen", "wrong": ["Eine Krone aus Stroh", "Ein Rentiergeweih"] },
+            { "topic": "Erdkunde", "question": "Welches Land ist das einzige Großherzogtum der Welt?", "answer": "Luxemburg", "wrong": ["Monaco", "Liechtenstein"] },
+            { "topic": "Bücher", "question": "Wie heißt die erfundene Freundin, an die Anne Frank ihr Tagebuch schrieb?", "answer": "Kitty", "wrong": ["Margot", "Emma"] },
+            { "topic": "Serien", "question": "Wie oft malte Bob Ross jedes Bild aus seiner Fernsehsendung?", "answer": "Dreimal", "wrong": ["Einmal", "Fünfmal"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer41"
+    },
+    {
+        "questions": [
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht Big Ben?", "answer": "London", "wrong": ["Dublin", "Edinburgh"] },
+            { "topic": "Märchen und Sagen", "question": "Was brachte Prometheus den Menschen?", "answer": "Das Feuer", "wrong": ["Das Rad", "Die Schrift"] },
+            { "topic": "Essen und Trinken", "question": "Aus welcher Stadt kommen die Printen?", "answer": "Aachen", "wrong": ["Nürnberg", "Dresden"] },
+            { "topic": "Internet", "question": "Woher kommt der Begriff „Spam“ für lästige E-Mails?", "answer": "Aus einem Sketch von Monty Python", "wrong": ["Aus einem Song der Beatles", "Aus einer Folge der „Simpsons“"] },
+            { "topic": "Musik", "question": "Welchen Beruf hatte der Komponist Antonio Vivaldi außerdem?", "answer": "Priester", "wrong": ["Arzt", "Anwalt"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer42"
+    },
+    {
+        "questions": [
+            { "topic": "Tiere", "question": "In welchem Land leben Pandas in freier Wildbahn?", "answer": "China", "wrong": ["Japan", "Indien"] },
+            { "topic": "Märchen und Sagen", "question": "Woraus waren die Flügel, mit denen Ikarus der Sonne zu nahe kam?", "answer": "Federn und Wachs", "wrong": ["Leder und Harz", "Papier und Leim"] },
+            { "topic": "Geschichte", "question": "Gegen welche Vögel verlor Australien 1932 einen „Krieg“?", "answer": "Emus", "wrong": ["Kakadus", "Pelikane"] },
+            { "topic": "Kunst", "question": "Welches Material neben Fett machte Joseph Beuys zu seinem Markenzeichen?", "answer": "Filz", "wrong": ["Gummi", "Beton"] },
+            { "topic": "Wissenschaft", "question": "Welcher Knochen im menschlichen Körper ist mit keinem anderen Knochen verbunden?", "answer": "Zungenbein", "wrong": ["Kniescheibe", "Schlüsselbein"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer43"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Was passiert mit Pinocchios Nase, wenn er lügt?", "answer": "Sie wird länger", "wrong": ["Sie wird rot", "Sie fällt ab"] },
+            { "topic": "Spiel und Sport", "question": "Welche zwei Sportarten gehören zur Nordischen Kombination?", "answer": "Skispringen und Langlauf", "wrong": ["Langlauf und Schießen", "Abfahrt und Slalom"] },
+            { "topic": "Film", "question": "Welcher Film gewann 2020 als erster nicht englischsprachiger den Oscar als bester Film?", "answer": "„Parasite“", "wrong": ["„Roma“", "„Das Leben der Anderen“"] },
+            { "topic": "Bräuche", "question": "Was machen viele Dänen an Silvester genau um Mitternacht?", "answer": "Sie springen vom Stuhl", "wrong": ["Sie werfen Schuhe aus dem Fenster", "Sie küssen einen Fisch"] },
+            { "topic": "Märchen und Sagen", "question": "Welches Ungeheuer musste Herakles bei seiner ersten Aufgabe besiegen?", "answer": "Den Nemeischen Löwen", "wrong": ["Die Hydra", "Den Höllenhund Kerberos"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer44"
+    },
+    {
+        "questions": [
+            { "topic": "Märchen und Sagen", "question": "Welches Tier gehört nicht zu den Bremer Stadtmusikanten?", "answer": "Das Pferd", "wrong": ["Der Hahn", "Die Katze"] },
+            { "topic": "Bücher", "question": "Wie heißt der Geizhals in der Weihnachtsgeschichte von Charles Dickens?", "answer": "Ebenezer Scrooge", "wrong": ["Oliver Twist", "David Copperfield"] },
+            { "topic": "Spiel und Sport", "question": "Wie viele Spieler hat ein Volleyballteam in der Halle auf dem Feld?", "answer": "6", "wrong": ["5", "7"] },
+            { "topic": "Musik", "question": "Auf wie viel Hertz ist der Kammerton a heute festgelegt?", "answer": "440", "wrong": ["400", "480"] },
+            { "topic": "Geschichte", "question": "Welcher Präsident trat an Silvester 1999 überraschend zurück?", "answer": "Boris Jelzin", "wrong": ["Bill Clinton", "Nelson Mandela"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer45"
+    },
+    {
+        "questions": [
+            { "topic": "Bauwerke", "question": "In welcher Stadt steht die Freiheitsstatue?", "answer": "New York", "wrong": ["Washington", "Boston"] },
+            { "topic": "Wissenschaft", "question": "Was misst man auf Schiffen in Knoten?", "answer": "Geschwindigkeit", "wrong": ["Tiefe", "Windrichtung"] },
+            { "topic": "Serien", "question": "Was essen die „Golden Girls“ nachts am Küchentisch?", "answer": "Käsekuchen", "wrong": ["Pizza", "Donuts"] },
+            { "topic": "Musik", "question": "Wie hieß das außerirdische Alter Ego von David Bowie?", "answer": "Ziggy Stardust", "wrong": ["Major Tom", "Rocket Man"] },
+            { "topic": "Erdkunde", "question": "Welches dieser Länder hat eine Nationalhymne ohne offiziellen Text?", "answer": "Spanien", "wrong": ["Portugal", "Belgien"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer46"
+    },
+    {
+        "questions": [
+            { "topic": "Essen und Trinken", "question": "Was sind Rosinen eigentlich?", "answer": "Getrocknete Weintrauben", "wrong": ["Getrocknete Pflaumen", "Getrocknete Kirschen"] },
+            { "topic": "Musik", "question": "Welche Band zeigte auf einem Albumcover ein nacktes Baby unter Wasser?", "answer": "Nirvana", "wrong": ["Metallica", "Green Day"] },
+            { "topic": "Bauwerke", "question": "Welche Dresdner Kirche wurde nach dem Krieg erst 2005 wieder geweiht?", "answer": "Frauenkirche", "wrong": ["Kreuzkirche", "Hofkirche"] },
+            { "topic": "Erdkunde", "question": "In welchem Land stehen mehr Pyramiden als in Ägypten?", "answer": "Sudan", "wrong": ["Libyen", "Irak"] },
+            { "topic": "Tiere", "question": "Welches dieser Tiere hat das größte Erbgut?", "answer": "Lungenfisch", "wrong": ["Blauwal", "Elefant"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer47"
+    },
+    {
+        "questions": [
+            { "topic": "Serien", "question": "Welcher Sketch läuft in Deutschland jedes Jahr an Silvester im Fernsehen?", "answer": "„Dinner for One“", "wrong": ["„Die Nudel“", "„Der Lottogewinner“"] },
+            { "topic": "Bücher", "question": "Welches Tier jagt Kapitän Ahab in „Moby-Dick“?", "answer": "Einen weißen Wal", "wrong": ["Einen weißen Hai", "Einen Riesenkraken"] },
+            { "topic": "Essen und Trinken", "question": "Was heißt „Spaghetti“ wörtlich?", "answer": "Schnürchen", "wrong": ["Würmchen", "Stäbchen"] },
+            { "topic": "Kunst", "question": "Was ist an den Notizbüchern von Leonardo da Vinci besonders?", "answer": "Sie sind in Spiegelschrift geschrieben", "wrong": ["Sie sind mit Blut geschrieben", "Sie sind komplett gereimt"] },
+            { "topic": "Spiel und Sport", "question": "Welche lebenden Tiere waren bei Olympia 1900 die Ziele beim Schießen?", "answer": "Tauben", "wrong": ["Hasen", "Fasane"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer48"
+    },
+    {
+        "questions": [
+            { "topic": "Spiel und Sport", "question": "Welche Schachfigur darf über andere hinwegspringen?", "answer": "Springer", "wrong": ["Läufer", "Turm"] },
+            { "topic": "Erdkunde", "question": "In welcher Stadt sitzt die Statue der Kleinen Meerjungfrau?", "answer": "Kopenhagen", "wrong": ["Stockholm", "Oslo"] },
+            { "topic": "Geschichte", "question": "Worin wohnte der Philosoph Diogenes der Legende nach?", "answer": "In einem Fass", "wrong": ["In einer Höhle", "In einem Boot"] },
+            { "topic": "Wissenschaft", "question": "Welcher Planet würde theoretisch auf Wasser schwimmen?", "answer": "Saturn", "wrong": ["Mars", "Neptun"] },
+            { "topic": "Bräuche", "question": "Was verstecken manche Norweger an Heiligabend vor bösen Geistern?", "answer": "Ihre Besen", "wrong": ["Ihre Schuhe", "Ihre Schlüssel"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer49"
+    },
+    {
+        "questions": [
+            { "topic": "Bücher", "question": "Wohin fällt Alice auf ihrem Weg ins Wunderland?", "answer": "In einen Kaninchenbau", "wrong": ["In einen Brunnen", "In einen See"] },
+            { "topic": "Kunst", "question": "Wo malte Michelangelo „Die Erschaffung Adams“ an die Decke?", "answer": "In der Sixtinischen Kapelle", "wrong": ["Im Petersdom", "Im Dogenpalast"] },
+            { "topic": "Geschichte", "question": "Warum gab der britische König Edward VIII. 1936 den Thron auf?", "answer": "Für eine Frau", "wrong": ["Wegen Spielschulden", "Wegen einer Krankheit"] },
+            { "topic": "Erdkunde", "question": "Welche Hauptstadt erinnert von oben an ein Flugzeug?", "answer": "Brasília", "wrong": ["Canberra", "Astana"] },
+            { "topic": "Wissenschaft", "question": "Wie heißt der Effekt, dass heißes Wasser manchmal schneller gefriert als kaltes?", "answer": "Mpemba-Effekt", "wrong": ["Leidenfrost-Effekt", "Tyndall-Effekt"] }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizPromillionaer",
+        "id": "quizPromillionaer50"
+    }
+]

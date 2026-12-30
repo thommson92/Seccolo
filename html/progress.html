@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Spielfortschritt – Seccolo</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="../img/logo.svg">
+    <link href="../vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+</head>
+<body class="page progress-page">
+    <header class="progress-header">
+        <a href="../index.html" class="btn btn-quiet btn-back" aria-label="Zurück zur Startseite">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <h1>Spielfortschritt</h1>
+    </header>
+
+    <main>
+        <div id="loadError" class="alert alert-secondary d-none" role="alert">Die Karten konnten nicht vollständig geladen werden. Prüfe deine Internetverbindung und lade die Seite neu.</div>
+        <div id="progress" class="d-none">
+            <div class="text-center mb-4">
+                <div id="progressPlayed" class="progress-total"></div>
+                <div id="progressCount" class="mb-2"></div>
+                <div id="progressBar" class="progress-main"></div>
+            </div>
+            <div id="progressGroups" class="mb-4">
+                <!-- Die Gruppen ergänzt js/progresspage.js -->
+            </div>
+            <div id="resetArea" class="text-center">
+                <p class="progress-hint">Lange nicht gespielt? Fangt einfach neu an.</p>
+                <button id="resetAllButton" type="button" class="btn btn-quiet w-100">Alles zurücksetzen</button>
+            </div>
+            <p id="nothingPlayed" class="progress-hint text-center">Alle Karten sind neu. Viel Spaß!</p>
+        </div>
+    </main>
+
+    <div id="resetModal" class="modal fade" tabindex="-1" aria-labelledby="resetModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-3">
+                <h2 id="resetModalTitle" class="fs-4 fw-bold"></h2>
+                <p id="resetModalText"></p>
+                <button id="confirmResetButton" type="button" class="btn btn-main mb-2">Von vorne anfangen</button>
+                <button type="button" class="btn btn-quiet" data-bs-dismiss="modal">Abbrechen</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../js/progresspage.js"></script>
+</body>
+</html>

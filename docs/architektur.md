@@ -1,20 +1,20 @@
 # Architektur
 
-Seccolo besteht aus drei statischen Seiten. Es gibt keinen Server, der Daten speichert.
+Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [Spielfortschritt](#spielfortschritt). Es gibt keinen Server, der Daten speichert.
 
 ## Datenfluss
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards2`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards3`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Ändert sich das Kartenformat, bekommt der Schlüssel in `js/cards.js` eine neue Nummer. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. „Gespielte Karten vergessen“ auf der Startseite löscht beides und erscheint nur, wenn etwas gemerkt ist. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. Beides lässt sich auf der Seite „Spielfortschritt“ zurücksetzen. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
 
-Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
+Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ oder den Fortschrittskreis in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
 Die Namenseingabe merkt sich jede Eingabe sofort in `sessionStorage` unter `names`, auch halb ausgefüllt. Beim Spielstart und nach jeder Änderung über „Spieler“ schreibt `rememberGroup()` in `js/game.js` die aktuellen Spieler und Einstellungen dorthin. Nach „Beenden“ ist deshalb alles für die aktuelle Gruppe vorausgefüllt, auch nach dem Weiterspielen per QR-Code.
 
@@ -26,7 +26,7 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor |
+| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizPromillionaer` und `quizZocken` (`RIVALS`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor, aber nie `quizPromillionaer` |
 | Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
 | `sprichwort`, `categories`, `aufdieEins` | je 1 |
@@ -48,6 +48,15 @@ Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handy
 - Nie kommen drei Wortspiele (`WORD_GAMES`) direkt hintereinander.
 
 `addFollowUps()` setzt Trinkregel oder Geheimauftrag an eine zufällige Stelle, nie an die erste. Fünf Positionen später (`FOLLOW_UP_DISTANCE`) folgt die Karte, die die Regel aufhebt oder den Auftrag auflöst. Eine volle Runde hat damit 31 Karten.
+
+## Spielfortschritt
+
+Der Kreis oben rechts auf der Startseite füllt sich mit dem Anteil gespielter Karten und führt zu `html/progress.html`. Dort zeigt `js/progresspage.js` die Zahlen je Gruppe und Spiel und setzt sie zurück. Gezählt wird in `js/progress.js`, gespeichert wird dafür nichts zusätzlich:
+
+- **Gruppen:** Sie kommen aus `GAME_GROUPS` in `js/games.js`, ein neues Spiel dort erscheint von selbst. Dazu kommt „Sonstige Karten“ mit dem, was es nur in gemischten Runden gibt (`OTHER_GROUP`). Ein Test prüft, dass keine Kategorie fehlt.
+- **Zählweise:** Bombe und Kategorien nutzen dieselben Karten und zählen gemeinsam. „Falsche Antwort“ zählt ihre Fragen über `usedOptions`. Spiele mit nur einer Karte wie Mäxchen fehlen. Gezählt werden alle Karten, auch solche, die zur Spielerzahl oder zum Spielort nicht passen.
+- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war. Inhalte für Textlücken, die auch eine andere Gruppe nutzt, bleiben gemerkt.
+- **Unvollständig geladen:** Fehlt eine Kartendatei, zeigt die Seite nur einen Hinweis und die Startseite keinen Bogen, weil die Zahlen falsch wären.
 
 ## Einzelne Spiele
 
@@ -91,6 +100,13 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes. Es steht ganz unten, damit niemand es vor den Regeln vorliest |
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch |
+
+**Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
+
+- **Richtig:** Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dieser Person, bis die nächste richtig liegt.
+- **Falsch:** Die Person trinkt so viele Schlücke, wie die Stufe hoch ist. Der Durchgang ist vorbei.
+- **Aufhören:** Geht ab Stufe 3 (`FIRST_STAGE_TO_STOP`), bekannt ist dann nur das Thema. Die Person, der der Topf gehört, verteilt ihn.
+- **Stufe 5 geschafft:** Die Person verteilt sofort 5 Schlücke.
 
 „Finde den Fehler“ und „Blamieren oder Kassieren“ gibt es wegen des Vorlesens erst ab 3 Spielern.
 

@@ -11,12 +11,12 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
-   - **Quiz:** Sieben Quizspiele, zum Beispiel „Stimmt’s?“, „Zocken“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
+   - **Quiz:** Acht Quizspiele, zum Beispiel „Stimmt’s?“, „Wer wird Promillionär?“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
    - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
-6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist, auch an einem anderen Abend. „Gespielte Karten vergessen“ auf der Startseite setzt das zurück.
+6. Am Ende mit denselben Spielern neu starten. Bereits gespielte Karten kommen erst wieder, wenn ihre Kategorie durchgespielt ist, auch an einem anderen Abend. Der kleine Kreis oben rechts auf der Startseite zeigt, wie viele Karten schon gespielt sind, und setzt sie auf Wunsch zurück, einzeln je Gruppe oder alle.
 7. Auf ein anderes Handy wechseln, mitten im Spiel oder nach einer Runde: oben auf das QR-Symbol tippen und den Code scannen. Das andere Handy übernimmt Namen und gespielte Karten und setzt die angefangene Runde fort.
 
 ## Lokal starten
@@ -45,6 +45,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
 | `js/dice.js` | Mäxchen und Böse Sechs |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
+| `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |
 | `js/timer.js`, `js/sound.js` | Countdown und Töne |
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich dauerhaft im Browser, was gespielt wurde und wer bei welchem Spiel dran war, und bis zum Schließen des Tabs die Einstellungen der Startseite und die Namen |
@@ -52,6 +53,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |
+| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der die Fragen für „Wer wird Promillionär?“ stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
 | `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
@@ -62,11 +64,11 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request und auf `main` aus.
+Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
 
 ## Veröffentlichen
 
-GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live.
+GitHub Pages veröffentlicht `main` automatisch. Jeder Merge nach `main` ist also kurz darauf live. Neue Funktionen kommen deshalb zuerst nach `dev`. Ein Release ist ein Pull Request von `dev` nach `main`, gemergt wird er nur, wenn die Tests grün und die Anmerkungen von CodeRabbit bearbeitet sind.
 
 ## Mehr Dokumentation
 
