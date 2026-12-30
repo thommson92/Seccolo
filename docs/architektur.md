@@ -55,7 +55,8 @@ Der Kreis oben rechts auf der Startseite füllt sich mit dem Anteil gespielter K
 
 - **Gruppen:** Sie kommen aus `GAME_GROUPS` in `js/games.js`, ein neues Spiel dort erscheint von selbst. Dazu kommt „Sonstige Karten“ mit dem, was es nur in gemischten Runden gibt (`OTHER_GROUP`). Ein Test prüft, dass keine Kategorie fehlt.
 - **Zählweise:** Bombe und Kategorien nutzen dieselben Karten und zählen gemeinsam. „Falsche Antwort“ zählt ihre Fragen über `usedOptions`. Spiele mit nur einer Karte wie Mäxchen fehlen. Gezählt werden alle Karten, auch solche, die zur Spielerzahl oder zum Spielort nicht passen.
-- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war.
+- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war. Inhalte für Textlücken, die auch eine andere Gruppe nutzt, bleiben gemerkt.
+- **Unvollständig geladen:** Fehlt eine Kartendatei, zeigt die Seite nur einen Hinweis und die Startseite keinen Bogen, weil die Zahlen falsch wären.
 
 ## Einzelne Spiele
 

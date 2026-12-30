@@ -35,11 +35,13 @@ export function storeCards({ cards, complete }) {
     if (complete) sessionStorage.setItem(CARD_STORAGE_KEY, JSON.stringify(cards));
 }
 
-// Gibt die gemerkten Karten zurück und lädt sie, falls noch keine da sind
-export async function getCards(folder) {
+// Holt die gemerkten Karten oder lädt sie, falls noch keine da sind. complete ist false, wenn eine Datei fehlt
+export async function getCardsWithStatus(folder) {
     const stored = sessionStorage.getItem(CARD_STORAGE_KEY);
-    if (stored) return JSON.parse(stored);
+    if (stored) return { cards: JSON.parse(stored), complete: true };
     const result = await loadCards(folder);
     storeCards(result);
-    return result.cards;
+    return result;
 }
+
+export const getCards = async folder => (await getCardsWithStatus(folder)).cards;
