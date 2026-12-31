@@ -190,10 +190,11 @@ export function drawPlayersFor(upcomingCards, players, mentions, history) {
 // Zieht zufällige Karten, zuerst ungespielte. Reichen die nicht, kommen die Karten
 // zurück, die am längsten nicht dran waren. playedIds beginnt mit den neuesten.
 export function drawCards(cards, count, playedIds) {
-    const unplayed = shuffle(cards.filter(card => !playedIds.includes(card.id)));
+    const positions = new Map(playedIds.map((id, i) => [id, i]));
+    const unplayed = shuffle(cards.filter(card => !positions.has(card.id)));
     const oldestFirst = cards
-        .filter(card => playedIds.includes(card.id))
-        .sort((a, b) => playedIds.indexOf(b.id) - playedIds.indexOf(a.id));
+        .filter(card => positions.has(card.id))
+        .sort((a, b) => positions.get(b.id) - positions.get(a.id));
     return [...unplayed, ...oldestFirst].slice(0, count);
 }
 
@@ -202,7 +203,36 @@ export const cardsOf = (category, cards) => (category === 'bombe'
     ? cards.filter(card => card.bombText).map(card => ({ ...card, category }))
     : cards.filter(card => card.category === category));
 
-const pickBombs = (cards, count, playedIds) => drawCards(cardsOf('bombe', cards), count, playedIds);
+// Worum es auf einer Karte geht. Ein Wort, zum Beispiel aus Imposter oder Tabu, zählt auch als Thema
+const themesOf = card => [...(card.themes || []), ...(card.word ? [card.word] : [])];
+
+export const sharesTheme = (card, others) => {
+    const themes = new Set(others.flatMap(themesOf));
+    return themesOf(card).some(theme => themes.has(theme));
+};
+
+// Zieht wie drawCards(), aber möglichst keine Karte, deren Thema schon auf einer anderen in roundCards vorkommt.
+// Lieber kommt eine schon gespielte Karte zurück als dasselbe Thema zweimal in einer Runde.
+function drawNewThemes(cards, count, playedIds, roundCards) {
+    const drawn = [];
+    const waiting = drawCards(cards, cards.length, playedIds);
+    while (drawn.length < count && waiting.length > 0) {
+        const index = waiting.findIndex(card => !sharesTheme(card, [...roundCards, ...drawn]));
+        drawn.push(...waiting.splice(Math.max(0, index), 1));
+    }
+    return drawn;
+}
+
+// Je weniger ungespielte Karten eine Kategorie noch hat, desto früher wird gezogen, damit deren Themen noch frei sind.
+// Ganz durchgespielte kommen zuletzt, dort sind wieder alle Karten möglich.
+function byFewestUnplayed(counts, cards, playedIds) {
+    const played = new Set(playedIds);
+    const unplayed = ([category]) => cardsOf(category, cards).filter(card => !played.has(card.id)).length || Infinity;
+    return shuffle(Object.entries(counts))
+        .map(entry => ({ entry, left: unplayed(entry) }))
+        .sort((a, b) => (a.left === b.left ? 0 : a.left - b.left))
+        .map(({ entry }) => entry);
+}
 
 export const fitsPlayers = (card, playerCount) =>
     playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
@@ -308,18 +338,16 @@ export function createRound(allCards, { playerCount, tableMode = false, playedId
     );
     // „Wer wird Promillionär?“ dauert zu lange, um in einer Runde zweimal vorzukommen
     const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizPromillionaer']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
-    const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
+    const counts = categoryCounts({ playerCount, tableMode, games });
 
-    // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
-    const bombs = pickBombs(cards, bombe, playedIds);
-    const bombIds = bombs.map(bomb => bomb.id);
-    const draw = (category, count) => drawCards(
-        cards.filter(card => card.category === category && !bombIds.includes(card.id)), count, playedIds
-    );
-
-    const drawnCards = Object.entries(counts).flatMap(([category, count]) => draw(category, count));
+    const drawnCards = [];
+    for (const [category, count] of byFewestUnplayed(counts, cards, playedIds)) {
+        // Bomben sind Kategorie-Karten, dieselbe darf nicht in beiden Formen vorkommen
+        const available = cardsOf(category, cards).filter(card => !drawnCards.some(({ id }) => id === card.id));
+        drawnCards.push(...drawNewThemes(available, count, playedIds, drawnCards));
+    }
     const isFixed = card => FIXED_CATEGORIES.includes(card.category);
-    const roundCards = [...bombs, ...drawnCards.filter(card => !isFixed(card))];
+    const roundCards = drawnCards.filter(card => !isFixed(card));
     const ordered = shuffleUntil(
         () => fillPattern(createPattern(roundCards), roundCards),
         order => hasEasyStart(order) && isVaried(order)
@@ -370,9 +398,8 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     function replaceCard(index, category) {
         const usedIds = adapted.map(card => card.id);
         const candidates = allCards.filter(card => fits(card) && !(tableMode && card.needsSpace) && !usedIds.includes(card.id));
-        const [replacement] = category === 'bombe'
-            ? pickBombs(candidates, 1, playedIds)
-            : drawCards(candidates.filter(card => card.category === category), 1, playedIds);
+        const others = adapted.filter((_, i) => i !== index);
+        const [replacement] = drawNewThemes(cardsOf(category, candidates), 1, playedIds, others);
         if (!replacement) return;
         adapted[index] = replacement;
         changed = true;

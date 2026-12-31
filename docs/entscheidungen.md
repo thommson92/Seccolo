@@ -4,6 +4,8 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg. Themen stehen als `themes` auf den Karten | Wunsch von Thomson. Vorher wiederholte sich in fast jeder fünften Runde ein Thema, zum Beispiel Harry Potter im Quiz und bei „Wer bin ich?“ |
+| 31.12.2026 | 17 Karten entfernt und 37 geändert, weil es sie in einem anderen Spiel oder in derselben Kategorie fast gleich schon gab. Ihre Nummern bleiben frei | Von Thomson einzeln durchgesehen |
 | 31.12.2026 | Beim Krokodil wählt ein Tippen den Zahn nur aus, erst ein großer Knopf drückt ihn. Sieben statt neun Zähne, dafür breiter | Wunsch von Thomson: Niemand soll verlieren, weil der Finger verrutscht. Die Lösung ist Vorschlag von Claude |
 | 31.12.2026 | Das Entenrennen dauert knapp 30 Sekunden, die Texte sind groß und bleiben mindestens 3,5 Sekunden stehen | Rückmeldung von Thomson. Auch wer schräg auf das Handy in der Tischmitte schaut, soll mitlesen können |
 | 31.12.2026 | Hütchenspiel in drei Runden, jede schwerer. Ein Treffer verteilt 1, 2 und 3 Schlücke, der erste Fehler kostet 3 und beendet das Spiel. Wie schwer die dritte ist, entscheidet der Zufall | Idee mit den drei Runden von Thomson, die Schlücke sind Vorschlag von Claude |

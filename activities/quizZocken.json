@@ -10,6 +10,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizZocken",
         "id": "quizZocken1"
     },
@@ -24,6 +25,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizZocken",
         "id": "quizZocken2"
     },
@@ -136,6 +138,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt", "Planeten"],
         "category": "quizZocken",
         "id": "quizZocken10"
     },
@@ -150,6 +153,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bundeskanzler", "Berliner Mauer"],
         "category": "quizZocken",
         "id": "quizZocken11"
     },
@@ -178,6 +182,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Leonardo da Vinci"],
         "category": "quizZocken",
         "id": "quizZocken13"
     },
@@ -192,6 +197,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizZocken",
         "id": "quizZocken14"
     },
@@ -234,6 +240,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen"],
         "category": "quizZocken",
         "id": "quizZocken17"
     },
@@ -248,6 +255,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Titanic"],
         "category": "quizZocken",
         "id": "quizZocken18"
     },
@@ -262,6 +270,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Breaking Bad", "Simpsons"],
         "category": "quizZocken",
         "id": "quizZocken19"
     },
@@ -276,6 +285,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen", "Clownfisch"],
         "category": "quizZocken",
         "id": "quizZocken20"
     },
@@ -290,6 +300,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizZocken",
         "id": "quizZocken21"
     },
@@ -332,6 +343,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["„Wer wird Millionär?“", "„Wetten, dass..?“"],
         "category": "quizZocken",
         "id": "quizZocken24"
     },
@@ -346,6 +358,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizZocken",
         "id": "quizZocken25"
     },
@@ -360,6 +373,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizZocken",
         "id": "quizZocken26"
     },
@@ -368,7 +382,7 @@
         "questions": [
             { "question": "Aus welchem Gemüse macht man Pommes?", "answer": "Kartoffeln" },
             { "question": "Aus welcher Bohne wird Tofu gemacht?", "answer": "Sojabohne" },
-            { "question": "Aus welcher Hülsenfrucht besteht klassisches Hummus?", "answer": "Kichererbsen" },
+            { "question": "Welche Kerne gehören klassisch in grünes Pesto aus Genua?", "answer": "Pinienkerne" },
             { "question": "Von welchem Fisch stammt echter Kaviar?", "answer": "Stör" },
             { "question": "Aus welchem Getreide wird Seitan normalerweise gemacht?", "answer": "Weizen" }
         ],
@@ -458,6 +472,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "quizZocken",
         "id": "quizZocken33"
     },
@@ -472,6 +487,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Penicillin"],
         "category": "quizZocken",
         "id": "quizZocken34"
     },
@@ -500,6 +516,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Usain Bolt"],
         "category": "quizZocken",
         "id": "quizZocken36"
     },
@@ -509,7 +526,7 @@
             { "question": "Welches Instrument mit Luftsack ist typisch für Schottland?", "answer": "Dudelsack" },
             { "question": "Wie viele Saiten hat eine normale Gitarre?", "answer": "6" },
             { "question": "Wie viele Saiten hat eine Geige?", "answer": "4" },
-            { "question": "Wie viele Tasten hat ein normales Klavier?", "answer": "88" },
+            { "question": "Wie viele Pedale hat eine Konzertharfe?", "answer": "7" },
             { "question": "Das Saxofon ist aus Metall. Zu welcher Instrumentengruppe gehört es trotzdem?", "answer": "Holzblasinstrumente" }
         ],
         "playersNeeded": 1,
@@ -521,13 +538,14 @@
         "topic": "Karneval",
         "questions": [
             { "question": "In welcher Stadt ruft man „Alaaf“?", "answer": "Köln" },
-            { "question": "An welchem Datum beginnt die Karnevalssession?", "answer": "Am 11. November" },
+            { "question": "Wie heißt der Montag, an dem die großen Karnevalsumzüge stattfinden?", "answer": "Rosenmontag" },
             { "question": "An welchem Tag schneiden Frauen den Männern die Krawatten ab?", "answer": "Weiberfastnacht" },
             { "question": "Aus welchen drei Figuren besteht das Kölner Dreigestirn?", "answer": "Prinz, Bauer und Jungfrau" },
             { "question": "Wie heißt die Strohpuppe, die in Köln am Ende des Karnevals verbrannt wird?", "answer": "Nubbel" }
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Karneval"],
         "category": "quizZocken",
         "id": "quizZocken38"
     }

@@ -7,7 +7,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 1. Passende Datei aus der Tabelle unten wählen.
 2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
 3. Text ändern.
-4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer25` nach `koffer24`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer25` nach `koffer24`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (zum Beispiel fehlen `allDrink15` und `sprichwort55`).
 5. `npm test` ausführen. Die Prüfung meldet zum Beispiel fehlende Angaben, doppelte IDs oder Texte und zu wenige Spieler für die `X` im Text. Ungeprüft würde eine Datei mit ungültigem JSON beim Laden komplett übersprungen.
 
 ## Felder
@@ -36,6 +36,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
 | `asOf` | Optional, nur in `schaetzfragen.json`. Datenstand der Lösung, zum Beispiel „2025“ oder „30. September 2026“. Steht bei Frage und Lösung |
 | `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text` |
+| `themes` | Optional. Liste der Themen, zum Beispiel `["Harry Potter"]`. Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
@@ -61,13 +62,13 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 121 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 52 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 119 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 106 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 50 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 103 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
-| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 111 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
@@ -86,7 +87,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
-| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 154 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 75 |
@@ -98,10 +99,10 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für alle, zum Teil aus Quizify | 101 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
-| `vote.json` | `vote` | Abstimmungen | 64 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
+| `vote.json` | `vote` | Abstimmungen | 63 |
 
-Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.863 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -150,6 +151,7 @@ Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
 
 - **Fragen aus Quizify:** Die Fragen in `quizPromillionaer.json` stammen zum großen Teil aus [Quizify](https://github.com/mholzi/quizify) (MIT-Lizenz, Kopie in `vendor/quizify/LICENSE`), ausgewählt, umformuliert und neu eingestuft. Lösungen dort sind nicht immer richtig, vor dem Übernehmen prüfen. Keine Fragen aus „Wer wird Millionär?“ selbst übernehmen, sie sind urheberrechtlich geschützt.
 - **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
+- **Themen gegen Doppelungen:** Geht es auf einer neuen Karte um dasselbe wie in einem anderen Spiel, zum Beispiel um Harry Potter oder eine Pantomime, bekommen beide denselben Eintrag in `themes`. Vorhandene Themen vorher suchen (`grep -rhoE '"themes": .*' activities | sort -u`) und genau gleich schreiben. Jedes Thema braucht mindestens zwei Karten, das prüft `npm test`. Bei `quizPromillionaer` und `quizZocken` gelten die Themen aller Fragen für die ganze Karte. Dasselbe `word` in zwei Spielen, zum Beispiel bei Imposter und Tabu, zählt von selbst als gemeinsames Thema. Nur fast gleiche Karten nicht mit einem Thema lösen, sondern eine davon weglassen.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`. Außerdem `CARD_STORAGE_KEY` in `js/cards.js` hochzählen, sonst fehlen die Karten in Tabs, die beim Update offen sind. Soll die Kategorie auch einzeln spielbar sein, kommt sie zusätzlich in `GAME_GROUPS` in `js/games.js`.

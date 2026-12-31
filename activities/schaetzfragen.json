@@ -12,6 +12,7 @@
         "answer": "Rund 6,7 Millionen Maß",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "schaetzfrage",
         "id": "activitiesDouble33"
     },
@@ -20,6 +21,7 @@
         "answer": "330 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesDouble34"
     },
@@ -28,6 +30,7 @@
         "answer": "2.962 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "schaetzfrage",
         "id": "activitiesDouble35"
     },
@@ -41,8 +44,8 @@
         "id": "activitiesDouble45"
     },
     {
-        "question": "Wie viele Stufen hat die Treppe im Berliner Fernsehturm?",
-        "answer": "986 Stufen",
+        "question": "Wie viele Steine hat ein klassisches Dominospiel?",
+        "answer": "28 Steine",
         "playersNeeded": 1,
         "multiStep": false,
         "category": "schaetzfrage",
@@ -53,6 +56,7 @@
         "answer": "Rund 93 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesDouble47"
     },
@@ -61,6 +65,7 @@
         "answer": "269 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Titanic"],
         "category": "schaetzfrage",
         "id": "activitiesDouble48"
     },
@@ -77,6 +82,7 @@
         "answer": "8.849 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "schaetzfrage",
         "id": "activitiesDouble50"
     },
@@ -86,6 +92,7 @@
         "asOf": "2020",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Haribo"],
         "category": "schaetzfrage",
         "id": "activitiesDouble51"
     },
@@ -98,8 +105,8 @@
         "id": "activitiesTripple19"
     },
     {
-        "question": "Wie viele Stufen führen im Eiffelturm bis zur zweiten Etage?",
-        "answer": "674 Stufen",
+        "question": "Wie viele Zeichen passen in eine klassische SMS?",
+        "answer": "160 Zeichen",
         "playersNeeded": 1,
         "multiStep": false,
         "category": "schaetzfrage",
@@ -110,6 +117,7 @@
         "answer": "Rund 157 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesTripple21"
     },
@@ -127,6 +135,7 @@
         "answer": "368 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesTripple38"
     },
@@ -135,6 +144,7 @@
         "answer": "828 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesTripple39"
     },
@@ -143,6 +153,7 @@
         "answer": "Rund 56 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "activitiesTripple40"
     },
@@ -151,6 +162,7 @@
         "answer": "33,6 Meter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Blauwal"],
         "category": "schaetzfrage",
         "id": "activitiesTripple41"
     },
@@ -231,6 +243,7 @@
         "answer": "Knapp 200 Kilogramm",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Blauwal"],
         "category": "schaetzfrage",
         "id": "schaetzfragen8"
     },
@@ -313,6 +326,7 @@
         "answer": "Bis zu 20 Stunden",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Koala"],
         "category": "schaetzfrage",
         "id": "schaetzfragen18"
     },
@@ -321,6 +335,7 @@
         "answer": "Im Schnitt rund 1.400 Gramm",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Strauß"],
         "category": "schaetzfrage",
         "id": "schaetzfragen19"
     },
@@ -329,6 +344,7 @@
         "answer": "45 bis 50 Zentimeter",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Giraffe"],
         "category": "schaetzfrage",
         "id": "schaetzfragen20"
     },
@@ -346,6 +362,7 @@
         "asOf": "2019",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Currywurst"],
         "category": "schaetzfrage",
         "id": "schaetzfragen22"
     },
@@ -354,6 +371,7 @@
         "answer": "Rund 36",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Coca-Cola"],
         "category": "schaetzfrage",
         "id": "schaetzfragen23"
     },
@@ -371,6 +389,7 @@
         "asOf": "März 2025",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["McDonald’s"],
         "category": "schaetzfrage",
         "id": "schaetzfragen25"
     },
@@ -470,6 +489,7 @@
         "answer": "533",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "schaetzfrage",
         "id": "schaetzfragen37"
     },
@@ -529,20 +549,22 @@
         "answer": "1.758",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Lindenstraße und Tatort"],
         "category": "schaetzfrage",
         "id": "schaetzfragen44"
     },
     {
-        "question": "Wie viele Menschen waren 2026 auf dem Oktoberfest?",
-        "answer": "Rund 7,4 Millionen",
+        "question": "Wie schnell dreht sich die Erde am Äquator, in Kilometern pro Stunde?",
+        "answer": "Rund 1.670 km/h",
         "playersNeeded": 1,
         "multiStep": false,
         "category": "schaetzfrage",
         "id": "schaetzfragen45"
     },
     {
-        "question": "Wie viele Maßkrüge nahmen Ordner auf dem Oktoberfest 2026 Krugdieben wieder ab?",
-        "answer": "Rund 105.000",
+        "question": "Wie viele Sprachen werden auf der Welt gesprochen?",
+        "answer": "Rund 7.170",
+        "asOf": "2026",
         "playersNeeded": 1,
         "multiStep": false,
         "category": "schaetzfrage",
@@ -563,6 +585,7 @@
         "asOf": "2012",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Chinesische Mauer"],
         "category": "schaetzfrage",
         "id": "schaetzfragen48"
     },
@@ -630,6 +653,7 @@
         "answer": "Bei rund 70 Grad",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "schaetzfrage",
         "id": "schaetzfragen56"
     },
@@ -638,6 +662,7 @@
         "answer": "155 Kilometer",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "schaetzfrage",
         "id": "schaetzfragen57"
     },
@@ -654,6 +679,7 @@
         "answer": "70 Jahre",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Prinzessin Diana und Königshaus"],
         "category": "schaetzfrage",
         "id": "schaetzfragen59"
     },
@@ -662,6 +688,7 @@
         "answer": "Gut 8 Tage",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "schaetzfrage",
         "id": "schaetzfragen60"
     },
@@ -671,6 +698,7 @@
         "asOf": "2026",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "schaetzfrage",
         "id": "schaetzfragen61"
     },
@@ -687,6 +715,7 @@
         "answer": "687 Tage",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "schaetzfrage",
         "id": "schaetzfragen63"
     },
@@ -695,6 +724,7 @@
         "answer": "Rund 400 Kilometer",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "schaetzfrage",
         "id": "schaetzfragen64"
     },
@@ -703,6 +733,7 @@
         "answer": "15 bis 16 Mal",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "schaetzfrage",
         "id": "schaetzfragen65"
     },
@@ -743,6 +774,7 @@
         "answer": "62",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Breaking Bad"],
         "category": "schaetzfrage",
         "id": "schaetzfragen70"
     },
@@ -751,6 +783,7 @@
         "answer": "11",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Titanic", "Oscar"],
         "category": "schaetzfrage",
         "id": "schaetzfragen71"
     },
@@ -760,6 +793,7 @@
         "asOf": "2026",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "schaetzfrage",
         "id": "schaetzfragen72"
     },
@@ -788,10 +822,11 @@
         "id": "schaetzfragen75"
     },
     {
-        "question": "Wie schnell war Usain Bolt bei seinem Weltrekord in der Spitze?",
-        "answer": "Rund 44,7 km/h, im Jahr 2009",
+        "question": "Wie schnell war der schnellste Sprinter der Welt bei seinem Weltrekord in der Spitze?",
+        "answer": "Rund 44,7 km/h. Usain Bolt im Jahr 2009",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Usain Bolt"],
         "category": "schaetzfrage",
         "id": "schaetzfragen76"
     },

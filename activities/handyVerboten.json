@@ -23,6 +23,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 4,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "handyVerboten",
         "id": "handyVerboten3"
     },
@@ -32,6 +33,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 4,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "handyVerboten",
         "id": "handyVerboten4"
     },

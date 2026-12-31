@@ -5,6 +5,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "imposter",
         "id": "imposter0"
     },
@@ -14,6 +15,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "imposter",
         "id": "imposter1"
     },
@@ -41,6 +43,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Currywurst"],
         "category": "imposter",
         "id": "imposter4"
     },
@@ -221,6 +224,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Giraffe"],
         "category": "imposter",
         "id": "imposter24"
     },
@@ -473,6 +477,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "imposter",
         "id": "imposter52"
     },
@@ -527,6 +532,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "imposter",
         "id": "imposter58"
     },
@@ -563,6 +569,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Pokémon"],
         "category": "imposter",
         "id": "imposter62"
     },

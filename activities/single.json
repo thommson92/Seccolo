@@ -160,6 +160,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Dates"],
         "category": "single",
         "id": "single17"
     },
@@ -187,6 +188,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Akku"],
         "category": "single",
         "id": "single20"
     },
@@ -268,6 +270,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reden und Trinksprüche"],
         "category": "single",
         "id": "single30"
     },
@@ -331,6 +334,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Schwarzfahren und Klauen"],
         "category": "single",
         "id": "single37"
     },
@@ -376,6 +380,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Umzug"],
         "category": "single",
         "id": "single42"
     },
@@ -421,6 +426,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Stolz"],
         "category": "single",
         "id": "single47"
     },

@@ -36,6 +36,7 @@
         "items": ["Merkur", "Mars", "Jupiter", "Neptun"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizSortieren",
         "id": "quizSortieren5"
     },
@@ -44,6 +45,7 @@
         "items": ["Zugspitze", "Großglockner", "Matterhorn", "Mont Blanc"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "quizSortieren",
         "id": "quizSortieren6"
     },
@@ -60,6 +62,7 @@
         "items": ["Freiheitsstatue", "Kölner Dom", "Eiffelturm", "Burj Khalifa"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizSortieren",
         "id": "quizSortieren8"
     },
@@ -84,6 +87,7 @@
         "items": ["Adenauer", "Brandt", "Kohl", "Merkel"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizSortieren",
         "id": "quizSortieren11"
     },
@@ -92,6 +96,7 @@
         "items": ["Kolumbus erreicht Amerika", "Französische Revolution", "Mondlandung", "Mauerfall"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kolumbus"],
         "category": "quizSortieren",
         "id": "quizSortieren12"
     },
@@ -156,6 +161,7 @@
         "items": ["Igel", "Strauß", "Nashorn", "Blauwal"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Blauwal"],
         "category": "quizSortieren",
         "id": "quizSortieren20"
     },

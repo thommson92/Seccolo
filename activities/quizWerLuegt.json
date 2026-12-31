@@ -29,6 +29,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt3"
     },
@@ -51,6 +52,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt5"
     },
@@ -62,6 +64,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt6"
     },
@@ -95,6 +98,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt9"
     },
@@ -139,6 +143,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt13"
     },
@@ -271,6 +276,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt25"
     },
@@ -282,6 +288,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt26"
     },

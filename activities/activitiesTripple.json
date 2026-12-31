@@ -1,15 +1,6 @@
 [
     {
         "text": [
-            "Abstimmung! X, X und X. Einigt euch, wer von euch 2 Schlücke trinkt. (2 Stimmen für die Mehrheit)"
-        ],
-        "playersNeeded": 3,
-        "multiStep": false,
-        "category": "tripplePlayerActivity",
-        "id": "activitiesTripple0"
-    },
-    {
-        "text": [
             "Blickdreieck! X, X und X. Bei 3 schaut jede Person einer der anderen beiden in die Augen. Schauen sich 2 Spieler gegenseitig an, habt ihr verloren und trinkt 3 Schlücke."
         ],
         "playersNeeded": 3,
@@ -60,6 +51,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple6"
     },
@@ -69,6 +61,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Tier erraten"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple7"
     },
@@ -87,6 +80,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Wer reagiert zuletzt"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple9"
     },
@@ -114,6 +108,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Schere, Stein, Papier"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple12"
     },
@@ -131,6 +126,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Geräusche und Maschinen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple13"
     },
@@ -140,6 +136,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple14"
     },
@@ -149,6 +146,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple15"
     },
@@ -167,6 +165,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Akku"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple17"
     },
@@ -185,6 +184,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Reimen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple22"
     },
@@ -218,19 +218,11 @@
     },
     {
         "text": [
-            "Schere-Stein-Papier zu dritt! X, X und X spielt, bis eine Person allein verliert. Sie trinkt 3 Schlücke."
-        ],
-        "playersNeeded": 3,
-        "multiStep": false,
-        "category": "tripplePlayerActivity",
-        "id": "activitiesTripple25"
-    },
-    {
-        "text": [
             "X, X und X sagt auf 3 gleichzeitig eine Farbe. Sagt ihr alle dieselbe, verteilt ihr zusammen 6 Schlücke, sonst trinkt jeder 1 Schluck."
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Dasselbe sagen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple26"
     },
@@ -240,6 +232,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Verkaufen und Werbung"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple27"
     },
@@ -249,12 +242,13 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple28"
     },
     {
         "text": [
-            "X, X und X findet in 30 Sekunden drei Dinge, die ihr alle gemeinsam habt. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
+            "X, X und X, findet in 30 Sekunden ein Land, in dem noch keiner von euch war, in das aber alle drei wollen. Klappt es, verteilt jeder 2 Schlücke, sonst trinkt ihr sie."
         ],
         "playersNeeded": 3,
         "multiStep": false,
@@ -331,6 +325,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Lieblingsgetränk"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple45"
     },
@@ -367,6 +362,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Einigt euch"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple49"
     },
@@ -385,6 +381,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Zukunft vorhersagen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple51"
     },
@@ -394,6 +391,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Autos", "Dasselbe sagen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple52"
     },
@@ -403,6 +401,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Gemeinsam zählen"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple53"
     },
@@ -412,6 +411,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple54"
     },
@@ -457,6 +457,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Haustier"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple59"
     },
@@ -484,6 +485,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Einigt euch"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple62"
     }
