@@ -97,7 +97,7 @@
         "items": ["Kolumbus erreicht Amerika", "Französische Revolution", "Mondlandung", "Mauerfall"],
         "playersNeeded": 2,
         "multiStep": false,
-        "themes": ["Kolumbus"],
+        "themes": ["Kolumbus", "Mond und Raumfahrt", "Berliner Mauer"],
         "category": "quizSortieren",
         "id": "quizSortieren12"
     },

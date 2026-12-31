@@ -19,11 +19,16 @@ test('der längere Name gewinnt, Sonderzeichen stören nicht', () => {
     assert.deepEqual(bold('Anna Lena und A.B. (Max)', ['Anna', 'Anna Lena', 'A.B.', '(Max)']), ['Anna Lena', 'A.B.', '(Max)']);
 });
 
+test('ein Name aus Ziffern zerlegt die Schlücke nicht', () => {
+    assert.deepEqual(bold('2 trinkt 2 Schlücke, 2Pac verteilt 3.', ['2', '2Pac']), ['2', '2 Schlücke', '2Pac', '3']);
+});
+
 test('Zahlen ohne „Schlücke“ werden nur beim Trinken und Verteilen fett', () => {
     assert.deepEqual(bold('Sonst trinkt ihr beide je 2.'), ['2']);
     assert.deepEqual(bold('Weigerst du dich: 3 trinken.'), ['3']);
     assert.deepEqual(bold('Auf 3 zeigen alle. Nennt 5 Dinge in 10 Sekunden.'), []);
     assert.deepEqual(bold('Setze 1 bis 5 Schlücke oder trink einen Schluck.'), ['1 bis 5 Schlücke', 'einen Schluck']);
+    assert.deepEqual(bold('Alle mit einer Zahl kleiner 54 trinken 2 Schlücke.'), ['2 Schlücke']);
 });
 
 test('der Name des Spiels wird zum Titel, eine Anrede nicht', () => {

@@ -200,6 +200,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "schaetzfrage",
         "id": "activitiesTripple43"
     },

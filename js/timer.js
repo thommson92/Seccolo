@@ -5,6 +5,8 @@ import { addParagraph } from './view.js';
 
 const TICKING_SECONDS = 3; // So viele Sekunden vor dem Ende tickt es
 
+let stopHorn = null; // Bricht die Hupe ab, die nach dem Ende eines Countdowns noch läuft
+
 // Zeigt die restlichen Sekunden in element an und ruft onEnd auf, sobald sie abgelaufen sind.
 // Muss beim Klick auf einen Knopf starten, sonst bleibt der Ton stumm. Gibt eine Funktion zum Abbrechen zurück.
 export function startCountdown(element, seconds, onEnd, { silent = false } = {}) {
@@ -24,6 +26,7 @@ export function startCountdown(element, seconds, onEnd, { silent = false } = {})
         }
         clearInterval(timer);
         playTimeUp(audio);
+        stopHorn = close;
         if (!silent && navigator.vibrate) navigator.vibrate([300, 100, 300, 100, 600]);
         setTimeout(close, (TIME_UP_SECONDS + 0.5) * 1000);
         onEnd();
@@ -52,6 +55,8 @@ let resetRunning = null; // Setzt die laufende Zeit zurück. Es läuft immer hö
 // Beim Verlassen einer Karte aufrufen, sonst ertönt das Signal mitten in der nächsten
 export function resetCardTimer() {
     resetRunning?.();
+    stopHorn?.();
+    stopHorn = null;
 }
 
 // Zeit mit einem Knopf zum Starten und Anhalten, beliebig oft. Mit seconds ein Countdown, sonst eine Stoppuhr

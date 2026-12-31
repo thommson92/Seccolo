@@ -148,7 +148,8 @@ test('Textkarten mit einer Zeitangabe haben einen passenden Countdown', () => ch
     if (card.seconds && (card.coin || card.multiStep)) return 'seconds geht nicht zusammen mit coin oder multiStep';
     const text = card.text?.[0] ?? '';
     if (card.stopwatch || NO_COUNTDOWN.includes(card.id)) return null;
-    const named = /\bMinuten?\b/.test(text) ? 60 : Number(text.match(/(\d+)[ -]Sekunden/)?.[1]) || undefined;
+    const minutes = /\bMinute\b/.test(text) ? 1 : Number(text.match(/(\d+)[ -]Minuten?\b/)?.[1]);
+    const named = minutes * 60 || Number(text.match(/(\d+)[ -]Sekunden/)?.[1]) || undefined;
     if (/Sekunde|Minute/.test(text) !== Boolean(card.seconds)) return 'seconds fehlt oder die Zeit steht nicht im Text';
     if (card.seconds !== named) return `seconds passt nicht zum Text (${named})`;
 }));
