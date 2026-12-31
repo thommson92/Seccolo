@@ -3,8 +3,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    adaptRound, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
-    hasThreeWordGamesInARow, mergePlayedIds, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
+    adaptRound, adaptRule, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, fitsPlayers, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
+    hasThreeWordGamesInARow, mergePlayedIds, MINORITY_RULE, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
     rememberPlayers, replacePlaceholders, shuffle
 } from '../js/deck.js';
 import { loadAllCards } from './helpers.js';
@@ -59,6 +59,28 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
         }
         assert.equal(new Set(playedIds).size, playedIds.length);
     }
+});
+
+// Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein
+const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'schaetzfrage', 'single', 'singlePlayerActivity',
+    'tableActivity', 'vote'];
+
+test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
+    for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {
+        let playedIds = [];
+        for (let i = 1; i <= 50; i++) {
+            const round = createRound(cards, { ...settings, playedIds });
+            const repeated = round.filter(card => ENOUGH_FOR_50_ROUNDS.includes(card.category) && playedIds.includes(card.id));
+            assert.deepEqual(repeated.map(card => card.id), [], `Runde ${i}, ${JSON.stringify(settings)}`);
+            playedIds = mergePlayedIds(round, playedIds);
+        }
+    }
+});
+
+test('Abstimmungen haben zu zweit eine eigene Regel', () => {
+    const text = `Abstimmung! Hund oder Katze? ${MINORITY_RULE}`;
+    assert.equal(adaptRule(text, 3), text);
+    assert.ok(!adaptRule(text, 2).includes('Minderheit'));
 });
 
 // Fehlt eine Kategorie in categoryCounts(), erscheinen ihre Karten nie
@@ -168,20 +190,21 @@ test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRou
     const pair = playerCount === 2;
     const expected = {
         allDrink: 2,
-        single: (pair ? 3 : 1) - (tableMode ? 1 : 0),
-        vote: pair ? 0 : 1,
-        doublePlayerActivity: pair ? 3 : 2,
-        tripplePlayerActivity: pair ? 0 : 2,
+        single: pair && tableMode ? 0 : 1,
+        vote: 1,
+        doublePlayerActivity: 2,
+        tripplePlayerActivity: pair ? 0 : 1,
+        schaetzfrage: pair ? 2 : 1,
         allPlayerActivity: 2,
         aufdieEins: 1,
         sprichwort: 1,
         categories: 1,
-        tableActivity: tableMode ? 3 : 0
+        tableActivity: tableMode ? 2 : 1
     };
     for (const [category, count] of Object.entries(expected)) assert.equal(countCategory(round, category), count, category);
     assert.equal(countCategory(round, 'koffer') + countCategory(round, 'singlePlayerSatzbildung'), 1);
     assert.ok(countCategory(round, 'falscheAntwort') <= 1);
-    assert.equal(countCategory(round, 'singlePlayerActivity') + countCategory(round, 'falscheAntwort'), tableMode ? 1 : 3);
+    assert.equal(countCategory(round, 'singlePlayerActivity') + countCategory(round, 'falscheAntwort'), tableMode && !pair ? 1 : 2);
     assert.equal(countCategory(round, 'drinkRules') + countCategory(round, 'geheimauftrag'), 1);
     assertGames(round, playerCount);
 }));
@@ -285,11 +308,10 @@ test('jede Lücke in den echten Karten wird gefüllt', () => {
     }
 });
 
-test('ab 3 Spielern kommen Dreieraufgaben und Abstimmungen in die laufende Runde', () =>
+test('ab 3 Spielern kommt eine Dreieraufgabe in die laufende Runde', () =>
     forManyChanges(2, 3, ({ round, nextIndex, adapted }) => {
         const upcoming = round.slice(nextIndex);
-        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(2, countCategory(upcoming, 'single')));
-        assert.equal(countCategory(adapted, 'vote'), Math.min(1, countCategory(upcoming, 'doublePlayerActivity')));
+        assert.equal(countCategory(adapted, 'tripplePlayerActivity'), Math.min(1, countCategory(upcoming, 'schaetzfrage')));
     }));
 
 test('sinkt die Zahl auf 2, darf Zocken ein zweites Mal vorkommen, Promillionär nicht', () => {
@@ -305,7 +327,8 @@ test('sinkt die Zahl auf 2, darf Zocken ein zweites Mal vorkommen, Promillionär
 test('sinkt die Zahl auf 2, kommen keine Spiele mehr, die eine dritte Person brauchen', () =>
     forManyChanges(3, 2, ({ nextIndex, adapted }) => {
         const upcoming = adapted.slice(nextIndex);
-        for (const category of ['vote', 'imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren']) {
+        assert.ok(upcoming.every(card => fitsPlayers(card, 2)));
+        for (const category of ['imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren']) {
             assert.equal(countCategory(upcoming, category), 0);
         }
     }));

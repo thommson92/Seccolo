@@ -1,0 +1,208 @@
+// Spielt Seccolo im echten Browser: von der Startseite bis zum Ende einer Runde und jedes einzelne Spiel
+
+import { expect } from '@playwright/test';
+import { GAME_GROUPS } from '../../js/games.js';
+import {
+    card, finishCard, gameUrl, isOver, NAMES, nextButton, openGame, playCards, playToTextCard, stored, test
+} from './helpers.js';
+
+async function startFromHome(page, names, { table = false } = {}) {
+    await page.goto('./');
+    await page.locator('#playerRange').fill(String(names.length));
+    await expect(page.locator('#playerCount')).toHaveText(`${names.length} Spieler`);
+    if (table) await page.getByText('Am Tisch').click();
+    await page.getByRole('button', { name: 'Weiter' }).click();
+    for (const [i, name] of names.entries()) await page.getByLabel(`Spieler ${i + 1}:`).fill(name);
+    await page.getByRole('button', { name: 'Spiel starten' }).click();
+    await expect(page.locator('#handoverButton')).toBeEnabled();
+}
+
+test('von der Startseite zu den ersten Karten @smoke', async ({ openPhone }) => {
+    const page = await openPhone();
+    await startFromHome(page, NAMES.slice(0, 3));
+    await playCards(page, 5);
+    expect((await stored(page, 'playedIds')).length).toBeGreaterThan(0);
+});
+
+for (const { count, table } of [{ count: 2 }, { count: 2, table: true }, { count: 3 }, { count: 6, table: true }]) {
+    test(`eine ganze Runde zu ${count}${table ? ' am Tisch' : ''}, danach eine neue`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await startFromHome(page, NAMES.slice(0, count), { table });
+        await playCards(page);
+        const played = await stored(page, 'playedIds');
+        expect(played.length).toBeGreaterThanOrEqual(25);
+
+        await page.getByRole('button', { name: 'Neues Spiel starten' }).click();
+        await expect(page.locator('#handoverButton')).toBeEnabled();
+        expect(await isOver(page)).toBe(false);
+        await expect.poll(async () => (await stored(page, 'playedIds')).length).toBe(played.length + 1);
+    });
+}
+
+for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
+    test(`einzelnes Spiel: ${label}`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await openGame(page, NAMES.slice(0, 4), { game: id });
+        // Ein Entenrennen dauert lange und hat nur eine Karte, zweimal genügt
+        await playCards(page, id === 'entenrennen' ? 1 : 3);
+        await finishCard(page);
+    });
+}
+
+for (const { tips, stop, result } of [
+    { tips: ['Kopf', 'Kopf', 'Kopf'], result: 'verteilt 8 Schlücke' },
+    { tips: ['Kopf', 'Kopf'], stop: true, result: 'verteilt 4 Schlücke' },
+    { tips: ['Zahl'], result: 'trinkt 2 Schlücke' }
+]) {
+    test(`Münzwurf bei Böse Sechs: ${tips.join(', ')} ${result}`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await openGame(page, NAMES.slice(0, 3), { game: 'boesesechs' });
+        await page.evaluate(() => { Math.random = () => 0; }); // Die Münze zeigt jetzt immer Kopf
+        const tap = name => card(page).getByRole('button', { name, exact: true }).click();
+        await tap('Münze');
+        for (const [i, tip] of tips.entries()) {
+            if (i > 0) await tap('Weiterzocken');
+            await tap(tip);
+            await expect(card(page)).toContainText(`Dein Tipp: ${tip}`);
+            await expect(nextButton(page)).toBeHidden();
+            await page.clock.runFor(3000);
+        }
+        if (stop) await tap('Aufhören');
+        await expect(card(page)).toContainText(result);
+        await expect(card(page).getByRole('button')).toHaveCount(0);
+        await expect(nextButton(page)).toBeVisible();
+        await expect(nextButton(page)).toHaveText('Weiter');
+    });
+}
+
+test('beim Krokodil wählt ein Tippen den Zahn nur aus, erst der große Knopf drückt ihn', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES, { game: 'krokodil' });
+    await card(page).getByRole('button').click();
+    const confirm = page.locator('.croc-confirm');
+    await expect(confirm).toBeDisabled();
+    for (const i of [0, 3, 1]) {
+        await page.locator('.croc-button').nth(i).click();
+        await expect(page.locator('.croc-button[aria-pressed="true"]')).toHaveAttribute('aria-label', `Zahn ${i + 1}`);
+        await expect(page.locator('.croc-pressed')).toHaveCount(0);
+    }
+    await confirm.click();
+    await expect(page.locator('.croc-pressed')).toHaveCount(1);
+    await expect(page.locator('.croc-button').nth(1)).toBeDisabled();
+    await expect(page.locator('.croc-button').nth(3)).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuch', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES, { game: 'bierzapfen' });
+    await card(page).getByRole('button').click();
+    for (let i = 0; i < 3; i++) {
+        const tap = page.locator('.tap-button');
+        await tap.dispatchEvent('pointerdown', { pointerId: 1 });
+        await page.clock.runFor(500);
+        await expect(tap).toHaveText('Am Strich loslassen!');
+        await tap.dispatchEvent('pointerup');
+        await expect(tap).toBeDisabled();
+        await page.clock.runFor(1000);
+        await expect(tap).toHaveCount(0);
+        await card(page).getByRole('button').click();
+    }
+    await expect(card(page).locator('.results > div')).toHaveCount(3);
+    await expect(nextButton(page)).toBeVisible();
+});
+
+test('ein einzelnes Spiel geht nach 20 Karten weiter', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3), { game: 'kategorien' });
+    await playCards(page, 25);
+    expect(await isOver(page)).toBe(false);
+});
+
+test('Zurückblättern zeigt frühere Karten und führt wieder zur aktuellen', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3));
+    const texts = [];
+    for (let i = 0; i < 6; i++) {
+        await finishCard(page);
+        texts.push(await card(page).textContent());
+        if (i < 5) await nextButton(page).click();
+    }
+    const back = page.locator('#previousButton');
+    for (const text of texts.slice(0, -1).reverse()) {
+        await back.click();
+        await expect(card(page)).toHaveText(text);
+    }
+    await expect(back).toBeDisabled();
+    for (const text of texts.slice(1)) {
+        await nextButton(page).click();
+        await expect(card(page)).toHaveText(text);
+    }
+});
+
+test('Spieler lassen sich mitten in der Runde entfernen und hinzufügen', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3));
+    await playCards(page, 3);
+    const dialog = page.locator('#playersModal');
+    const openDialog = async () => {
+        await playToTextCard(page);
+        await page.locator('#playersButton').click();
+    };
+    const closeDialog = async () => {
+        await dialog.getByRole('button', { name: 'Weiterspielen' }).click();
+        await expect(dialog).toBeHidden();
+    };
+
+    await openDialog();
+    await dialog.getByRole('button', { name: 'Clara entfernen' }).click();
+    await expect(dialog.getByText('Es müssen mindestens 2 Spieler bleiben.')).toBeVisible();
+    await expect(dialog.getByRole('button', { name: 'Anna entfernen' })).toBeDisabled();
+    await closeDialog();
+    expect(new URL(page.url()).search).not.toContain('Clara');
+    await playCards(page, 3);
+
+    await openDialog();
+    await dialog.getByLabel('Neuer Spieler:').fill('Anna');
+    await dialog.getByRole('button', { name: 'Hinzufügen' }).click();
+    await expect(dialog.getByText('Keine doppelten Namen erlaubt!')).toBeVisible();
+    await dialog.getByLabel('Neuer Spieler:').fill('David');
+    await dialog.getByRole('button', { name: 'Hinzufügen' }).click();
+    await expect(dialog.locator('#playersList li')).toHaveCount(3);
+    await closeDialog();
+    expect(new URL(page.url()).search).toContain('David');
+    await playCards(page);
+});
+
+test('leere und doppelte Namen werden abgelehnt', async ({ openPhone }) => {
+    const page = await openPhone();
+    await page.goto('html/player.html?players=2');
+    const start = page.getByRole('button', { name: 'Spiel starten' });
+    await page.getByLabel('Spieler 1:').fill('Anna');
+    await page.getByLabel('Spieler 2:').fill('  ');
+    await start.click();
+    await expect(page.getByText('Alle Namen müssen ausgefüllt sein!')).toBeVisible();
+    await page.getByLabel('Spieler 2:').fill('Anna');
+    await start.click();
+    await expect(page.getByText('Keine doppelten Namen erlaubt!')).toBeVisible();
+});
+
+test('ein präparierter Link führt keinen fremden Code aus', async ({ openPhone }) => {
+    const page = await openPhone();
+    const names = [1, 2, 3].map(i => `<img class="fremd" src="x" onerror="window.fremd=${i}">`);
+    await openGame(page, names);
+    while (!await isOver(page)) {
+        await playCards(page, 1);
+        await expect(page.locator('img.fremd')).toHaveCount(0);
+    }
+    expect(await page.evaluate(() => window.fremd)).toBeUndefined();
+});
+
+test('ohne Karten erscheint ein Hinweis statt einer leeren Seite', async ({ openPhone }) => {
+    const page = await openPhone({ allowErrors: true });
+    await page.route('**/activities/*.json', route => route.abort());
+    await page.goto(gameUrl(NAMES.slice(0, 2)));
+    await expect(card(page)).toContainText('Die Karten konnten nicht geladen werden');
+    await page.unroute('**/activities/*.json');
+    await page.getByRole('button', { name: 'Nochmal versuchen' }).click();
+    await expect(page.locator('#handoverButton')).toBeEnabled();
+});

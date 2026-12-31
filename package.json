@@ -3,6 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/*.test.js"
+    "test": "node --import ./tests/zufall-start.js --test tests/*.test.js",
+    "lint": "eslint .",
+    "test:browser": "playwright test",
+    "test:live": "node tests/browser/live-warten.js && playwright test --grep @smoke"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1"
   }
 }

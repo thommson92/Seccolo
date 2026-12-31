@@ -20,12 +20,13 @@ export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
-    'bombe', 'imposter', 'handyBoeseSechs', 'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch'
+    'bombe', 'imposter', 'handyBier', 'handyBoeseSechs', 'handyEntenrennen', 'handyGluecksrad', 'handyHuetchen', 'handyKrokodil',
+    'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch', 'handyWortwuerfel', 'handyWuerfelblock'
 ];
 
 // Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
-// die mit der Zahl der Schlücke schwerer werden.
-const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken']];
+// die mit der Zahl der Schlücke schwerer werden, bei Glücksrad und Würfelblock beide Male nur um Glück.
+const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken'], ['handyGluecksrad', 'handyWuerfelblock']];
 // Kommt auch beim Anpassen an eine neue Spielerzahl kein zweites Mal in eine Runde
 const ONCE_PER_ROUND = ['bombe', 'imposter', 'quizPromillionaer'];
 const areRivals = (a, b) => a !== b && RIVALS.some(pair => pair.includes(a) && pair.includes(b));
@@ -263,11 +264,14 @@ const randomOf = (...options) => options[Math.floor(Math.random() * options.leng
 function categoryCounts({ playerCount, tableMode, games }) {
     const counts = {
         allDrink: 2,
-        single: 3,
-        singlePlayerActivity: 3,
+        single: 1,
+        vote: 1,
+        singlePlayerActivity: 2,
         aufdieEins: 1,
         allPlayerActivity: 2,
-        doublePlayerActivity: 3,
+        doublePlayerActivity: 2,
+        tableActivity: 1,
+        schaetzfrage: 2,
         sprichwort: 1,
         categories: 1,
         [randomOf('koffer', 'singlePlayerSatzbildung')]: 1,
@@ -275,11 +279,11 @@ function categoryCounts({ playerCount, tableMode, games }) {
     };
     for (const category of games) counts[category] = (counts[category] || 0) + 1;
 
-    // Am Tisch ersetzen Tischkarten zwei Einzelaufgaben und eine Trinkkarte
+    // Am Tisch ersetzt eine zweite Tischkarte eine Einzelaufgabe. Zu zweit entfällt stattdessen die Trinkkarte,
+    // weil dort immer dieselben zwei drankommen
     if (tableMode) {
-        counts.tableActivity = 3;
-        counts.singlePlayerActivity -= 2;
-        counts.single--;
+        counts.tableActivity++;
+        counts[playerCount >= 3 ? 'singlePlayerActivity' : 'single']--;
     }
 
     // In jeder zweiten Runde ist eine der Einzelaufgaben "Falsche Antwort"
@@ -288,13 +292,10 @@ function categoryCounts({ playerCount, tableMode, games }) {
         counts.singlePlayerActivity--;
     }
 
-    // Ab 3 Spielern ersetzen zwei Aufgaben für drei zwei einfache Trinkkarten, und eine Abstimmung,
-    // für die es zu zweit keine Minderheit gäbe, ersetzt eine Zweieraufgabe
+    // Ab 3 Spielern ersetzt eine Aufgabe für drei eine Schätzfrage
     if (playerCount >= 3) {
-        counts.vote = 1;
-        counts.doublePlayerActivity--;
-        counts.tripplePlayerActivity = 2;
-        counts.single -= 2;
+        counts.tripplePlayerActivity = 1;
+        counts.schaetzfrage--;
     }
 
     return counts;
@@ -357,10 +358,7 @@ function addFollowUps(cards, starts) {
 
 // Kategorien erst ab 3 Spielern und was in kleineren Runden an ihrer Stelle kommt,
 // ein Eintrag je Karte pro Runde
-const TWO_PLAYER_SUBSTITUTES = {
-    tripplePlayerActivity: ['single', 'single'],
-    vote: ['doublePlayerActivity']
-};
+const TWO_PLAYER_SUBSTITUTES = { tripplePlayerActivity: ['schaetzfrage'] };
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
 // gespielt und bleiben, ebenso Länge der Runde und Position von Trinkregel oder Geheimauftrag.
@@ -408,10 +406,9 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         replaceCard(i, substitutes[position % substitutes.length]);
     }
 
-    // Ab 3 Spielern: Dreieraufgaben und Abstimmungen nachholen, soweit sie in der Runde fehlen
+    // Ab 3 Spielern: die Dreieraufgabe nachholen, soweit sie in der Runde fehlt
     if (playerCount >= 3) {
-        for (const category of ['tripplePlayerActivity', 'vote']) {
-            const substitutes = TWO_PLAYER_SUBSTITUTES[category];
+        for (const [category, substitutes] of Object.entries(TWO_PLAYER_SUBSTITUTES)) {
             for (const substitute of substitutes) {
                 if (adapted.filter(card => card.category === category).length >= substitutes.length) break;
                 const index = adapted.findIndex((card, i) => i >= nextIndex && card.category === substitute);
@@ -444,6 +441,11 @@ function reshuffleUpcoming(round, nextIndex) {
 export function mergePlayedIds(cards, playedIds) {
     return [...new Set([...cards.map(card => card.id), ...playedIds])];
 }
+
+// Zu zweit gibt es bei einer Abstimmung keine Minderheit, deshalb gilt dort eine andere Regel
+export const MINORITY_RULE = 'Die Minderheit trinkt 2 Schlücke.';
+export const PAIR_RULE = 'Seid ihr euch einig, trinkt niemand. Sonst trinkt ihr beide 2 Schlücke.';
+export const adaptRule = (text, playerCount) => (playerCount === 2 ? text.replace(MINORITY_RULE, PAIR_RULE) : text);
 
 // Ersetzt jedes große X im Text der Reihe nach durch einen Spielernamen
 export function replacePlaceholders(text, selectedPlayers) {

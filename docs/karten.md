@@ -29,11 +29,12 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `multiStep` | `true`, wenn der zweite Text beim nächsten Klick folgen soll |
 | `category` | Bestimmt, wie oft die Karte in einer Runde vorkommt. Genau wie in der Tabelle schreiben |
 | `needsSpace` | Optional. `true`, wenn man aufstehen oder sich viel bewegen muss. Die Karte entfällt dann am Tisch |
-| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `vote`, `imposter`, `handyMaexchen`, `quizWerLuegt` und `quizBlamieren` Pflicht und mindestens 3 |
+| `minPlayers` | Optional. Die Karte kommt erst ab dieser Spielerzahl vor. Bei `imposter`, `handyMaexchen`, `quizWerLuegt`, `quizBlamieren` und bei Abstimmungen, die auf Personen zeigen, Pflicht und mindestens 3 |
 | `morePlayersFrom` | Optional. Ab dieser Spielerzahl wird eine Person mehr ausgelost, zum Beispiel ein zweiter Ratender |
 | `bombText` | Optional, nur in `categories.json`. Kurzer Name der Kategorie, macht die Karte auch als Bombe spielbar |
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
+| `asOf` | Optional, nur in `schaetzfragen.json`. Datenstand der Lösung, zum Beispiel „2025“ oder „30. September 2026“. Steht bei Frage und Lösung |
 | `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text` |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
@@ -60,22 +61,29 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben und Schätzfragen für zwei | 124 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben und Schätzfragen für drei | 43 |
-| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 121 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 52 |
+| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 103 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
-| `handyBoeseSechs.json` | `handyBoeseSechs` | Würfelspiel, eine Karte genügt | 1 |
+| `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
+| `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken mit Würfel oder Münze, eine Karte genügt | 1 |
+| `handyEntenrennen.json` | `handyEntenrennen` | Entenrennen, eine Karte genügt | 1 |
+| `handyGluecksrad.json` | `handyGluecksrad` | Glücksrad, eine Karte genügt | 1 |
+| `handyHuetchen.json` | `handyHuetchen` | Hütchenspiel, eine Karte genügt | 1 |
+| `handyKrokodil.json` | `handyKrokodil` | Krokodil, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
 | `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 29 |
 | `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 30 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
+| `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 21 |
+| `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
 | `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
@@ -87,12 +95,13 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
+| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für alle, zum Teil aus Quizify | 101 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten, nur im Tischmodus | 118 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 30.12.2026: 1.617 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -106,6 +115,7 @@ Stand 30.12.2026: 1.617 Einträge. 21 Karten haben `needsSpace`.
   | `handySkala` | `low` für die 1, `high` für die 10, dazu `example` und `exampleNumber`. Optional `topic` als Überschrift |
   | `handyWerBinIch` | `word` ist der Name, `topic` der Bereich, `status` ist „lebt“, „lebt nicht mehr“ oder „erfunden“. Alle Angaben zuletzt am 26.12.2026 geprüft, **bei einem Todesfall `status` ändern** |
   | `handyMalen` | `word`, mit wenigen Strichen zu malen |
+  | `handyWortwuerfel` | `word` ist, was die Person tut, zum Beispiel „ruft ein Taxi“. Muss zu jedem Eintrag in `WAYS` in `js/wordroll.js` passen und am Tisch gehen |
   | `geheimauftrag` | `mission` |
   | `falscheAntwort` | `items` mit allen Fragen, `itemsShown` mit der Anzahl pro Karte |
 
@@ -123,6 +133,9 @@ Stand 30.12.2026: 1.617 Einträge. 21 Karten haben `needsSpace`.
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
+- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 1`, die Regeln stehen in `js/quiz.js`. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
+- **Abstimmungen** zwischen zwei Antworten enden genau mit „Die Minderheit trinkt 2 Schlücke.“ oder haben einen zweiten Text. Zu zweit ersetzt das Spiel diesen Satz durch eine eigene Regel.
+- **50 Runden ohne doppelte Karte** sind das Ziel für jede Kategorie. Für die Kategorien in `ENOUGH_FOR_50_ROUNDS` in `tests/runde.test.js` prüft das `npm test`.
 - **Schwierigkeitsstufen** gelten für `quizPromillionaer` und als Anhaltspunkt für `quizZocken`. Vorbild sind die Geldbeträge bei „Wer wird Millionär?“:
 
   | Stufe | Geldbetrag | Wer weiß das? |

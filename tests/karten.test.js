@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { CARD_FILES } from '../js/cards.js';
+import { MINORITY_RULE } from '../js/deck.js';
 import { countLetters } from '../js/quiz.js';
 import { CARD_DIR, loadAllCards, readCardFile } from './helpers.js';
 
@@ -12,7 +13,7 @@ const cards = await loadAllCards();
 
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
-    'text', 'word', 'topic', 'question', 'answer', 'questions', 'story', 'items', 'wrong', 'variants',
+    'text', 'word', 'topic', 'question', 'answer', 'asOf', 'questions', 'story', 'items', 'wrong', 'variants',
     'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
 ];
@@ -34,12 +35,19 @@ function findDuplicates(values) {
 const CONTENT_FIELDS = {
     falscheAntwort: ['items'],
     geheimauftrag: ['mission'],
+    handyBier: [],
     handyBoeseSechs: [],
+    handyEntenrennen: [],
+    handyGluecksrad: [],
+    handyHuetchen: [],
+    handyKrokodil: [],
     handyMaexchen: [],
     handyMalen: ['word'],
     handySkala: ['low', 'high', 'example'],
     handyVerboten: ['word', 'items'],
     handyWerBinIch: ['word', 'topic', 'status'],
+    handyWortwuerfel: ['word'],
+    handyWuerfelblock: [],
     imposter: ['word', 'topic'],
     quizBlamieren: ['story', 'question', 'answer'],
     quizBuchstaben: ['word'],
@@ -48,7 +56,8 @@ const CONTENT_FIELDS = {
     quizStimmts: ['question', 'answer'],
     quizPromillionaer: ['questions'],
     quizWerLuegt: ['topic', 'items', 'wrong', 'answer'],
-    quizZocken: ['topic', 'questions']
+    quizZocken: ['topic', 'questions'],
+    schaetzfrage: ['question', 'answer']
 };
 
 const countPlaceholders = text => (text.match(/X/g) || []).length;
@@ -103,7 +112,7 @@ test('für jedes X wird ein Spieler ausgelost', () => checkCards(card => {
 }));
 
 test('Spiele, die eine dritte Person brauchen, gibt es erst ab 3 Spielern', () => checkCards(card => {
-    if (['vote', 'imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
+    if (['imposter', 'handyMaexchen', 'quizWerLuegt', 'quizBlamieren'].includes(card.category) && !(card.minPlayers >= 3)) return 'minPlayers muss mindestens 3 sein';
 }));
 
 test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter heißt', () => checkCards(card => {
@@ -111,6 +120,16 @@ test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter hei
     if (card.category !== 'vote') return card.thumbs ? 'thumbs gibt es nur bei Abstimmungen' : null;
     const isAboutPerson = card.text[0].startsWith('Abstimmung! Wer ');
     if (isAboutPerson === Boolean(card.thumbs)) return isAboutPerson ? 'hier wird auf Personen gezeigt, ohne thumbs' : 'thumbs fehlt';
+    // Zu zweit ist klar, wer auf wen zeigt. Alle anderen Abstimmungen gibt es auch dort, mit eigener Regel
+    if (isAboutPerson !== (card.minPlayers === 3)) return 'minPlayers muss 3 sein, wenn auf Personen gezeigt wird, sonst fehlen';
+    if (card.text.length === 1 && !card.text[0].endsWith(` ${MINORITY_RULE}`)) return `muss mit „${MINORITY_RULE}“ enden`;
+}));
+
+test('Schätzfragen nennen den Datenstand getrennt von der Lösung', () => checkCards(card => {
+    if (card.asOf !== undefined && (card.category !== 'schaetzfrage' || !/\b20\d\d$/.test(card.asOf))) return 'asOf gibt es nur bei Schätzfragen und endet mit einem Jahr';
+    if (card.category !== 'schaetzfrage') return null;
+    if (!card.question.endsWith('?')) return 'question muss eine Frage sein';
+    if (/\bStand\b/.test(card.answer)) return 'der Datenstand gehört nach asOf';
 }));
 
 test('eine Münze gibt es nur auf Textkarten', () => checkCards(card => {
@@ -186,11 +205,14 @@ test('in einer Geschichte steht nur eine Frage, und zwar am Ende', () => checkCa
 }));
 
 // Ein Tippfehler in der Kategorie führt sonst dazu, dass die Karte nie gezogen wird
+// Die ersten Schätzfragen standen früher in diesen Dateien. Ihre IDs bleiben, sonst kämen sie als ungespielt zurück
+const MOVED_IDS = { schaetzfragen: 'activitiesDouble|activitiesTripple' };
+
 test('ID und Kategorie passen zur Datei', () => {
     for (const file of CARD_FILES) {
         const name = path.basename(file, '.json');
         const fileCards = readCardFile(file);
-        const wrongIds = fileCards.map(card => card.id).filter(id => !new RegExp(`^${name}\\d+$`).test(id));
+        const wrongIds = fileCards.map(card => card.id).filter(id => !new RegExp(`^(${[name, MOVED_IDS[name]].filter(Boolean).join('|')})\\d+$`).test(id));
         assert.deepEqual(wrongIds, [], `IDs in ${file} müssen aus "${name}" und einer Nummer bestehen`);
         const categories = [...new Set(fileCards.map(card => card.category))];
         assert.equal(categories.length, 1, `${file} enthält mehrere Kategorien: ${categories.join(', ')}`);

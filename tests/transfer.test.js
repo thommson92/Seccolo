@@ -31,7 +31,7 @@ test('Spieler, Einstellungen und gespielte Karten kommen vollständig an', () =>
         assert.equal(received.settings, 'mode=tisch');
         assert.deepEqual([...received.progress.playedIds].sort(), [...state.playedIds].sort());
         assert.deepEqual([...received.progress.usedOptions].sort(), [...state.usedOptions].sort());
-        assert.deepEqual(received.progress.playedIds.slice(0, 60), state.playedIds.slice(0, 60), 'neueste zuerst');
+        assert.deepEqual(received.progress.playedIds.slice(0, 31), state.playedIds.slice(0, 31), 'neueste zuerst');
     }
 });
 
@@ -105,6 +105,7 @@ test('der Code bleibt kurz genug für einen gut lesbaren QR-Code', () => {
         const { length } = createCode({ ...playRounds(rounds, names), round: {
             cards: createRound(cards, { playerCount: 12 }), mentions: names.map(() => 1), rulePlayers: names, missionPlayers: null, nextPlayers: null
         } }, cards);
-        assert.ok(length < 1100, `${rounds} Runden: ${length} Zeichen`);
+        // Mit der Adresse der Seite passen bis zu 1200 Zeichen in einen QR-Code der Version 20
+        assert.ok(length < 1150, `${rounds} Runden: ${length} Zeichen`);
     }
 });

@@ -6,13 +6,13 @@ Seccolo ist ein deutschsprachiges Trinkspiel für den Browser, ähnlich wie Pico
 
 ## So läuft ein Spiel
 
-1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen Tischkarten dazu. Unter „Was spielt ihr?“ lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen, zum Beispiel nur Imposter. Es läuft, bis ihr auf „Beenden“ tippt.
+1. Spielerzahl wählen (2 bis 12) und angeben, ob ihr „Mit Platz“ oder „Am Tisch“ spielt. Am Tisch fallen Karten weg, für die man aufstehen muss, dafür kommen mehr Tischkarten dazu. Unter „Was spielt ihr?“ lässt sich statt „Klassisch (bunt gemischt)“ ein einzelnes Spiel wählen, zum Beispiel nur Imposter. Es läuft, bis ihr auf „Beenden“ tippt.
 2. Namen eingeben. Jeder Name darf nur einmal vorkommen.
-3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
+3. Karten nacheinander durchklicken, zum Beispiel Abstimmungen, Schätzfragen, Sprichwörter, Aufgaben und Trinkregeln. Einige Spielarten haben einen eigenen Ablauf:
    - **Bombe:** Das tickende Handy wandert, jeder nennt einen Begriff zur Kategorie. Wer es beim Knall hält, trinkt.
    - **Imposter** (ab 3 Spielern): Das Handy geht reihum, alle sehen heimlich dasselbe Wort, nur eine Person nicht. Die Runde muss sie finden.
    - **Quiz:** Acht Quizspiele, zum Beispiel „Stimmt’s?“, „Wer wird Promillionär?“ oder „Blamieren oder Kassieren“. In jeder Runde kommen sechs Quizkarten vor.
-   - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
+   - **Handyspiele:** Neben Bombe und Imposter sind das Tabu, Geheime Zahl, Wer bin ich?, Montagsmaler, Mäxchen und Böse Sechs, wahlweise mit Würfel oder Münze. Auch davon kommen sechs in jeder Runde vor, Bombe und Imposter aber nie zusammen.
    - **Geheimauftrag:** Eine Person erledigt fünf Karten lang heimlich eine Aufgabe. Die anderen versuchen, sie zu erraten, dann wird aufgelöst.
 4. Mit dem Pfeil neben „Weiter“ lassen sich frühere Karten noch einmal ansehen.
 5. Kommt jemand dazu oder geht, oben über „Spieler“ anpassen. Die Runde läuft weiter.
@@ -43,7 +43,11 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/minigames.js` | Bombe, Imposter und die Liste aller Spielarten mit eigenem Ablauf |
 | `js/phonegames.js` | Tabu, Geheime Zahl, Wer bin ich?, Geheimauftrag und Falsche Antwort |
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
-| `js/dice.js` | Mäxchen und Böse Sechs |
+| `js/dice.js` | Mäxchen und Böse Sechs mit Würfel oder Münze |
+| `js/wheel.js`, `js/blocks.js`, `js/shellgame.js`, `js/wordroll.js` | Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel |
+| `js/duckrace.js`, `js/beertap.js`, `js/crocodile.js` | Entenrennen, Bier zapfen und Krokodil |
+| `js/svg.js` | Zeichnungen für diese Spiele |
+| `js/throwing.js` | Aussehen und Bewegung von Würfel und Münze |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |
 | `js/timer.js`, `js/sound.js` | Countdown und Töne |
@@ -53,10 +57,14 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |
-| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der die Fragen für „Wer wird Promillionär?“ stammen |
+| `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der viele Fragen für „Wer wird Promillionär?“ und einige Schätzfragen stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
-| `tests/`, `package.json` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/*.test.js` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
+| `tests/browser/`, `playwright.config.js` | Browser-Tests: spielen Seccolo von der Startseite bis zum Rundenende durch |
+| `tests/zufall.js` | Macht den Zufall in allen Tests wiederholbar |
+| `eslint.config.js` | Regeln für ESLint |
+| `package.json`, `package-lock.json` | Befehle für die Tests und die Entwicklungspakete Playwright und ESLint. Das Spiel selbst braucht keine Pakete |
 
 ## Tests
 
@@ -64,7 +72,25 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 npm test
 ```
 
-Braucht nur Node.js, keine weiteren Pakete. GitHub führt dieselbe Prüfung bei jedem Pull Request sowie auf `dev` und `main` aus.
+Prüft Karten und Spiellogik und braucht nur Node.js, keine weiteren Pakete.
+
+```sh
+npm ci              # einmalig: Entwicklungspakete installieren
+npm run lint
+```
+
+Sucht mit ESLint nach Tippfehlern, vergessenen Variablen und Namen, die per `innerHTML` in die Seite kämen.
+
+```sh
+npx playwright install --only-shell chromium        # einmalig: Browser dafür laden
+npm run test:browser
+```
+
+Spielt ganze Runden, jedes einzelne Spiel, das Zurückblättern, „Spieler ändern“, den Wechsel auf ein anderes Handy und den Spielfortschritt im Browser durch. Jeder Fehler in der Browser-Konsole lässt den Test scheitern. Ein neues Spiel in `js/games.js` ist von selbst dabei.
+
+Karten und Namen werden in allen Tests bei jedem Lauf anders ausgelost. In der Ausgabe steht dafür eine Zahl, bei `npm test` für jede Testdatei eine eigene. Damit lässt sich ein Fehlschlag nachstellen: `SECCOLO_SEED=123 npm test` oder `SECCOLO_SEED=123 npm run test:browser`.
+
+GitHub führt alle drei Prüfungen bei jedem Pull Request sowie auf `dev` und `main` aus. Nach jedem Release wartet der Ablauf „Live-Seite“, bis alle Dateien der neuen Version online sind, und spielt dort die ersten Karten. Er lässt sich unter „Actions“ auch von Hand starten.
 
 ## Veröffentlichen
 
