@@ -2,12 +2,13 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { QUIZ_CATEGORIES } from '../js/deck.js';
+import { QUIZ_CATEGORIES, playersOnCard } from '../js/deck.js';
 import { countLetters, isQuiz, quizSteps } from '../js/quiz.js';
 import { loadAllCards } from './helpers.js';
 
 const quizCards = (await loadAllCards()).filter(isQuiz);
-const stepsOf = card => quizSteps(card, ['Mia', 'Tom'].slice(0, card.playersNeeded));
+const drawnFor = (card, playerCount = 3) => ['Mia', 'Tom', 'Ben'].slice(0, playersOnCard(card, playerCount));
+const stepsOf = (card, playerCount) => quizSteps(card, drawnFor(card, playerCount));
 const textOf = step => JSON.stringify(step);
 
 // „Wer wird Promillionär?“ hat einen eigenen Ablauf in js/promillionaer.js
@@ -15,14 +16,15 @@ test('die Kategorien in js/deck.js und js/quiz.js stimmen überein', () => {
     assert.deepEqual([...new Set(quizCards.map(card => card.category)), 'quizPromillionaer'].sort(), [...QUIZ_CATEGORIES, 'schaetzfrage'].sort());
 });
 
-test('Schätzfragen zeigen den Datenstand auf beiden Seiten und zu zweit eine eigene Regel', () => {
+test('bei Schätzfragen treten drei gegeneinander an, zu zweit beide mit eigener Regel', () => {
     for (const card of quizCards.filter(card => card.category === 'schaetzfrage')) {
+        assert.deepEqual([2, 3, 12].map(playerCount => drawnFor(card, playerCount).length), [2, 3, 3], card.id);
         assert.ok(stepsOf(card).every(step => step.asOf === card.asOf), card.id);
     }
     const card = quizCards.find(card => card.category === 'schaetzfrage');
-    const rulesFor = playerCount => quizSteps(card, ['Mia'], { playerCount }).map(step => step.rules).join(' ');
-    assert.ok(!/am nächsten|alle/.test(rulesFor(2)));
-    assert.ok(/am nächsten/.test(rulesFor(3)));
+    const rulesFor = playerCount => stepsOf(card, playerCount).map(step => step.rules).join(' ');
+    assert.ok(/^Mia und Tom, schätzt/.test(rulesFor(2)) && !/am nächsten/.test(rulesFor(2)));
+    assert.ok(/^Mia, Tom und Ben, schätzt/.test(rulesFor(3)) && /am nächsten/.test(rulesFor(3)));
 });
 
 test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', () => {
@@ -38,7 +40,7 @@ test('jede Quizkarte endet mit einer Auflösung und hat keine leeren Stellen', (
 test('alle ausgelosten Personen stehen auf der ersten Seite', () => {
     for (const card of quizCards) {
         const [first] = stepsOf(card);
-        for (const name of ['Mia', 'Tom'].slice(0, card.playersNeeded)) assert.ok(textOf(first).includes(name), card.id);
+        for (const name of drawnFor(card)) assert.ok(textOf(first).includes(name), card.id);
     }
 });
 

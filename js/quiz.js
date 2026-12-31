@@ -25,19 +25,18 @@ function shuffleOutOfOrder(items) {
 // Mit stakes stehen dort stattdessen Knöpfe für den Einsatz, der die weiteren Schritte bestimmt.
 const QUIZ_GAMES = {
     // Die einzige kurze Karte hier, zählt deshalb nicht zu QUIZ_CATEGORIES
-    schaetzfrage: (card, [first], stake, playerCount) => [{
+    // Ab drei Spielern schätzen drei gegeneinander, zu zweit beide. So viele Zahlen kann sich der Tisch merken.
+    schaetzfrage: (card, drawn) => [{
         title: 'Schätzfrage!',
         main: card.question,
         asOf: card.asOf,
-        rules: playerCount === 2
-            ? `${first} schätzt zuerst, danach die andere Person.`
-            : `${first} schätzt zuerst, danach reihum alle anderen.`,
+        rules: `${drawn.slice(0, -1).join(', ')} und ${drawn.at(-1)}, schätzt in dieser Reihenfolge. Nennt nur ganze Zahlen.`,
         button: SHOW_SOLUTION
     }, {
         title: card.answer,
         main: card.question,
         asOf: card.asOf,
-        rules: playerCount === 2
+        rules: drawn.length === 2
             ? 'Wer näher dran ist, verteilt 3 Schlücke.'
             : 'Wer am nächsten dran ist, verteilt 3 Schlücke. Wer am weitesten daneben liegt, trinkt 2.'
     }],
@@ -157,12 +156,11 @@ const QUIZ_GAMES = {
 export const isQuiz = card => card.category in QUIZ_GAMES;
 
 // stake zählt nur bei Spielen mit Einsatz. Bis er gewählt ist, wird nur der erste Schritt gezeigt.
-export const quizSteps = (card, drawn, { stake = 1, playerCount = 3 } = {}) =>
-    QUIZ_GAMES[card.category](card, drawn, stake, playerCount);
+export const quizSteps = (card, drawn, { stake = 1 } = {}) =>
+    QUIZ_GAMES[card.category](card, drawn, stake);
 
-export function startQuiz(container, card, { drawn, players }, onDone) {
-    const playerCount = players.length;
-    let steps = quizSteps(card, drawn, { playerCount });
+export function startQuiz(container, card, { drawn }, onDone) {
+    let steps = quizSteps(card, drawn);
 
     function addReaderNote(note, className) {
         addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `reader-note ${className}`);
@@ -194,7 +192,7 @@ export function startQuiz(container, card, { drawn, players }, onDone) {
             });
         } else if (stakes) {
             addChoices(container, stakes.map(value => ({ label: value, value })), stake => {
-                steps = quizSteps(card, drawn, { stake, playerCount });
+                steps = quizSteps(card, drawn, { stake });
                 showStep(index + 1);
             }, 'stakes');
         } else if (button) {
