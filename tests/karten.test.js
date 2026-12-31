@@ -133,8 +133,8 @@ test('Schätzfragen haben keine Kommazahlen und nennen den Datenstand getrennt v
     if (/\bStand\b/.test(card.answer)) return 'der Datenstand gehört nach asOf';
 }));
 
-test('eine Münze gibt es nur auf Textkarten', () => checkCards(card => {
-    if (card.coin !== undefined && (card.coin !== true || !card.text)) return 'coin muss true sein und braucht einen text';
+test('eine Münze gibt es nur auf Textkarten und bei Böse Sechs', () => checkCards(card => {
+    if (card.coin !== undefined && (card.coin !== true || !(card.text || card.category === 'handyBoeseSechs'))) return 'coin muss true sein und braucht einen text';
 }));
 
 // Hier gilt die Zeit pro Zug, oder sie gehört zur Frage. Dafür gibt es keinen Countdown
@@ -170,7 +170,7 @@ test('jede ID ist eindeutig', () => {
 
 test('jeder Karteninhalt kommt nur einmal vor', () => {
     // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
-    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.questions, card.items, card.mission, card.low, card.high]);
+    const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.questions, card.items, card.mission, card.low, card.high, card.coin]);
     assert.deepEqual(findDuplicates(cards.map(content)), []);
 });
 

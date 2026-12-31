@@ -48,12 +48,13 @@ test('wer zuletzt dran war, kommt in der richtigen Reihenfolge an', () => {
 });
 
 test('auf dem nächsten Handy kommt keine Karte doppelt', () => {
-    const single = id => cards.filter(card => card.category === cards.find(other => other.id === id).category).length === 1;
+    // Bei Spielen mit nur einer oder zwei Karten sind bald alle gespielt
+    const hasFewCards = ({ category }) => cards.filter(card => card.category === category).length <= 2;
     for (let i = 0; i < 100; i++) {
         const state = playRounds(4);
         const { playedIds } = readCode(createCode(state, cards), cards).progress;
         const next = createRound(cards, { playerCount: 8, playedIds });
-        const repeated = next.filter(card => state.playedIds.includes(card.id) && !single(card.id));
+        const repeated = next.filter(card => state.playedIds.includes(card.id) && !hasFewCards(card));
         assert.deepEqual(repeated, []);
     }
 });

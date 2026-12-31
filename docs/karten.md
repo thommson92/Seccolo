@@ -35,7 +35,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `duoText` | Optional, nur in `vote.json`. Kurze Entweder-oder-Frage, die in der Lücke `{fragen}` vorkommen kann |
 | `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
 | `asOf` | Optional, nur in `schaetzfragen.json`. Datenstand der Lösung, zum Beispiel „2025“ oder „30. September 2026“. Steht bei Frage und Lösung |
-| `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text` |
+| `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text`. Bei `handyBoeseSechs` heißt es, dass mit der Münze statt mit dem Würfel gespielt wird |
 | `seconds` | Optional. Dauer in Sekunden, zeigt unter dem Text einen Countdown mit Hupe am Ende. Nur bei Karten mit `text`. Pflicht, sobald der Text eine Zeit nennt, außer die Zeit gilt pro Zug |
 | `stopwatch` | Optional. `true`, wenn stattdessen eine Stoppuhr hochzählen soll, zum Beispiel beim Schätzen von 30 Sekunden |
 | `themes` | Optional. Liste der Themen, zum Beispiel `["Harry Potter"]`. Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg |
@@ -75,7 +75,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
 | `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
-| `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken mit Würfel oder Münze, eine Karte genügt | 1 |
+| `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken, je eine Karte mit Würfel und mit Münze. Mehr braucht es nicht, sie wechseln sich ab | 2 |
 | `handyEntenrennen.json` | `handyEntenrennen` | Entenrennen, eine Karte genügt | 1 |
 | `handyGluecksrad.json` | `handyGluecksrad` | Glücksrad, eine Karte genügt | 1 |
 | `handyHuetchen.json` | `handyHuetchen` | Hütchenspiel, eine Karte genügt | 1 |

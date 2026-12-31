@@ -4,5 +4,12 @@
         "multiStep": false,
         "category": "handyBoeseSechs",
         "id": "handyBoeseSechs1"
+    },
+    {
+        "coin": true,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyBoeseSechs",
+        "id": "handyBoeseSechs2"
     }
 ]

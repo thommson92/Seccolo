@@ -58,9 +58,10 @@ for (const { tips, stop, result } of [
     test(`Münzwurf bei Böse Sechs: ${tips.join(', ')} ${result}`, async ({ openPhone }) => {
         const page = await openPhone();
         await openGame(page, NAMES.slice(0, 3), { game: 'boesesechs' });
+        // Würfel und Münze wechseln sich ab, spätestens die zweite Karte ist also die Münze
+        if (!(await card(page).textContent()).includes('Münzwurf')) await playCards(page, 1);
         await page.evaluate(() => { Math.random = () => 0; }); // Die Münze zeigt jetzt immer Kopf
         const tap = name => card(page).getByRole('button', { name, exact: true }).click();
-        await tap('Münze');
         for (const [i, tip] of tips.entries()) {
             if (i > 0) await tap('Weiterzocken');
             await tap(tip);
