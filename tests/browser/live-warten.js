@@ -9,19 +9,21 @@ const url = process.env.SECCOLO_URL;
 if (!url) throw new Error('SECCOLO_URL fehlt, zum Beispiel https://thommson92.github.io/Seccolo/');
 
 const MAX_WAIT = 10 * 60 * 1000;
+const start = Date.now();
 const files = execFileSync('git', ['ls-files', 'index.html', 'html', 'css', 'js', 'img', 'activities', 'vendor'], { encoding: 'utf8' })
     .trim().split('\n');
 
 async function isLive(file) {
     try {
-        const response = await fetch(url + file, { cache: 'no-store' });
+        // Die Frist gilt auch für den Download selbst, sonst hält eine hängende Verbindung alles auf
+        const signal = AbortSignal.timeout(Math.max(1000, start + MAX_WAIT - Date.now()));
+        const response = await fetch(url + file, { cache: 'no-store', signal });
         return response.ok && fs.readFileSync(file).equals(Buffer.from(await response.arrayBuffer()));
     } catch {
-        return false; // Netzwerkfehler: beim nächsten Durchlauf noch einmal
+        return false; // Netzwerkfehler oder Frist abgelaufen: beim nächsten Durchlauf noch einmal
     }
 }
 
-const start = Date.now();
 for (;;) {
     const live = await Promise.all(files.map(isLive));
     const outdated = files.filter((_, i) => !live[i]);

@@ -110,6 +110,7 @@ test('Entenrennen: In einem Rennen passiert nichts doppelt, und jeder Satz passt
         shown = 0;
         seen.push(news.incident);
     }
+    assert.ok(shown >= READING_TIME, `der letzte Satz steht nur ${shown} Sekunden`);
     assert.ok(seen.length >= 3 && new Set(seen).size === seen.length);
     for (const { tell } of INCIDENTS) {
         for (const duck of DUCKS) assert.match(tell(duck), new RegExp(`^${duck.name} (?!.*undefined).+[.!…]$`));

@@ -592,7 +592,7 @@
     },
     {
         "text": [
-            "X, sage dreimal hintereinander „Nein“: einmal wütend, einmal verliebt und einmal gelogen. Erraten die anderen die Reihenfolge nicht, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, sage dreimal hintereinander „Nein“: einmal wütend, einmal verliebt und einmal gelogen, in beliebiger Reihenfolge. Erraten die anderen die Reihenfolge nicht, verteilst du 2 Schlücke, sonst trinkst du sie."
         ],
         "playersNeeded": 1,
         "multiStep": false,
