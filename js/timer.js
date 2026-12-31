@@ -9,8 +9,9 @@ let stopHorn = null; // Bricht die Hupe ab, die nach dem Ende eines Countdowns n
 
 // Zeigt die restlichen Sekunden in element an und ruft onEnd auf, sobald sie abgelaufen sind.
 // Muss beim Klick auf einen Knopf starten, sonst bleibt der Ton stumm. Gibt eine Funktion zum Abbrechen zurück.
-export function startCountdown(element, seconds, onEnd, { silent = false } = {}) {
-    const audio = silent ? null : createAudio();
+// Nach dem Ende bewirkt sie nichts mehr, sonst würde ein Spiel beim Aufräumen die Hupe abschneiden.
+export function startCountdown(element, seconds, onEnd) {
+    const audio = createAudio();
     const end = Date.now() + seconds * 1000;
     let shown = seconds;
 
@@ -27,7 +28,7 @@ export function startCountdown(element, seconds, onEnd, { silent = false } = {})
         clearInterval(timer);
         playTimeUp(audio);
         stopHorn = close;
-        if (!silent && navigator.vibrate) navigator.vibrate([300, 100, 300, 100, 600]);
+        if (navigator.vibrate) navigator.vibrate([300, 100, 300, 100, 600]);
         setTimeout(close, (TIME_UP_SECONDS + 0.5) * 1000);
         onEnd();
     };
@@ -35,6 +36,7 @@ export function startCountdown(element, seconds, onEnd, { silent = false } = {})
     element.textContent = seconds;
 
     return () => {
+        if (shown === 0) return;
         clearInterval(timer);
         close();
     };

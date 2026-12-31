@@ -104,7 +104,7 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
 export function startWhoAmI(container, card, { drawn: [player] }, onDone) {
     function countDown() {
         showText(container, 'Handy an die Stirn!');
-        startCountdown(addParagraph(container, '', 'countdown mb-0'), 3, showName, { silent: true });
+        startCountdown(addParagraph(container, '', 'countdown mb-0'), 3, showName);
     }
 
     function showName() {
