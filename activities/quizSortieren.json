@@ -484,5 +484,54 @@
         "themes": ["Euro und D-Mark"],
         "category": "quizSortieren",
         "id": "quizSortieren58"
+    },
+    {
+        "topic": "Einwohnern (Stand 2025), größte US-Stadt zuerst",
+        "items": ["New York", "Los Angeles", "Chicago", "Miami"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren59"
+    },
+    {
+        "topic": "Einwohnern (Stand 2025), größte Stadt in Österreich zuerst",
+        "items": ["Wien", "Graz", "Linz", "Salzburg"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren60"
+    },
+    {
+        "topic": "Zahl der Nachbarländer, wenigste zuerst",
+        "items": ["Portugal", "Schweiz", "Deutschland", "China"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren61"
+    },
+    {
+        "topic": "Fettgehalt, magerstes zuerst",
+        "items": ["Vollmilch", "Schlagsahne", "Butter", "Sonnenblumenöl"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren62"
+    },
+    {
+        "topic": "Alter, älteste Person zuerst",
+        "items": ["Udo Lindenberg", "Herbert Grönemeyer", "Helene Fischer", "Shirin David"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren63"
+    },
+    {
+        "topic": "Olympische Sommerspiele seit 2000, früheste zuerst",
+        "items": ["Peking", "London", "Rio de Janeiro", "Paris"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Olympia"],
+        "category": "quizSortieren",
+        "id": "quizSortieren64"
     }
 ]

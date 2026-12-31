@@ -522,5 +522,30 @@
         "themes": ["Mond und Raumfahrt"],
         "category": "quizStimmts",
         "id": "quizStimmts63"
+    },
+    {
+        "question": "Im Treibsand kann man komplett versinken.",
+        "answer": "Falsch. Man bleibt etwa auf Hüfthöhe stecken, weil der Körper leichter ist als der Sand.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts64"
+    },
+    {
+        "question": "Bananen sind ganz leicht radioaktiv.",
+        "answer": "Stimmt. Das liegt am Kalium und ist völlig harmlos.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts65"
+    },
+    {
+        "question": "Die Freiheitsstatue war am Anfang rotbraun.",
+        "answer": "Stimmt. Sie ist aus Kupfer, das an der Luft erst mit den Jahren grün wird.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
+        "category": "quizStimmts",
+        "id": "quizStimmts66"
     }
 ]
