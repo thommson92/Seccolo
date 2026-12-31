@@ -364,5 +364,754 @@
         "multiStep": false,
         "category": "allPlayerActivity",
         "id": "activitiesAll37"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle auf die Person, die am ehesten berühmt wird. Wer die meisten Finger bekommt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll38"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle auf die Person, der ihr euer Handy entsperrt geben würdet. Wer die meisten Finger bekommt, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll39"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle auf die Person, die ihr nachts um 3 anrufen würdet. Wer die meisten Finger bekommt, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll40"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle auf die Person, die in einer Zombie-Apokalypse am längsten überlebt. Wer die meisten Finger bekommt, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll41"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr glaubt, besser Auto zu fahren als die meisten hier. Öffnet die Augen. Hat mehr als die Hälfte die Hand oben, trinken alle mit erhobener Hand 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll42"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle mit den Fingern, wie ehrlich ihr heute Abend wart, von 1 bis 10. Die höchste und die niedrigste Zahl trinken je 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll43"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr euch für die lustigste Person hier haltet. Öffnet die Augen. Ist es genau eine Hand, verteilt die Person 4 Schlücke. Sind es mehrere, trinken sie je 2."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll44"
+    },
+    {
+        "text": [
+            "X, halte dir kurz die Ohren zu. Alle anderen einigen sich auf ein Eigenschaftswort, das dich am besten beschreibt. Danach hast du 3 Versuche, es zu erraten. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll45"
+    },
+    {
+        "text": [
+            "X, denke an deine größte Schwäche. Alle anderen sagen reihum, was sie vermuten. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll46"
+    },
+    {
+        "text": [
+            "X, was wolltest du als Kind werden? Alle anderen raten reihum je einmal. Sobald jemand richtig liegt, ist Schluss, und diese Person verteilt 3 Schlücke. Errät es niemand, verteilst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll47"
+    },
+    {
+        "text": [
+            "X, bist du eher Kopf oder Bauch? Denk dir die Antwort. Alle anderen zeigen auf 3 auf ihren Kopf oder ihren Bauch. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll48"
+    },
+    {
+        "text": [
+            "X, nenne eine Eigenschaft, die du an jemandem hier bewunderst, aber nicht, wen du meinst. Alle anderen zeigen auf 3 auf die Person, die sie vermuten. Wer richtig liegt, verteilt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll49"
+    },
+    {
+        "text": [
+            "X, würdest du für eine Million Euro ein Jahr ohne Freunde leben? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll50"
+    },
+    {
+        "text": [
+            "X, würdest du deinen Job kündigen, wenn du morgen 500.000 Euro gewinnst? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll51"
+    },
+    {
+        "text": [
+            "X, würdest du einen gefundenen Geldbeutel mit 1.000 Euro zurückgeben? Antworte ehrlich im Kopf. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll52"
+    },
+    {
+        "text": [
+            "X, deine Wohnung brennt, Menschen und Tiere sind schon draußen. Welchen Gegenstand würdest du mitnehmen, wenn du nur einen mitnehmen könntest? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll53"
+    },
+    {
+        "text": [
+            "Jeder zeigt auf 3 einen Daumen hoch oder runter. Sind alle Daumen oben, trinkt niemand. Ist genau einer unten, verteilt diese Person 4 Schlücke. Sind es mehrere, trinken diese je 3."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll54"
+    },
+    {
+        "text": [
+            "Schlückebörse! Jeder zeigt auf 3 mit den Fingern 1 bis 5 und trinkt so viele Schlücke. Nur wer die höchste Zahl zeigt, trinkt gar nichts. Zeigen mehrere die höchste, trinken sie doppelt."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll55"
+    },
+    {
+        "text": [
+            "Sagt auf 3 alle gleichzeitig „Ich“ oder „Ihr“. Sagen alle „Ich“, trinkt niemand. Sagen alle „Ihr“, trinkt jeder 3 Schlücke. Sonst trinkt jeder, der „Ich“ gesagt hat, 1."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll56"
+    },
+    {
+        "text": [
+            "X, erzähle von einer berühmten Person, die du angeblich getroffen hast. Alle anderen zeigen auf 3 Daumen hoch für wahr oder runter für gelogen. Wer falsch liegt, trinkt 2 Schlücke. Täuschst du mindestens eine Person, verteilst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll57"
+    },
+    {
+        "text": [
+            "Pokerface, X! Alle anderen sagen dir reihum je einen Satz, der dich zum Lachen bringen soll. Bleibst du ernst, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll58"
+    },
+    {
+        "text": [
+            "X, nenne drei Jobs, die du angeblich schon hattest. Genau einer ist erfunden. Alle anderen einigen sich auf einen. Liegen sie richtig, trinkst du 2 Schlücke, sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll59"
+    },
+    {
+        "text": [
+            "Einigt euch in 30 Sekunden auf einen Film, den alle hier gesehen haben. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll60"
+    },
+    {
+        "text": [
+            "Findet in einer Minute drei Dinge, die auf alle hier zutreffen, aber nicht auf jeden Menschen. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll61"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das er gern früher gewusst hätte. X beginnt. Danach zeigen alle auf 3 auf den besten Rat. Wer gewinnt, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll62"
+    },
+    {
+        "text": [
+            "Reihum sagt jeder, wofür er zuletzt viel zu viel Geld ausgegeben hat. X beginnt. Wer nichts zugibt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll63"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, worauf er dieses Jahr stolz ist. X beginnt. Danach trinken alle gemeinsam 1 Schluck darauf. Wem nichts einfällt, der trinkt 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll64"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle mit den Fingern eine Zahl von 1 bis 5. Die häufigste Zahl trinkt 2 Schlücke. Kommen alle gleich oft vor, trinkt niemand."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll65"
+    },
+    {
+        "text": [
+            "Zeigt auf 3 alle Schere, Stein oder Papier. X spielt dabei gegen alle anderen gleichzeitig. Wer gegen dich verliert, trinkt 2 Schlücke. Für jeden, der dich schlägt, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll66"
+    },
+    {
+        "text": [
+            "Schaut alle nach unten. Schaut auf 3 hoch und einer anderen Person direkt in die Augen. Treffen sich zwei Blicke, trinken diese beiden je 2 Schlücke. Spielt 3 Runden."
+        ],
+        "playersNeeded": 0,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll67"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das man beim ersten Date auf keinen Fall sagen sollte. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll68"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder eine Superkraft, die völlig nutzlos wäre. X beginnt. Nach einer Runde zeigen alle auf 3 auf die beste Idee. Wer gewinnt, verteilt 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll69"
+    },
+    {
+        "text": [
+            "Reihum sagt jeder einen Satz, den man im Bett und beim Arzt sagen kann. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll70"
+    },
+    {
+        "text": [
+            "Gerichtsverhandlung! X ist angeklagt, heute zu wenig getrunken zu haben, und hat 20 Sekunden zur Verteidigung. Danach zeigen alle anderen auf 3 Daumen hoch für unschuldig oder runter für schuldig. Schuldig heißt 3 Schlücke trinken, unschuldig 3 verteilen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll71"
+    },
+    {
+        "text": [
+            "X, beschreibe eine Person hier wie einen Wein oder ein Bier, ohne sie zu nennen. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll72"
+    },
+    {
+        "text": [
+            "X, erkläre einen Beruf aus Sicht eines Kindes. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll73"
+    },
+    {
+        "text": [
+            "X, sage einen Satz, den deine Mutter oder dein Vater ständig sagt. Hat jemand anderes genau den Satz auch schon zu Hause gehört, trinken alle, die ihn kennen, 1 Schluck. Kennt ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll74"
+    },
+    {
+        "text": [
+            "X, sprich eine Mailbox-Nachricht von einem Gegenstand auf, zum Beispiel von deinem Wecker, ohne ihn zu nennen. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll75"
+    },
+    {
+        "text": [
+            "X, würdest du für 10.000 Euro ein Jahr lang auf Alkohol verzichten? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll76"
+    },
+    {
+        "text": [
+            "X, würdest du für deinen Traumjob ans andere Ende der Welt ziehen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll77"
+    },
+    {
+        "text": [
+            "X, würdest du deinen Todestag erfahren wollen, wenn das ginge? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll78"
+    },
+    {
+        "text": [
+            "X, würdest du für 5.000 Euro eine Nacht allein in einem verlassenen Krankenhaus schlafen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll79"
+    },
+    {
+        "text": [
+            "X, würdest du bei einer Reality-Show mitmachen, wenn du 50.000 Euro dafür bekommst? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll80"
+    },
+    {
+        "text": [
+            "X, würdest du dir für 20.000 Euro ein Tattoo stechen lassen, das die anderen hier aussuchen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll81"
+    },
+    {
+        "text": [
+            "X, du hast im Supermarkt 20 Euro zu viel Wechselgeld bekommen. Würdest du zurückgehen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll82"
+    },
+    {
+        "text": [
+            "X, würdest du einen Monat lang ohne Handy leben, wenn du dafür 2.000 Euro bekommst? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll83"
+    },
+    {
+        "text": [
+            "X, würdest du in einem Restaurant sagen, dass dir das Essen nicht schmeckt? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll84"
+    },
+    {
+        "text": [
+            "X, würdest du mit einer Rakete zum Mond fliegen, wenn morgen ein Platz frei wäre? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll85"
+    },
+    {
+        "text": [
+            "X, mit welcher berühmten Person würdest du gern einen Abend verbringen? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll86"
+    },
+    {
+        "text": [
+            "X, für welches Gericht würdest du nachts noch einmal aufstehen? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll87"
+    },
+    {
+        "text": [
+            "X, in welchem Land würdest du leben, wenn du aus Deutschland wegziehen müsstest? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll88"
+    },
+    {
+        "text": [
+            "X, welche Hausarbeit würdest du nie wieder machen, wenn du die Wahl hättest? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll89"
+    },
+    {
+        "text": [
+            "X, welche Eigenschaft ist dir an anderen Menschen am wichtigsten? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll90"
+    },
+    {
+        "text": [
+            "X, was bringt dich im Alltag sofort auf die Palme? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll91"
+    },
+    {
+        "text": [
+            "X, was würdest du als Erstes tun, wenn du einen Tag lang unsichtbar wärst? Denk dir die Antwort. Alle anderen raten reihum einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät es niemand, trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll92"
+    },
+    {
+        "text": [
+            "X, halte dir kurz die Ohren zu. Alle anderen einigen sich auf deine größte Stärke. Danach hast du 3 Versuche, sie zu erraten. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll93"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr glaubt, mehr zu vertragen als die meisten hier. Öffnet die Augen. Hat mehr als die Hälfte die Hand oben, trinken alle mit erhobener Hand 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll94"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr euch beim Tanzen für richtig gut haltet. Öffnet die Augen. Ist es genau eine Hand, führt die Person 5 Sekunden lang etwas vor und verteilt 3 Schlücke. Sind es mehrere, trinken sie je 2."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll95"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr euch für klüger haltet als die meisten hier. Öffnet die Augen. Ist es genau eine Hand, verteilt die Person 4 Schlücke. Sind es mehrere, trinken sie je 2."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll96"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr glaubt, dass ihr morgen einen Kater habt. Öffnet die Augen. Wer die Hand oben hat, trinkt einen großen Schluck Wasser. Alle anderen trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll97"
+    },
+    {
+        "text": [
+            "Schließt alle die Augen. Hebt die Hand, wenn ihr glaubt, im Streit meistens recht zu haben. Öffnet die Augen. Wer die Hand oben hat, trinkt 2 Schlücke. Ist keine oben, darf jeder 2 verteilen."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll98"
+    },
+    {
+        "text": [
+            "Der Schatz! Jeder zeigt auf 3 mit den Fingern, wie viele Schlücke er verteilen möchte, 1 bis 5. Wer allein die höchste Zahl zeigt, war zu gierig und trinkt sie selbst. Alle anderen dürfen ihre verteilen."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll99"
+    },
+    {
+        "text": [
+            "X, erzähle von dem schlimmsten Geschenk, das du je bekommen hast. Das darf gelogen sein. Alle anderen zeigen auf 3 Daumen hoch für wahr oder runter für gelogen. Wer falsch liegt, trinkt 2 Schlücke. Täuschst du mindestens eine Person, verteilst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll100"
+    },
+    {
+        "text": [
+            "X, erzähle, wobei du einmal fast verhaftet worden wärst. Das darf gelogen sein. Alle anderen zeigen auf 3 Daumen hoch für wahr oder runter für gelogen. Wer falsch liegt, trinkt 2 Schlücke. Täuschst du mindestens eine Person, verteilst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll101"
+    },
+    {
+        "text": [
+            "X, nenne drei Dinge, vor denen du angeblich als Kind Angst hattest. Genau eins ist erfunden. Alle anderen einigen sich auf eins. Liegen sie richtig, trinkst du 2 Schlücke, sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll102"
+    },
+    {
+        "text": [
+            "X, nenne drei Konzerte oder Veranstaltungen, bei denen du angeblich warst. Genau eine Angabe ist erfunden. Alle anderen einigen sich auf eine. Liegen sie richtig, trinkst du 2 Schlücke, sonst trinken alle anderen 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll103"
+    },
+    {
+        "text": [
+            "X, erkläre eine App aus Sicht deiner Oma. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll104"
+    },
+    {
+        "text": [
+            "X, beschreibe eine Sportart, als hättest du sie gerade zum ersten Mal gesehen und fändest sie völlig sinnlos. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll105"
+    },
+    {
+        "text": [
+            "X, sprich als ein Körperteil, das sich über seinen Arbeitstag beschwert, ohne es zu nennen. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll106"
+    },
+    {
+        "text": [
+            "X, sprich als Haustier, das über seinen Menschen lästert. Wer die Tierart zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll107"
+    },
+    {
+        "text": [
+            "X, gib einem Lebensmittel eine Kündigung, als wäre es dein Angestellter, ohne es zu nennen. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll108"
+    },
+    {
+        "text": [
+            "Gerichtsverhandlung! X ist angeklagt, heute Abend das letzte Bier getrunken zu haben, und hat 20 Sekunden zur Verteidigung. Danach zeigen alle anderen auf 3 Daumen hoch für unschuldig oder runter für schuldig. Schuldig heißt 3 Schlücke trinken, unschuldig 3 verteilen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll109"
+    },
+    {
+        "text": [
+            "Wahlkampf! X will Bürgermeister dieser Runde werden und macht in 20 Sekunden drei Versprechen. Danach stimmen alle anderen auf 3 mit dem Daumen ab. Gewählt heißt 3 Schlücke verteilen, durchgefallen heißt 2 trinken."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll110"
+    },
+    {
+        "text": [
+            "Pokerface, X! Alle anderen machen dir reihum je ein völlig übertriebenes Kompliment. Bleibst du ernst, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll111"
+    },
+    {
+        "text": [
+            "Reihum sagt jeder einen Satz, den man auf einer Beerdigung und auf einer Hochzeit sagen kann. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll112"
+    },
+    {
+        "text": [
+            "Reihum sagt jeder einen Satz, den man im Fitnessstudio und auf dem Klo sagen kann. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll113"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das man im Vorstellungsgespräch auf keinen Fall sagen sollte. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll114"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das man niemals vom Piloten hören möchte. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll115"
+    },
+    {
+        "text": [
+            "Reihum nennt jeder etwas, das ein Arzt während der Operation nicht sagen sollte. X beginnt. Wer nichts mehr weiß, trinkt 2 Schlücke. Gespielt wird, bis jemand trinkt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll116"
+    },
+    {
+        "text": [
+            "Findet in einer Minute eine Sache, die noch niemand hier je gemacht hat, aber alle gern machen würden. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll117"
+    },
+    {
+        "text": [
+            "Einigt euch in 30 Sekunden auf ein Lied, das alle hier mitsingen könnten. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll118"
+    },
+    {
+        "text": [
+            "Findet in einer Minute eine Fähigkeit, die niemand hier beherrscht. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll119"
     }
 ]
