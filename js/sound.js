@@ -3,7 +3,11 @@
 
 export function createAudio() {
     const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-    return AudioContextClass ? new AudioContextClass() : null;
+    if (!AudioContextClass) return null;
+    const audio = new AudioContextClass();
+    // Schon beim Tippen einschalten: Bis zum ersten Ton vergehen oft viele Sekunden, dann erlaubt ihn Safari nicht mehr sicher
+    audio.resume().catch(() => {});
+    return audio;
 }
 
 function playTone(audio, frequency, seconds) {
