@@ -5,6 +5,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 31.12.2026 | Bei Schätzfragen treten drei Personen gegeneinander an, zu zweit beide. Keine Kommazahlen mehr, die Einheit steht in der Frage | Entscheidung von Thomson. Drei Zahlen kann sich der Tisch merken, bei allen Zahlen verlor man den Überblick. Verworfen: Handy herumgeben und Zahlen eintippen |
+| 31.12.2026 | Auf Karten gibt es zwei feste Schriftgrößen. Im Text sind nur Namen und Schlücke fett. Verworfen: Schrift, die mit dem freien Platz wächst, und Namen in Grün | Entscheidung von Thomson. Vorher standen bis zu vier Größen auf einer Karte, und beim Vorlesen soll sich niemand an eine neue Größe gewöhnen müssen |
 | 31.12.2026 | Quiz- und Handyspiele, die zuletzt dran waren, kommen in der nächsten Runde erst nach den anderen. Pro Runde 5 Quizspiele und 7 Handyspiele statt je 6 | Vorschlag von Claude, von Thomson freigegeben. Vorher kamen von 6 Handyspielen im Schnitt 2 bis 3 und von 6 Quizspielen fast 5 gleich in der nächsten Runde wieder |
 | 31.12.2026 | „Geheime Zahl“ ist eine Team-Aufgabe: Erraten heißt, niemand trinkt, sonst trinken alle 2 Schlücke | Wunsch von Thomson. Vorher verteilte nur die Person mit der Zahl, die anderen hatten keinen Grund, richtig zu raten |
 | 31.12.2026 | Bei „Wer bin ich?“ gibt es zu den fünf Ja-oder-Nein-Fragen eine Frage mit konkreter Antwort | Wunsch von Thomson, mit fünf Fragen war es zu schwer. Dass nach dem Namen nicht gefragt werden darf, ist Vorschlag von Claude |

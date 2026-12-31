@@ -54,6 +54,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich dauerhaft im Browser, was gespielt wurde und wer bei welchem Spiel dran war, und bis zum Schließen des Tabs die Einstellungen der Startseite und die Namen |
 | `js/handover.js`, `js/transfer.js` | QR-Code und Link zum Weiterspielen auf einem anderen Handy, Aufbau des Codes darin |
+| `js/emphasis.js` | Was in Kartentexten fett steht und welcher Teil ein Titel ist |
 | `js/view.js` | Bausteine für die Anzeige von Texten und Knöpfen |
 | `vendor/bootstrap/` | Bootstrap 5.3.0, unverändert übernommen |
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |

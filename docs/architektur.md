@@ -152,6 +152,8 @@ Damit Seccolo vom Home-Bildschirm als eigene App läuft, verweist jede Seite auf
 
 Die Leiste mit der Uhrzeit färbt iOS nach dem Element, das oben fest am Rand liegt, sonst nach der Grundfarbe der Seite. Dafür sorgt der feste Streifen `.page::before`. Seiten mit grünem Kopf bekommen zusätzlich die Klasse `page-green`. Auf der Startseite nimmt das Glas den Platz ein, den der Rest übrig lässt.
 
+Auf Karten gibt es nur zwei Schriftgrößen, `--text-large` und `--text-normal` in `css/style.css`. Groß und fett sind Titel und Ergebnis, groß, aber nicht fett ist die Aufgabe einer Textkarte, alles andere steht normal. Im Text sind nur Namen und die Zahl der Schlücke fett, das erledigen `addParagraph()`, `addList()` und `showTask()` in `js/view.js` von selbst (Regeln in `js/emphasis.js`). Beginnt eine Textkarte mit einem Ausruf wie „Abstimmung!“, wird er zum Titel. Größer ist nur, was man über den Tisch hinweg liest, zum Beispiel ein Countdown oder der Name an der Stirn. Wird eine Anleitung zu lang, den Text kürzen und nicht die Schrift verkleinern.
+
 Knöpfe innerhalb einer Karte immer mit `addButton()`, `addChoices()` oder `addCoin()` (Münzwurf) aus `js/view.js` erzeugen, dann stehen sie unten auf der Karte. Würfel und Münze zeichnet und bewegt `js/throwing.js`. `addRollingDice()` verbirgt den Rest der Karte, bis die Würfel liegen, was erst danach erscheinen darf, gehört in `onDone`. Der Schriftzug `img/schriftzug.svg` nimmt seine Farben von der Seite (`color` und `--eye-color`).
 
 ## Spieler während des Spiels ändern

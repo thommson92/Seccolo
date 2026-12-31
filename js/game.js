@@ -6,11 +6,12 @@ import {
     rememberPlayers, replacePlaceholders
 } from './deck.js';
 import { adaptGameRound, drawGameCards, readGame } from './games.js';
+import { splitTitle } from './emphasis.js';
 import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
 import { addCardTimer, resetCardTimer } from './timer.js';
-import { addCoin, addParagraph, addThumbs, showText } from './view.js';
+import { addCoin, addParagraph, addThumbs, emphasizeNames, showTask, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -90,7 +91,8 @@ let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
     shownText = text;
-    showText(activityContainer, replacePlaceholders(adaptRule(text, players.length), cardPlayers));
+    const { title, task } = splitTitle(adaptRule(text, players.length));
+    showTask(activityContainer, title, replacePlaceholders(task, cardPlayers));
 }
 
 // Was unter dem Text einer Karte steht: Münze, Countdown oder Stoppuhr
@@ -416,6 +418,7 @@ activityContainer.addEventListener('click', event => {
 }, true);
 
 document.getElementById('handoverModal').addEventListener('show.bs.modal', openHandover);
+emphasizeNames(players);
 keepScreenOn();
 rememberGroup();
 startGame();

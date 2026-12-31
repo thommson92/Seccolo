@@ -30,7 +30,7 @@ export function startDrawing(container, card, { drawn: [painter, ...guessers] },
     }
 
     showText(container, `Montagsmaler! ${painter} malt`);
-    addParagraph(container, guessers.length > 1 ? `${guessers.join(' gegen ')}: Ihr ratet.` : `${guessers[0]} rät.`, 'fs-5 mt-3 mb-0');
+    addParagraph(container, guessers.length > 1 ? `${guessers.join(' gegen ')}: Ihr ratet.` : `${guessers[0]} rät.`, 'mt-3 mb-0');
     addParagraph(container, 'Nur wer ausgelost ist, darf raten.', 'mt-3 mb-0');
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, painter, 'Begriff zeigen', showWord));
 }
