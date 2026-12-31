@@ -469,15 +469,6 @@
         "id": "schaetzfragen28"
     },
     {
-        "question": "Wie viele Milliliter reiner Alkohol müssen in der EU mindestens in einem Liter Wodka stecken?",
-        "answer": "375 Milliliter",
-        "playersNeeded": 2,
-        "morePlayersFrom": 3,
-        "multiStep": false,
-        "category": "schaetzfrage",
-        "id": "schaetzfragen29"
-    },
-    {
         "question": "Wie viel Bar Druck herrschen in einer Flasche Champagner?",
         "answer": "5 bis 6 Bar, etwa dreimal so viel wie im Autoreifen",
         "playersNeeded": 2,

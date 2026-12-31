@@ -98,7 +98,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für zwei oder drei, zum Teil aus Quizify | 101 |
+| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für zwei oder drei, zum Teil aus Quizify | 100 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
