@@ -59,6 +59,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `vendor/qrcode/` | qrcode-generator 2.0.4 (MIT), unverändert übernommen |
 | `vendor/quizify/` | Lizenz (MIT) der Fragensammlung Quizify, aus der viele Fragen für „Wer wird Promillionär?“ und einige Schätzfragen stammen |
 | `activities/*.json` | Alle Karten, nach Art getrennt |
+| `manifest.webmanifest` | Angaben für den Home-Bildschirm: Name, Symbol, Startseite und Umfang der App |
 | `css/style.css`, `img/` | Eigenes Styling, Logo, Schriftzug und Icon für den iPhone-Home-Bildschirm |
 | `tests/*.test.js` | Automatische Tests für Karten, Rundenaufbau und den Code zum Weiterspielen |
 | `tests/browser/`, `playwright.config.js` | Browser-Tests: spielen Seccolo von der Startseite bis zum Rundenende durch |
