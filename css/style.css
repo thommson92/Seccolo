@@ -690,6 +690,206 @@ summary.progress-row::after {
 .word-face-2 { transform: rotateX(180deg) translateZ(calc(var(--word-height) / 2)); }
 .word-face-3 { transform: rotateX(270deg) translateZ(calc(var(--word-height) / 2)); }
 
+/* Szene als SVG für Entenrennen, Bier zapfen und Krokodil. Auf kleinen Handys schmaler, damit alles auf den Bildschirm passt */
+.scene {
+    display: block;
+    width: min(100%, 47vh);
+    margin: 1rem auto 0;
+    border-radius: 1rem;
+}
+.results > div {
+    padding: 0.35rem 0.6rem;
+}
+.results > div + div {
+    border-top: 1px solid #dee2e6;
+}
+.results > .result-good {
+    border-radius: 0.5rem;
+    background-color: #dfeadf;
+    font-weight: 700;
+}
+
+/* Entenrennen */
+.duck-choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+.duck-choice {
+    padding: 0.4rem;
+    border: 0.2rem solid #ced4da;
+    border-radius: 0.9rem;
+    background-color: #eaf1ea;
+    color: #343a40;
+    font-weight: 700;
+}
+.duck-choice[aria-pressed="true"] {
+    border-color: var(--seccolo-green-dark);
+    background-color: #cfe2cf;
+}
+.duck-choice svg {
+    display: block;
+    height: 4.2rem;
+    margin: 0 auto;
+}
+.choices.stakes {
+    grid-template-columns: repeat(3, 1fr);
+}
+.stakes .btn {
+    padding-inline: 0.25rem;
+}
+.race-report {
+    min-height: 3em;
+    font-weight: 600;
+}
+.duck-sign {
+    font-size: 26px;
+}
+.duck .duck-body {
+    animation: duck-waddle 0.45s ease-in-out infinite alternate;
+    transform-box: fill-box;
+    transform-origin: 50% 90%;
+}
+.duck-lost {
+    opacity: 0.55;
+}
+.duck-stand .duck-body {
+    animation: none;
+}
+.duck-sleep .duck-body {
+    animation: none;
+    transform: rotate(16deg);
+}
+.duck-trip .duck-body {
+    animation: duck-trip 0.55s linear infinite;
+}
+.duck-sip .duck-body {
+    animation: duck-sip 0.7s ease-in-out infinite alternate;
+}
+.duck-back .duck-body {
+    animation: duck-back 0.2s ease-in-out infinite alternate;
+}
+.duck-hop .duck-body {
+    animation: duck-hop 0.4s ease-out infinite alternate;
+}
+.duck-dance .duck-body {
+    animation: duck-dance 0.5s linear infinite;
+}
+.duck-zigzag .duck-body {
+    animation: duck-zigzag 0.6s ease-in-out infinite alternate;
+}
+.duck-rush .duck-body {
+    animation-duration: 0.12s;
+}
+.duck-dive .duck-body {
+    animation: duck-dive 1.5s ease-in-out;
+}
+@keyframes duck-waddle { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes duck-trip { to { transform: rotate(360deg); } }
+@keyframes duck-sip { from { transform: none; } to { transform: rotate(-20deg); } }
+@keyframes duck-back { from { transform: scaleX(-1) rotate(-6deg); } to { transform: scaleX(-1) rotate(6deg); } }
+@keyframes duck-hop { from { transform: none; } to { transform: translateY(-9px); } }
+@keyframes duck-dance { 25% { transform: rotate(-14deg); } 50% { transform: scaleX(-1); } 75% { transform: scaleX(-1) rotate(-14deg); } }
+@keyframes duck-zigzag { from { transform: translateY(-9px) rotate(-10deg); } to { transform: translateY(9px) rotate(10deg); } }
+@keyframes duck-dive { 25%, 75% { transform: translateY(22px) rotate(35deg); opacity: 0; } }
+
+/* Bier zapfen: großer Knopf, der beim Drücken einsinkt. Das Bild ist kleiner, damit er ohne Scrollen zu sehen ist */
+.scene.beer-scene {
+    width: min(100%, 37vh);
+}
+.tap-button {
+    --bs-btn-disabled-opacity: 0.5;
+    width: 100%;
+    min-height: 6.5rem !important;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.5rem 0 #3c593c;
+    font-size: 1.35rem;
+    font-weight: 700;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+.tap-button.tap-open,
+.tap-button:disabled {
+    transform: translateY(0.4rem);
+    box-shadow: 0 0.1rem 0 #3c593c;
+}
+
+/* Krokodil: Über jedem unteren Zahn liegt ein unsichtbarer Knopf */
+.croc {
+    position: relative;
+    width: min(100%, 47vh);
+    margin: 0 auto;
+}
+.croc .scene {
+    width: 100%;
+}
+.croc-button {
+    position: absolute;
+    width: 9%;
+    height: 19%;
+    padding: 0;
+    border: 0;
+    border-radius: 0.5rem;
+    background: none;
+    transform: translate(-50%, -50%);
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+.croc-button:focus-visible {
+    outline: 3px solid #fff;
+}
+.croc-tooth {
+    animation: croc-tooth 1.1s ease-in-out infinite alternate;
+    transition: transform 0.15s, opacity 0.15s;
+}
+@keyframes croc-tooth { to { transform: translateY(-4px); } }
+.croc-pressed {
+    animation: none;
+    opacity: 0.5;
+    transform: translateY(24px);
+}
+.croc-pupil {
+    transition: transform 0.2s;
+}
+.croc-jaw {
+    transition: transform 0.13s cubic-bezier(0.6, 0, 1, 0.6);
+}
+/* Die oberen Zähne sieht man erst beim Zuschnappen, sonst könnte man sie auch für Knöpfe halten */
+.croc-upper-tooth {
+    opacity: 0;
+}
+.croc-shut .croc-upper-tooth {
+    opacity: 1;
+}
+.croc-shut .croc-jaw {
+    transform: translateY(92px);
+}
+.croc-shut .croc-tooth {
+    animation: none;
+}
+.croc-shut .croc-pressed {
+    opacity: 0;
+}
+.croc-shut {
+    animation: croc-shake 0.35s;
+}
+@keyframes croc-shake {
+    20% { transform: translate(-7px, 5px); }
+    40% { transform: translate(7px, -4px); }
+    60% { transform: translate(-5px, 3px); }
+    80% { transform: translate(4px, -2px); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .duck .duck-body,
+    .croc-tooth,
+    .croc-shut {
+        animation: none;
+    }
+}
+
 .choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));

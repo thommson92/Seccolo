@@ -45,6 +45,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/drawing.js` | Zeichenfläche für Montagsmaler |
 | `js/dice.js` | Mäxchen und Böse Sechs mit Würfel oder Münze |
 | `js/wheel.js`, `js/blocks.js`, `js/shellgame.js`, `js/wordroll.js` | Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel |
+| `js/duckrace.js`, `js/beertap.js`, `js/crocodile.js` | Entenrennen, Bier zapfen und Krokodil |
 | `js/svg.js` | Zeichnungen für diese Spiele |
 | `js/throwing.js` | Aussehen und Bewegung von Würfel und Münze |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |

@@ -7,6 +7,8 @@ export function createSvg(tag, attributes = {}, ...children) {
     return element;
 }
 
+export const createPath = (d, fill, attributes) => createSvg('path', { d, fill, ...attributes });
+
 // Das zwinkernde Glas aus img/logo.svg, hier mit Füßen und dunklem Umriss, damit es auf der hellen Karte zu sehen ist
 export function createMascot() {
     const path = (d, attributes) => createSvg('path', { d, fill: 'none', 'stroke-linecap': 'round', ...attributes });

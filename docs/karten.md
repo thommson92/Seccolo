@@ -71,9 +71,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
+| `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken mit Würfel oder Münze, eine Karte genügt | 1 |
+| `handyEntenrennen.json` | `handyEntenrennen` | Entenrennen, eine Karte genügt | 1 |
 | `handyGluecksrad.json` | `handyGluecksrad` | Glücksrad, eine Karte genügt | 1 |
 | `handyHuetchen.json` | `handyHuetchen` | Hütchenspiel, eine Karte genügt | 1 |
+| `handyKrokodil.json` | `handyKrokodil` | Krokodil, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
 | `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 29 |
@@ -98,7 +101,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 31.12.2026: 1.803 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.806 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

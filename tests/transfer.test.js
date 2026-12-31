@@ -105,6 +105,7 @@ test('der Code bleibt kurz genug für einen gut lesbaren QR-Code', () => {
         const { length } = createCode({ ...playRounds(rounds, names), round: {
             cards: createRound(cards, { playerCount: 12 }), mentions: names.map(() => 1), rulePlayers: names, missionPlayers: null, nextPlayers: null
         } }, cards);
-        assert.ok(length < 1100, `${rounds} Runden: ${length} Zeichen`);
+        // Mit der Adresse der Seite passen bis zu 1200 Zeichen in einen QR-Code der Version 20
+        assert.ok(length < 1150, `${rounds} Runden: ${length} Zeichen`);
     }
 });

@@ -1,9 +1,12 @@
-// Prüft Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel. Starten mit: npm test
+// Prüft die animierten Handyspiele, soweit das ohne Browser geht. Starten mit: npm test
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { describeBeers, describeLevel, deviation, LINE_LEVEL, OVERFLOW_LEVEL } from '../js/beertap.js';
 import { describeBlocks, drawSips, SIP_WEIGHTS } from '../js/blocks.js';
-import { createSwaps, DIFFICULTY, swapTimes } from '../js/shellgame.js';
+import { seatNeighbours } from '../js/crocodile.js';
+import { createRace, describeBet, DUCKS, INCIDENTS } from '../js/duckrace.js';
+import { createSwaps, ROUNDS, swapTimes } from '../js/shellgame.js';
 import { BLANK, describeField, FIELDS, neighboursOf } from '../js/wheel.js';
 import { WAYS } from '../js/wordroll.js';
 
@@ -41,31 +44,91 @@ test('Glücksrad: Die Nachbarn stimmen auch am Anfang und Ende der Sitzreihe', (
 });
 
 test('Hütchenspiel: nie zweimal derselbe Tausch, der Ball ist immer gleich oft dabei und landet überall', () => {
-    const ends = [0, 0, 0];
-    for (let i = 0; i < 3000; i++) {
-        const start = i % 3;
-        const swaps = createSwaps(DIFFICULTY.swaps, start);
-        assert.equal(swaps.length, DIFFICULTY.swaps);
-        assert.ok(swaps.every((pair, k) => k === 0 || pair !== swaps[k - 1]));
-        let ball = start;
-        let moves = 0;
-        for (const [a, b] of swaps) {
-            if (ball !== a && ball !== b) continue;
-            ball = ball === a ? b : a;
-            moves++;
+    for (const { swaps: count } of ROUNDS) {
+        const ends = [0, 0, 0];
+        for (let i = 0; i < 3000; i++) {
+            const start = i % 3;
+            const swaps = createSwaps(count, start);
+            assert.equal(swaps.length, count);
+            assert.ok(swaps.every((pair, k) => k === 0 || pair !== swaps[k - 1]));
+            let ball = start;
+            let moves = 0;
+            for (const [a, b] of swaps) {
+                if (ball !== a && ball !== b) continue;
+                ball = ball === a ? b : a;
+                moves++;
+            }
+            assert.equal(moves, Math.round(count * 2 / 3));
+            ends[ball]++;
         }
-        assert.equal(moves, 6);
-        ends[ball]++;
+        // Sonst könnte man raten, ohne hinzusehen
+        for (const amount of ends) assert.ok(amount > 800 && amount < 1200, ends.join());
     }
-    // Sonst könnte man raten, ohne hinzusehen
-    for (const amount of ends) assert.ok(amount > 800 && amount < 1200, ends.join());
 });
 
-test('Hütchenspiel: wird immer schneller', () => {
-    const times = swapTimes(DIFFICULTY);
-    assert.equal(times[0], DIFFICULTY.slowest);
-    assert.equal(times.at(-1), DIFFICULTY.fastest);
-    assert.ok(times.every((time, i) => i === 0 || time < times[i - 1]));
+test('Hütchenspiel: wird in jeder Runde und von Runde zu Runde schneller', () => {
+    ROUNDS.forEach((round, i) => {
+        const times = swapTimes(round);
+        assert.equal(times[0], round.slowest);
+        assert.equal(times.at(-1), round.fastest);
+        assert.ok(times.every((time, k) => k === 0 || time < times[k - 1]));
+        if (i === 0) return;
+        assert.ok(round.swaps > ROUNDS[i - 1].swaps && round.slowest < ROUNDS[i - 1].slowest && round.fastest < ROUNDS[i - 1].fastest);
+    });
 });
 
 test('Wortwürfel: keine doppelten Einträge', () => assert.equal(new Set(WAYS).size, WAYS.length));
+
+test('Entenrennen: Jede Ente gewinnt etwa gleich oft, und es dauert weder zu kurz noch zu lang', () => {
+    const count = 2000;
+    const wins = DUCKS.map(() => 0);
+    let total = 0;
+    for (let i = 0; i < count; i++) {
+        const race = createRace();
+        let seconds = 0;
+        while (race.winner() === -1) {
+            race.step(0.05);
+            seconds += 0.05;
+            assert.ok(seconds < 40, 'Das Rennen nimmt kein Ende');
+        }
+        wins[race.winner()]++;
+        total += seconds;
+    }
+    for (const amount of wins) assert.ok(amount / count > 0.2 && amount / count < 0.3, wins.join());
+    assert.ok(total / count > 8 && total / count < 20, `im Schnitt ${total / count} Sekunden`);
+});
+
+test('Entenrennen: In einem Rennen passiert nichts doppelt, und jeder Satz passt zu jeder Ente', () => {
+    const race = createRace();
+    const seen = [];
+    while (race.winner() === -1) {
+        const news = race.step(0.05);
+        if (news) seen.push(news.incident);
+    }
+    assert.ok(seen.length >= 3 && new Set(seen).size === seen.length);
+    for (const { tell } of INCIDENTS) {
+        for (const duck of DUCKS) assert.match(tell(duck), new RegExp(`^${duck.name} (?!.*undefined).+[.!…]$`));
+    }
+    const sip = INCIDENTS.find(({ sign }) => sign === '🍺');
+    assert.deepEqual([DUCKS[0], DUCKS[1]].map(sip.tell), ['Erna nippt kurz an ihrem Getränk.', 'Horst nippt kurz an seinem Getränk.']);
+});
+
+test('Entenrennen: Wer richtig setzt, verteilt, alle anderen trinken', () => {
+    assert.equal(describeBet({ player: 'Anna', duck: 0, stake: 3 }, 0), 'Anna (Erna) verteilt 3 Schlücke');
+    assert.equal(describeBet({ player: 'Ben', duck: 1, stake: 1 }, 0), 'Ben (Horst) trinkt 1 Schluck');
+});
+
+test('Bier zapfen: Der Abstand zum Strich entscheidet, Überlaufen ist am schlechtesten', () => {
+    assert.equal(deviation(LINE_LEVEL), 0);
+    assert.ok(deviation(OVERFLOW_LEVEL) > deviation(0));
+    assert.deepEqual([0.8, 0.74, 0.86, OVERFLOW_LEVEL].map(describeLevel), ['perfekt', '6 % zu wenig', '6 % zu viel', 'übergelaufen']);
+    const beers = levels => levels.map((level, i) => ({ player: PLAYERS[i], level }));
+    assert.equal(describeBeers(beers([0.8, 0.7, OVERFLOW_LEVEL])), 'Clara trinkt 3 Schlücke, Anna verteilt 2 Schlücke.');
+    assert.equal(describeBeers(beers([0.7, 0.9, 0.8])), 'Anna und Ben trinken je 3 Schlücke, Clara verteilt 2 Schlücke.');
+    assert.equal(describeBeers(beers([0.7, 0.9])), 'Gleichstand! Beide trinken 1 Schluck.');
+});
+
+test('Krokodil: höchstens drei, die nebeneinander sitzen', () => {
+    assert.deepEqual(seatNeighbours('David', PLAYERS), ['David', 'Anna', 'Ben']);
+    assert.deepEqual(seatNeighbours('Ben', ['Anna', 'Ben']), ['Ben', 'Anna']);
+});

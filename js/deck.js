@@ -20,8 +20,8 @@ export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
 export const PHONE_CATEGORIES = [
-    'bombe', 'imposter', 'handyBoeseSechs', 'handyGluecksrad', 'handyHuetchen', 'handyMaexchen', 'handyMalen', 'handySkala',
-    'handyVerboten', 'handyWerBinIch', 'handyWortwuerfel', 'handyWuerfelblock'
+    'bombe', 'imposter', 'handyBier', 'handyBoeseSechs', 'handyEntenrennen', 'handyGluecksrad', 'handyHuetchen', 'handyKrokodil',
+    'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch', 'handyWortwuerfel', 'handyWuerfelblock'
 ];
 
 // Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,

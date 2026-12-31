@@ -48,6 +48,25 @@ for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
     });
 }
 
+test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuch', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES, { game: 'bierzapfen' });
+    await card(page).getByRole('button').click();
+    for (let i = 0; i < 3; i++) {
+        const tap = page.locator('.tap-button');
+        await tap.dispatchEvent('pointerdown', { pointerId: 1 });
+        await page.clock.runFor(500);
+        await expect(tap).toHaveText('Am Strich loslassen!');
+        await tap.dispatchEvent('pointerup');
+        await expect(tap).toBeDisabled();
+        await page.clock.runFor(1000);
+        await expect(tap).toHaveCount(0);
+        await card(page).getByRole('button').click();
+    }
+    await expect(card(page).locator('.results > div')).toHaveCount(3);
+    await expect(nextButton(page)).toBeVisible();
+});
+
 test('ein einzelnes Spiel geht nach 20 Karten weiter', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 3), { game: 'kategorien' });

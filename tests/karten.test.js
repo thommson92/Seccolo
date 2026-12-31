@@ -35,9 +35,12 @@ function findDuplicates(values) {
 const CONTENT_FIELDS = {
     falscheAntwort: ['items'],
     geheimauftrag: ['mission'],
+    handyBier: [],
     handyBoeseSechs: [],
+    handyEntenrennen: [],
     handyGluecksrad: [],
     handyHuetchen: [],
+    handyKrokodil: [],
     handyMaexchen: [],
     handyMalen: ['word'],
     handySkala: ['low', 'high', 'example'],

@@ -4,6 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Hütchenspiel in drei Runden, jede schwerer. Ein Treffer verteilt 1, 2 und 3 Schlücke, der erste Fehler kostet 3 und beendet das Spiel | Idee mit den drei Runden von Thomson, die Schlücke sind Vorschlag von Claude |
+| 31.12.2026 | Entenrennen, Bier zapfen und Krokodil als weitere Handyspiele. Bier zapfen und Krokodil spielen höchstens drei, beim Krokodil sitzen sie nebeneinander | Wunsch von Thomson. Mit acht Personen dauert es zu lange, und das Handy soll nicht weit wandern |
+| 31.12.2026 | Beim Krokodil sind die oberen Zähne bis zum Zuschnappen nicht zu sehen | Rückmeldung von Thomson: Man hielt sie für anklickbar |
 | 31.12.2026 | Vier neue Handyspiele: Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel, einzeln wählbar und in der gemischten Runde. Von Glücksrad und Würfelblock kommt pro Runde höchstens eins vor | Auswahl von Thomson aus 18 Vorschlägen. Die Begrenzung ist Vorschlag von Claude, beide sind reines Glück |
 | 31.12.2026 | Würfelblock: 0 bis 6 Schlücke, im Schnitt 2,5. Bei 0 hatte die Person Glück oder Pech | Vorgabe von Thomson |
 | 31.12.2026 | Hütchenspiel mit einem Versuch statt mehrerer Runden | Vorgabe von Thomson: nüchtern 80 bis 90 % Treffer, betrunken etwa 50 %. Mit mehreren Runden wäre das kaum einzustellen |
