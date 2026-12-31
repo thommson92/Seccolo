@@ -22,7 +22,10 @@ export function startDrawing(container, card, { drawn: [painter, ...guessers] },
 
     function showResult(picture) {
         showText(container, card.word);
-        container.appendChild(picture);
+        const frame = document.createElement('div');
+        frame.className = 'drawing-result mt-3';
+        frame.appendChild(picture);
+        container.appendChild(frame);
         addParagraph(container, guessers.length > 1
             ? `Wer es zuerst erraten hat, verteilt 3 Schlücke. Hat es niemand erraten, trinkt ${painter} 2.`
             : `Erraten? Dann verteilt ${guessers[0]} 3 Schlücke. Sonst trinkt ${painter} 2.`, 'mt-3 mb-0');
@@ -195,7 +198,6 @@ function openCanvas(onFinish) {
         window.removeEventListener('resize', resize);
         board.remove();
         document.body.classList.remove('drawing-open');
-        canvas.className = 'drawing-result mt-3';
         onFinish(canvas);
     }
 }

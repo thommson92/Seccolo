@@ -1144,8 +1144,18 @@ summary.progress-row::after {
     border-radius: 50%;
     background-color: white;
 }
+/* Das fertige Bild füllt nur den Platz, den Begriff, Text und "Weiter" übrig lassen: So passt alles ohne Scrollen auf den Bildschirm */
 .drawing-result {
-    width: 100%;
+    position: relative;
+    flex: 1 1 0;
+    min-height: 9rem;
+}
+.drawing-result canvas {
+    position: absolute;
+    inset: 0;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
     border: 1px solid #6c757d;
     border-radius: 8px;
 }
