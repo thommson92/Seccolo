@@ -58,9 +58,10 @@ for (const { tips, stop, result } of [
     test(`Münzwurf bei Böse Sechs: ${tips.join(', ')} ${result}`, async ({ openPhone }) => {
         const page = await openPhone();
         await openGame(page, NAMES.slice(0, 3), { game: 'boesesechs' });
+        // Würfel und Münze wechseln sich ab, spätestens die zweite Karte ist also die Münze
+        if (!(await card(page).textContent()).includes('Münzwurf')) await playCards(page, 1);
         await page.evaluate(() => { Math.random = () => 0; }); // Die Münze zeigt jetzt immer Kopf
         const tap = name => card(page).getByRole('button', { name, exact: true }).click();
-        await tap('Münze');
         for (const [i, tip] of tips.entries()) {
             if (i > 0) await tap('Weiterzocken');
             await tap(tip);
@@ -173,6 +174,22 @@ test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async (
     await expect(nextButton(page)).toBeVisible();
 });
 
+for (const [width, height] of [[375, 667], [390, 763], [430, 932]]) {
+    test(`die Auflösung von Montagsmaler passt bei ${width} × ${height} ohne Scrollen auf den Bildschirm`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await page.setViewportSize({ width, height });
+        await openGame(page, ['Maximilian', 'Alexandra', 'Christopher'], { game: 'montagsmaler' });
+        for (let i = 0; i < 3; i++) await card(page).getByRole('button').click();
+        const drawn = await page.locator('.drawing-board canvas').boundingBox();
+        await finishCard(page);
+        await expect(nextButton(page)).toBeInViewport({ ratio: 1 });
+        expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBeLessThanOrEqual(0);
+        const shown = await card(page).locator('canvas').boundingBox();
+        expect(shown.height).toBeGreaterThan(140);
+        expect(Math.abs(shown.width / shown.height - drawn.width / drawn.height)).toBeLessThan(0.02); // Nicht verzerrt
+    });
+}
+
 test('im Text einer Karte stehen nur Namen und Schlücke fett', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 4), { game: 'kategorien' });
@@ -243,6 +260,49 @@ test('beim Weiterblättern verstummt die Hupe', async ({ openPhone }) => {
     await nextButton(page).click();
     expect(await page.evaluate(() => window.closedAudios)).toBe(1);
 });
+
+// Tippt jeweils die Knöpfe bis zum Start des Countdowns an
+for (const { game, taps, seconds } of [
+    { game: 'montagsmaler', taps: 4, seconds: 45 },
+    { game: 'tabu', taps: 2, seconds: 30 },
+    { game: 'buchstaben', taps: 1, seconds: 5 },
+    { game: 'werbinich', taps: 1, seconds: 3 },
+    { game: 'aufgaben1', taps: 1, seconds: 30 }
+]) {
+    test(`am Ende des Countdowns ertönt die ganze Hupe: ${game}`, async ({ openPhone }) => {
+        const page = await openPhone();
+        // Die Hupe besteht aus drei Sägezahn-Tönen. Wird der Ton geschlossen, bricht sie ab
+        await page.addInitScript(() => {
+            window.horns = [];
+            const { createOscillator, close } = AudioContext.prototype;
+            AudioContext.prototype.createOscillator = function () {
+                const oscillator = createOscillator.call(this);
+                const start = oscillator.start;
+                oscillator.start = function (...args) {
+                    if (this.type === 'sawtooth') window.horns.push({ audio: this.context, from: Date.now(), state: this.context.state });
+                    return start.apply(this, args);
+                };
+                return oscillator;
+            };
+            AudioContext.prototype.close = function () {
+                window.horns.filter(horn => horn.audio === this).forEach(horn => { horn.closed ??= Date.now(); });
+                return close.call(this);
+            };
+        });
+        if (game === 'aufgaben1') await openCard(page, NAMES.slice(0, 3), game, 'activitySingle31');
+        else await openGame(page, NAMES.slice(0, 3), { game });
+        for (let i = 0; i < taps; i++) await page.locator('#activityContainer button, .drawing-start').last().click();
+        await page.clock.runFor(seconds * 1000 - 500);
+        expect(await page.evaluate(() => window.horns.length)).toBe(0);
+        await page.clock.runFor(4000);
+        const horns = await page.evaluate(() => window.horns.map(({ from, closed, state }) => ({ state, length: closed - from })));
+        expect(horns).toHaveLength(3);
+        for (const { state, length } of horns) {
+            expect(state).toBe('running');
+            expect(length).toBeGreaterThanOrEqual(1600);
+        }
+    });
+}
 
 test('die Stoppuhr zählt hoch und bleibt beim Anhalten stehen', async ({ openPhone }) => {
     const page = await openPhone();

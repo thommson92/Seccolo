@@ -133,6 +133,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Cocktails"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt12"
     },
@@ -465,5 +466,28 @@
         "themes": ["Länder in der EU"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt41"
+    },
+    {
+        "topic": "Cocktails mit Wodka",
+        "items": ["Cosmopolitan", "Bloody Mary", "Old Fashioned", "White Russian", "Espresso Martini"],
+        "wrong": "Old Fashioned",
+        "answer": "Old Fashioned, da ist Whiskey drin.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Cocktails"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt42"
+    },
+    {
+        "topic": "Tiere, die Eier legen",
+        "items": ["Krokodil", "Pinguin", "Schildkröte", "Fledermaus", "Frosch", "Huhn"],
+        "wrong": "Fledermaus",
+        "answer": "Fledermaus, die bringt ihre Jungen lebend zur Welt.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt43"
     }
 ]

@@ -45,8 +45,8 @@ test('schon mit der kleinsten Spielerzahl ist jeder Nachschub vollständig, alle
 
 test('Karten wiederholen sich nur, wenn es zu wenige verschiedene gibt', () => forManyRounds((round, game) => {
     const ids = round.map(card => card.id);
-    const isSingleCard = card => cards.filter(other => other.category === card.category).length === 1;
-    const repeated = round.filter((card, i) => ids.indexOf(card.id) !== i && !isSingleCard(card));
+    const hasFewCards = card => cards.filter(other => other.category === card.category).length <= 2;
+    const repeated = round.filter((card, i) => ids.indexOf(card.id) !== i && !hasFewCards(card));
     assert.deepEqual(repeated.map(card => card.id), [], game.id);
 }));
 
@@ -56,6 +56,20 @@ test('beim Nachziehen kommen zuerst neue Karten', () => {
     const playedIds = mergePlayedIds(first, []);
     const second = drawGameCards(cards, gameFor('imposter'), { ...settings, playedIds });
     assert.ok(second.every(card => !playedIds.includes(card.id)));
+});
+
+test('Böse Sechs wechselt immer zwischen Würfel und Münze, die erste Karte ist Zufall', () => {
+    const starts = new Set();
+    for (let i = 0; i < 50; i++) {
+        const played = [];
+        while (played.length < 60) {
+            const playedIds = mergePlayedIds([...played].reverse(), []);
+            played.push(...drawGameCards(cards, gameFor('boesesechs'), { playerCount: 3, playedIds }));
+        }
+        starts.add(Boolean(played[0].coin));
+        assert.ok(played.every((card, j) => j === 0 || Boolean(card.coin) !== Boolean(played[j - 1].coin)));
+    }
+    assert.equal(starts.size, 2);
 });
 
 test('gemischte Spiele wechseln sich ab', () => forManyRounds((round, game) => {

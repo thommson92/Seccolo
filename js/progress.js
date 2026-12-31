@@ -17,6 +17,8 @@ const OTHER_GROUP = {
 // Bombe und Kategorien nutzen dieselben Karten und zählen deshalb gemeinsam
 const SHARED = { category: 'categories', label: 'Kategorien und Bombe', skipped: 'bombe' };
 
+const MIN_CARDS = 3; // Mit weniger Karten gibt es keinen Fortschritt zu zeigen
+
 // Eine Karte mit wechselnden Einträgen, zum Beispiel „Falsche Antwort“, zählt so viel wie ihre Einträge
 function countGame(category, cards, playedIds, usedOptions) {
     const gameCards = cardsOf(category, cards);
@@ -33,15 +35,15 @@ const sum = parts => ({
 });
 
 // Ergibt { played, count, groups: [{ label, played, count, categories, games: [{ label, played, count }] }] }.
-// Die gemischten Spiele fehlen, weil ihre Karten schon bei den einzelnen zählen, und Spiele mit nur einer Karte,
-// zum Beispiel Mäxchen, weil es dort keinen Fortschritt gibt.
+// Die gemischten Spiele fehlen, weil ihre Karten schon bei den einzelnen zählen, und Spiele mit nur einer
+// oder zwei Karten, zum Beispiel Mäxchen, weil es dort keinen Fortschritt gibt.
 export function countProgress(cards, { playedIds, usedOptions }) {
     const groups = [...GAME_GROUPS, OTHER_GROUP].map(({ label, games }) => {
         const single = games.filter(({ categories }) => categories.length === 1 && categories[0] !== SHARED.skipped);
         const counted = single.map(game => ({
             label: game.categories[0] === SHARED.category ? SHARED.label : game.label,
             ...countGame(game.categories[0], cards, playedIds, usedOptions)
-        })).filter(game => game.count > 1);
+        })).filter(game => game.count >= MIN_CARDS);
         return { label, categories: single.map(game => game.categories[0]), games: counted, ...sum(counted) };
     });
     return { groups, ...sum(groups) };

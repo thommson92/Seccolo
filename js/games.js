@@ -1,7 +1,7 @@
 // Einzelne Spiele, die man auf der Startseite statt einer gemischten Runde auswählen kann, und ihr Rundenaufbau.
 // Greift nicht auf die Seite zu und ist deshalb testbar.
 
-import { cardsOf, drawCards, drawGames, fitsPlayers, PHONE_CATEGORIES, QUIZ_CATEGORIES } from './deck.js';
+import { cardsOf, drawCards, drawGames, fitsPlayers, mergePlayedIds, PHONE_CATEGORIES, QUIZ_CATEGORIES } from './deck.js';
 
 const BATCH_SIZE = 20; // So viele Karten werden auf einmal gezogen, danach folgen die nächsten
 
@@ -87,9 +87,12 @@ export function drawGameCards(allCards, game, { playerCount, tableMode = false, 
     const drawn = {};
     const order = drawGames(game.categories, cards, BATCH_SIZE);
     if (order[0] === lastCategory) order.push(order.shift());
+    let recentIds = playedIds; // Zählt die gezogenen mit, damit sich auch nur zwei Karten immer abwechseln
     return order.map(category => {
-        if (!drawn[category]?.length) drawn[category] = drawCards(cardsOf(category, cards), BATCH_SIZE, playedIds);
-        return drawn[category].shift();
+        if (!drawn[category]?.length) drawn[category] = drawCards(cardsOf(category, cards), BATCH_SIZE, recentIds);
+        const card = drawn[category].shift();
+        recentIds = mergePlayedIds([card], recentIds);
+        return card;
     });
 }
 
