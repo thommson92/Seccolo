@@ -574,6 +574,7 @@
         "answer": "2013",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Länder in der EU"],
         "category": "quizJahr",
         "id": "quizJahr67"
     }

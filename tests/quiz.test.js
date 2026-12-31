@@ -18,7 +18,7 @@ test('die Kategorien in js/deck.js und js/quiz.js stimmen überein', () => {
 
 test('bei Schätzfragen treten drei gegeneinander an, zu zweit beide mit eigener Regel', () => {
     for (const card of quizCards.filter(card => card.category === 'schaetzfrage')) {
-        assert.deepEqual([2, 3, 12].map(playerCount => drawnFor(card, playerCount).length), [2, 3, 3], card.id);
+        assert.deepEqual([2, 3, 12].map(playerCount => playersOnCard(card, playerCount)), [2, 3, 3], card.id);
         assert.ok(stepsOf(card).every(step => step.asOf === card.asOf), card.id);
     }
     const card = quizCards.find(card => card.category === 'schaetzfrage');

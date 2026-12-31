@@ -104,7 +104,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
 | `vote.json` | `vote` | Abstimmungen | 63 |
 
-Stand 31.12.2026: 2.043 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 2.042 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

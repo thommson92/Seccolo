@@ -83,7 +83,7 @@ Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. W
 
 Am Ende einer Trinkregel erscheinen dieselben Namen wie am Anfang (`rulePlayers` in `js/game.js`). Spielt niemand davon mehr mit, entfällt die Karte.
 
-Karten mit `seconds` bekommen unter dem Text einen Countdown, Karten mit `stopwatch` eine Stoppuhr (`addCardTimer()` in `js/timer.js`). Die letzten drei Sekunden ticken, am Ende ertönt eine Hupe (`playTimeUp()` in `js/sound.js`). Wer weiter- oder zurückblättert, setzt die Zeit mit `resetCardTimer()` zurück, damit sie nicht in die nächste Karte hinein hupt. Dieselbe Hupe beendet Tabu, Montagsmaler und die fünf Sekunden bei „Buchstaben zählen“.
+Karten mit `seconds` bekommen unter dem Text einen Countdown, Karten mit `stopwatch` eine Stoppuhr (`addCardTimer()` in `js/timer.js`). Die letzten drei Sekunden ticken, am Ende ertönt eine Hupe (`playTimeUp()` in `js/sound.js`). Wer weiter- oder zurückblättert, setzt die Zeit mit `resetCardTimer()` zurück, damit sie nicht in die nächste Karte hinein hupt. Das bricht auch eine Hupe ab, die schon läuft. Dieselbe Hupe beendet Tabu, Montagsmaler und die fünf Sekunden bei „Buchstaben zählen“.
 
 Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. `showMinigame()` in `js/game.js` lost die Spieler aus, blendet „Weiter“ aus und startet das passende Spiel. Es meldet sich über `onDone`, sobald es weitergehen darf.
 

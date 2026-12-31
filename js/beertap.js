@@ -165,6 +165,7 @@ function pour(container, player, onPoured) {
 
 // Reagiert schon auf das Loslassen des Fingers: Nach dem langen Drücken beim Zapfen kam auf dem iPhone
 // der erste Klick nicht an. Der Klick bleibt für die Tastatur, zählt aber nicht doppelt.
+// Zählt nur, was auf diesem Knopf beginnt: Läuft das Glas über, liegt der Finger noch vom Zapfen darauf.
 function addTapButton(container, label, onTap) {
     let isDone = false;
     const tap = () => {
@@ -173,7 +174,10 @@ function addTapButton(container, label, onTap) {
         onTap();
     };
     addButton(container, label, tap);
-    container.lastElementChild.firstElementChild.addEventListener('pointerup', tap);
+    const button = container.lastElementChild.firstElementChild;
+    let pressedBy = null;
+    button.addEventListener('pointerdown', event => { if (event.button === 0) pressedBy = event.pointerId; });
+    button.addEventListener('pointerup', event => { if (event.button === 0 && event.pointerId === pressedBy) tap(); });
 }
 
 function createPodium(beers) {

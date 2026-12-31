@@ -1,5 +1,6 @@
 // Spielt Seccolo im echten Browser: von der Startseite bis zum Ende einer Runde und jedes einzelne Spiel
 
+import { readFile } from 'node:fs/promises';
 import { expect } from '@playwright/test';
 import { GAME_GROUPS } from '../../js/games.js';
 import {
@@ -130,6 +131,22 @@ test('nach dem Zapfen genügt ein einziges Tippen mit dem Finger', async ({ open
     await expect(card(page).locator('.podium-place')).toHaveCount(2);
 });
 
+test('läuft das Glas über, überspringt das Loslassen den Knopf danach nicht', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 2), { game: 'bierzapfen' });
+    await card(page).getByRole('button').click();
+    await page.locator('.tap-button').hover();
+    await page.mouse.down();
+    await page.clock.runFor(6000);
+    const button = card(page).getByRole('button', { name: 'Weiter, jetzt zapft' });
+    await expect(button).toBeVisible();
+    await button.hover(); // Der gedrückte Finger liegt jetzt über dem neuen Knopf
+    await page.mouse.up();
+    await expect(button).toBeVisible();
+    await button.click();
+    await expect(page.locator('.tap-button')).toBeVisible();
+});
+
 test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 3), { game: 'montagsmaler' });
@@ -169,9 +186,10 @@ test('im Text einer Karte stehen nur Namen und Schlücke fett', async ({ openPho
 // Öffnet ein einzelnes Spiel, in dem nur diese eine Karte vorkommt, immer wieder
 async function openCard(page, names, game, id) {
     await page.route('**/activities/*.json', async route => {
-        const response = await route.fetch();
-        const cards = await response.json();
-        await route.fulfill({ response, json: cards.filter(other => other.id === id) });
+        // Von der Platte statt mit route.fetch(): Der Testserver hängt bei vielen Anfragen gleichzeitig
+        const file = new URL(`../..${new URL(route.request().url()).pathname}`, import.meta.url);
+        const cards = JSON.parse(await readFile(file, 'utf8'));
+        await route.fulfill({ json: cards.filter(other => other.id === id) });
     });
     await openGame(page, names, { game });
 }
@@ -205,6 +223,25 @@ test('Countdown auf einer Karte: starten, anhalten, ablaufen lassen, weiterblät
     await button.click();
     await page.clock.runFor(1000);
     await expect(time).toHaveText('29');
+});
+
+test('beim Weiterblättern verstummt die Hupe', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgaben1', 'activitySingle31');
+    await page.evaluate(() => {
+        window.closedAudios = 0;
+        const { close } = AudioContext.prototype;
+        AudioContext.prototype.close = function () {
+            window.closedAudios++;
+            return close.call(this);
+        };
+    });
+    await card(page).getByRole('button').click();
+    await page.clock.runFor(30000);
+    await expect(card(page).getByRole('timer')).toHaveText('Zeit ist um!');
+    expect(await page.evaluate(() => window.closedAudios)).toBe(0);
+    await nextButton(page).click();
+    expect(await page.evaluate(() => window.closedAudios)).toBe(1);
 });
 
 test('die Stoppuhr zählt hoch und bleibt beim Anhalten stehen', async ({ openPhone }) => {
