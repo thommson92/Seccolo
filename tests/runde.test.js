@@ -89,8 +89,9 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 
 // Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein.
 // Zu zweit braucht ein Quizspiel dafür bis zu 50 Karten, ein Handyspiel bis zu 30
-const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'quizJahr', 'quizSortieren', 'quizStimmts',
-    'schaetzfrage', 'single', 'singlePlayerActivity', 'tableActivity', 'tripplePlayerActivity', 'vote'];
+const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'handySkala', 'handyVerboten',
+    'quizBuchstaben', 'quizJahr', 'quizSortieren', 'quizStimmts', 'schaetzfrage',
+    'single', 'singlePlayerActivity', 'tableActivity', 'tripplePlayerActivity', 'vote'];
 
 test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
     for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {

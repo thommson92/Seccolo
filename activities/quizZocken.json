@@ -68,6 +68,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Afrika"],
         "category": "quizZocken",
         "id": "quizZocken5"
     },
@@ -550,5 +551,93 @@
         "themes": ["Karneval"],
         "category": "quizZocken",
         "id": "quizZocken38"
+    },
+    {
+        "topic": "Kaffee",
+        "questions": [
+            { "question": "Wie heißt der kleine, starke Kaffee aus Italien?", "answer": "Espresso" },
+            { "question": "Wie heißt ein Espresso, der mit viel heißem Wasser verlängert wird?", "answer": "Americano" },
+            { "question": "Welches Land baut am meisten Kaffee an?", "answer": "Brasilien" },
+            { "question": "In welcher US-Stadt wurde Starbucks gegründet?", "answer": "Seattle" },
+            { "question": "Aus welchem afrikanischen Land stammt der Arabica-Kaffee ursprünglich?", "answer": "Äthiopien" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Kaffee"],
+        "category": "quizZocken",
+        "id": "quizZocken39"
+    },
+    {
+        "topic": "Österreich",
+        "questions": [
+            { "question": "Welche Schokoladentorte aus Wien ist weltberühmt?", "answer": "Sachertorte" },
+            { "question": "Was ist in Österreich ein Sackerl?", "answer": "Eine Tüte" },
+            { "question": "In welcher Stadt wurde Mozart geboren?", "answer": "Salzburg" },
+            { "question": "Wie viele Bundesländer hat Österreich?", "answer": "9" },
+            { "question": "Welches Bundesland hat die kleinste Fläche?", "answer": "Wien" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Österreich", "Mozart und Beethoven"],
+        "category": "quizZocken",
+        "id": "quizZocken40"
+    },
+    {
+        "topic": "Formel 1",
+        "questions": [
+            { "question": "Welches Muster hat die Flagge, mit der das Rennen endet?", "answer": "Schwarz-weiß kariert" },
+            { "question": "Welcher Deutsche wurde siebenmal Weltmeister?", "answer": "Michael Schumacher" },
+            { "question": "Welcher Deutsche wurde von 2010 bis 2013 viermal in Folge Weltmeister?", "answer": "Sebastian Vettel" },
+            { "question": "Welcher Deutsche wurde 2016 Weltmeister und hörte danach auf?", "answer": "Nico Rosberg" },
+            { "question": "In welchem Land liegt die Rennstrecke Spa-Francorchamps?", "answer": "Belgien" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Formel 1"],
+        "category": "quizZocken",
+        "id": "quizZocken41"
+    },
+    {
+        "topic": "Tanzen",
+        "questions": [
+            { "question": "Aus welchem Land kommt die Samba?", "answer": "Brasilien" },
+            { "question": "Welcher Paartanz kommt aus Buenos Aires?", "answer": "Tango" },
+            { "question": "In welchem Takt tanzt man Walzer?", "answer": "Dreivierteltakt" },
+            { "question": "Zu welchem Land gehört der Sirtaki?", "answer": "Griechenland" },
+            { "question": "Was stellt der Paso Doble dar?", "answer": "Einen Stierkampf" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken42"
+    },
+    {
+        "topic": "Musicals",
+        "questions": [
+            { "question": "Wie heißt das berühmte Musical über Katzen?", "answer": "Cats" },
+            { "question": "Welches Musical besteht aus Liedern von ABBA?", "answer": "Mamma Mia!" },
+            { "question": "In welcher deutschen Stadt läuft seit 2001 „Der König der Löwen“?", "answer": "Hamburg" },
+            { "question": "In welcher deutschen Stadt läuft „Starlight Express“?", "answer": "Bochum" },
+            { "question": "Wer komponierte „Cats“ und „Das Phantom der Oper“?", "answer": "Andrew Lloyd Webber" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken43"
+    },
+    {
+        "topic": "Weihnachten",
+        "questions": [
+            { "question": "An welchem Datum ist Nikolaustag?", "answer": "6. Dezember" },
+            { "question": "Wie heißt das Rentier mit der roten Nase?", "answer": "Rudolph" },
+            { "question": "Wie heißen die Heiligen Drei Könige?", "answer": "Caspar, Melchior und Balthasar" },
+            { "question": "Welche drei Geschenke brachten sie mit?", "answer": "Gold, Weihrauch und Myrrhe" },
+            { "question": "In welcher Stadt findet der Striezelmarkt statt?", "answer": "Dresden" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Weihnachten"],
+        "category": "quizZocken",
+        "id": "quizZocken44"
     }
 ]

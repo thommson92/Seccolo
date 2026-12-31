@@ -377,6 +377,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Elternabend"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple50"
     },

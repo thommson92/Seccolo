@@ -53,6 +53,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Regenschirm"],
         "category": "handyMalen",
         "id": "handyMalen7"
     },
@@ -343,6 +344,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Weihnachten"],
         "category": "handyMalen",
         "id": "handyMalen43"
     },

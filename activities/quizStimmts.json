@@ -245,6 +245,7 @@
         "answer": "Falsch. Er wird nach ein paar Tagen ausgeschieden.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Kaugummi"],
         "category": "quizStimmts",
         "id": "quizStimmts30"
     },
@@ -310,7 +311,7 @@
         "answer": "Falsch. Man wird nur wacher, der Pegel bleibt.",
         "playersNeeded": 0,
         "multiStep": false,
-        "themes": ["Kater und Nüchternwerden"],
+        "themes": ["Kaffee", "Kater und Nüchternwerden"],
         "category": "quizStimmts",
         "id": "quizStimmts38"
     },

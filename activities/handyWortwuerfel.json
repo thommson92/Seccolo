@@ -130,6 +130,7 @@
         "word": "beichtet einen Strafzettel",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Strafzettel"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel18"
     },
@@ -152,6 +153,7 @@
         "word": "erzählt vom letzten Zahnarztbesuch",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Zahnarzt"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel21"
     }

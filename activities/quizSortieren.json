@@ -335,6 +335,7 @@
         "items": ["Cola", "Energydrink", "Filterkaffee", "Espresso"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kaffee"],
         "category": "quizSortieren",
         "id": "quizSortieren41"
     },
@@ -369,6 +370,7 @@
         "items": ["Österreich", "Deutschland", "Schweiz", "USA"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Österreich"],
         "category": "quizSortieren",
         "id": "quizSortieren45"
     },
@@ -439,6 +441,7 @@
         "items": ["Deutschland", "Spanien", "Österreich", "Kroatien"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Länder in der EU"],
         "category": "quizSortieren",
         "id": "quizSortieren53"
     },
@@ -498,6 +501,7 @@
         "items": ["Wien", "Graz", "Linz", "Salzburg"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Österreich"],
         "category": "quizSortieren",
         "id": "quizSortieren60"
     },

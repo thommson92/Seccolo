@@ -5,6 +5,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 4,
         "multiStep": false,
+        "themes": ["Kater und Nüchternwerden"],
         "category": "handyVerboten",
         "id": "handyVerboten1"
     },
@@ -270,5 +271,175 @@
         "multiStep": false,
         "category": "handyVerboten",
         "id": "handyVerboten30"
+    },
+    {
+        "word": "Wegbier",
+        "items": ["Flasche", "laufen", "unterwegs", "Party"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten31"
+    },
+    {
+        "word": "Katerfrühstück",
+        "items": ["Alkohol", "Morgen", "Essen", "Kopfschmerzen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Kater und Nüchternwerden"],
+        "category": "handyVerboten",
+        "id": "handyVerboten32"
+    },
+    {
+        "word": "Flaschendrehen",
+        "items": ["Kuss", "Kreis", "Wahrheit", "Pflicht"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten33"
+    },
+    {
+        "word": "Blind Date",
+        "items": ["Treffen", "unbekannt", "Liebe", "verabreden"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Dates"],
+        "category": "handyVerboten",
+        "id": "handyVerboten34"
+    },
+    {
+        "word": "Rolltreppe",
+        "items": ["Stufen", "Kaufhaus", "stehen", "hochfahren"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten35"
+    },
+    {
+        "word": "Schlafanzug",
+        "items": ["Bett", "Nacht", "Kleidung", "müde"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten36"
+    },
+    {
+        "word": "Homeoffice",
+        "items": ["Arbeit", "zu Hause", "Computer", "Büro"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten37"
+    },
+    {
+        "word": "Elternabend",
+        "items": ["Schule", "Lehrer", "Kinder", "Klasse"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Elternabend"],
+        "category": "handyVerboten",
+        "id": "handyVerboten38"
+    },
+    {
+        "word": "Strafzettel",
+        "items": ["Auto", "parken", "Polizei", "bezahlen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Strafzettel"],
+        "category": "handyVerboten",
+        "id": "handyVerboten39"
+    },
+    {
+        "word": "Hüpfburg",
+        "items": ["springen", "Kinder", "Luft", "Geburtstag"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten40"
+    },
+    {
+        "word": "Flitterwochen",
+        "items": ["Hochzeit", "Reise", "Paar", "verheiratet"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Hochzeit"],
+        "category": "handyVerboten",
+        "id": "handyVerboten41"
+    },
+    {
+        "word": "Fernbeziehung",
+        "items": ["Paar", "Entfernung", "Liebe", "Zug"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten42"
+    },
+    {
+        "word": "Kaugummi",
+        "items": ["kauen", "Blase", "Minze", "Mund"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Kaugummi"],
+        "category": "handyVerboten",
+        "id": "handyVerboten43"
+    },
+    {
+        "word": "Schluckauf",
+        "items": ["hicksen", "Luft anhalten", "erschrecken", "trinken"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten44"
+    },
+    {
+        "word": "Adventskalender",
+        "items": ["Türchen", "Schokolade", "Dezember", "Weihnachten"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Weihnachten"],
+        "category": "handyVerboten",
+        "id": "handyVerboten45"
+    },
+    {
+        "word": "Bungee-Jumping",
+        "items": ["Seil", "springen", "Brücke", "Angst"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "themes": ["Bungee und Fallschirm"],
+        "category": "handyVerboten",
+        "id": "handyVerboten46"
+    },
+    {
+        "word": "Ohrwurm",
+        "items": ["Lied", "Kopf", "Musik", "singen"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten47"
+    },
+    {
+        "word": "Zebrastreifen",
+        "items": ["Straße", "Fußgänger", "schwarz", "weiß"],
+        "playersNeeded": 2,
+        "morePlayersFrom": 4,
+        "multiStep": false,
+        "category": "handyVerboten",
+        "id": "handyVerboten48"
     }
 ]
