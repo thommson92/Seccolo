@@ -4,6 +4,7 @@
 
 import { startBier } from './beertap.js';
 import { startWuerfelblock } from './blocks.js';
+import { startTicTacToe, startVierGewinnt } from './boardgames.js';
 import { startKrokodil } from './crocodile.js';
 import { QUIZ_CATEGORIES } from './deck.js';
 import { startBoeseSechs, startMaexchen } from './dice.js';
@@ -130,7 +131,9 @@ const MINIGAMES = {
     handyMaexchen: startMaexchen,
     handyMalen: startDrawing,
     handySkala: startScale,
+    handyTicTacToe: startTicTacToe,
     handyVerboten: startTaboo,
+    handyVierGewinnt: startVierGewinnt,
     handyWerBinIch: startWhoAmI,
     handyWortwuerfel: startWortwuerfel,
     handyWuerfelblock: startWuerfelblock,

@@ -144,7 +144,7 @@ test('Handyspiele wiederholen sich nicht in der nächsten Runde, Quizspiele so s
                 assert.ok(repeated(PHONE_CATEGORIES).length <= (settings.playerCount === 2 ? 3 : 1), `${info}: ${repeated(PHONE_CATEGORIES)}`);
                 if (settings.playerCount > 2) assert.ok(repeated(QUIZ_CATEGORIES).length <= 3, `${info}: ${repeated(QUIZ_CATEGORIES)}`);
                 last = categories(round);
-                if (roundNumber <= 3) last.forEach(category => evening.add(category));
+                if (roundNumber <= 4) last.forEach(category => evening.add(category));
             }
             if (settings.playerCount > 2) assert.ok(PHONE_CATEGORIES.every(category => evening.has(category)), [...evening].join());
         }

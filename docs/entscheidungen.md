@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Vier gewinnt und Tic Tac Toe für je zwei Personen, einzeln wählbar und in der gemischten Runde. Gespielt wird unter Sitznachbarn, ein Tippen wählt nur aus. Wer verliert, trinkt 3 Schlücke, bei Unentschieden trinken beide 2. Pro Runde kommt höchstens eins von beiden vor | Wunsch von Thomson. Schlücke und Begrenzung sind Vorschlag von Claude, der Rest folgt den Vorgaben zum Krokodil |
 | 31.12.2026 | Böse Sechs wechselt zwischen Würfel und Münze, beim ersten Mal entscheidet der Zufall. Niemand wählt mehr selbst | Entscheidung von Thomson. Mit dem Würfel gewinnt man öfter, deshalb würden vermutlich alle immer ihn nehmen |
 | 31.12.2026 | Bei Schätzfragen treten drei Personen gegeneinander an, zu zweit beide. Keine Kommazahlen mehr, die Einheit steht in der Frage. Die Frage nach dem Alkohol in Wodka entfällt | Entscheidung von Thomson. Drei Zahlen kann sich der Tisch merken, bei allen Zahlen verlor man den Überblick. Verworfen: Handy herumgeben und Zahlen eintippen |
 | 31.12.2026 | Auf Karten gibt es zwei feste Schriftgrößen. Im Text sind nur Namen und Schlücke fett. Verworfen: Schrift, die mit dem freien Platz wächst, und Namen in Grün | Entscheidung von Thomson. Vorher standen bis zu vier Größen auf einer Karte, und beim Vorlesen soll sich niemand an eine neue Größe gewöhnen müssen |

@@ -1050,6 +1050,111 @@ summary.progress-row::after {
     }
 }
 
+/* Vier gewinnt und Tic Tac Toe: Jede Spalte oder jedes Feld ist ein Knopf */
+.board-players {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+.board-player {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+    padding: 0.3rem 0.75rem;
+    border: 2px solid transparent;
+    border-radius: 0.9rem;
+    opacity: 0.55;
+}
+.board-player-active {
+    border-color: var(--seccolo-green-dark);
+    background-color: #fff;
+    opacity: 1;
+}
+.board-player .stone {
+    flex: none;
+    width: 1.4rem;
+}
+.board {
+    display: grid;
+    margin: 0.75rem auto 0;
+}
+.board-choice {
+    padding: 0;
+    border: 0;
+    background: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+.board-choice:focus-visible {
+    outline: 3px solid #343a40;
+}
+.board-cell {
+    aspect-ratio: 1;
+}
+.stone {
+    aspect-ratio: 1;
+}
+.stone svg {
+    display: block;
+}
+.disc {
+    border-radius: 50%;
+}
+.disc-0 {
+    background-color: #f2c14e;
+    box-shadow: inset 0 0 0 0.2rem #d9a52f;
+}
+.disc-1 {
+    background-color: #b5544d;
+    box-shadow: inset 0 0 0 0.2rem #8f3d37;
+}
+.stone-preview {
+    opacity: 0.5;
+}
+.board-won .board-cell:not(.board-cell-won) .stone {
+    opacity: 0.35;
+}
+.board-four {
+    grid-template-columns: repeat(7, 1fr);
+    width: min(100%, 52vh);
+    padding: 0.3rem;
+    border-radius: 1rem;
+    background-color: #557a55;
+}
+.board-four .board-choice {
+    overflow: hidden; /* Der Stein fällt von oben ins Brett */
+    padding: 0.15rem;
+    border-radius: 0.6rem;
+}
+.board-four .board-choice[aria-pressed='true'] {
+    background-color: #7dab7d;
+}
+.board-four .board-cell {
+    margin: 0.2rem 0;
+    border-radius: 50%;
+    background-color: #e9ecef;
+}
+.board-four .board-cell-won {
+    outline: 0.2rem solid #fff;
+}
+.board-three {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    width: min(100%, 40vh);
+}
+.board-three .board-choice {
+    border-radius: 0.9rem;
+    background-color: #dbe7db;
+}
+.board-three .board-choice[aria-pressed='true'] {
+    outline: 3px solid var(--seccolo-green-dark);
+}
+.board-three .board-choice:has(.board-cell-won) {
+    background-color: #f2dfa8;
+}
+
 .choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(4.2rem, 1fr));

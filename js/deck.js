@@ -22,12 +22,17 @@ export const QUIZ_CATEGORIES = [
 ];
 export const PHONE_CATEGORIES = [
     'bombe', 'imposter', 'handyBier', 'handyBoeseSechs', 'handyEntenrennen', 'handyGluecksrad', 'handyHuetchen', 'handyKrokodil',
-    'handyMaexchen', 'handyMalen', 'handySkala', 'handyVerboten', 'handyWerBinIch', 'handyWortwuerfel', 'handyWuerfelblock'
+    'handyMaexchen', 'handyMalen', 'handySkala', 'handyTicTacToe', 'handyVerboten', 'handyVierGewinnt', 'handyWerBinIch',
+    'handyWortwuerfel', 'handyWuerfelblock'
 ];
 
 // Von jedem Paar kommt pro Runde höchstens eins vor. Bei Promillionär und Zocken geht es beide Male um Fragen,
-// die mit der Zahl der Schlücke schwerer werden, bei Glücksrad und Würfelblock beide Male nur um Glück.
-const RIVALS = [['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken'], ['handyGluecksrad', 'handyWuerfelblock']];
+// die mit der Zahl der Schlücke schwerer werden, bei Glücksrad und Würfelblock beide Male nur um Glück,
+// bei Vier gewinnt und Tic Tac Toe beide Male um eine Reihe auf dem Brett.
+const RIVALS = [
+    ['bombe', 'imposter'], ['quizPromillionaer', 'quizZocken'], ['handyGluecksrad', 'handyWuerfelblock'],
+    ['handyTicTacToe', 'handyVierGewinnt']
+];
 // Kommt auch beim Anpassen an eine neue Spielerzahl kein zweites Mal in eine Runde
 const ONCE_PER_ROUND = ['bombe', 'imposter', 'quizPromillionaer'];
 const areRivals = (a, b) => a !== b && RIVALS.some(pair => pair.includes(a) && pair.includes(b));
