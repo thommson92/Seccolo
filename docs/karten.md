@@ -71,12 +71,19 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
+| `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken mit Würfel oder Münze, eine Karte genügt | 1 |
+| `handyEntenrennen.json` | `handyEntenrennen` | Entenrennen, eine Karte genügt | 1 |
+| `handyGluecksrad.json` | `handyGluecksrad` | Glücksrad, eine Karte genügt | 1 |
+| `handyHuetchen.json` | `handyHuetchen` | Hütchenspiel, eine Karte genügt | 1 |
+| `handyKrokodil.json` | `handyKrokodil` | Krokodil, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
 | `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 29 |
 | `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 30 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
+| `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 21 |
+| `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
 | `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
@@ -94,7 +101,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 31.12.2026: 1.822 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.849 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -108,6 +115,7 @@ Stand 31.12.2026: 1.822 Einträge. 21 Karten haben `needsSpace`.
   | `handySkala` | `low` für die 1, `high` für die 10, dazu `example` und `exampleNumber`. Optional `topic` als Überschrift |
   | `handyWerBinIch` | `word` ist der Name, `topic` der Bereich, `status` ist „lebt“, „lebt nicht mehr“ oder „erfunden“. Alle Angaben zuletzt am 26.12.2026 geprüft, **bei einem Todesfall `status` ändern** |
   | `handyMalen` | `word`, mit wenigen Strichen zu malen |
+  | `handyWortwuerfel` | `word` ist, was die Person tut, zum Beispiel „ruft ein Taxi“. Muss zu jedem Eintrag in `WAYS` in `js/wordroll.js` passen und am Tisch gehen |
   | `geheimauftrag` | `mission` |
   | `falscheAntwort` | `items` mit allen Fragen, `itemsShown` mit der Anzahl pro Karte |
 

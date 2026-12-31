@@ -6,7 +6,7 @@ Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards4`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards5`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
@@ -27,7 +27,7 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 | Kategorie | Karten pro Runde |
 | --- | --- |
 | Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizPromillionaer` und `quizZocken` (`RIVALS`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor, aber nie `quizPromillionaer` |
-| Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
+| Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt, ebenso höchstens eins von `handyGluecksrad` und `handyWuerfelblock` (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
 | `sprichwort`, `categories`, `aufdieEins` | je 1 |
 | `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
@@ -87,6 +87,13 @@ Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. 
 - **Tabu, Geheime Zahl, Wer bin ich?** (`js/phonegames.js`): Eine Person sieht etwas, das andere nicht sehen. Bei „Geheime Zahl“ (Kategorie `handySkala`) wird die Zahl jedes Mal neu ausgelost. Liegt der Tipp mehr als 1 daneben, trinken alle, auch die Person mit der Zahl.
 - **Montagsmaler** (`js/drawing.js`): Zeichenfläche über den ganzen Bildschirm, 45 Sekunden. Bilder werden nicht gespeichert und verlassen das Handy nicht.
 - **Mäxchen, Böse Sechs** (`js/dice.js`): Bei Mäxchen gibt es pro Person nur einen Wurf, die App vergleicht Wurf und Ansage. Nach einem Neuladen beginnt eine neue Runde, ein zweiter Wurf ist also auch so nicht möglich. Bei Böse Sechs wählt die ausgeloste Person auf der Startkarte Würfel (`playDie()`) oder Münze (`playCoin()`). Mit der Münze tippt sie vor jedem Wurf auf Kopf oder Zahl und sammelt 2, 4 und höchstens 8 Schlücke. Ein falscher Tipp kostet das Gesammelte, beim ersten Wurf 2 Schlücke.
+- **Glücksrad** (`js/wheel.js`): Acht Felder (`FIELDS`), alle gleich wahrscheinlich. Bei „Doppelt!“ folgt ein zweites Rad, auf dem dort „Niete“ steht. Links und rechts ergibt sich aus der Sitzreihenfolge.
+- **Würfelblock** (`js/blocks.js`): Drei Blöcke wechseln schnell ihre Anzeige, ein Tippen hält den nächsten an. Das Ergebnis lost der Zufall beim Tippen aus, nicht die Anzeige, damit sich das Anhalten nicht üben lässt. Wie oft 0 bis 6 Schlücke vorkommen, steht in `SIP_WEIGHTS`, im Schnitt sind es 2,5.
+- **Hütchenspiel** (`js/shellgame.js`): Drei Runden, jede mit mehr und schnelleren Tauschen (`ROUNDS`). In der dritten entscheidet der Zufall zwischen zwei Stufen. Ein Treffer verteilt so viele Schlücke, wie die Runde zählt, der erste Fehler kostet 3 und beendet das Spiel. Ziel ist, dass es nüchtern 80 bis 90 % schaffen und betrunken etwa 50 %. Die Werte sind geschätzt und noch nicht mit Personen gemessen.
+- **Entenrennen** (`js/duckrace.js`): Alle setzen reihum 1 bis 3 Schlücke auf eine von vier Enten. `createRace()` rechnet das Rennen ohne Anzeige, alle Enten haben dieselben Chancen. Was unterwegs passiert, steht mit Dauer, Tempo und Bewegung in `INCIDENTS`. Ein Rennen dauert im Schnitt knapp 30 Sekunden, jeder Satz bleibt mindestens `READING_TIME` stehen.
+- **Bier zapfen** (`js/beertap.js`): Zwei Personen, ab drei Spielern drei. Jede hat einen Versuch, nach dem Loslassen verschwindet der Knopf. Es zählt der Abstand zu `LINE_LEVEL`, Überlaufen ist immer am schlechtesten.
+- **Krokodil** (`js/crocodile.js`): Die ausgeloste Person und bis zu zwei, die in der Sitzreihenfolge folgen (`seatNeighbours()`), damit das Handy nicht weit wandert. Nur die unteren Zähne sind Knöpfe, die oberen erscheinen erst beim Zuschnappen. Ein Tippen wählt den Zahn nur aus, gedrückt wird er mit dem Knopf darunter.
+- **Wortwürfel** (`js/wordroll.js`): Die ausgeloste Person, eine Aufgabe aus der Karte und eine zufällige Art aus `WAYS`.
 - **Geheimauftrag** (`js/phonegames.js`): Die Runde soll den Auftrag erraten. Wer richtig liegt, entlarvt die Person, wer falsch liegt, trinkt selbst. Das läuft am Tisch, die App erfährt davon nichts. Beim Auflösen nennt die App dieselbe Person. Spielt sie nicht mehr mit, entfällt die Auflösung.
 - **Falsche Antwort** (`js/phonegames.js`): Eine einzige Karte, die jedes Mal fünf andere Fragen zeigt (`items`, `itemsShown`).
 
