@@ -31,8 +31,9 @@ export function splitEmphasis(text, names) {
 }
 
 // Beginnt eine Karte mit dem Namen des Spiels, zum Beispiel „Abstimmung!“, wird er zum Titel.
+// Kategorien dürfen auch lang sein und Punkte enthalten: „Kategorie: Berge über 3.000 m!“
 // text ist die Vorlage: Steht vor dem Ausrufezeichen ein Platzhalter für einen Spieler, ist es eine Anrede.
 export function splitTitle(text) {
-    const [, title, task] = text.match(/^([^.!?…]{3,60}!)\s+(.+)$/s) || [];
+    const [, title, task] = text.match(/^(Kategorie: [^!]+!|[^.!?…]{3,60}!)\s+(.+)$/s) || [];
     return title && !/\bX\b/.test(title) ? { title, task } : { title: null, task: text };
 }

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { splitEmphasis, splitTitle } from '../js/emphasis.js';
+import { loadAllCards } from './helpers.js';
 
 const bold = (text, names = ['Anna', 'Ben']) => splitEmphasis(text, names).filter(part => part.bold).map(part => part.text);
 
@@ -29,4 +30,10 @@ test('der Name des Spiels wird zum Titel, eine Anrede nicht', () => {
     assert.deepEqual(splitTitle('Abstimmung! Wer lügt? Alle zeigen.'), { title: 'Abstimmung!', task: 'Wer lügt? Alle zeigen.' });
     assert.deepEqual(splitTitle('X gib X 5! Sonst trinkt ihr.'), { title: null, task: 'X gib X 5! Sonst trinkt ihr.' });
     assert.deepEqual(splitTitle('Alle trinken 2 Schlücke!'), { title: null, task: 'Alle trinken 2 Schlücke!' });
+});
+
+test('jede Kategorie-Karte hat ihre Kategorie als Titel', async () => {
+    for (const card of (await loadAllCards()).filter(({ category }) => category === 'categories')) {
+        assert.match(splitTitle(card.text[0]).title ?? '', /^Kategorie: .+!$/, card.id);
+    }
 });
