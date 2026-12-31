@@ -52,6 +52,14 @@ export function createRace() {
     let waiting = 2;
     let upcoming = [];
 
+    // Wäre eine Ente im Ziel, bevor der Satz gelesen ist? Dann bleibt der Endspurt ohne Zwischenfall
+    function endsTooSoon(chosen, { speed, seconds }) {
+        return ducks.some(duck => {
+            const way = duck === chosen ? speed * seconds + duck.speed * (READING_TIME - seconds) : duck.speed * READING_TIME;
+            return duck.progress + way >= 0.99; // Etwas Luft, weil step() in Sprüngen rechnet
+        });
+    }
+
     function startIncident() {
         const free = ducks.filter(duck => !duck.incident);
         waiting = READING_TIME + Math.random();
@@ -59,6 +67,7 @@ export function createRace() {
         // Derselbe Zwischenfall kommt erst wieder, wenn alle anderen dran waren
         if (upcoming.length === 0) upcoming = shuffle(INCIDENTS);
         const duck = free[Math.floor(Math.random() * free.length)];
+        if (endsTooSoon(duck, upcoming.at(-1))) return null;
         duck.incident = upcoming.pop();
         duck.rest = duck.incident.seconds;
         return { duck: ducks.indexOf(duck), incident: duck.incident };

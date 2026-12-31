@@ -49,6 +49,32 @@ for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
     });
 }
 
+for (const { tips, stop, result } of [
+    { tips: ['Kopf', 'Kopf', 'Kopf'], result: 'verteilt 8 Schlücke' },
+    { tips: ['Kopf', 'Kopf'], stop: true, result: 'verteilt 4 Schlücke' },
+    { tips: ['Zahl'], result: 'trinkt 2 Schlücke' }
+]) {
+    test(`Münzwurf bei Böse Sechs: ${tips.join(', ')} ${result}`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await openGame(page, NAMES.slice(0, 3), { game: 'boesesechs' });
+        await page.evaluate(() => { Math.random = () => 0; }); // Die Münze zeigt jetzt immer Kopf
+        const tap = name => card(page).getByRole('button', { name, exact: true }).click();
+        await tap('Münze');
+        for (const [i, tip] of tips.entries()) {
+            if (i > 0) await tap('Weiterzocken');
+            await tap(tip);
+            await expect(card(page)).toContainText(`Dein Tipp: ${tip}`);
+            await expect(nextButton(page)).toBeHidden();
+            await page.clock.runFor(3000);
+        }
+        if (stop) await tap('Aufhören');
+        await expect(card(page)).toContainText(result);
+        await expect(card(page).getByRole('button')).toHaveCount(0);
+        await expect(nextButton(page)).toBeVisible();
+        await expect(nextButton(page)).toHaveText('Weiter');
+    });
+}
+
 test('beim Krokodil wählt ein Tippen den Zahn nur aus, erst der große Knopf drückt ihn', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES, { game: 'krokodil' });
