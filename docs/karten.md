@@ -62,13 +62,13 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 121 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 44 |
-| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 80 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 119 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 106 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 50 |
+| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 103 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
-| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 111 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
@@ -87,7 +87,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
-| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 154 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
 | `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 75 |
@@ -99,10 +99,10 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für alle, zum Teil aus Quizify | 101 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
-| `vote.json` | `vote` | Abstimmungen | 64 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
+| `vote.json` | `vote` | Abstimmungen | 63 |
 
-Stand 31.12.2026: 1.849 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.863 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

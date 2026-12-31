@@ -131,6 +131,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Haustier"],
         "category": "allDrink",
         "id": "allDrink14"
     },

@@ -362,6 +362,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "themes": ["Einigt euch"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple49"
     },
@@ -413,5 +414,79 @@
         "themes": ["Pizza, Döner, Burger"],
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple54"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, was X auf eine einsame Insel mitnehmen würde. Danach löst die Person auf. Wer richtig liegt, verteilt 3 Schlücke, wer falsch liegt, trinkt 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple55"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, ob X eher im Meer oder im Pool schwimmt. Danach löst die Person auf. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple56"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, was X um 3 Uhr nachts nach dem Feiern isst. Danach löst die Person auf. Wer richtig liegt, verteilt 2 Schlücke, wer falsch liegt, trinkt 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple57"
+    },
+    {
+        "text": [
+            "X, denke an eine Schwäche, die entweder auf X oder auf X besser passt, und nenne sie. Beide zeigen auf 3 auf die Person, die du meinst. Wer richtig liegt, verteilt 2 Schlücke, wer falsch liegt, trinkt 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple58"
+    },
+    {
+        "text": [
+            "Tierarzt! X bringt X als krankes Haustier zu X. Das Haustier darf nur Tiergeräusche machen. Wer dabei lacht, trinkt 2 Schlücke, egal wer."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "themes": ["Haustier"],
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple59"
+    },
+    {
+        "text": [
+            "Testament! X liest vor, was X und X von der reichen Tante erben, je drei Dinge. Wer dabei lacht, trinkt 2 Schlücke, egal wer."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple60"
+    },
+    {
+        "text": [
+            "X, X und X, sagt auf 3 gleichzeitig „Kino“, „Kneipe“ oder „Couch“. Zwei gleiche verteilen je 1 Schluck, wer allein ist, trinkt 2. Sind alle gleich, verteilt jeder von euch 3."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple61"
+    },
+    {
+        "text": [
+            "X, X und X, einer von euch darf 4 Schlücke verteilen. Ihr habt 20 Sekunden, euch zu einigen, wer. Schafft ihr es nicht, trinkt jeder von euch 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "themes": ["Einigt euch"],
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple62"
     }
 ]
