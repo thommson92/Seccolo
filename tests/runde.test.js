@@ -62,7 +62,7 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 });
 
 // Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein
-const ENOUGH_FOR_50_ROUNDS = ['doublePlayerActivity', 'schaetzfrage', 'single', 'tableActivity', 'vote'];
+const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'schaetzfrage', 'single', 'tableActivity', 'vote'];
 
 test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
     for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {

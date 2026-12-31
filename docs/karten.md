@@ -61,7 +61,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 38 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 120 |
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 33 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
@@ -98,7 +98,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 31.12.2026: 1.721 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.803 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
