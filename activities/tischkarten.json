@@ -731,7 +731,7 @@
     },
     {
         "text": [
-            "X, erfinde zu einem Gegenstand auf dem Tisch eine dramatische Lebensgeschichte. Nach 20 Sekunden entscheiden die anderen, ob sie gerührt sind. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, erfinde zu einem Gegenstand auf dem Tisch eine dramatische Lebensgeschichte. Nach 20 Sekunden entscheiden die anderen, ob sie gerührt sind. Wenn ja, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "minPlayers": 2,
@@ -761,7 +761,7 @@
     },
     {
         "text": [
-            "X, du bist Fremdenführer. Stelle diesen Tisch 20 Sekunden lang als weltberühmte Sehenswürdigkeit vor. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, du bist Fremdenführer. Stelle diesen Tisch 20 Sekunden lang als weltberühmte Sehenswürdigkeit vor. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "minPlayers": 2,
@@ -801,7 +801,7 @@
     },
     {
         "text": [
-            "X, erkläre einem erfundenen Kind 20 Sekunden lang, was ein Kater nach dem Trinken ist. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, erkläre einem erfundenen Kind 20 Sekunden lang, was ein Kater nach dem Trinken ist. Die anderen entscheiden, ob es überzeugend war. Wenn ja, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "minPlayers": 2,
