@@ -3,7 +3,7 @@
 
 import { shuffle } from './deck.js';
 import { countSips } from './quiz.js';
-import { addButton, addChoices, addList, addParagraph, showText } from './view.js';
+import { addButton, addChoices, addList, addParagraph, setText, showText } from './view.js';
 
 export const LAST_STAGE = 5;
 const FIRST_STAGE_TO_STOP = 3; // Vorher liegt so wenig im Topf, dass Aufhören fast nichts kosten würde
@@ -40,7 +40,7 @@ function addOutcomes(container, outcomes) {
         const term = document.createElement('dt');
         term.textContent = when;
         const description = document.createElement('dd');
-        description.textContent = result;
+        setText(description, result);
         list.append(term, description);
     }
     container.appendChild(list);
@@ -106,6 +106,6 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
         'Falsch: Du trinkst so viele Schlücke, wie die Stufe hoch ist, und das Spiel ist vorbei.',
         `Ab Stufe ${FIRST_STAGE_TO_STOP} siehst du zuerst das Thema und darfst aufhören. Dann verteilt die Person ihre Schlücke, der der Topf gerade gehört.`,
         `Wer Stufe ${LAST_STAGE} schafft, verteilt sofort ${countSips(LAST_STAGE)}.`
-    ], false, '');
+    ]);
     addButton(container, 'Erste Frage zeigen', () => showQuestion(1));
 }

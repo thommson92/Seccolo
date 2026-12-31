@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Auf Karten gibt es zwei feste Schriftgrößen. Im Text sind nur Namen und Schlücke fett. Verworfen: Schrift, die mit dem freien Platz wächst, und Namen in Grün | Entscheidung von Thomson. Vorher standen bis zu vier Größen auf einer Karte, und beim Vorlesen soll sich niemand an eine neue Größe gewöhnen müssen |
 | 31.12.2026 | „Geheime Zahl“ ist eine Team-Aufgabe: Erraten heißt, niemand trinkt, sonst trinken alle 2 Schlücke | Wunsch von Thomson. Vorher verteilte nur die Person mit der Zahl, die anderen hatten keinen Grund, richtig zu raten |
 | 31.12.2026 | Bei „Wer bin ich?“ gibt es zu den fünf Ja-oder-Nein-Fragen eine Frage mit konkreter Antwort | Wunsch von Thomson, mit fünf Fragen war es zu schwer. Dass nach dem Namen nicht gefragt werden darf, ist Vorschlag von Claude |
 | 31.12.2026 | Bei „Blamieren oder Kassieren“ wird eine frühe Antwort erst nach der Frage aufgelöst | Wunsch von Thomson, damit auch die andere Person noch antworten kann |

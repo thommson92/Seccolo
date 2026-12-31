@@ -93,26 +93,25 @@ function startImposter(container, activity, { players: playersInOrder }, onDone)
             `${starter} beginnt. Reihum sagt jeder genau ein Wort, das zum geheimen Wort passt.`,
             'Sei nicht zu eindeutig, sonst errät der Imposter das Wort. Sei nicht zu vage, sonst wirkst du verdächtig.',
             'Dann zeigen alle auf 3 auf die Person, die sie für den Imposter halten.'
-        ], true, '');
+        ], true);
         addButton(container, 'Auflösen', showSolution);
     }
 
     function showSolution() {
         showText(container, `${imposter} war der Imposter!`);
-        addParagraph(container, `Das Wort war: ${activity.word}`, 'mt-3 fw-bold');
+        addParagraph(container, `Das Wort war: ${activity.word}`, 'mt-3');
         addParagraph(container, 'Habt ihr mehrheitlich richtig getippt, trinkt der Imposter 3 Schlücke. ' +
             'Sonst trinken alle anderen 2 Schlücke.', 'mb-0');
         onDone();
     }
 
     showText(container, 'Imposter!');
-    addParagraph(container, 'Spielleiter, lies das allen vor:', 'mt-3 mb-0');
     addList(container, [
-        'Das Handy geht einmal reihum. Jeder schaut allein drauf und merkt sich das geheime Wort.',
-        'Alle sehen dasselbe Wort, nur eine Person nicht: der Imposter. Er erfährt nur das Thema und muss so tun, als wüsste er Bescheid.',
-        'Danach sagt reihum jeder ein Wort, das zum geheimen Wort passt. Bei „Strand“ passt zum Beispiel „Sand“.',
+        'Das Handy geht reihum. Jeder schaut allein drauf und merkt sich das geheime Wort.',
+        'Nur eine Person sieht es nicht: der Imposter. Er kennt nur das Thema und muss so tun, als wüsste er Bescheid.',
+        'Danach sagt reihum jeder ein passendes Wort, bei „Strand“ zum Beispiel „Sand“.',
         'Zum Schluss zeigen alle gleichzeitig auf die Person, die sie für den Imposter halten.'
-    ], true, '');
+    ], true);
     addParagraph(container, 'Zeigt die Mehrheit auf den Imposter, trinkt er 3 Schlücke. Sonst trinken alle anderen 2.', 'mt-3 mb-0');
     addButton(container, 'Los geht\'s', () => askForPlayer(0));
 }

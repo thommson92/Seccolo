@@ -40,12 +40,15 @@ class FakeElement {
     replaceChildren(...elements) { this.children = elements; }
     addEventListener(type, listener) { this[type] = listener; }
     get all() { return [this, ...this.children.flatMap(child => child.all)]; }
-    get text() { return this.all.map(element => element.textContent).join(' '); }
+    get text() {
+        const isInline = this.children.some(child => child.tag === 'strong');
+        return this.textContent + this.children.map(child => child.text).join(isInline ? '' : ' ');
+    }
 }
 
 // Klickt nacheinander auf die Knöpfe mit diesen Beschriftungen und liefert, was zuletzt zu sehen ist
 function play(t, labels) {
-    globalThis.document = { createElement: () => new FakeElement() };
+    globalThis.document = { createElement: tag => Object.assign(new FakeElement(), { tag }) };
     t.after(() => delete globalThis.document);
     const questions = [1, 2, 3, 4, 5].map(stage => (
         { topic: `Thema ${stage}`, question: `Frage ${stage}`, answer: `Richtig ${stage}`, wrong: [`Falsch ${stage}`, `Quatsch ${stage}`] }

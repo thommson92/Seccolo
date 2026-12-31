@@ -35,14 +35,14 @@ export function startTaboo(container, card, { drawn }, onDone) {
 
     function showResult(title, guessed) {
         showText(container, title);
-        addParagraph(container, `Gesucht war: ${card.word}`, 'fs-5 mt-3 mb-0');
+        addParagraph(container, `Gesucht war: ${card.word}`, 'mt-3 mb-0');
         const everyone = `${drawn.slice(0, -1).join(', ')} und ${drawn.at(-1)}`;
         addParagraph(container, `${everyone} ${guessed ? 'verteilen' : 'trinken'} je 2 Schlücke.`, 'mt-3 mb-0');
         onDone();
     }
 
     showText(container, 'Tabu!');
-    addParagraph(container, `${explainer} erklärt, ${joinNames(guessers)} ${guessers.length > 1 ? 'raten' : 'rät'}.`, 'fs-5 mt-3 mb-0');
+    addParagraph(container, `${explainer} erklärt, ${joinNames(guessers)} ${guessers.length > 1 ? 'raten' : 'rät'}.`, 'mt-3 mb-0');
     addParagraph(container, `${explainer} muss einen Begriff erklären, ohne den Begriff selbst oder eines der vier Tabuwörter zu sagen.`, 'mt-3 mb-0');
     addParagraph(container, 'Wer rät, schaut weg. Alle anderen schauen mit aufs Handy und passen auf, ' +
         'dass kein Tabuwort fällt.', 'mt-3 mb-0');
@@ -60,7 +60,7 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
     const secret = options[Math.floor(Math.random() * options.length)];
 
     function addScale() {
-        if (card.topic) addParagraph(container, card.topic, 'fs-5 mt-3 mb-0');
+        if (card.topic) addParagraph(container, card.topic, 'mt-3 mb-0');
         addList(container, [`1: ${card.low}`, `${SCALE_MAX}: ${card.high}`]);
     }
 
@@ -83,7 +83,7 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
     function showResult(guess) {
         const distance = Math.abs(guess - secret);
         showText(container, `Die Zahl war ${secret}!`);
-        addParagraph(container, `Ihr habt ${guess} getippt.`, 'fs-5 mt-3 mb-0');
+        addParagraph(container, `Ihr habt ${guess} getippt.`, 'mt-3 mb-0');
         addParagraph(container, distance <= 1
             ? `${distance === 0 ? 'Genau richtig' : 'Nur 1 daneben, das zählt'}: Niemand muss trinken.`
             : `${distance} daneben: Alle trinken 2 Schlücke, auch ${player}.`, 'mt-3 mb-0');
@@ -125,7 +125,7 @@ export function startWhoAmI(container, card, { drawn: [player] }, onDone) {
     }
 
     showText(container, `Wer bin ich? ${player} ist dran`);
-    addParagraph(container, `Bereich: ${card.topic} (${card.status})`, 'fs-5 mt-3 mb-0');
+    addParagraph(container, `Bereich: ${card.topic} (${card.status})`, 'mt-3 mb-0');
     addParagraph(container, 'Du bist jemand Berühmtes. Tippe auf Start und halte dir das Handy so an die Stirn, dass alle anderen ' +
         'den Bildschirm sehen.', 'mt-3');
     addParagraph(container, 'Du darfst fünf Fragen stellen, die man mit Ja oder Nein beantworten kann. Dazu kommt eine Frage, ' +
@@ -159,7 +159,7 @@ export function startMission(container, card, { drawn: [player] }, onDone) {
 
 export function startMissionEnd(container, card, { drawn: [player] }, onDone) {
     showText(container, `Der Geheimauftrag von ${player} war:`);
-    addParagraph(container, card.mission, 'fs-5 mt-3 mb-0');
+    addParagraph(container, card.mission, 'mt-3 mb-0');
     addParagraph(container, `Geschafft, ohne entlarvt zu werden: ${player} verteilt 4 Schlücke. Nicht geschafft: ${player} trinkt 2. ` +
         'Im Zweifel entscheidet die Runde.', 'mt-3');
     addParagraph(container, 'Wurde der Auftrag schon erraten, ist die Strafe bereits getrunken.', 'mb-0');

@@ -17,7 +17,7 @@ function shuffleOutOfOrder(items) {
     return shuffled;
 }
 
-// Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main (groß),
+// Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main,
 // asOf (Datenstand der Lösung), list (mit ordered nummeriert), rules (Spielregel),
 // readerNote (Lösung nur für die Person, die vorliest) und word (ganz unten, damit es niemand zu früh vorliest).
 // button führt zum nächsten Schritt.
@@ -159,7 +159,7 @@ export function startQuiz(container, card, { drawn, players }, onDone) {
     let steps = quizSteps(card, drawn, { playerCount });
 
     function addReaderNote(note, className) {
-        addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `fst-italic ${className}`);
+        addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `reader-note ${className}`);
     }
 
     function showStep(index) {
@@ -171,14 +171,14 @@ export function startQuiz(container, card, { drawn, players }, onDone) {
             addParagraph(container, rules);
             addReaderNote(readerNote, 'mb-3');
             addParagraph(container, story, 'quiz-story');
-            addParagraph(container, question, 'quiz-story fw-bold mb-0');
+            addParagraph(container, question, 'quiz-story mb-0');
         }
-        if (main) addParagraph(container, main, 'fs-5 mt-3 mb-0');
+        if (main) addParagraph(container, main, 'mt-3 mb-0');
         if (asOf) addParagraph(container, `Stand: ${asOf}`, 'mt-2 mb-0');
         if (list) addList(container, list, ordered);
         if (rules && !story) addParagraph(container, rules, 'mt-3 mb-0');
         if (readerNote && !story) addReaderNote(readerNote, 'mt-3 mb-0');
-        if (word) addParagraph(container, word, 'fs-3 mt-3 mb-0');
+        if (word) addParagraph(container, word, 'mt-3 mb-0');
         if (stakes) {
             addChoices(container, stakes.map(value => ({ label: value, value })), stake => {
                 steps = quizSteps(card, drawn, { stake, playerCount });
