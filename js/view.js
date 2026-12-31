@@ -20,7 +20,7 @@ export function setText(element, text) {
     }
     element.replaceChildren(...parts.map(part => {
         const piece = document.createElement(part.bold ? 'strong' : 'span');
-        if (/^\d/.test(part.text)) piece.className = 'sips';
+        if (part.bold && /^\d/.test(part.text)) piece.className = 'sips';
         piece.textContent = part.text;
         return piece;
     }));

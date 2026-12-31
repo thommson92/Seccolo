@@ -1,20 +1,22 @@
 // Was im Text einer Karte fett steht: nur die Namen der Spieler und wie viele Schlücke es gibt.
 // Greift nicht auf die Seite zu und ist deshalb testbar.
 
-const SIPS = '\\d+(?: bis \\d+)? Schl(?:uck|ücken?)|einen Schluck|\\d+';
+const SIPS = '\\d+(?: bis \\d+)? Schl(?:uck|ücken?)|einen Schluck';
 const escapeRegExp = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const isLetter = character => /[\p{L}\d]/u.test(character);
 
 // Eine Zahl ohne „Schlücke“ zählt nur, wenn es im selben Satz ums Trinken oder Verteilen geht: „Sonst trinkt ihr beide je 2.“
 function isSipCount(before, after) {
-    if (/^ (?:trinken|verteilen)/.test(after)) return true;
+    // „Alle unter 54 trinken 2 Schlücke“: Hier ist 54 eine Grenze
+    if (/^ (?:trinken|verteilen)(?! (?:\d|einen Schluck))/.test(after)) return true;
     return /(?:trink|verteil)[^.:!?]{0,40}$/i.test(before) && /^(?:[.,!]|$)/.test(after);
 }
 
 // Zerlegt den Text in Stücke { text, bold }. Kein Lookbehind im Muster, das kennen ältere iPhones nicht
 export function splitEmphasis(text, names) {
     const longestFirst = [...names].sort((a, b) => b.length - a.length).map(escapeRegExp);
-    const pattern = new RegExp([...longestFirst, SIPS].join('|'), 'g');
+    // Schlücke zuerst, sonst zerlegt ein Spieler namens „2“ die „2 Schlücke“. Einzelne Zahlen zuletzt, für Namen wie „2Pac“
+    const pattern = new RegExp([SIPS, ...longestFirst, '\\d+'].join('|'), 'g');
     const parts = [];
     let end = 0;
     for (const { 0: match, index } of text.matchAll(pattern)) {
