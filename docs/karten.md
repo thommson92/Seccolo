@@ -61,10 +61,10 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 120 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 121 |
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
-| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 33 |
-| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 49 |
+| `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 44 |
+| `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 80 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
@@ -94,7 +94,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
 | `vote.json` | `vote` | Abstimmungen | 64 |
 
-Stand 31.12.2026: 1.779 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 1.822 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -125,7 +125,7 @@ Stand 31.12.2026: 1.779 Einträge. 21 Karten haben `needsSpace`.
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
-- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 1`, die Regeln stehen in `js/quiz.js`. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten.
+- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 1`, die Regeln stehen in `js/quiz.js`. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
 - **Abstimmungen** zwischen zwei Antworten enden genau mit „Die Minderheit trinkt 2 Schlücke.“ oder haben einen zweiten Text. Zu zweit ersetzt das Spiel diesen Satz durch eine eigene Regel.
 - **50 Runden ohne doppelte Karte** sind das Ziel für jede Kategorie. Für die Kategorien in `ENOUGH_FOR_50_ROUNDS` in `tests/runde.test.js` prüft das `npm test`.
 - **Schwierigkeitsstufen** gelten für `quizPromillionaer` und als Anhaltspunkt für `quizZocken`. Vorbild sind die Geldbeträge bei „Wer wird Millionär?“:

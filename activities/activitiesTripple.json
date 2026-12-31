@@ -315,5 +315,104 @@
         "multiStep": false,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple36"
+    },
+    {
+        "text": [
+            "X, denke an eine Eigenschaft, die entweder auf X oder auf X besser passt, und nenne sie. Beide zeigen auf 3 auf die Person, die du meinst. Wer richtig liegt, verteilt 2 Schlücke, wer falsch liegt, trinkt 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple44"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, was X in einer Bar bestellt. Wer richtig liegt, verteilt 2 Schlücke, wer falsch liegt, trinkt 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple45"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, ob X eher zu früh oder zu spät kommt. Danach löst die Person auf. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple46"
+    },
+    {
+        "text": [
+            "Zwei gegen einen! X, X und X, zeigt auf 3 eine Faust oder eine offene Hand. Wer allein ist, trinkt 3 Schlücke. Sind alle gleich, verteilt jeder von euch 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple47"
+    },
+    {
+        "text": [
+            "Der Bote! X flüstert X einen Satz über X ins Ohr. Der Bote darf ihn wahr oder falsch weitergeben. Glaubt oder bezweifelt die dritte Person ihn zu Recht, trinkt der Bote 2 Schlücke, sonst trinkt sie 2."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple48"
+    },
+    {
+        "text": [
+            "X, X und X, einer von euch trinkt 4 Schlücke. Ihr habt 20 Sekunden, euch zu einigen, wer. Schafft ihr es nicht, trinkt jeder 3."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple49"
+    },
+    {
+        "text": [
+            "Elternabend! X und X sind die Eltern, X ist die Lehrkraft und erzählt, was das Kind angestellt hat. Wer zuerst lacht, trinkt 2 Schlücke. Bleibt ihr alle ernst, verteilt jeder 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple50"
+    },
+    {
+        "text": [
+            "Wahrsager! X schaut in die Glaskugel und sagt X und X nacheinander die Zukunft voraus. Wer dabei lacht, trinkt 2 Schlücke, egal wer."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple51"
+    },
+    {
+        "text": [
+            "X, X und X, nennt auf 3 gleichzeitig eine Automarke. Sagen zwei dieselbe, trinkt die dritte Person 2 Schlücke. Sagen alle dieselbe, verteilt jeder 3. Sagt jeder eine andere, trinkt jeder 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple52"
+    },
+    {
+        "text": [
+            "X, X und X, zählt gemeinsam bis 10, ohne euch abzusprechen, wer wann dran ist. Sprechen zwei gleichzeitig, ist Schluss und jeder trinkt 2 Schlücke. Schafft ihr es, verteilt jeder 3."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple53"
+    },
+    {
+        "text": [
+            "X, X und X, sagt auf 3 gleichzeitig „Pizza“, „Döner“ oder „Burger“. Zwei gleiche verteilen je 1 Schluck, wer allein ist, trinkt 2. Sind alle gleich, verteilt jeder von euch 3."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple54"
     }
 ]

@@ -1113,5 +1113,14 @@
         "multiStep": false,
         "category": "allPlayerActivity",
         "id": "activitiesAll119"
+    },
+    {
+        "text": [
+            "X, würdest du noch einmal bei 16 anfangen, wenn du dafür alles vergisst, was du seitdem erlebt hast? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "allPlayerActivity",
+        "id": "activitiesAll120"
     }
 ]

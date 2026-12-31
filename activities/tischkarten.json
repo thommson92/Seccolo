@@ -461,7 +461,7 @@
     },
     {
         "text": [
-            "X, beschreibe ein Getränk, ohne seinen Namen oder eine Zutat zu nennen. Errät es jemand in 20 Sekunden, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, beschreibe ein Getränk, ohne seinen Namen oder eine Zutat zu nennen. Wer es zuerst errät, verteilt 2 Schlücke. Errät es in 20 Sekunden niemand, trinkst du 2."
         ],
         "playersNeeded": 1,
         "minPlayers": 2,
