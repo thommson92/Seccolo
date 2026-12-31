@@ -612,7 +612,7 @@
     },
     {
         "text": [
-            "X, erfinde in 20 Sekunden einen Feiertag, den Deutschland dringend braucht. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, erfinde in 20 Sekunden einen Feiertag, den Deutschland dringend braucht. Überzeugst du die anderen, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -621,7 +621,7 @@
     },
     {
         "text": [
-            "X, erfinde einen Cocktail, der nach dir benannt ist, mit drei Zutaten und einer Begründung. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, erfinde einen Cocktail, der nach dir benannt ist, mit drei Zutaten und einer Begründung. Überzeugst du die anderen, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -675,7 +675,7 @@
     },
     {
         "text": [
-            "X, erkläre in 15 Sekunden die Farbe Blau jemandem, der noch nie etwas gesehen hat. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+            "X, erkläre in 15 Sekunden die Farbe Blau jemandem, der noch nie etwas gesehen hat. Überzeugst du die anderen, verteilt jeder 1 Schluck, sonst trinkst du 2."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -753,5 +753,212 @@
         "multiStep": false,
         "category": "singlePlayerActivity",
         "id": "activitySingle79"
+    },
+    {
+        "text": [
+            "X, hebe einmal nur die linke und einmal nur die rechte Augenbraue. Klappt beides, verteilst du 3 Schlücke, sonst trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle80"
+    },
+    {
+        "text": [
+            "X, zwinkere einmal nur mit dem linken und einmal nur mit dem rechten Auge. Klappt beides, verteilst du 2 Schlücke, sonst trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle81"
+    },
+    {
+        "text": [
+            "X, verrate, was dir an dir selbst am peinlichsten ist, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle82"
+    },
+    {
+        "text": [
+            "X, verrate, worauf du bei anderen sofort neidisch wirst, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle83"
+    },
+    {
+        "text": [
+            "X, verrate, wobei du zuletzt so getan hast, als hättest du es verstanden, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle84"
+    },
+    {
+        "text": [
+            "X, verrate, welche Regel du regelmäßig brichst, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle85"
+    },
+    {
+        "text": [
+            "X, verrate, was du tust, wenn dich wirklich niemand sieht, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle86"
+    },
+    {
+        "text": [
+            "X, sage „Alles gut“ so, dass jeder merkt, dass gar nichts gut ist. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle87"
+    },
+    {
+        "text": [
+            "X, sage „Schönes Wetter heute“ so verführerisch wie möglich. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle88"
+    },
+    {
+        "text": [
+            "X, bestelle eine Pizza, als wärst du ein Geheimagent im Einsatz. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle89"
+    },
+    {
+        "text": [
+            "X, sprich 15 Sekunden lang im Ernst über Socken, als wären sie dein Lebenswerk. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle90"
+    },
+    {
+        "text": [
+            "X, sage dreimal „Danke“: einmal ehrlich, einmal beleidigt und einmal gelangweilt, in beliebiger Reihenfolge. Alle anderen raten die Reihenfolge, jeder einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle91"
+    },
+    {
+        "text": [
+            "X, zeige nur mit dem Gesicht ein Gefühl. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle92"
+    },
+    {
+        "text": [
+            "X, forme mit den Händen einen Gegenstand. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle93"
+    },
+    {
+        "text": [
+            "X, sage „In Ulm, um Ulm und um Ulm herum“ fünfmal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle94"
+    },
+    {
+        "text": [
+            "X, sage „Schnecken erschrecken, wenn Schnecken an Schnecken schlecken“ dreimal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle95"
+    },
+    {
+        "text": [
+            "X, sage „Acht alte Ameisen aßen am Abend Ananas“ dreimal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle96"
+    },
+    {
+        "text": [
+            "X, sage „Der dicke Dachdecker deckt das dicke Dach“ dreimal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle97"
+    },
+    {
+        "text": [
+            "X, sage „Wenn Fliegen hinter Fliegen fliegen, fliegen Fliegen Fliegen nach“ zweimal ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle98"
+    },
+    {
+        "text": [
+            "X, nenne in 15 Sekunden fünf Städte mit genau vier Buchstaben. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle99"
+    },
+    {
+        "text": [
+            "X, nenne die Monate rückwärts, beginnend mit Dezember, in höchstens 10 Sekunden. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle100"
+    },
+    {
+        "text": [
+            "X, nenne die Zahlen von 1 bis 10 in alphabetischer Reihenfolge. Du hast 45 Sekunden. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle101"
+    },
+    {
+        "text": [
+            "X, du darfst bis zu deiner nächsten Karte niemanden beim Namen nennen. Passiert es doch, trinkst du 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle102"
     }
 ]
