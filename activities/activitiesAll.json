@@ -6,6 +6,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": true,
+        "themes": ["Bundeskanzler"],
         "category": "allPlayerActivity",
         "id": "activitiesAll0"
     },
@@ -42,6 +43,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reimen"],
         "category": "allPlayerActivity",
         "id": "activitiesAll4"
     },
@@ -60,6 +62,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll6"
     },
@@ -117,6 +120,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen"],
         "category": "allPlayerActivity",
         "id": "activitiesAll12"
     },
@@ -126,6 +130,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll13"
     },
@@ -137,15 +142,6 @@
         "multiStep": false,
         "category": "allPlayerActivity",
         "id": "activitiesAll14"
-    },
-    {
-        "text": [
-            "Theater! X spielt eine Filmszene nach. Wer den Film errät, darf 2 Schlücke verteilen."
-        ],
-        "playersNeeded": 1,
-        "multiStep": false,
-        "category": "allPlayerActivity",
-        "id": "activitiesAll15"
     },
     {
         "text": [
@@ -181,6 +177,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Film erraten", "Pantomime"],
         "category": "allPlayerActivity",
         "id": "activitiesAll19"
     },
@@ -190,6 +187,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Wer reagiert zuletzt"],
         "category": "allPlayerActivity",
         "id": "activitiesAll20"
     },
@@ -199,6 +197,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Komplimente und Lob"],
         "category": "allPlayerActivity",
         "id": "activitiesAll21"
     },
@@ -214,8 +213,8 @@
     },
     {
         "text": [
-            "Einigt euch, wer die betrunkenste Person am Tisch ist.",
-            "Entspann you und verteile 2 Schlücke."
+            "Einigt euch, wer heute den besten Spruch gebracht hat.",
+            "Applaus! Verteile 2 Schlücke."
         ],
         "playersNeeded": 0,
         "multiStep": true,
@@ -229,6 +228,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": true,
+        "themes": ["Pokémon"],
         "category": "allPlayerActivity",
         "id": "activitiesAll24"
     },
@@ -239,6 +239,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": true,
+        "themes": ["Harry Potter"],
         "category": "allPlayerActivity",
         "id": "activitiesAll25"
     },
@@ -297,6 +298,8 @@
         "playersNeeded": 1,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen"],
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll31"
     },
@@ -311,11 +314,12 @@
     },
     {
         "text": [
-            "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
+            "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X nimmt das Handy und stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "minPlayers": 3,
         "multiStep": false,
+        "stopwatch": true,
         "category": "allPlayerActivity",
         "id": "activitiesAll33"
     },
@@ -326,6 +330,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": true,
+        "themes": ["Sternzeichen"],
         "category": "allPlayerActivity",
         "id": "activitiesAll34"
     },
@@ -355,13 +360,14 @@
         ],
         "variants": [
             "Tiere",
-            "Städte",
+            "Berufe",
             "Länder",
             "Vornamen",
             "Essen und Trinken"
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wortkette"],
         "category": "allPlayerActivity",
         "id": "activitiesAll37"
     },
@@ -372,6 +378,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "allPlayerActivity",
         "id": "activitiesAll38"
     },
@@ -476,6 +483,7 @@
         "playersNeeded": 1,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Komplimente und Lob"],
         "category": "allPlayerActivity",
         "id": "activitiesAll49"
     },
@@ -485,6 +493,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Was wäre bei viel Geld"],
         "category": "allPlayerActivity",
         "id": "activitiesAll50"
     },
@@ -494,6 +503,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Was wäre bei viel Geld"],
         "category": "allPlayerActivity",
         "id": "activitiesAll51"
     },
@@ -548,6 +558,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll57"
     },
@@ -557,6 +568,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nicht lachen"],
         "category": "allPlayerActivity",
         "id": "activitiesAll58"
     },
@@ -566,24 +578,27 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll59"
     },
     {
         "text": [
-            "Einigt euch in 30 Sekunden auf einen Film, den alle hier gesehen haben. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Einigt euch in 30 Sekunden auf einen Film, den alle hier gesehen haben. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll60"
     },
     {
         "text": [
-            "Findet in einer Minute drei Dinge, die auf alle hier zutreffen, aber nicht auf jeden Menschen. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute drei Dinge, die auf alle hier zutreffen, aber nicht auf jeden Menschen. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll61"
     },
@@ -612,18 +627,9 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Stolz"],
         "category": "allPlayerActivity",
         "id": "activitiesAll64"
-    },
-    {
-        "text": [
-            "Zeigt auf 3 alle mit den Fingern eine Zahl von 1 bis 5. Die häufigste Zahl trinkt 2 Schlücke. Kommen alle gleich oft vor, trinkt niemand."
-        ],
-        "playersNeeded": 0,
-        "minPlayers": 3,
-        "multiStep": false,
-        "category": "allPlayerActivity",
-        "id": "activitiesAll65"
     },
     {
         "text": [
@@ -631,6 +637,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Schere, Stein, Papier"],
         "category": "allPlayerActivity",
         "id": "activitiesAll66"
     },
@@ -650,6 +657,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Dates", "Typische Sätze"],
         "category": "allPlayerActivity",
         "id": "activitiesAll68"
     },
@@ -660,6 +668,7 @@
         "playersNeeded": 1,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "allPlayerActivity",
         "id": "activitiesAll69"
     },
@@ -669,6 +678,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Typische Sätze"],
         "category": "allPlayerActivity",
         "id": "activitiesAll70"
     },
@@ -678,6 +688,8 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll71"
     },
@@ -706,6 +718,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Typische Sätze"],
         "category": "allPlayerActivity",
         "id": "activitiesAll74"
     },
@@ -724,6 +737,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Kein Alkohol"],
         "category": "allPlayerActivity",
         "id": "activitiesAll76"
     },
@@ -738,7 +752,7 @@
     },
     {
         "text": [
-            "X, würdest du deinen Todestag erfahren wollen, wenn das ginge? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+            "X, würdest du für 10.000 Euro einen Tag lang alle deine Gedanken laut aussprechen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -760,6 +774,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "allPlayerActivity",
         "id": "activitiesAll80"
     },
@@ -774,7 +789,7 @@
     },
     {
         "text": [
-            "X, du hast im Supermarkt 20 Euro zu viel Wechselgeld bekommen. Würdest du zurückgehen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
+            "X, du siehst, wie jemand im Supermarkt etwas klaut. Würdest du etwas sagen? Denk dir die Antwort. Alle anderen zeigen auf 3 Daumen hoch oder runter. Wer falsch liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -787,6 +802,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Ohne Handy"],
         "category": "allPlayerActivity",
         "id": "activitiesAll83"
     },
@@ -805,6 +821,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "allPlayerActivity",
         "id": "activitiesAll85"
     },
@@ -814,6 +831,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berühmte Person erraten"],
         "category": "allPlayerActivity",
         "id": "activitiesAll86"
     },
@@ -868,6 +886,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "allPlayerActivity",
         "id": "activitiesAll92"
     },
@@ -895,6 +914,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 5,
         "category": "allPlayerActivity",
         "id": "activitiesAll95"
     },
@@ -940,6 +960,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll100"
     },
@@ -949,6 +970,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll101"
     },
@@ -958,6 +980,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll102"
     },
@@ -967,6 +990,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "allPlayerActivity",
         "id": "activitiesAll103"
     },
@@ -1003,6 +1027,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Tier erraten", "Haustier"],
         "category": "allPlayerActivity",
         "id": "activitiesAll107"
     },
@@ -1021,6 +1046,8 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll109"
     },
@@ -1030,6 +1057,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll110"
     },
@@ -1039,6 +1067,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nicht lachen", "Komplimente und Lob"],
         "category": "allPlayerActivity",
         "id": "activitiesAll111"
     },
@@ -1057,6 +1086,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fitnessstudio"],
         "category": "allPlayerActivity",
         "id": "activitiesAll113"
     },
@@ -1089,28 +1119,31 @@
     },
     {
         "text": [
-            "Findet in einer Minute eine Sache, die noch niemand hier je gemacht hat, aber alle gern machen würden. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute eine Sache, die noch niemand hier je gemacht hat, aber alle gern machen würden. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll117"
     },
     {
         "text": [
-            "Einigt euch in 30 Sekunden auf ein Lied, das alle hier mitsingen könnten. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Einigt euch in 30 Sekunden auf ein Lied, das alle hier mitsingen könnten. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll118"
     },
     {
         "text": [
-            "Findet in einer Minute eine Fähigkeit, die niemand hier beherrscht. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute eine Fähigkeit, die niemand hier beherrscht. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll119"
     },

@@ -14,8 +14,8 @@ const cards = await loadAllCards();
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
     'text', 'word', 'topic', 'question', 'answer', 'asOf', 'questions', 'story', 'items', 'wrong', 'variants',
-    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'playersNeeded',
-    'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
+    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'seconds', 'stopwatch', 'playersNeeded',
+    'minPlayers', 'needsSpace', 'multiStep', 'themes', 'category', 'id'
 ];
 
 // Sammelt alle Verstöße, damit ein Lauf jede fehlerhafte Karte nennt
@@ -125,15 +125,33 @@ test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter hei
     if (card.text.length === 1 && !card.text[0].endsWith(` ${MINORITY_RULE}`)) return `muss mit „${MINORITY_RULE}“ enden`;
 }));
 
-test('Schätzfragen nennen den Datenstand getrennt von der Lösung', () => checkCards(card => {
+test('Schätzfragen haben keine Kommazahlen und nennen den Datenstand getrennt von der Lösung', () => checkCards(card => {
     if (card.asOf !== undefined && (card.category !== 'schaetzfrage' || !/\b20\d\d$/.test(card.asOf))) return 'asOf gibt es nur bei Schätzfragen und endet mit einem Jahr';
     if (card.category !== 'schaetzfrage') return null;
     if (!card.question.endsWith('?')) return 'question muss eine Frage sein';
+    if (/\d,\d/.test(card.question + card.answer)) return 'keine Kommazahlen, lieber eine kleinere Einheit oder gerundet';
     if (/\bStand\b/.test(card.answer)) return 'der Datenstand gehört nach asOf';
 }));
 
 test('eine Münze gibt es nur auf Textkarten', () => checkCards(card => {
     if (card.coin !== undefined && (card.coin !== true || !card.text)) return 'coin muss true sein und braucht einen text';
+}));
+
+// Hier gilt die Zeit pro Zug, oder sie gehört zur Frage. Dafür gibt es keinen Countdown
+const NO_COUNTDOWN = [
+    'activitiesDouble82', 'activitiesDouble85', 'activitiesDouble115', 'tischkarten41', 'tischkarten51', 'vote52'
+];
+
+test('Textkarten mit einer Zeitangabe haben einen passenden Countdown', () => checkCards(card => {
+    if (card.stopwatch !== undefined && (card.stopwatch !== true || !card.text || card.seconds)) return 'stopwatch muss true sein, braucht einen text und schließt seconds aus';
+    if (card.seconds !== undefined && (!Number.isInteger(card.seconds) || card.seconds < 1 || !card.text)) return 'seconds muss eine ganze Zahl sein und braucht einen text';
+    if (card.seconds && (card.coin || card.multiStep)) return 'seconds geht nicht zusammen mit coin oder multiStep';
+    const text = card.text?.[0] ?? '';
+    if (card.stopwatch || NO_COUNTDOWN.includes(card.id)) return null;
+    const minutes = /\bMinute\b/.test(text) ? 1 : Number(text.match(/(\d+)[ -]Minuten?\b/)?.[1]);
+    const named = minutes * 60 || Number(text.match(/(\d+)[ -]Sekunden/)?.[1]) || undefined;
+    if (/Sekunde|Minute/.test(text) !== Boolean(card.seconds)) return 'seconds fehlt oder die Zeit steht nicht im Text';
+    if (card.seconds !== named) return `seconds passt nicht zum Text (${named})`;
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {
@@ -154,6 +172,16 @@ test('jeder Karteninhalt kommt nur einmal vor', () => {
     // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
     const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.questions, card.items, card.mission, card.low, card.high]);
     assert.deepEqual(findDuplicates(cards.map(content)), []);
+});
+
+// Ein Tippfehler im Thema würde sonst nicht auffallen
+test('jedes Thema steht auf mindestens zwei Karten', () => {
+    checkCards(card => {
+        if (card.themes === undefined) return null;
+        if (!Array.isArray(card.themes) || !card.themes.length || findDuplicates(card.themes).length) return 'themes muss eine Liste ohne Doppelte sein';
+    });
+    const themes = cards.flatMap(card => card.themes || []);
+    assert.deepEqual([...new Set(themes)].filter(theme => themes.indexOf(theme) === themes.lastIndexOf(theme)), []);
 });
 
 test('Quizkarten sind eindeutig lösbar', () => checkCards(card => {

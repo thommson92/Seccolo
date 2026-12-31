@@ -23,6 +23,9 @@ export const playedIds = createStored('playedIds', []);
 // Wer bei welcher Kategorie zuletzt ausgelost wurde, siehe rememberPlayers() in js/deck.js
 export const playerHistory = createStored('playerHistory', {});
 
+// Quiz- und Handyspiele, die zuletzt dran waren, siehe rememberGame() in js/deck.js
+export const recentGames = createStored('recentGames', []);
+
 // Inhalte, die schon in einer Textlücke wie "{kategorie}" standen
 export const usedOptions = createStored('usedOptions', []);
 
@@ -42,11 +45,12 @@ const mergeLists = (newer, older = []) => [...new Set([...newer, ...older])];
 export function mergeProgress(received) {
     playedIds.save(mergeLists(received.playedIds, playedIds.load()));
     usedOptions.save(mergeLists(received.usedOptions, usedOptions.load()));
+    recentGames.save(mergeLists(received.recentGames, recentGames.load()));
     const history = { ...playerHistory.load() };
     for (const [key, names] of Object.entries(received.playerHistory)) history[key] = mergeLists(names, history[key]);
     playerHistory.save(history);
 }
 
 export function forgetProgress() {
-    for (const stored of [playedIds, playerHistory, usedOptions]) stored.clear();
+    for (const stored of [playedIds, playerHistory, recentGames, usedOptions]) stored.clear();
 }

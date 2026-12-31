@@ -32,15 +32,18 @@ test('mitten in der Runde geht es auf einem anderen Handy mit der nächsten Kart
     await expect(second.locator('#handoverButton')).toBeEnabled();
     expect(new URL(second.url()).searchParams.getAll('player1')).toEqual(['Anna']);
 
-    // Das zweite Handy kennt alles Gespielte und zeigt zuerst dieselbe Karte, die auf dem ersten als nächste käme
-    const received = await stored(second, 'playedIds');
-    expect(received).toEqual(expect.arrayContaining(playedBefore));
-    const isNew = ids => ids.filter(id => !playedBefore.includes(id));
-    while (isNew(await stored(first, 'playedIds')).length === 0) {
-        await finishCard(first);
-        await nextButton(first).click();
-    }
-    expect(isNew(received)).toEqual(isNew(await stored(first, 'playedIds')));
+    // Das zweite Handy kennt alles Gespielte und zeigt als nächste neue Karte dieselbe wie das erste. Das Ende einer
+    // Trinkregel oder eines Geheimauftrags zählt nicht als neu, deshalb spielen beide bis dahin weiter
+    expect(await stored(second, 'playedIds')).toEqual(expect.arrayContaining(playedBefore));
+    const nextNewCard = async page => {
+        for (;;) {
+            const newIds = (await stored(page, 'playedIds')).filter(id => !playedBefore.includes(id));
+            if (newIds.length > 0) return newIds;
+            await finishCard(page);
+            await nextButton(page).click();
+        }
+    };
+    expect(await nextNewCard(second)).toEqual(await nextNewCard(first));
     await playCards(second);
 });
 
@@ -53,6 +56,10 @@ test('nach der Runde startet das andere Handy eine neue ohne Wiederholungen', as
     await expect(second.locator('#handoverButton')).toBeEnabled();
     expect(new URL(second.url()).searchParams.get('mode')).toBe('tisch');
     expect((await stored(second, 'playedIds')).length).toBe(playedBefore.length + 1);
+    // Auch welche Quiz- und Handyspiele zuletzt dran waren, kommt mit. Eine Runde beginnt nie mit so einem Spiel
+    const recentGames = await stored(first, 'recentGames');
+    expect(recentGames).toHaveLength(12);
+    expect(await stored(second, 'recentGames')).toEqual(recentGames);
 });
 
 test('ein abgeschnittener Link meldet sich verständlich', async ({ openPhone }) => {

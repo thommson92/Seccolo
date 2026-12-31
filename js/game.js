@@ -2,14 +2,16 @@
 
 import { getCards } from './cards.js';
 import {
-    adaptRound, adaptRule, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberPlayers,
-    replacePlaceholders
+    adaptRound, adaptRule, createRound, drawCards, drawPlayersFor, fillBlanks, mergePlayedIds, pickPlayers, rememberGame,
+    rememberPlayers, replacePlaceholders
 } from './deck.js';
 import { adaptGameRound, drawGameCards, readGame } from './games.js';
+import { splitTitle } from './emphasis.js';
 import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
-import { addCoin, addParagraph, addThumbs, showText } from './view.js';
+import { addCardTimer, resetCardTimer } from './timer.js';
+import { addCoin, addParagraph, addThumbs, emphasizeNames, showTask, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
 // URL-Parameter auslesen und Spielernamen speichern
@@ -37,6 +39,9 @@ if (players.length === 0) {
 
 // Wie oft jede Person in dieser Runde schon genannt wurde
 const mentions = new Map(players.map(player => [player, 0]));
+
+// Was js/deck.js und js/games.js zum Ziehen der Karten brauchen
+const roundSettings = () => ({ playerCount: players.length, tableMode, playedIds, recentGames: session.recentGames.load() });
 
 // Zählt ausgeloste Spieler mit, damit alle etwa gleich oft drankommen, und merkt sich über mehrere Runden,
 // wer bei welchem Spiel dran war
@@ -86,14 +91,22 @@ let currentCard = null; // Die aktuelle Karte, solange eine alte zu sehen ist
 // Textkarte mit den ausgelosten Spielern anzeigen
 function showCardText(text) {
     shownText = text;
-    showText(activityContainer, replacePlaceholders(adaptRule(text, players.length), cardPlayers));
+    const { title, task } = splitTitle(adaptRule(text, players.length));
+    showTask(activityContainer, title, replacePlaceholders(task, cardPlayers));
+}
+
+// Was unter dem Text einer Karte steht: Münze, Countdown oder Stoppuhr
+function addTools(card) {
+    if (card.coin) addCoin(activityContainer);
+    if (card.seconds || card.stopwatch) addCardTimer(activityContainer, card.seconds);
 }
 
 // Textkarte noch einmal anzeigen, nachdem sich die Spieler geändert haben
 function refreshCardText(card) {
+    resetCardTimer();
     showCardText(shownText);
     if (card.thumbs && shownText !== card.text[1]) addThumbs(activityContainer, card.thumbs);
-    if (card.coin) addCoin(activityContainer);
+    addTools(card);
 }
 
 // Lücken im Text füllen und merken, was schon dran war, auch über mehrere Runden
@@ -136,6 +149,7 @@ function restoreCard({ elements, exploded }) {
 }
 
 function goBack() {
+    resetCardTimer();
     if (pastIndex === null) {
         currentCard = captureCard();
         pastIndex = pastCards.length;
@@ -147,6 +161,7 @@ function goBack() {
 }
 
 function goForward() {
+    resetCardTimer();
     if (pastIndex !== null) {
         pastIndex++;
         const isCurrent = pastIndex === pastCards.length;
@@ -186,7 +201,7 @@ function rememberGroup() {
 function applyPlayerChange() {
     // Bei currentStep 1 ist die sichtbare Karte noch nicht zu Ende
     const nextIndex = currentIndex + currentStep;
-    const settings = { playerCount: players.length, tableMode, playedIds };
+    const settings = roundSettings();
     round = game
         ? adaptGameRound(round, nextIndex, allCards, game, settings)
         : adaptRound(round, nextIndex, allCards, settings);
@@ -272,10 +287,11 @@ function showMinigame(card) {
 
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
 function showNextCard() {
+    resetCardTimer();
     activityContainer.classList.remove('bomb-exploded');
     if (game && currentIndex >= round.length) {
         // Einzelne Spiele gehen weiter, bis jemand auf "Beenden" tippt
-        const settings = { playerCount: players.length, tableMode, playedIds };
+        const settings = roundSettings();
         round.push(...drawGameCards(allCards, game, settings, round.at(-1)?.category));
     }
     if (currentIndex >= round.length) {
@@ -305,6 +321,7 @@ function showNextCard() {
     // Sofort merken, damit die Karte auch nach einem Abbruch der Runde als gespielt gilt
     playedIds = mergePlayedIds([card], playedIds);
     session.playedIds.save(playedIds);
+    session.recentGames.save(rememberGame(card, session.recentGames.load()));
 
     if (card.multiStep) {
         currentStep = 1;
@@ -323,7 +340,7 @@ function showNextCard() {
         if (card.category === 'drinkRules') rulePlayers = cardPlayers;
         showCardText(fillCardText(card));
         if (card.thumbs) addThumbs(activityContainer, card.thumbs);
-        if (card.coin) addCoin(activityContainer);
+        addTools(card);
     }
     updateControls();
 }
@@ -378,7 +395,7 @@ async function startGame() {
         return;
     }
 
-    const settings = { playerCount: players.length, tableMode, playedIds };
+    const settings = roundSettings();
     const started = session.startedRound.load();
     session.startedRound.clear();
     if (started?.link === String(new URLSearchParams(window.location.search))) {
@@ -401,6 +418,7 @@ activityContainer.addEventListener('click', event => {
 }, true);
 
 document.getElementById('handoverModal').addEventListener('show.bs.modal', openHandover);
+emphasizeNames(players);
 keepScreenOn();
 rememberGroup();
 startGame();

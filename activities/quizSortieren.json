@@ -36,6 +36,7 @@
         "items": ["Merkur", "Mars", "Jupiter", "Neptun"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizSortieren",
         "id": "quizSortieren5"
     },
@@ -44,6 +45,7 @@
         "items": ["Zugspitze", "Großglockner", "Matterhorn", "Mont Blanc"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "quizSortieren",
         "id": "quizSortieren6"
     },
@@ -60,6 +62,7 @@
         "items": ["Freiheitsstatue", "Kölner Dom", "Eiffelturm", "Burj Khalifa"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizSortieren",
         "id": "quizSortieren8"
     },
@@ -76,6 +79,7 @@
         "items": ["Facebook", "WhatsApp", "Instagram", "TikTok"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Start von Apps und Webseiten"],
         "category": "quizSortieren",
         "id": "quizSortieren10"
     },
@@ -84,6 +88,7 @@
         "items": ["Adenauer", "Brandt", "Kohl", "Merkel"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizSortieren",
         "id": "quizSortieren11"
     },
@@ -92,6 +97,7 @@
         "items": ["Kolumbus erreicht Amerika", "Französische Revolution", "Mondlandung", "Mauerfall"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kolumbus", "Mond und Raumfahrt", "Berliner Mauer"],
         "category": "quizSortieren",
         "id": "quizSortieren12"
     },
@@ -156,6 +162,7 @@
         "items": ["Igel", "Strauß", "Nashorn", "Blauwal"],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Blauwal"],
         "category": "quizSortieren",
         "id": "quizSortieren20"
     },
@@ -206,5 +213,329 @@
         "multiStep": false,
         "category": "quizSortieren",
         "id": "quizSortieren26"
+    },
+    {
+        "topic": "Einwohnern (Stand 2026), größtes Land zuerst",
+        "items": ["Frankreich", "Spanien", "Niederlande", "Schweiz"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren27"
+    },
+    {
+        "topic": "Fläche, größtes Bundesland zuerst",
+        "items": ["Bayern", "Niedersachsen", "Hessen", "Saarland"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren28"
+    },
+    {
+        "topic": "Länge der Grenze zu Deutschland, längste zuerst",
+        "items": ["Österreich", "Niederlande", "Polen", "Dänemark"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren29"
+    },
+    {
+        "topic": "Fläche, größter Ozean zuerst",
+        "items": ["Pazifik", "Atlantik", "Indischer Ozean", "Arktischer Ozean"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren30"
+    },
+    {
+        "topic": "Einwohnern (Stand 2021), größter Kontinent zuerst",
+        "items": ["Asien", "Afrika", "Europa", "Südamerika"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren31"
+    },
+    {
+        "topic": "Neujahr, wo es zuerst Mitternacht ist",
+        "items": ["Sydney", "Tokio", "Berlin", "New York"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren32"
+    },
+    {
+        "topic": "Lage, westlichste Stadt zuerst",
+        "items": ["Köln", "Hannover", "Leipzig", "Dresden"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren33"
+    },
+    {
+        "topic": "Lage, nördlichste Hauptstadt zuerst",
+        "items": ["Stockholm", "Berlin", "Rom", "Athen"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren34"
+    },
+    {
+        "topic": "Kinostart, ältester Film zuerst",
+        "items": ["Der weiße Hai", "E.T.", "Jurassic Park", "Avatar"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Avatar"],
+        "category": "quizSortieren",
+        "id": "quizSortieren35"
+    },
+    {
+        "topic": "Start, älteste Serie zuerst",
+        "items": ["Friends", "The Big Bang Theory", "Game of Thrones", "Stranger Things"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
+        "category": "quizSortieren",
+        "id": "quizSortieren36"
+    },
+    {
+        "topic": "Alter, ältester Hit zuerst",
+        "items": ["Griechischer Wein", "99 Luftballons", "Männer sind Schweine", "Atemlos durch die Nacht"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Schlager"],
+        "category": "quizSortieren",
+        "id": "quizSortieren37"
+    },
+    {
+        "topic": "Gründung, älteste Firma zuerst",
+        "items": ["Siemens", "Adidas", "Apple", "Google"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Apple"],
+        "category": "quizSortieren",
+        "id": "quizSortieren38"
+    },
+    {
+        "topic": "Kalorien pro 100 Gramm, wenigste zuerst",
+        "items": ["Gurke", "Banane", "Pommes", "Schokolade"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren39"
+    },
+    {
+        "topic": "Alkoholgehalt, schwächstes Getränk zuerst",
+        "items": ["Radler", "Prosecco", "Jägermeister", "Absinth"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren40"
+    },
+    {
+        "topic": "Koffein pro 100 Milliliter, wenigstes zuerst",
+        "items": ["Cola", "Energydrink", "Filterkaffee", "Espresso"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Kaffee"],
+        "category": "quizSortieren",
+        "id": "quizSortieren41"
+    },
+    {
+        "topic": "Schärfe, mildeste zuerst",
+        "items": ["Gemüsepaprika", "Jalapeño", "Habanero", "Carolina Reaper"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Schärfe"],
+        "category": "quizSortieren",
+        "id": "quizSortieren42"
+    },
+    {
+        "topic": "Spielern pro Team auf dem Feld, wenigste zuerst",
+        "items": ["Beachvolleyball", "Basketball", "Handball", "Fußball"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren43"
+    },
+    {
+        "topic": "Sternen auf der Flagge, wenigste zuerst",
+        "items": ["Türkei", "Neuseeland", "China", "Europa"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Flaggen"],
+        "category": "quizSortieren",
+        "id": "quizSortieren44"
+    },
+    {
+        "topic": "Zahl der Bundesländer, Kantone oder Bundesstaaten, wenigste zuerst",
+        "items": ["Österreich", "Deutschland", "Schweiz", "USA"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Österreich"],
+        "category": "quizSortieren",
+        "id": "quizSortieren45"
+    },
+    {
+        "topic": "Zahl der Zähne, wenigste zuerst",
+        "items": ["Huhn", "Katze", "Mensch", "Hund"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Zähne"],
+        "category": "quizSortieren",
+        "id": "quizSortieren46"
+    },
+    {
+        "topic": "Herzschlag in Ruhe, langsamster zuerst",
+        "items": ["Blauwal", "Elefant", "Mensch", "Maus"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Blauwal"],
+        "category": "quizSortieren",
+        "id": "quizSortieren47"
+    },
+    {
+        "topic": "Alter, ältestes Bauwerk zuerst",
+        "items": ["Cheops-Pyramide", "Kolosseum", "Taj Mahal", "Freiheitsstatue"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
+        "category": "quizSortieren",
+        "id": "quizSortieren48"
+    },
+    {
+        "topic": "Amtszeit, frühester Bundespräsident zuerst",
+        "items": ["Richard von Weizsäcker", "Horst Köhler", "Joachim Gauck", "Frank-Walter Steinmeier"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Bundeskanzler"],
+        "category": "quizSortieren",
+        "id": "quizSortieren49"
+    },
+    {
+        "topic": "Amtszeit, frühester US-Präsident zuerst",
+        "items": ["John F. Kennedy", "Richard Nixon", "Ronald Reagan", "Bill Clinton"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["US-Präsidenten"],
+        "category": "quizSortieren",
+        "id": "quizSortieren50"
+    },
+    {
+        "topic": "Amtszeit, frühester Bundestrainer zuerst",
+        "items": ["Franz Beckenbauer", "Rudi Völler", "Joachim Löw", "Julian Nagelsmann"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren51"
+    },
+    {
+        "topic": "Geburt, ältester Komponist zuerst",
+        "items": ["Bach", "Mozart", "Beethoven", "Wagner"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
+        "category": "quizSortieren",
+        "id": "quizSortieren52"
+    },
+    {
+        "topic": "Beitritt zur EU oder ihren Vorläufern, frühester zuerst",
+        "items": ["Deutschland", "Spanien", "Österreich", "Kroatien"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Länder in der EU"],
+        "category": "quizSortieren",
+        "id": "quizSortieren53"
+    },
+    {
+        "topic": "Rang beim Adel, niedrigster zuerst",
+        "items": ["Freiherr", "Graf", "Herzog", "König"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren54"
+    },
+    {
+        "topic": "Wert beim Schach, schwächste Figur zuerst",
+        "items": ["Bauer", "Springer", "Turm", "Dame"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Schachfiguren"],
+        "category": "quizSortieren",
+        "id": "quizSortieren55"
+    },
+    {
+        "topic": "Wert der Farben beim Skat, niedrigste zuerst",
+        "items": ["Karo", "Herz", "Pik", "Kreuz"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Skat"],
+        "category": "quizSortieren",
+        "id": "quizSortieren56"
+    },
+    {
+        "topic": "Gürtel beim Judo, Anfänger zuerst",
+        "items": ["Weiß", "Orange", "Blau", "Schwarz"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren57"
+    },
+    {
+        "topic": "Größe, kleinste Münze zuerst",
+        "items": ["1 Cent", "10 Cent", "5 Cent", "2 Euro"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Euro und D-Mark"],
+        "category": "quizSortieren",
+        "id": "quizSortieren58"
+    },
+    {
+        "topic": "Einwohnern (Stand 2025), größte US-Stadt zuerst",
+        "items": ["New York", "Los Angeles", "Chicago", "Miami"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren59"
+    },
+    {
+        "topic": "Einwohnern (Stand 2025), größte Stadt in Österreich zuerst",
+        "items": ["Wien", "Graz", "Linz", "Salzburg"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Österreich"],
+        "category": "quizSortieren",
+        "id": "quizSortieren60"
+    },
+    {
+        "topic": "Zahl der Nachbarländer, wenigste zuerst",
+        "items": ["Portugal", "Schweiz", "Deutschland", "China"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren61"
+    },
+    {
+        "topic": "Fettgehalt, magerstes zuerst",
+        "items": ["Vollmilch", "Schlagsahne", "Butter", "Sonnenblumenöl"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren62"
+    },
+    {
+        "topic": "Alter, älteste Person zuerst",
+        "items": ["Udo Lindenberg", "Herbert Grönemeyer", "Helene Fischer", "Shirin David"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizSortieren",
+        "id": "quizSortieren63"
+    },
+    {
+        "topic": "Olympische Sommerspiele seit 2000, früheste zuerst",
+        "items": ["Peking", "London", "Rio de Janeiro", "Paris"],
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Olympia"],
+        "category": "quizSortieren",
+        "id": "quizSortieren64"
     }
 ]

@@ -1,5 +1,5 @@
 // Bier zapfen für zwei oder drei Personen. Aufruf und onDone wie in js/minigames.js beschrieben.
-// deviation(), describeLevel() und describeBeers() greifen nicht auf die Seite zu und sind testbar.
+// deviation(), describeLevel(), describeBeers() und rankBeers() greifen nicht auf die Seite zu und sind testbar.
 
 import { createPath, createSvg } from './svg.js';
 import { createElement } from './throwing.js';
@@ -10,10 +10,13 @@ export const LINE_LEVEL = 0.8;
 export const OVERFLOW_LEVEL = 1.04;
 const WORST_SIPS = 3;
 const BEST_SIPS = 2;
-const PAUSE = 900; // Damit nach dem Loslassen niemand aus Versehen weitertippt
+const PAUSE = 600; // Damit nach dem Loslassen niemand aus Versehen weitertippt
 
 const TOP = 120; // Oberer und unterer Rand des Glases im Bild
 const BOTTOM = 318;
+const LINE_WIDTH = 2; // So dick wie der Bereich, der als perfekt zählt: 1 % der Glashöhe
+const LINE_COLOR = '#b02a20';
+const MEDALS = ['🥇', '🥈', '🥉'];
 const GLASS = `M102 ${TOP}H228L220 ${BOTTOM}Q165 326 110 ${BOTTOM}Z`;
 
 // Abstand zum Strich in Prozent. Übergelaufen ist immer das schlechteste Ergebnis
@@ -37,6 +40,14 @@ export function describeBeers(beers) {
     return `${tell(withOff(worst), 'trink', WORST_SIPS)}, ${tell(withOff(best), 'verteil', BEST_SIPS)}.`;
 }
 
+// Sortiert nach Platz. Wer gleich weit danebenliegt, teilt sich den Platz
+export function rankBeers(beers) {
+    const offs = beers.map(({ level }) => deviation(level));
+    return beers
+        .map((beer, i) => ({ ...beer, place: 1 + offs.filter(off => off < offs[i]).length }))
+        .sort((a, b) => a.place - b.place);
+}
+
 function createBar() {
     const lineY = BOTTOM - (BOTTOM - TOP) * LINE_LEVEL;
     const rect = (x, y, width, height, fill, rx = 0) => createSvg('rect', { x, y, width, height, fill, rx });
@@ -58,18 +69,19 @@ function createBar() {
             createSvg('rect', { x: 95, y: TOP, width: 140, height: 210, fill: '#eef3f5', opacity: 0.22 }), beer, ...bubbles, foam),
         createPath(GLASS, 'none', { stroke: '#f8f9fa', 'stroke-width': 6, 'stroke-linejoin': 'round' }),
         createPath('M116 140L122 290', 'none', { stroke: '#fff', 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0.45 }),
-        createPath(`M92 ${lineY}H238`, 'none', { stroke: '#a85f58', 'stroke-width': 4, 'stroke-dasharray': '9 6' }),
-        createPath(`M90 ${lineY}l-16-10v20z`, '#a85f58'),
+        createPath(`M92 ${lineY}H238`, 'none', { stroke: LINE_COLOR, 'stroke-width': LINE_WIDTH }),
+        createPath(`M90 ${lineY}l-16-10v20z`, LINE_COLOR),
         spill);
 
     function draw({ level, foamHeight, time, isOpen }) {
         const y = BOTTOM - (BOTTOM - TOP) * Math.min(level, OVERFLOW_LEVEL);
         beer.setAttribute('y', y);
-        let surface = `M90 ${y + 4}`;
+        // Der Schaum endet genau auf dem Bier, sonst sieht es niedriger aus, als es gewertet wird
+        let surface = `M90 ${y}`;
         for (let x = 95; x <= 235; x += 20) {
             surface += `Q${x + 10} ${y - foamHeight - 6 - Math.sin(time * 6 + x) * 2} ${x + 20} ${y - foamHeight + 2}`;
         }
-        foam.setAttribute('d', level > 0 ? `${surface}V${y + 4}Z` : '');
+        foam.setAttribute('d', level > 0 ? `${surface}V${y}Z` : '');
         stream.setAttribute('height', isOpen ? Math.max(0, y - 90) : 0);
         lever.setAttribute('transform', isOpen ? 'rotate(24 200 50)' : '');
         bubbles.forEach((bubble, i) => {
@@ -91,7 +103,7 @@ function pour(container, player, onPoured) {
 
     showText(container, `${player}, zapf bis zum Strich!`);
     container.appendChild(scene);
-    const hint = addParagraph(container, 'Nur ein Versuch: Loslassen ist endgültig.', 'mt-2 mb-0');
+    const hint = addParagraph(container, 'Das Bier zählt, nicht der Schaum. Loslassen ist endgültig.', 'mt-2 mb-0');
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'btn btn-primary tap-button';
@@ -136,7 +148,8 @@ function pour(container, player, onPoured) {
             beer.foamHeight = Math.max(beer.level > 0 ? 7 : 0, beer.foamHeight - seconds * 3);
         }
         draw(beer);
-        requestAnimationFrame(run);
+        // Ist der Schaum zusammengefallen, steht das Bild still
+        if (!isFinished || beer.foamHeight > 7) requestAnimationFrame(run);
     }
 
     button.addEventListener('pointerdown', event => {
@@ -150,6 +163,36 @@ function pour(container, player, onPoured) {
     requestAnimationFrame(run);
 }
 
+// Reagiert schon auf das Loslassen des Fingers: Nach dem langen Drücken beim Zapfen kam auf dem iPhone
+// der erste Klick nicht an. Der Klick bleibt für die Tastatur, zählt aber nicht doppelt.
+// Zählt nur, was auf diesem Knopf beginnt: Läuft das Glas über, liegt der Finger noch vom Zapfen darauf.
+function addTapButton(container, label, onTap) {
+    let isDone = false;
+    const tap = () => {
+        if (isDone) return;
+        isDone = true;
+        onTap();
+    };
+    addButton(container, label, tap);
+    const button = container.lastElementChild.firstElementChild;
+    let pressedBy = null;
+    button.addEventListener('pointerdown', event => { if (event.button === 0) pressedBy = event.pointerId; });
+    button.addEventListener('pointerup', event => { if (event.button === 0 && event.pointerId === pressedBy) tap(); });
+}
+
+function createPodium(beers) {
+    return createElement('podium', ...rankBeers(beers).map(({ player, level, place }) => {
+        const [medal, name, result] = [MEDALS[place - 1], player, describeLevel(level)].map((text, i) => {
+            const line = createElement(['podium-medal', 'podium-name', 'podium-result'][i]);
+            line.textContent = text;
+            return line;
+        });
+        const step = createElement('podium-step');
+        step.textContent = `${place}.`;
+        return createElement(`podium-place podium-place-${place}`, medal, name, result, step);
+    }));
+}
+
 export function startBier(container, card, { drawn }, onDone) {
     const beers = [];
 
@@ -158,24 +201,19 @@ export function startBier(container, card, { drawn }, onDone) {
         pour(container, player, level => {
             beers.push({ player, level });
             const isLast = beers.length === drawn.length;
-            addButton(container, isLast ? 'Zur Auswertung' : `Weiter, jetzt zapft ${drawn[beers.length]}`, isLast ? showResult : next);
+            addTapButton(container, isLast ? 'Zur Auswertung' : `Weiter, jetzt zapft ${drawn[beers.length]}`, isLast ? showResult : next);
         });
     }
 
     function showResult() {
         showText(container, describeBeers(beers));
-        const ranking = [...beers].sort((a, b) => deviation(a.level) - deviation(b.level));
-        container.appendChild(createElement('results mt-3', ...ranking.map(({ player, level }) => {
-            const line = createElement(deviation(level) === deviation(ranking[0].level) ? 'result-good' : '');
-            line.textContent = `${player}: ${describeLevel(level)}`;
-            return line;
-        })));
+        container.appendChild(createPodium(beers));
         onDone();
     }
 
     showText(container, `Bier zapfen! ${drawn.slice(0, -1).join(', ')} und ${drawn.at(-1)} treten an`);
-    addParagraph(container, `${drawn[0]} beginnt. Halte den großen Knopf gedrückt, dann läuft das Bier. Lass los, sobald es am roten Strich steht, der Schaum zählt nicht.`, 'mt-3');
-    addParagraph(container, 'Du hast nur einen Versuch: Nach dem Loslassen darfst du nicht noch einmal zapfen.', 'fw-bold');
+    addParagraph(container, `${drawn[0]} beginnt. Halte den großen Knopf gedrückt, dann läuft das Bier. Lass los, sobald das Bier selbst am roten Strich steht. Der Schaum darüber zählt nicht.`, 'mt-3');
+    addParagraph(container, 'Du hast nur einen Versuch: Nach dem Loslassen darfst du nicht noch einmal zapfen.');
     addParagraph(container, `Wer am weitesten danebenliegt, trinkt ${WORST_SIPS} Schlücke. Wer am nächsten dran ist, verteilt ${BEST_SIPS}. ` +
         'Läuft das Glas über, ist das der schlechteste Versuch.', 'mb-0');
     addButton(container, 'Los geht\'s', next);

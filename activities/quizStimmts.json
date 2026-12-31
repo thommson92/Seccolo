@@ -4,6 +4,7 @@
         "answer": "Falsch.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Chinesische Mauer"],
         "category": "quizStimmts",
         "id": "quizStimmts1"
     },
@@ -36,6 +37,7 @@
         "answer": "Falsch. Sie legen sich flach auf den Boden.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Strauß"],
         "category": "quizStimmts",
         "id": "quizStimmts5"
     },
@@ -76,6 +78,7 @@
         "answer": "Falsch. Die Reihenfolge ist egal.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Kater und Nüchternwerden"],
         "category": "quizStimmts",
         "id": "quizStimmts10"
     },
@@ -84,6 +87,7 @@
         "answer": "Falsch. Es ist die Venus.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizStimmts",
         "id": "quizStimmts11"
     },
@@ -100,6 +104,7 @@
         "answer": "Stimmt.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Oktopus"],
         "category": "quizStimmts",
         "id": "quizStimmts13"
     },
@@ -108,6 +113,7 @@
         "answer": "Stimmt. 243 Tage gegen 225 Tage.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizStimmts",
         "id": "quizStimmts14"
     },
@@ -212,6 +218,7 @@
         "answer": "Stimmt.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Seepferdchen"],
         "category": "quizStimmts",
         "id": "quizStimmts27"
     },
@@ -220,6 +227,7 @@
         "answer": "Stimmt. 1962 in Ontario.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Ananas auf Pizza"],
         "category": "quizStimmts",
         "id": "quizStimmts28"
     },
@@ -228,7 +236,317 @@
         "answer": "Stimmt. Als Funkturm wurde er dann doch gebraucht.",
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizStimmts",
         "id": "quizStimmts29"
+    },
+    {
+        "question": "Kaugummi bleibt sieben Jahre im Magen, wenn man ihn verschluckt.",
+        "answer": "Falsch. Er wird nach ein paar Tagen ausgeschieden.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Kaugummi"],
+        "category": "quizStimmts",
+        "id": "quizStimmts30"
+    },
+    {
+        "question": "Haare und Nägel wachsen nach dem Tod noch weiter.",
+        "answer": "Falsch. Die Haut trocknet und zieht sich zurück, das sieht nur so aus.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts31"
+    },
+    {
+        "question": "Ein Blitz schlägt nie zweimal in dasselbe Gebäude ein.",
+        "answer": "Falsch. Das Empire State Building trifft es rund 20-mal im Jahr.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts32"
+    },
+    {
+        "question": "Napoleon war für seine Zeit auffallend klein.",
+        "answer": "Falsch. Er war um die 1,70 Meter und damit Durchschnitt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Napoleon"],
+        "category": "quizStimmts",
+        "id": "quizStimmts33"
+    },
+    {
+        "question": "Fingerknacken macht Arthrose.",
+        "answer": "Falsch. Dafür haben Studien keinen Beleg gefunden.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts34"
+    },
+    {
+        "question": "Im Schlaf verschluckt jeder Mensch ein paar Spinnen pro Jahr.",
+        "answer": "Falsch. Spinnen meiden schlafende Menschen.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts35"
+    },
+    {
+        "question": "Lesen bei schlechtem Licht macht die Augen dauerhaft kaputt.",
+        "answer": "Falsch. Es strengt nur an.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts36"
+    },
+    {
+        "question": "Zucker macht Kinder hyperaktiv.",
+        "answer": "Falsch. Studien finden keinen Zusammenhang.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts37"
+    },
+    {
+        "question": "Kaffee macht schneller nüchtern.",
+        "answer": "Falsch. Man wird nur wacher, der Pegel bleibt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Kaffee", "Kater und Nüchternwerden"],
+        "category": "quizStimmts",
+        "id": "quizStimmts38"
+    },
+    {
+        "question": "Ein Schnaps nach dem Essen hilft bei der Verdauung.",
+        "answer": "Falsch. Alkohol bremst den Magen eher.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Kater und Nüchternwerden"],
+        "category": "quizStimmts",
+        "id": "quizStimmts39"
+    },
+    {
+        "question": "Hunde sehen nur schwarz-weiß.",
+        "answer": "Falsch. Sie sehen vor allem Blau und Gelb.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts40"
+    },
+    {
+        "question": "Zerteilt man einen Regenwurm, leben beide Hälften weiter.",
+        "answer": "Falsch. Höchstens das vordere Ende überlebt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts41"
+    },
+    {
+        "question": "Eine Stubenfliege lebt nur einen Tag.",
+        "answer": "Falsch. Sie lebt meist zwei bis vier Wochen.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts42"
+    },
+    {
+        "question": "Süß schmeckt man nur an der Zungenspitze.",
+        "answer": "Falsch. Jede Geschmacksrichtung geht auf der ganzen Zunge.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts43"
+    },
+    {
+        "question": "Vom Weltall aus gesehen ist die Sonne gelb.",
+        "answer": "Falsch. Sie ist weiß.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Planeten"],
+        "category": "quizStimmts",
+        "id": "quizStimmts44"
+    },
+    {
+        "question": "Albert Einstein war in der Schule schlecht in Mathe.",
+        "answer": "Falsch. Er war sehr gut.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Albert Einstein"],
+        "category": "quizStimmts",
+        "id": "quizStimmts45"
+    },
+    {
+        "question": "Der Caesar Salad ist nach Julius Cäsar benannt.",
+        "answer": "Falsch. Er heißt nach dem Gastwirt Caesar Cardini aus Tijuana in Mexiko.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Rom und Cäsar"],
+        "category": "quizStimmts",
+        "id": "quizStimmts46"
+    },
+    {
+        "question": "Spaghetti Bolognese sind ein altes Rezept aus Bologna.",
+        "answer": "Falsch. Dort isst man das Ragù mit Tagliatelle.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts47"
+    },
+    {
+        "question": "Der Hundertjährige Krieg dauerte genau 100 Jahre.",
+        "answer": "Falsch. Es waren 116, mit Pausen.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts48"
+    },
+    {
+        "question": "Die Sahara ist die größte Wüste der Erde.",
+        "answer": "Falsch. Die Antarktis ist auch eine Wüste und noch größer.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts49"
+    },
+    {
+        "question": "In Deutschland darf man nicht barfuß Auto fahren.",
+        "answer": "Falsch. Es ist nicht verboten, bei einem Unfall kann es aber Ärger geben.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Autos"],
+        "category": "quizStimmts",
+        "id": "quizStimmts50"
+    },
+    {
+        "question": "Eltern haften immer für ihre Kinder.",
+        "answer": "Falsch. Nur, wenn sie ihre Aufsichtspflicht verletzt haben.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts51"
+    },
+    {
+        "question": "Zwischen Russland und den USA liegen an der engsten Stelle nur 4 Kilometer.",
+        "answer": "Stimmt. So nah sind sich zwei Inseln in der Beringstraße.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts52"
+    },
+    {
+        "question": "Australien ist breiter als der Mond.",
+        "answer": "Stimmt. Rund 4.000 gegen knapp 3.500 Kilometer.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
+        "category": "quizStimmts",
+        "id": "quizStimmts53"
+    },
+    {
+        "question": "Es gibt Pinguine, die am Äquator leben.",
+        "answer": "Stimmt. Auf den Galapagos-Inseln.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts54"
+    },
+    {
+        "question": "Seeotter halten beim Schlafen manchmal Pfötchen.",
+        "answer": "Stimmt. Berühmt wurden damit zwei Otter in einem Aquarium in Vancouver.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts55"
+    },
+    {
+        "question": "Elefanten können nicht springen.",
+        "answer": "Stimmt. Ein Fuß bleibt immer am Boden.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts56"
+    },
+    {
+        "question": "In Deutschland darf man nackt Auto fahren.",
+        "answer": "Stimmt. Nur wenn sich jemand belästigt fühlt, kann es ein Bußgeld geben.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Autos"],
+        "category": "quizStimmts",
+        "id": "quizStimmts57"
+    },
+    {
+        "question": "Berlin hat mehr Brücken als Venedig.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts58"
+    },
+    {
+        "question": "Viagra sollte eigentlich ein Herzmittel werden.",
+        "answer": "Stimmt. Die Nebenwirkung war dann interessanter.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts59"
+    },
+    {
+        "question": "Bayer hat früher Heroin als Hustenmittel verkauft.",
+        "answer": "Stimmt. Ab 1898.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts60"
+    },
+    {
+        "question": "Liechtenstein und Haiti hatten bei Olympia 1936 aus Versehen dieselbe Flagge.",
+        "answer": "Stimmt. Danach bekam Liechtenstein eine Krone dazu.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Olympia", "Flaggen"],
+        "category": "quizStimmts",
+        "id": "quizStimmts61"
+    },
+    {
+        "question": "Rom liegt nördlicher als New York.",
+        "answer": "Stimmt.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts62"
+    },
+    {
+        "question": "Im Weltall werden Menschen ein paar Zentimeter größer.",
+        "answer": "Stimmt. Ohne Schwerkraft wird die Wirbelsäule nicht mehr zusammengedrückt und streckt sich.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
+        "category": "quizStimmts",
+        "id": "quizStimmts63"
+    },
+    {
+        "question": "Im Treibsand kann man komplett versinken.",
+        "answer": "Falsch. Man bleibt etwa auf Hüfthöhe stecken, weil der Körper leichter ist als der Sand.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts64"
+    },
+    {
+        "question": "Bananen sind ganz leicht radioaktiv.",
+        "answer": "Stimmt. Das liegt am Kalium und ist völlig harmlos.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "quizStimmts",
+        "id": "quizStimmts65"
+    },
+    {
+        "question": "Die Freiheitsstatue war am Anfang rotbraun.",
+        "answer": "Stimmt. Sie ist aus Kupfer, das an der Luft erst mit den Jahren grün wird.",
+        "playersNeeded": 0,
+        "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
+        "category": "quizStimmts",
+        "id": "quizStimmts66"
     }
 ]

@@ -7,7 +7,7 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 1. Passende Datei aus der Tabelle unten wählen.
 2. Eine vorhandene Karte dieser Datei kopieren und **ans Ende** der Liste setzen.
 3. Text ändern.
-4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer25` nach `koffer24`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (`allDrink15` und `sprichwort55` fehlen).
+4. Die ID hochzählen: Dateiname ohne Endung plus die Nummer der letzten Karte plus eins, zum Beispiel `koffer25` nach `koffer24`. Nicht die Karten zählen, denn gelöschte Karten hinterlassen Lücken (zum Beispiel fehlen `allDrink15` und `sprichwort55`).
 5. `npm test` ausführen. Die Prüfung meldet zum Beispiel fehlende Angaben, doppelte IDs oder Texte und zu wenige Spieler für die `X` im Text. Ungeprüft würde eine Datei mit ungültigem JSON beim Laden komplett übersprungen.
 
 ## Felder
@@ -36,6 +36,9 @@ Alle Karten liegen als JSON-Listen in `activities/`. Wer eine Karte ergänzt, mu
 | `thumbs` | Nur in `vote.json`, bei jeder Abstimmung zwischen zwei Antworten Pflicht. Zwei kurze Antworten, die erste ist Daumen hoch, die zweite Daumen runter |
 | `asOf` | Optional, nur in `schaetzfragen.json`. Datenstand der Lösung, zum Beispiel „2025“ oder „30. September 2026“. Steht bei Frage und Lösung |
 | `coin` | Optional. `true`, wenn unter dem Text ein Knopf zum Münzwurf stehen soll. Nur bei Karten mit `text` |
+| `seconds` | Optional. Dauer in Sekunden, zeigt unter dem Text einen Countdown mit Hupe am Ende. Nur bei Karten mit `text`. Pflicht, sobald der Text eine Zeit nennt, außer die Zeit gilt pro Zug |
+| `stopwatch` | Optional. `true`, wenn stattdessen eine Stoppuhr hochzählen soll, zum Beispiel beim Schätzen von 30 Sekunden |
+| `themes` | Optional. Liste der Themen, zum Beispiel `["Harry Potter"]`. Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg |
 | `variants` | Optional. Inhalte für die Lücken `{variante}` oder `{fragen}` dieser Karte |
 | `id` | Eindeutig über alle Dateien. Verhindert Wiederholungen in Folgerunden |
 
@@ -61,13 +64,13 @@ Die Inhalte dürfen kein großes `X` enthalten.
 
 | Datei | Kategorie | Inhalt | Karten |
 | --- | --- | --- | --- |
-| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 121 |
-| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 113 |
+| `activitiesAll.json` | `allPlayerActivity` | Aktivitäten für die ganze Runde | 119 |
+| `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 106 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 52 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 103 |
 | `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
-| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 112 |
+| `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 111 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
@@ -79,29 +82,29 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyKrokodil.json` | `handyKrokodil` | Krokodil, eine Karte genügt | 1 |
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
-| `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 29 |
-| `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 30 |
+| `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 44 |
+| `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 48 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 21 |
 | `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
 | `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
-| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 155 |
-| `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 48 |
-| `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 34 |
+| `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 154 |
+| `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 66 |
+| `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 67 |
 | `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 75 |
-| `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 26 |
-| `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 29 |
-| `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
-| `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
+| `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 64 |
+| `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 66 |
+| `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 41 |
+| `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 44 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für alle, zum Teil aus Quizify | 101 |
+| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für zwei oder drei, zum Teil aus Quizify | 100 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
-| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 118 |
-| `vote.json` | `vote` | Abstimmungen | 64 |
+| `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
+| `vote.json` | `vote` | Abstimmungen | 63 |
 
-Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 2.042 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 
@@ -133,7 +136,7 @@ Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
-- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 1`, die Regeln stehen in `js/quiz.js`. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
+- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 2` mit `morePlayersFrom: 3`, die Regeln stehen in `js/quiz.js`. Die Lösung ist eine ganze Zahl ohne Komma, notfalls in einer kleineren Einheit (Zentimeter statt Meter) oder gerundet mit „Rund“. Bei Längen, Gewichten und Geschwindigkeiten steht die Einheit schon in der Frage. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
 - **Abstimmungen** zwischen zwei Antworten enden genau mit „Die Minderheit trinkt 2 Schlücke.“ oder haben einen zweiten Text. Zu zweit ersetzt das Spiel diesen Satz durch eine eigene Regel.
 - **50 Runden ohne doppelte Karte** sind das Ziel für jede Kategorie. Für die Kategorien in `ENOUGH_FOR_50_ROUNDS` in `tests/runde.test.js` prüft das `npm test`.
 - **Schwierigkeitsstufen** gelten für `quizPromillionaer` und als Anhaltspunkt für `quizZocken`. Vorbild sind die Geldbeträge bei „Wer wird Millionär?“:
@@ -150,6 +153,7 @@ Stand 31.12.2026: 1.880 Einträge. 21 Karten haben `needsSpace`.
 
 - **Fragen aus Quizify:** Die Fragen in `quizPromillionaer.json` stammen zum großen Teil aus [Quizify](https://github.com/mholzi/quizify) (MIT-Lizenz, Kopie in `vendor/quizify/LICENSE`), ausgewählt, umformuliert und neu eingestuft. Lösungen dort sind nicht immer richtig, vor dem Übernehmen prüfen. Keine Fragen aus „Wer wird Millionär?“ selbst übernehmen, sie sind urheberrechtlich geschützt.
 - **Keine Karte verrät die Lösung einer anderen.** Dasselbe Thema darf in mehreren Spielen vorkommen. Fragt „Wann war das?“ nach einem Jahr oder „Zocken“ nach einem Namen, steht beides in keiner Geschichte. Vor neuen Karten in allen Dateien danach suchen.
+- **Themen gegen Doppelungen:** Geht es auf einer neuen Karte um dasselbe wie in einem anderen Spiel, zum Beispiel um Harry Potter oder eine Pantomime, bekommen beide denselben Eintrag in `themes`. Vorhandene Themen vorher suchen (`grep -rhoE '"themes": .*' activities | sort -u`) und genau gleich schreiben. Jedes Thema braucht mindestens zwei Karten, das prüft `npm test`. Bei `quizPromillionaer` und `quizZocken` gelten die Themen aller Fragen für die ganze Karte. Dasselbe `word` in zwei Spielen, zum Beispiel bei Imposter und Tabu, zählt von selbst als gemeinsames Thema. Nur fast gleiche Karten nicht mit einem Thema lösen, sondern eine davon weglassen.
 - **Bomben-Kategorien** brauchen genug Begriffe für bis zu 30 Sekunden.
 - **Trinkregeln** haben immer zwei Texte und trotzdem `multiStep: false`. Der zweite Text erscheint automatisch einige Karten später. Er nennt mit `X` dieselben Personen wie der erste Text und braucht deshalb genauso viele `X`.
 - **Neue Datei oder Kategorie:** Den Dateinamen in `CARD_FILES` in `js/cards.js` ergänzen und die Kategorie mit ihrem Anteil in `categoryCounts()` in `js/deck.js`. Fehlt eins von beiden, erscheinen die Karten nie. Beides meldet `npm test`. Außerdem `CARD_STORAGE_KEY` in `js/cards.js` hochzählen, sonst fehlen die Karten in Tabs, die beim Update offen sind. Soll die Kategorie auch einzeln spielbar sein, kommt sie zusätzlich in `GAME_GROUPS` in `js/games.js`.

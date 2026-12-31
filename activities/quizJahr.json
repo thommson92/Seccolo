@@ -4,6 +4,7 @@
         "answer": "2007",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Apple"],
         "category": "quizJahr",
         "id": "quizJahr1"
     },
@@ -20,6 +21,7 @@
         "answer": "2002",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "quizJahr",
         "id": "quizJahr3"
     },
@@ -28,6 +30,7 @@
         "answer": "1912",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Titanic"],
         "category": "quizJahr",
         "id": "quizJahr4"
     },
@@ -36,6 +39,7 @@
         "answer": "1969",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizJahr",
         "id": "quizJahr5"
     },
@@ -44,6 +48,7 @@
         "answer": "1810",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizJahr",
         "id": "quizJahr6"
     },
@@ -52,6 +57,7 @@
         "answer": "1516",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizJahr",
         "id": "quizJahr7"
     },
@@ -60,6 +66,7 @@
         "answer": "1961",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizJahr",
         "id": "quizJahr8"
     },
@@ -76,6 +83,7 @@
         "answer": "1986",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Tschernobyl"],
         "category": "quizJahr",
         "id": "quizJahr10"
     },
@@ -84,6 +92,7 @@
         "answer": "1971",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["McDonald’s"],
         "category": "quizJahr",
         "id": "quizJahr11"
     },
@@ -108,6 +117,7 @@
         "answer": "1970",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Lindenstraße und Tatort"],
         "category": "quizJahr",
         "id": "quizJahr14"
     },
@@ -116,6 +126,7 @@
         "answer": "1981",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["„Wetten, dass..?“"],
         "category": "quizJahr",
         "id": "quizJahr15"
     },
@@ -124,6 +135,7 @@
         "answer": "1997",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizJahr",
         "id": "quizJahr16"
     },
@@ -132,6 +144,7 @@
         "answer": "2010",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eurovision"],
         "category": "quizJahr",
         "id": "quizJahr17"
     },
@@ -140,6 +153,7 @@
         "answer": "2006",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizJahr",
         "id": "quizJahr18"
     },
@@ -156,6 +170,7 @@
         "answer": "1886",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Coca-Cola"],
         "category": "quizJahr",
         "id": "quizJahr20"
     },
@@ -164,6 +179,7 @@
         "answer": "1987",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Red Bull"],
         "category": "quizJahr",
         "id": "quizJahr21"
     },
@@ -172,6 +188,7 @@
         "answer": "1959",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Barbie"],
         "category": "quizJahr",
         "id": "quizJahr22"
     },
@@ -180,6 +197,7 @@
         "answer": "1989",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Simpsons"],
         "category": "quizJahr",
         "id": "quizJahr23"
     },
@@ -196,6 +214,7 @@
         "answer": "1996",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Dolly"],
         "category": "quizJahr",
         "id": "quizJahr25"
     },
@@ -204,6 +223,7 @@
         "answer": "2022",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["ChatGPT"],
         "category": "quizJahr",
         "id": "quizJahr26"
     },
@@ -220,6 +240,7 @@
         "answer": "1492",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kolumbus"],
         "category": "quizJahr",
         "id": "quizJahr28"
     },
@@ -228,6 +249,7 @@
         "answer": "1997",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Prinzessin Diana und Königshaus"],
         "category": "quizJahr",
         "id": "quizJahr29"
     },
@@ -244,6 +266,7 @@
         "answer": "2005",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizJahr",
         "id": "quizJahr31"
     },
@@ -252,6 +275,7 @@
         "answer": "1889",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizJahr",
         "id": "quizJahr32"
     },
@@ -268,7 +292,290 @@
         "answer": "1886",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizJahr",
         "id": "quizJahr34"
+    },
+    {
+        "question": "In welchem Jahr startete „Gute Zeiten, schlechte Zeiten“, kurz GZSZ, die tägliche Serie bei RTL?",
+        "answer": "1992",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr35"
+    },
+    {
+        "question": "In welchem Jahr lief das erste Dschungelcamp bei RTL?",
+        "answer": "2004",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
+        "category": "quizJahr",
+        "id": "quizJahr36"
+    },
+    {
+        "question": "In welchem Jahr startete die erste Staffel „Big Brother“ in Deutschland?",
+        "answer": "2000",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
+        "category": "quizJahr",
+        "id": "quizJahr37"
+    },
+    {
+        "question": "In welchem Jahr ging Wikipedia online?",
+        "answer": "2001",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Start von Apps und Webseiten"],
+        "category": "quizJahr",
+        "id": "quizJahr38"
+    },
+    {
+        "question": "In welchem Jahr startete Facebook?",
+        "answer": "2004",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Start von Apps und Webseiten"],
+        "category": "quizJahr",
+        "id": "quizJahr39"
+    },
+    {
+        "question": "In welchem Jahr startete Instagram?",
+        "answer": "2010",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Start von Apps und Webseiten"],
+        "category": "quizJahr",
+        "id": "quizJahr40"
+    },
+    {
+        "question": "In welchem Jahr startete Tinder?",
+        "answer": "2012",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Start von Apps und Webseiten"],
+        "category": "quizJahr",
+        "id": "quizJahr41"
+    },
+    {
+        "question": "In welchem Jahr fuhr der erste ICE mit Fahrgästen durch Deutschland?",
+        "answer": "1991",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["ICE"],
+        "category": "quizJahr",
+        "id": "quizJahr42"
+    },
+    {
+        "question": "In welchem Jahr bekam Deutschland die fünfstelligen Postleitzahlen?",
+        "answer": "1993",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr43"
+    },
+    {
+        "question": "In welchem Jahr wurde in Westdeutschland der Gurt auf den Vordersitzen Pflicht?",
+        "answer": "1976",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Autos"],
+        "category": "quizJahr",
+        "id": "quizJahr44"
+    },
+    {
+        "question": "In welchem Jahr führten beide deutsche Staaten die Sommerzeit ein?",
+        "answer": "1980",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr45"
+    },
+    {
+        "question": "In welchem Jahr wurde man in Westdeutschland erstmals mit 18 statt 21 volljährig?",
+        "answer": "1975",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr46"
+    },
+    {
+        "question": "In welchem Jahr kam in Deutschland das Pfand auf Dosen und Einwegflaschen?",
+        "answer": "2003",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr47"
+    },
+    {
+        "question": "In welchem Jahr wurde in Deutschland die Wehrpflicht ausgesetzt?",
+        "answer": "2011",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr48"
+    },
+    {
+        "question": "In welchem Jahr beschloss der Bundestag die Ehe für alle?",
+        "answer": "2017",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr49"
+    },
+    {
+        "question": "In welchem Jahr kam in Deutschland der gesetzliche Mindestlohn?",
+        "answer": "2015",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr50"
+    },
+    {
+        "question": "In welchem Jahr wurde in Deutschland der Paragraf 175 gestrichen, der Homosexualität unter Strafe stellte?",
+        "answer": "1994",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr51"
+    },
+    {
+        "question": "In welchem Jahr flog Juri Gagarin als erster Mensch ins All?",
+        "answer": "1961",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
+        "category": "quizJahr",
+        "id": "quizJahr52"
+    },
+    {
+        "question": "In welchem Jahr geschah das Atomunglück von Fukushima?",
+        "answer": "2011",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr53"
+    },
+    {
+        "question": "In welchem Jahr ging die Bank Lehman Brothers pleite?",
+        "answer": "2008",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr54"
+    },
+    {
+        "question": "In welchem Jahr starb Michael Jackson?",
+        "answer": "2009",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Michael Jackson"],
+        "category": "quizJahr",
+        "id": "quizJahr55"
+    },
+    {
+        "question": "In welchem Jahr starb Elvis Presley?",
+        "answer": "1977",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Elvis Presley"],
+        "category": "quizJahr",
+        "id": "quizJahr56"
+    },
+    {
+        "question": "In welchem Jahr starb Freddie Mercury?",
+        "answer": "1991",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Freddie Mercury"],
+        "category": "quizJahr",
+        "id": "quizJahr57"
+    },
+    {
+        "question": "In welchem Jahr erschien „Last Christmas“ von Wham!?",
+        "answer": "1984",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Last Christmas"],
+        "category": "quizJahr",
+        "id": "quizJahr58"
+    },
+    {
+        "question": "In welchem Jahr kam der erste „Avatar“-Film ins Kino?",
+        "answer": "2009",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Avatar"],
+        "category": "quizJahr",
+        "id": "quizJahr59"
+    },
+    {
+        "question": "In welchem Jahr kam „Der Schuh des Manitu“ ins Kino?",
+        "answer": "2001",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr60"
+    },
+    {
+        "question": "In welchem Jahr kam der erste VW Golf auf den Markt?",
+        "answer": "1974",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Autos"],
+        "category": "quizJahr",
+        "id": "quizJahr61"
+    },
+    {
+        "question": "In welchem Jahr wurde Deutschland zum ersten Mal Weltmeister im Frauenfußball?",
+        "answer": "2003",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Fußball-WM"],
+        "category": "quizJahr",
+        "id": "quizJahr62"
+    },
+    {
+        "question": "In welchem Jahr gelang die erste Herztransplantation bei einem Menschen?",
+        "answer": "1967",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr63"
+    },
+    {
+        "question": "In welchem Jahr kam die Antibabypille in Westdeutschland auf den Markt?",
+        "answer": "1961",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr64"
+    },
+    {
+        "question": "In welchem Jahr bekam Berlin seine erste Ampel?",
+        "answer": "1924",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizJahr",
+        "id": "quizJahr65"
+    },
+    {
+        "question": "In welchem Jahr wurde Haribo gegründet?",
+        "answer": "1920",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Haribo"],
+        "category": "quizJahr",
+        "id": "quizJahr66"
+    },
+    {
+        "question": "In welchem Jahr wurde Kroatien Mitglied der EU?",
+        "answer": "2013",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Länder in der EU"],
+        "category": "quizJahr",
+        "id": "quizJahr67"
     }
 ]

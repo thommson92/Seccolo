@@ -22,6 +22,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer2"
     },
@@ -35,6 +36,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer3"
     },
@@ -48,6 +50,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer4"
     },
@@ -61,6 +64,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Leonardo da Vinci", "Michael Jackson", "Elvis Presley"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer5"
     },
@@ -74,6 +78,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["„Wer wird Millionär?“"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer6"
     },
@@ -87,6 +92,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Schärfe"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer7"
     },
@@ -139,6 +145,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer11"
     },
@@ -152,6 +159,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer12"
     },
@@ -191,6 +199,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Breaking Bad", "Barbarossa"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer15"
     },
@@ -217,6 +226,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer17"
     },
@@ -230,6 +240,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oscar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer18"
     },
@@ -243,6 +254,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer19"
     },
@@ -256,6 +268,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer20"
     },
@@ -308,6 +321,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oscar", "Märchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer24"
     },
@@ -321,6 +335,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer25"
     },
@@ -334,6 +349,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oscar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer26"
     },
@@ -360,6 +376,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rom und Cäsar", "Giraffe"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer28"
     },
@@ -373,6 +390,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Breaking Bad", "Prinzessin Diana und Königshaus"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer29"
     },
@@ -386,6 +404,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer30"
     },
@@ -399,6 +418,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Strauß"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer31"
     },
@@ -412,6 +432,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Seepferdchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer32"
     },
@@ -425,6 +446,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer33"
     },
@@ -438,6 +460,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen", "Clownfisch"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer34"
     },
@@ -456,7 +479,7 @@
     },
     {
         "questions": [
-            { "topic": "Geschichte", "question": "Wer betrat 1969 als erster Mensch den Mond?", "answer": "Neil Armstrong", "wrong": ["Buzz Aldrin", "John Glenn"] },
+            { "topic": "Geschichte", "question": "Wer betrat als erster Mensch den Mond?", "answer": "Neil Armstrong", "wrong": ["Buzz Aldrin", "John Glenn"] },
             { "topic": "Essen und Trinken", "question": "Was heißt „Tiramisu“ wörtlich?", "answer": "Zieh mich hoch", "wrong": ["Süße Sünde", "Küss mich"] },
             { "topic": "Musik", "question": "In welcher Stadt entstand der Grunge?", "answer": "Seattle", "wrong": ["Detroit", "Boston"] },
             { "topic": "Wissenschaft", "question": "Ab wie vielen Personen haben mit über 50 Prozent Wahrscheinlichkeit zwei am selben Tag Geburtstag?", "answer": "23", "wrong": ["100", "183"] },
@@ -464,6 +487,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer36"
     },
@@ -490,6 +514,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Skat"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer38"
     },
@@ -503,6 +528,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Red Bull"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer39"
     },
@@ -516,6 +542,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Last Christmas"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer40"
     },
@@ -529,6 +556,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer41"
     },
@@ -568,12 +596,13 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oscar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer44"
     },
     {
         "questions": [
-            { "topic": "Märchen und Sagen", "question": "Welches Tier gehört nicht zu den Bremer Stadtmusikanten?", "answer": "Das Pferd", "wrong": ["Der Hahn", "Die Katze"] },
+            { "topic": "Märchen und Sagen", "question": "Woraus sind im Märchen „Hänsel und Gretel“ die Fenster des Hexenhauses?", "answer": "Aus Zucker", "wrong": ["Aus Eis", "Aus Honig"] },
             { "topic": "Bücher", "question": "Wie heißt der Geizhals in der Weihnachtsgeschichte von Charles Dickens?", "answer": "Ebenezer Scrooge", "wrong": ["Oliver Twist", "David Copperfield"] },
             { "topic": "Spiel und Sport", "question": "Wie viele Spieler hat ein Volleyballteam in der Halle auf dem Feld?", "answer": "6", "wrong": ["5", "7"] },
             { "topic": "Musik", "question": "Auf wie viel Hertz ist der Kammerton a heute festgelegt?", "answer": "440", "wrong": ["400", "480"] },
@@ -581,6 +610,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer45"
     },
@@ -594,6 +624,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer46"
     },
@@ -620,6 +651,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Leonardo da Vinci", "Olympia"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer48"
     },
@@ -633,6 +665,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten", "Schachfiguren"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer49"
     },
@@ -685,6 +718,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer53"
     },
@@ -698,6 +732,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Chinesische Mauer", "Zähne"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer54"
     },
@@ -750,6 +785,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer58"
     },
@@ -763,6 +799,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Disney"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer59"
     },
@@ -776,6 +813,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Beatles", "Märchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer60"
     },
@@ -815,6 +853,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Planeten", "Beatles"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer63"
     },
@@ -828,6 +867,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oktopus"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer64"
     },
@@ -841,6 +881,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Giraffe"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer65"
     },
@@ -854,6 +895,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer66"
     },
@@ -867,6 +909,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Simpsons", "Schere, Stein, Papier"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer67"
     },
@@ -880,6 +923,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Haribo", "Oscar"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer68"
     },
@@ -919,6 +963,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Haribo"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer71"
     },
@@ -945,6 +990,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Lindenstraße und Tatort", "Elvis Presley", "Freddie Mercury"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer73"
     },
@@ -958,6 +1004,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer74"
     },
@@ -971,6 +1018,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer75"
     }

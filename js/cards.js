@@ -11,7 +11,7 @@ export const CARD_FILES = [
 ];
 
 // Bei einem geänderten Kartenformat oder einer neuen Datei hochzählen, sonst nutzt ein offener Tab nach dem Update alte Karten
-const CARD_STORAGE_KEY = 'cards5';
+const CARD_STORAGE_KEY = 'cards7';
 
 // Lädt alle Kartendateien gleichzeitig. Fehlt eine, bleiben die übrigen spielbar.
 export async function loadCards(folder) {

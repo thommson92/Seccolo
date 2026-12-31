@@ -18,34 +18,37 @@ test('aufhören darf man erst ab Stufe 3', () => {
 });
 
 test('wer falsch liegt, trinkt so viel, wie die Stufe hoch ist', () => {
-    assert.equal(describeEnd('wrong', 1, players, 'Anna'), 'Anna trinkt 1 Schluck.');
-    assert.equal(describeEnd('wrong', 4, players, 'Anna'), 'David trinkt 4 Schlücke.');
+    assert.equal(describeEnd('wrong', 1, players, 'Anna'), 'Anna trinkt 1 Schluck!');
+    assert.equal(describeEnd('wrong', 4, players, 'Anna'), 'David trinkt 4 Schlücke!');
 });
 
 test('hört jemand auf, verteilt die Person davor den Topf', () => {
-    assert.equal(describeEnd('stopped', 3, players, 'Anna'),
-        'Carla hört auf. Der Topf gehört Ben: Ben verteilt 2 Schlücke, gern auch an Carla.');
+    assert.equal(describeEnd('stopped', 3, players, 'Anna'), 'Ben verteilt 2 Schlücke!');
 });
 
 test('wer Stufe 5 schafft, verteilt 5 Schlücke', () => {
-    assert.equal(describeEnd('finished', 5, players, 'Anna'), 'Anna hat Stufe 5 geschafft und verteilt 5 Schlücke!');
+    assert.equal(describeEnd('finished', 5, players, 'Anna'), 'Anna verteilt 5 Schlücke!');
 });
 
 // Gerade so viel vom Browser, wie js/view.js braucht, um den Ablauf durchzuklicken
 class FakeElement {
     children = [];
     textContent = '';
-    append(...elements) { this.children.push(...elements); }
+    append(...elements) { this.children.push(...elements.map(element => element instanceof FakeElement ? element : Object.assign(new FakeElement(), { textContent: element }))); }
+    prepend(element) { this.children = [element, ...this.children.filter(child => child !== element)]; }
     appendChild(element) { this.children.push(element); }
     replaceChildren(...elements) { this.children = elements; }
     addEventListener(type, listener) { this[type] = listener; }
     get all() { return [this, ...this.children.flatMap(child => child.all)]; }
-    get text() { return this.all.map(element => element.textContent).join(' '); }
+    get text() {
+        const isInline = this.children.some(child => child.tag === 'strong');
+        return this.textContent + this.children.map(child => child.text).join(isInline ? '' : ' ');
+    }
 }
 
 // Klickt nacheinander auf die Knöpfe mit diesen Beschriftungen und liefert, was zuletzt zu sehen ist
 function play(t, labels) {
-    globalThis.document = { createElement: () => new FakeElement() };
+    globalThis.document = { createElement: tag => Object.assign(new FakeElement(), { tag }) };
     t.after(() => delete globalThis.document);
     const questions = [1, 2, 3, 4, 5].map(stage => (
         { topic: `Thema ${stage}`, question: `Frage ${stage}`, answer: `Richtig ${stage}`, wrong: [`Falsch ${stage}`, `Quatsch ${stage}`] }
@@ -66,16 +69,16 @@ function play(t, labels) {
 test('eine falsche Antwort auf Stufe 1 beendet das Spiel und zeigt die Lösung', t => {
     const text = play(t, ['Erste Frage zeigen', 'Falsch 1']);
     assert.match(text, /Richtig ist: Richtig 1/);
-    assert.match(text, /Anna trinkt 1 Schluck\./);
+    assert.match(text, /Anna trinkt 1 Schluck!/);
 });
 
 test('wer auf Stufe 3 aufhört, überlässt den Topf der Person davor', t => {
     const text = play(t, ['Erste Frage zeigen', 'Richtig 1', 'Frage zeigen', 'Richtig 2', 'Aufhören']);
-    assert.match(text, /Carla hört auf\. Der Topf gehört Ben: Ben verteilt 2 Schlücke/);
+    assert.match(text, /Carla hört auf .*Ben verteilt 2 Schlücke!/);
 });
 
 test('fünf richtige Antworten führen bis zum Ende von Stufe 5', t => {
     const text = play(t, ['Erste Frage zeigen', 'Richtig 1', 'Frage zeigen', 'Richtig 2', 'Weiterspielen', 'Richtig 3',
         'Weiterspielen', 'Richtig 4', 'Weiterspielen', 'Richtig 5']);
-    assert.match(text, /Anna hat Stufe 5 geschafft und verteilt 5 Schlücke!/);
+    assert.match(text, /Anna verteilt 5 Schlücke!/);
 });

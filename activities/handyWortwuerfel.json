@@ -10,6 +10,7 @@
         "word": "entschuldigt sich beim eigenen Glas",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel2"
     },
@@ -24,6 +25,7 @@
         "word": "verkauft der Runde ein leeres Glas",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Verkaufen und Werbung"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel4"
     },
@@ -31,6 +33,7 @@
         "word": "sagt das Wetter für morgen an",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nachrichtensprecher und Reporter"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel5"
     },
@@ -45,6 +48,7 @@
         "word": "hält eine Rede auf das letzte Getränk",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden", "Reden und Trinksprüche"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel7"
     },
@@ -52,6 +56,7 @@
         "word": "macht mit dem eigenen Handy Schluss",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel8"
     },
@@ -59,6 +64,7 @@
         "word": "erfindet eine Ausrede fürs Zuspätkommen",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Ausreden fürs Zuspätkommen"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel9"
     },
@@ -101,6 +107,7 @@
         "word": "bedankt sich für einen Filmpreis",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reden und Trinksprüche"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel15"
     },
@@ -115,6 +122,7 @@
         "word": "eröffnet feierlich den Abend",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reden und Trinksprüche"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel17"
     },
@@ -122,6 +130,7 @@
         "word": "beichtet einen Strafzettel",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Strafzettel"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel18"
     },
@@ -136,6 +145,7 @@
         "word": "feuert ein leeres Glas an",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel20"
     },
@@ -143,6 +153,7 @@
         "word": "erzählt vom letzten Zahnarztbesuch",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Zahnarzt"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel21"
     }

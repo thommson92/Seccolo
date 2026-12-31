@@ -5,6 +5,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nudeln"],
         "category": "aufdieEins",
         "id": "aufDieEins0"
     },
@@ -50,6 +51,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "aufdieEins",
         "id": "aufDieEins5"
     },
@@ -64,10 +66,11 @@
     },
     {
         "text": [
-            "X was wäre deine Henkersmahlzeit? Wer diesem Gericht nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+            "X welches Frühstück setzt du auf die 1? Wer diesem Frühstück nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Frühstück"],
         "category": "aufdieEins",
         "id": "aufDieEins7"
     },
@@ -77,6 +80,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Urlaub"],
         "category": "aufdieEins",
         "id": "aufDieEins8"
     },
@@ -185,6 +189,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "aufdieEins",
         "id": "aufDieEins20"
     },
@@ -194,6 +199,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "aufdieEins",
         "id": "aufDieEins21"
     },
@@ -212,6 +218,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Käse"],
         "category": "aufdieEins",
         "id": "aufDieEins23"
     },
@@ -302,6 +309,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "aufdieEins",
         "id": "aufDieEins33"
     },

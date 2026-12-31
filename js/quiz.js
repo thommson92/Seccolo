@@ -2,6 +2,7 @@
 // quizSteps() greift nicht auf die Seite zu und ist deshalb testbar. Der letzte Schritt ist immer die Auflösung.
 
 import { shuffle } from './deck.js';
+import { startCountdown } from './timer.js';
 import { addButton, addChoices, addList, addParagraph, showText } from './view.js';
 
 const SHOW_SOLUTION = 'Lösung zeigen';
@@ -17,26 +18,25 @@ function shuffleOutOfOrder(items) {
     return shuffled;
 }
 
-// Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main (groß),
+// Je Kategorie die Schritte einer Karte. Alle Angaben sind optional: title, story mit question, main,
 // asOf (Datenstand der Lösung), list (mit ordered nummeriert), rules (Spielregel),
 // readerNote (Lösung nur für die Person, die vorliest) und word (ganz unten, damit es niemand zu früh vorliest).
-// button führt zum nächsten Schritt.
+// button führt zum nächsten Schritt. Mit seconds läuft vorher ein Countdown ab.
 // Mit stakes stehen dort stattdessen Knöpfe für den Einsatz, der die weiteren Schritte bestimmt.
 const QUIZ_GAMES = {
     // Die einzige kurze Karte hier, zählt deshalb nicht zu QUIZ_CATEGORIES
-    schaetzfrage: (card, [first], stake, playerCount) => [{
+    // Ab drei Spielern schätzen drei gegeneinander, zu zweit beide. So viele Zahlen kann sich der Tisch merken.
+    schaetzfrage: (card, drawn) => [{
         title: 'Schätzfrage!',
         main: card.question,
         asOf: card.asOf,
-        rules: playerCount === 2
-            ? `${first} schätzt zuerst, danach die andere Person.`
-            : `${first} schätzt zuerst, danach reihum alle anderen.`,
+        rules: `${drawn.slice(0, -1).join(', ')} und ${drawn.at(-1)}, schätzt in dieser Reihenfolge. Nennt nur ganze Zahlen.`,
         button: SHOW_SOLUTION
     }, {
         title: card.answer,
         main: card.question,
         asOf: card.asOf,
-        rules: playerCount === 2
+        rules: drawn.length === 2
             ? 'Wer näher dran ist, verteilt 3 Schlücke.'
             : 'Wer am nächsten dran ist, verteilt 3 Schlücke. Wer am weitesten daneben liegt, trinkt 2.'
     }],
@@ -98,8 +98,13 @@ const QUIZ_GAMES = {
     quizBuchstaben: (card, [first, second]) => [{
         title: `Buchstaben zählen! ${first} gegen ${second}`,
         rules: 'Erkläre zuerst die Regeln: Ich lese gleich ein Wort vor. Ihr habt dann 5 Sekunden, um im Kopf die Buchstaben zu zählen. ' +
-            'Auf 3 nennt ihr gleichzeitig eure Zahl. Erst danach das Wort vorlesen und das Handy umdrehen:',
+            'Auf 3 nennt ihr gleichzeitig eure Zahl. Erst danach das Wort vorlesen und sofort den Countdown starten:',
         word: `„${card.word}“`,
+        button: 'Countdown starten'
+    }, {
+        title: 'Zählt!',
+        seconds: 5,
+        rules: 'Nach dem Signal nennt ihr auf 3 gleichzeitig eure Zahl.',
         button: SHOW_SOLUTION
     }, {
         title: `${countLetters(card.word)} Buchstaben`,
@@ -132,13 +137,14 @@ const QUIZ_GAMES = {
         title: 'Blamieren oder Kassieren!',
         main: `${first} gegen ${second}`,
         rules: 'Gleich wird eine Geschichte vorgelesen. Beide dürfen ihre Lösung jederzeit reinrufen, auch mittendrin. ' +
-            'Aber jeder hat nur einen Versuch, und der ist entweder richtig oder falsch.',
+            'Aber jeder hat nur einen Versuch. Kommt eine Antwort früh, wird sie noch nicht aufgelöst: ' +
+            'Die Geschichte und die Frage werden zu Ende gelesen, damit auch die andere Person antworten kann.',
         button: 'Geschichte zeigen'
     }, {
         story: card.story,
         question: card.question,
         readerNote: `Lösung: ${card.answer}`,
-        rules: 'Ruft jemand eine falsche Lösung rein, lies für die andere Person weiter.',
+        rules: 'Ruft jemand eine Lösung rein, verrate noch nicht, ob sie stimmt. Lies bis zur Frage weiter, damit auch die andere Person antworten kann.',
         button: SHOW_SOLUTION
     }, {
         title: card.answer,
@@ -150,19 +156,18 @@ const QUIZ_GAMES = {
 export const isQuiz = card => card.category in QUIZ_GAMES;
 
 // stake zählt nur bei Spielen mit Einsatz. Bis er gewählt ist, wird nur der erste Schritt gezeigt.
-export const quizSteps = (card, drawn, { stake = 1, playerCount = 3 } = {}) =>
-    QUIZ_GAMES[card.category](card, drawn, stake, playerCount);
+export const quizSteps = (card, drawn, { stake = 1 } = {}) =>
+    QUIZ_GAMES[card.category](card, drawn, stake);
 
-export function startQuiz(container, card, { drawn, players }, onDone) {
-    const playerCount = players.length;
-    let steps = quizSteps(card, drawn, { playerCount });
+export function startQuiz(container, card, { drawn }, onDone) {
+    let steps = quizSteps(card, drawn);
 
     function addReaderNote(note, className) {
-        addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `fst-italic ${className}`);
+        addParagraph(container, `Nur für dich, nicht vorlesen: ${note}`, `reader-note ${className}`);
     }
 
     function showStep(index) {
-        const { title, main, asOf, story, question, list, ordered, rules, readerNote, word, stakes, button } = steps[index];
+        const { title, main, asOf, story, question, list, ordered, rules, readerNote, word, seconds, stakes, button } = steps[index];
         container.replaceChildren();
         if (title) showText(container, title);
         if (story) {
@@ -170,17 +175,24 @@ export function startQuiz(container, card, { drawn, players }, onDone) {
             addParagraph(container, rules);
             addReaderNote(readerNote, 'mb-3');
             addParagraph(container, story, 'quiz-story');
-            addParagraph(container, question, 'quiz-story fw-bold mb-0');
+            addParagraph(container, question, 'quiz-story mb-0');
         }
-        if (main) addParagraph(container, main, 'fs-5 mt-3 mb-0');
+        if (main) addParagraph(container, main, 'mt-3 mb-0');
         if (asOf) addParagraph(container, `Stand: ${asOf}`, 'mt-2 mb-0');
         if (list) addList(container, list, ordered);
         if (rules && !story) addParagraph(container, rules, 'mt-3 mb-0');
         if (readerNote && !story) addReaderNote(readerNote, 'mt-3 mb-0');
-        if (word) addParagraph(container, word, 'fs-3 mt-3 mb-0');
-        if (stakes) {
+        if (word) addParagraph(container, word, 'mt-3 mb-0');
+        if (seconds) {
+            const time = addParagraph(container, '', 'countdown mt-3 mb-0');
+            startCountdown(time, seconds, () => {
+                time.textContent = 'Zeit ist um!';
+                time.classList.add('countdown-over');
+                addButton(container, button, () => showStep(index + 1));
+            });
+        } else if (stakes) {
             addChoices(container, stakes.map(value => ({ label: value, value })), stake => {
-                steps = quizSteps(card, drawn, { stake, playerCount });
+                steps = quizSteps(card, drawn, { stake });
                 showStep(index + 1);
             }, 'stakes');
         } else if (button) {

@@ -7,6 +7,7 @@
         "thumbs": ["Pizza", "Pasta"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "vote",
         "id": "vote0"
     },
@@ -18,6 +19,7 @@
         "thumbs": ["Berge", "Strand"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Urlaub"],
         "category": "vote",
         "id": "vote1"
     },
@@ -153,6 +155,7 @@
         "thumbs": ["Gedanken lesen", "Fliegen"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "vote",
         "id": "vote14"
     },
@@ -164,6 +167,7 @@
         "thumbs": ["Unter Wasser atmen", "Im Dunkeln sehen"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "vote",
         "id": "vote15"
     },
@@ -214,11 +218,12 @@
     },
     {
         "text": [
-            "Abstimmung! Ein 10-fach besseres Gehör oder im Dunkeln sehen können? Die Minderheit trinkt 2 Schlücke."
+            "Abstimmung! Ein 10-fach besseres Gehör oder ein 10-fach besserer Geruchssinn? Die Minderheit trinkt 2 Schlücke."
         ],
-        "thumbs": ["Besseres Gehör", "Im Dunkeln sehen"],
+        "thumbs": ["Besseres Gehör", "Besserer Geruchssinn"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "vote",
         "id": "vote20"
     },
@@ -240,6 +245,7 @@
         "thumbs": ["Alle Sprachen sprechen", "Mit Tieren sprechen"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "vote",
         "id": "vote22"
     },
@@ -250,6 +256,7 @@
         "thumbs": ["Nie wieder Alkohol", "Nie wieder Internet"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Kein Alkohol"],
         "category": "vote",
         "id": "vote23"
     },
@@ -260,6 +267,7 @@
         "thumbs": ["Schmutz", "Geile Kombination"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Ananas auf Pizza"],
         "category": "vote",
         "id": "vote24"
     },
@@ -280,6 +288,7 @@
         "thumbs": ["Einmalig 1 Million", "Monatlich 10.000 €"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Was wäre bei viel Geld"],
         "category": "vote",
         "id": "vote26"
     },
@@ -335,16 +344,6 @@
         "multiStep": false,
         "category": "vote",
         "id": "vote31"
-    },
-    {
-        "text": [
-            "Abstimmung! Lieber 10 Jahre in die Vergangenheit oder in die Zukunft reisen? Die Minderheit trinkt 2 Schlücke."
-        ],
-        "thumbs": ["Vergangenheit", "Zukunft"],
-        "playersNeeded": 0,
-        "multiStep": false,
-        "category": "vote",
-        "id": "vote32"
     },
     {
         "text": [
@@ -461,6 +460,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": true,
+        "themes": ["„Wer wird Millionär?“"],
         "category": "vote",
         "id": "vote43"
     },
@@ -472,6 +472,7 @@
         "thumbs": ["Kaffee", "Tee"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Kaffee"],
         "category": "vote",
         "id": "vote44"
     },
@@ -527,6 +528,7 @@
         "thumbs": ["Döner", "Burger"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "vote",
         "id": "vote49"
     },
@@ -549,6 +551,7 @@
         "thumbs": ["Nie wieder Käse", "Nie wieder Schokolade"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Käse"],
         "category": "vote",
         "id": "vote51"
     },
@@ -582,6 +585,7 @@
         "thumbs": ["Unsichtbar sein", "Zeit anhalten"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "vote",
         "id": "vote54"
     },
@@ -604,6 +608,7 @@
         "thumbs": ["Ohne Handy", "Ohne Bett"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Ohne Handy"],
         "category": "vote",
         "id": "vote56"
     },
@@ -681,6 +686,7 @@
         "playersNeeded": 0,
         "minPlayers": 3,
         "multiStep": true,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "vote",
         "id": "vote63"
     }

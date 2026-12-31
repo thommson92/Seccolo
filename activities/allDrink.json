@@ -131,6 +131,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Haustier"],
         "category": "allDrink",
         "id": "allDrink14"
     },
@@ -254,7 +255,7 @@
     },
     {
         "text": [
-            "Alle, die eine Brille tragen, verteilen 2 Schlücke."
+            "Alle, die gerade eine Uhr tragen, verteilen 2 Schlücke."
         ],
         "playersNeeded": 0,
         "multiStep": false,
@@ -456,6 +457,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Umzug"],
         "category": "allDrink",
         "id": "allDrink51"
     },
@@ -555,6 +557,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Schwarzfahren und Klauen"],
         "category": "allDrink",
         "id": "allDrink62"
     },
@@ -659,7 +662,7 @@
     },
     {
         "text": [
-            "Alle, die schon mal ein Konzert von ihrer Lieblingsband besucht haben, trinken 2 Schlücke."
+            "Alle, die schon mal ein Autogramm bekommen haben, trinken 2 Schlücke."
         ],
         "playersNeeded": 0,
         "multiStep": false,
@@ -726,6 +729,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Bungee und Fallschirm"],
         "category": "allDrink",
         "id": "allDrink81"
     },

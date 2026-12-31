@@ -76,6 +76,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Ohne Handy"],
         "category": "drinkRules",
         "id": "drinkRules7"
     },
@@ -146,6 +147,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Siezen und kein Ja oder Nein"],
         "category": "drinkRules",
         "id": "drinkRules14"
     },
@@ -166,6 +168,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Wer reagiert zuletzt"],
         "category": "drinkRules",
         "id": "drinkRules16"
     },
@@ -216,6 +219,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Siezen und kein Ja oder Nein"],
         "category": "drinkRules",
         "id": "drinkRules21"
     },

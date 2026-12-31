@@ -47,13 +47,13 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
                 } else {
                     askForTrust();
                 }
-            });
+            }, 'claims');
         });
     }
 
     function askForTrust() {
         showText(container, `Gib das Handy an ${next()}`);
-        addParagraph(container, `${current()} sagt: ${claimLabel(claim)}`, 'fs-4 mt-3 mb-0');
+        addParagraph(container, `${current()} sagt: ${claimLabel(claim)}`, 'mt-3 mb-0');
         addParagraph(container, `${next()}, glaubst du das? Wenn ja, musst du selbst würfeln und mehr ansagen.`, 'mt-3 mb-0');
         addChoices(container, [{ label: 'Glaube ich', value: true }, { label: 'Du lügst!', value: false }], trusts => {
             if (!trusts) {
@@ -68,16 +68,19 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
     function showResult() {
         const lied = isLie(roll, claim);
         showText(container, lied ? `${current()} hat gelogen!` : `${current()} hat nicht gelogen!`);
-        addParagraph(container, `Angesagt: ${claimLabel(claim)}. Gewürfelt: ${claimLabel(roll)}.`, 'fs-5 mt-3 mb-0');
+        if (claim === MAEXCHEN) addParagraph(container, 'Bei Mäxchen wird sofort aufgedeckt, höher geht es nicht.', 'mt-3 mb-0');
+        addParagraph(container, `Angesagt: ${claimLabel(claim)}. Gewürfelt: ${claimLabel(roll)}.`, 'mt-3 mb-0');
         addParagraph(container, `${lied ? current() : next()} trinkt 3 Schlücke.`, 'mt-3 mb-0');
         onDone();
     }
 
     showText(container, 'Mäxchen!');
-    addParagraph(container, 'Reihum würfelt jeder einmal heimlich und sagt einen Wert an, der höher ist als der letzte. ' +
-        'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf. Ihr braucht keine Würfel, das Handy würfelt.', 'mt-3');
-    addParagraph(container, 'Die höhere Zahl steht vorn. Am wenigsten zählt 31, dann geht es hoch bis 65. ' +
-        'Mehr zählen die Päsche von 1 bis 6, am meisten Mäxchen, also 2 und 1.', 'mb-0');
+    addParagraph(container, 'Reihum würfelt jeder einmal heimlich am Handy und sagt einen Wert an, der höher ist als der letzte. ' +
+        'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf.', 'mt-3');
+    addParagraph(container, 'Die höhere Zahl steht vorn: 31 zählt am wenigsten, 65 mehr. ' +
+        'Darüber kommen die Päsche von 1 bis 6, ganz oben steht Mäxchen, also 2 und 1.');
+    addParagraph(container, 'Aufdecken beendet das Spiel: Wer gelogen hat, trinkt 3 Schlücke. War es wahr, trinkt die nächste Person. ' +
+        'Bei Mäxchen wird sofort aufgedeckt, höher geht es nicht.', 'mb-0');
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, starter, 'anfangen', askForRoll));
 }
 
@@ -130,13 +133,13 @@ function playDie(container, player, onDone) {
     function showEnd(title, die, text) {
         showText(container, title);
         addRollingDice(container, [die], onDone);
-        addParagraph(container, text, 'fs-5 mt-3 mb-0');
+        addParagraph(container, text, 'mt-3 mb-0');
     }
 
     // Freiwillig aufgehört, es wird also nicht noch einmal gewürfelt
     function showStop() {
         showText(container, 'Gut gezockt!');
-        addParagraph(container, `${player} verteilt ${sips(collected)}.`, 'fs-5 mt-3 mb-0');
+        addParagraph(container, `${player} verteilt ${sips(collected)}.`, 'mt-3 mb-0');
         onDone();
     }
 
@@ -182,7 +185,7 @@ function playCoin(container, player, onDone) {
     function showEnd(title, text) {
         showText(container, title);
         container.appendChild(coin);
-        addParagraph(container, text, 'fs-5 mt-3 mb-0');
+        addParagraph(container, text, 'mt-3 mb-0');
         onDone();
     }
 

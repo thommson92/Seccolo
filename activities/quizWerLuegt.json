@@ -29,6 +29,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt3"
     },
@@ -51,6 +52,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt5"
     },
@@ -62,6 +64,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt6"
     },
@@ -73,6 +76,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt7"
     },
@@ -95,6 +99,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt9"
     },
@@ -139,6 +144,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt13"
     },
@@ -271,6 +277,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt25"
     },
@@ -282,6 +289,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt26"
     },
@@ -293,6 +301,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Schachfiguren"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt27"
     },
@@ -306,5 +315,155 @@
         "multiStep": false,
         "category": "quizWerLuegt",
         "id": "quizWerLuegt28"
+    },
+    {
+        "topic": "Länder in Afrika",
+        "items": ["Kenia", "Ghana", "Marokko", "Jemen", "Namibia", "Senegal", "Tansania"],
+        "wrong": "Jemen",
+        "answer": "Jemen, das liegt in Asien.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Afrika"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt29"
+    },
+    {
+        "topic": "Länder in Südamerika",
+        "items": ["Chile", "Peru", "Uruguay", "Honduras", "Bolivien", "Ecuador"],
+        "wrong": "Honduras",
+        "answer": "Honduras, das liegt in Mittelamerika.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Südamerika"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt30"
+    },
+    {
+        "topic": "Nudelsorten",
+        "items": ["Penne", "Farfalle", "Rigatoni", "Bresaola", "Linguine", "Fusilli"],
+        "wrong": "Bresaola",
+        "answer": "Bresaola, das ist getrocknetes Rindfleisch.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Nudeln"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt31"
+    },
+    {
+        "topic": "Käsesorten",
+        "items": ["Gouda", "Pecorino", "Manchego", "Brie", "Pancetta", "Gorgonzola"],
+        "wrong": "Pancetta",
+        "answer": "Pancetta, das ist Bauchspeck.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Käse"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt32"
+    },
+    {
+        "topic": "Getränke mit Koffein",
+        "items": ["Cola", "Mate", "grüner Tee", "Kamillentee", "Energydrink", "Kaffee"],
+        "wrong": "Kamillentee",
+        "answer": "Kamillentee.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Kaffee"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt33"
+    },
+    {
+        "topic": "Die sieben Todsünden",
+        "items": ["Hochmut", "Neid", "Zorn", "Lüge", "Trägheit", "Völlerei", "Wollust"],
+        "wrong": "Lüge",
+        "answer": "Lüge.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt34"
+    },
+    {
+        "topic": "Farben der olympischen Ringe",
+        "items": ["Blau", "Gelb", "Orange", "Schwarz", "Grün", "Rot"],
+        "wrong": "Orange",
+        "answer": "Orange.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Olympia"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt35"
+    },
+    {
+        "topic": "Nagetiere",
+        "items": ["Maus", "Biber", "Hamster", "Igel", "Eichhörnchen", "Meerschweinchen"],
+        "wrong": "Igel",
+        "answer": "Igel, der frisst Insekten und ist mit dem Maulwurf verwandt.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt36"
+    },
+    {
+        "topic": "Städte in Nordrhein-Westfalen",
+        "items": ["Dortmund", "Bonn", "Aachen", "Kassel", "Münster", "Bielefeld"],
+        "wrong": "Kassel",
+        "answer": "Kassel, das liegt in Hessen.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt37"
+    },
+    {
+        "topic": "Griechische Inseln",
+        "items": ["Kreta", "Korfu", "Rhodos", "Malta", "Mykonos", "Santorini"],
+        "wrong": "Malta",
+        "answer": "Malta, das ist ein eigenes Land.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt38"
+    },
+    {
+        "topic": "Kanarische Inseln",
+        "items": ["Teneriffa", "Lanzarote", "Ibiza", "Gran Canaria", "Fuerteventura", "La Palma"],
+        "wrong": "Ibiza",
+        "answer": "Ibiza, das gehört zu den Balearen.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt39"
+    },
+    {
+        "topic": "Instrumente mit Saiten",
+        "items": ["Geige", "Harfe", "Klavier", "Oboe", "Cello", "Banjo"],
+        "wrong": "Oboe",
+        "answer": "Oboe, das ist ein Blasinstrument.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt40"
+    },
+    {
+        "topic": "Länder in der EU",
+        "items": ["Irland", "Malta", "Finnland", "Norwegen", "Kroatien", "Rumänien"],
+        "wrong": "Norwegen",
+        "answer": "Norwegen.",
+        "playersNeeded": 2,
+        "minPlayers": 3,
+        "multiStep": false,
+        "themes": ["Länder in der EU"],
+        "category": "quizWerLuegt",
+        "id": "quizWerLuegt41"
     }
 ]

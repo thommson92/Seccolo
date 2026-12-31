@@ -48,7 +48,7 @@ export function countProgress(cards, { playedIds, usedOptions }) {
 }
 
 // Entfernt alles, was zu diesen Kategorien gemerkt ist, und lässt den übrigen Stand unverändert
-export function forgetCategories(categories, cards, { playedIds, usedOptions, playerHistory }) {
+export function forgetCategories(categories, cards, { playedIds, usedOptions, playerHistory, recentGames }) {
     const isForgotten = card => categories.includes(card.category);
     const forgotten = cards.filter(isForgotten);
     // „Tiere“ zum Beispiel steht auch auf einer Karte einer anderen Gruppe und bleibt dann gemerkt
@@ -60,6 +60,7 @@ export function forgetCategories(categories, cards, { playedIds, usedOptions, pl
         playedIds: playedIds.filter(id => !ids.has(id)),
         usedOptions: usedOptions.filter(option => !options.has(option)),
         playerHistory: Object.fromEntries(Object.entries(playerHistory)
-            .filter(([key]) => !historyCategories.includes(key.split(':')[0])))
+            .filter(([key]) => !historyCategories.includes(key.split(':')[0]))),
+        recentGames: recentGames.filter(category => !historyCategories.includes(category))
     };
 }

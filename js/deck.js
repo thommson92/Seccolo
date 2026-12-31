@@ -4,6 +4,7 @@ const FOLLOW_UP_DISTANCE = 5; // So viele Positionen später endet eine Trinkreg
 const MIN_CARDS_BETWEEN = 3; // So viele andere Karten liegen mindestens zwischen zwei derselben Kategorie
 const MAX_SHUFFLES = 5000; // Verhindert eine Endlosschleife, falls keine Mischung alle Regeln erfüllt
 
+const LAST_ROUNDS = 5; // Ab so wenigen übrigen Runden achtet die Auslosung darauf, dass die letzten Karten zusammenpassen
 const DRAW_ATTEMPTS = 200; // So viele Auslosungen für den Rest der Runde werden verglichen
 const LONG_CARD_WEIGHT = 3; // So viel stärker zählen Wiederholungen bei Quiz- und Handyspielen
 
@@ -14,8 +15,8 @@ const EASY_START = ['allDrink', 'single', 'vote', 'allPlayerActivity', 'aufdieEi
 const WORD_GAMES = ['categories', 'bombe', 'koffer', 'singlePlayerSatzbildung', 'sprichwort'];
 
 // So viele Quizspiele und Handyspiele kommen in jeder Runde vor
-const QUIZ_COUNT = 6;
-const PHONE_COUNT = 6;
+export const QUIZ_COUNT = 5;
+export const PHONE_COUNT = 7;
 export const QUIZ_CATEGORIES = [
     'quizBlamieren', 'quizBuchstaben', 'quizJahr', 'quizPromillionaer', 'quizSortieren', 'quizStimmts', 'quizWerLuegt', 'quizZocken'
 ];
@@ -72,20 +73,26 @@ export const hasEasyStart = cards => EASY_START.includes(cards[0].category);
 
 const isVaried = cards => !hasSameCategoryWithin(cards, MIN_CARDS_BETWEEN) && !hasThreeWordGamesInARow(cards);
 
-// Legt fest, an welcher Stelle welche Art Karte liegt: Quiz- und Handyspiele abwechselnd,
-// jeweils nach einer kurzen Karte. Welche Lücken sie füllen, ist Zufall.
+// Verteilt Quiz- und Handyspiele abwechselnd. Von der häufigeren Art folgen nur so oft zwei aufeinander, wie es
+// sein muss, und an zufälliger Stelle.
+function alternateKinds(quizCount, phoneCount) {
+    const [more, fewer] = quizCount > phoneCount ? ['quiz', 'phone'] : ['phone', 'quiz'];
+    const moreCount = Math.max(quizCount, phoneCount);
+    // Lücke i liegt hinter dem i-ten Spiel der häufigeren Art, Lücke 0 ganz vorn. Die äußeren sind nur nötig, wenn es
+    // von beiden gleich viele gibt
+    const innerGaps = shuffle(Array.from({ length: Math.max(0, moreCount - 1) }, (_, i) => i + 1));
+    const filled = [...innerGaps, randomOf(0, moreCount)].slice(0, Math.min(quizCount, phoneCount));
+    return Array.from({ length: moreCount + 1 }, (_, i) => [
+        ...(i > 0 ? [more] : []),
+        ...(filled.includes(i) ? [fewer] : [])
+    ]).flat();
+}
+
+// Legt fest, an welcher Stelle welche Art Karte liegt: Quiz- und Handyspiele jeweils nach einer kurzen Karte.
+// Welche Lücken sie füllen, ist Zufall.
 function createPattern(cards) {
     const count = kind => cards.filter(card => kindOf(card) === kind).length;
-    const remaining = { quiz: count('quiz'), phone: count('phone') };
-    const longKinds = [];
-    let next = randomOf('quiz', 'phone');
-    while (remaining.quiz + remaining.phone > 0) {
-        if (remaining[next] > 0) {
-            longKinds.push(next);
-            remaining[next]--;
-        }
-        next = next === 'quiz' ? 'phone' : 'quiz';
-    }
+    const longKinds = alternateKinds(count('quiz'), count('phone'));
     const shortPositions = Array.from({ length: count('short') }, (_, i) => i);
     const gaps = shuffle(shortPositions).slice(0, longKinds.length);
     const pattern = shortPositions.flatMap(i => (gaps.includes(i) ? ['short', longKinds.shift()] : ['short']));
@@ -112,10 +119,10 @@ function shuffleUntil(shuffleCards, isGood) {
     return shuffled;
 }
 
-// Wie lange jemand nicht dran war. recentPlayers beginnt mit den neuesten, wer fehlt, war noch nie dran.
-function waitingTime(player, recentPlayers) {
-    const position = recentPlayers.indexOf(player);
-    return position === -1 ? recentPlayers.length : position;
+// Wie lange eine Person oder ein Spiel nicht dran war. recent beginnt mit den neuesten, wer fehlt, war noch nie dran.
+function waitingTime(entry, recent) {
+    const position = recent.indexOf(entry);
+    return position === -1 ? recent.length : position;
 }
 
 // Lost Spieler aus und nimmt zuerst die, die in dieser Runde am seltensten genannt wurden.
@@ -190,10 +197,11 @@ export function drawPlayersFor(upcomingCards, players, mentions, history) {
 // Zieht zufällige Karten, zuerst ungespielte. Reichen die nicht, kommen die Karten
 // zurück, die am längsten nicht dran waren. playedIds beginnt mit den neuesten.
 export function drawCards(cards, count, playedIds) {
-    const unplayed = shuffle(cards.filter(card => !playedIds.includes(card.id)));
+    const positions = new Map(playedIds.map((id, i) => [id, i]));
+    const unplayed = shuffle(cards.filter(card => !positions.has(card.id)));
     const oldestFirst = cards
-        .filter(card => playedIds.includes(card.id))
-        .sort((a, b) => playedIds.indexOf(b.id) - playedIds.indexOf(a.id));
+        .filter(card => positions.has(card.id))
+        .sort((a, b) => positions.get(b.id) - positions.get(a.id));
     return [...unplayed, ...oldestFirst].slice(0, count);
 }
 
@@ -202,17 +210,65 @@ export const cardsOf = (category, cards) => (category === 'bombe'
     ? cards.filter(card => card.bombText).map(card => ({ ...card, category }))
     : cards.filter(card => card.category === category));
 
-const pickBombs = (cards, count, playedIds) => drawCards(cardsOf('bombe', cards), count, playedIds);
+// Worum es auf einer Karte geht. Ein Wort, zum Beispiel aus Imposter oder Tabu, zählt auch als Thema
+const themesOf = card => [...(card.themes || []), ...(card.word ? [card.word] : [])];
+
+export const sharesTheme = (card, others) => {
+    const themes = new Set(others.flatMap(themesOf));
+    return themesOf(card).some(theme => themes.has(theme));
+};
+
+// Reichen die ungespielten Karten nur noch für wenige Runden, kommen die zuerst, deren Thema sich darunter am öftesten
+// wiederholt. Sonst blieben am Ende zwei Karten zum selben Thema übrig, die nicht zusammen in eine Runde dürfen.
+function splitThemes(cards, count, playedIds) {
+    const played = new Set(playedIds);
+    const unplayed = cards.filter(card => !played.has(card.id));
+    if (unplayed.length > count * LAST_ROUNDS) return cards;
+    const sharing = new Map(unplayed.map(card => [card, unplayed.filter(other => sharesTheme(card, [other])).length]));
+    return [...unplayed.sort((a, b) => sharing.get(b) - sharing.get(a)), ...cards.filter(card => played.has(card.id))];
+}
+
+// Zieht wie drawCards(), aber möglichst keine Karte, deren Thema schon auf einer anderen in roundCards vorkommt.
+// Lieber kommt eine schon gespielte Karte zurück als dasselbe Thema zweimal in einer Runde.
+function drawNewThemes(cards, count, playedIds, roundCards) {
+    const drawn = [];
+    const waiting = splitThemes(drawCards(cards, cards.length, playedIds), count, playedIds);
+    while (drawn.length < count && waiting.length > 0) {
+        const index = waiting.findIndex(card => !sharesTheme(card, [...roundCards, ...drawn]));
+        drawn.push(...waiting.splice(Math.max(0, index), 1));
+    }
+    return drawn;
+}
+
+// Je weniger ungespielte Karten eine Kategorie nach dieser Runde noch übrig hätte, desto früher wird gezogen, damit deren
+// Themen noch frei sind.
+// Ganz durchgespielte kommen zuletzt, dort sind wieder alle Karten möglich.
+function byFewestUnplayed(counts, cards, playedIds) {
+    const played = new Set(playedIds);
+    const spare = ([category, count]) => {
+        const unplayed = cardsOf(category, cards).filter(card => !played.has(card.id)).length;
+        return unplayed === 0 ? Infinity : unplayed - count;
+    };
+    return shuffle(Object.entries(counts))
+        .map(entry => ({ entry, left: spare(entry) }))
+        .sort((a, b) => (a.left === b.left ? 0 : a.left - b.left))
+        .map(({ entry }) => entry);
+}
 
 export const fitsPlayers = (card, playerCount) =>
     playerCount >= Math.max(card.minPlayers || 0, card.playersNeeded || 0);
 
-// Lost Spiele aus, für die es passende Karten gibt. Ein Spiel kommt erst dann ein zweites Mal vor, wenn es
-// zu wenige verschiedene gibt: Zu zweit passen nur fünf verschiedene Quizspiele in eine Runde.
+// Setzt ein Quiz- oder Handyspiel an den Anfang der zuletzt gespielten. Andere Karten ändern nichts.
+export const rememberGame = (card, recentGames) =>
+    (kindOf(card) === 'short' ? recentGames : [...new Set([card.category, ...recentGames])]);
+
+// Lost Spiele aus, für die es passende Karten gibt, und nimmt zuerst die, die am längsten nicht dran waren.
+// recentGames kommt aus rememberGame() und beginnt mit dem neuesten. Ein Spiel kommt erst dann ein zweites Mal vor,
+// wenn es zu wenige verschiedene gibt, zum Beispiel weil Kartendateien fehlen.
 // Spiele aus once kommen nie doppelt vor. Gibt es keine anderen, bleibt die Runde kürzer.
-export function drawGames(categories, cards, count, once = []) {
+export function drawGames(categories, cards, count, { once = [], recentGames = [] } = {}) {
     const available = categories.filter(category => cardsOf(category, cards).length > 0);
-    const shuffled = shuffle(available);
+    const shuffled = shuffle(available).sort((a, b) => waitingTime(b, recentGames) - waitingTime(a, recentGames));
     const games = shuffled.filter((category, i) => !shuffled.slice(0, i).some(other => areRivals(category, other)));
     const repeatable = games.filter(category => !once.includes(category));
     const drawn = games.slice(0, count);
@@ -302,24 +358,25 @@ function categoryCounts({ playerCount, tableMode, games }) {
 }
 
 // Wählt aus jeder Kategorie eine feste Anzahl Karten und bringt sie in eine Reihenfolge
-export function createRound(allCards, { playerCount, tableMode = false, playedIds = [] }) {
+export function createRound(allCards, { playerCount, tableMode = false, playedIds = [], recentGames = [] }) {
     const cards = allCards.filter(card =>
         playerCount >= (card.minPlayers || 0) && !(tableMode && card.needsSpace)
     );
     // „Wer wird Promillionär?“ dauert zu lange, um in einer Runde zweimal vorzukommen
-    const games = [...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, ['quizPromillionaer']), ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT)];
-    const { bombe = 0, ...counts } = categoryCounts({ playerCount, tableMode, games });
+    const games = [
+        ...drawGames(QUIZ_CATEGORIES, cards, QUIZ_COUNT, { once: ['quizPromillionaer'], recentGames }),
+        ...drawGames(PHONE_CATEGORIES, cards, PHONE_COUNT, { recentGames })
+    ];
+    const counts = categoryCounts({ playerCount, tableMode, games });
 
-    // Bomben sind Kategorie-Karten. Sie kommen zuerst dran, damit keine Karte doppelt vorkommt.
-    const bombs = pickBombs(cards, bombe, playedIds);
-    const bombIds = bombs.map(bomb => bomb.id);
-    const draw = (category, count) => drawCards(
-        cards.filter(card => card.category === category && !bombIds.includes(card.id)), count, playedIds
-    );
-
-    const drawnCards = Object.entries(counts).flatMap(([category, count]) => draw(category, count));
+    const drawnCards = [];
+    for (const [category, count] of byFewestUnplayed(counts, cards, playedIds)) {
+        // Bomben sind Kategorie-Karten, dieselbe darf nicht in beiden Formen vorkommen
+        const available = cardsOf(category, cards).filter(card => !drawnCards.some(({ id }) => id === card.id));
+        drawnCards.push(...drawNewThemes(available, count, playedIds, drawnCards));
+    }
     const isFixed = card => FIXED_CATEGORIES.includes(card.category);
-    const roundCards = [...bombs, ...drawnCards.filter(card => !isFixed(card))];
+    const roundCards = drawnCards.filter(card => !isFixed(card));
     const ordered = shuffleUntil(
         () => fillPattern(createPattern(roundCards), roundCards),
         order => hasEasyStart(order) && isVaried(order)
@@ -362,7 +419,7 @@ const TWO_PLAYER_SUBSTITUTES = { tripplePlayerActivity: ['schaetzfrage'] };
 
 // Passt eine laufende Runde an eine neue Spielerzahl an. Karten vor nextIndex sind schon
 // gespielt und bleiben, ebenso Länge der Runde und Position von Trinkregel oder Geheimauftrag.
-export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [] }) {
+export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode = false, playedIds = [], recentGames = [] }) {
     const fits = card => fitsPlayers(card, playerCount);
     const adapted = [...round];
     let changed = false;
@@ -370,9 +427,8 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
     function replaceCard(index, category) {
         const usedIds = adapted.map(card => card.id);
         const candidates = allCards.filter(card => fits(card) && !(tableMode && card.needsSpace) && !usedIds.includes(card.id));
-        const [replacement] = category === 'bombe'
-            ? pickBombs(candidates, 1, playedIds)
-            : drawCards(candidates.filter(card => card.category === category), 1, playedIds);
+        const others = adapted.filter((_, i) => i !== index);
+        const [replacement] = drawNewThemes(cardsOf(category, candidates), 1, playedIds, others);
         if (!replacement) return;
         adapted[index] = replacement;
         changed = true;
@@ -386,7 +442,7 @@ export function adaptRound(round, nextIndex, allCards, { playerCount, tableMode 
         const allowed = games.filter(category => !hasRival(category) && !isUsedUp(category));
         const unused = allowed.filter(category => !others.includes(category));
         const fitting = allCards.filter(fits);
-        const [category] = [...drawGames(unused, fitting, 1), ...drawGames(allowed, fitting, 1)];
+        const [category] = [unused, allowed].flatMap(options => drawGames(options, fitting, 1, { recentGames }));
         if (category) replaceCard(index, category);
     }
 

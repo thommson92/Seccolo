@@ -18,7 +18,8 @@ function create(tag, className, text = '') {
 const loadProgress = () => ({
     playedIds: session.playedIds.load(),
     usedOptions: session.usedOptions.load(),
-    playerHistory: session.playerHistory.load()
+    playerHistory: session.playerHistory.load(),
+    recentGames: session.recentGames.load()
 });
 
 function createBar({ played, count }) {
@@ -50,10 +51,8 @@ function createGroup(group, isOpen) {
         const button = create('button', 'btn btn-link w-100', 'Nur diese Gruppe zurücksetzen');
         button.type = 'button';
         button.addEventListener('click', () => askReset(group.label, group.played, () => {
-            const { playedIds, usedOptions, playerHistory } = forgetCategories(group.categories, cards, loadProgress());
-            session.playedIds.save(playedIds);
-            session.usedOptions.save(usedOptions);
-            session.playerHistory.save(playerHistory);
+            const rest = forgetCategories(group.categories, cards, loadProgress());
+            for (const [key, value] of Object.entries(rest)) session[key].save(value);
         }));
         details.append(button);
     }

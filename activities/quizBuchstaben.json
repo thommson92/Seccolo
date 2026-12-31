@@ -38,6 +38,7 @@
         "word": "Weihnachtsmann",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Weihnachten"],
         "category": "quizBuchstaben",
         "id": "quizBuchstaben6"
     },
@@ -311,6 +312,7 @@
         "word": "Betriebsweihnachtsfeier",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Weihnachten"],
         "category": "quizBuchstaben",
         "id": "quizBuchstaben45"
     },
@@ -334,5 +336,135 @@
         "multiStep": false,
         "category": "quizBuchstaben",
         "id": "quizBuchstaben48"
+    },
+    {
+        "word": "Krankenversicherungskarte",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben49"
+    },
+    {
+        "word": "Straßenbahnhaltestelle",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben50"
+    },
+    {
+        "word": "Wohnungsbesichtigung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben51"
+    },
+    {
+        "word": "Regenschirmständer",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Regenschirm"],
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben52"
+    },
+    {
+        "word": "Zahnarzttermin",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Zahnarzt"],
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben53"
+    },
+    {
+        "word": "Fahrradschloss",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben54"
+    },
+    {
+        "word": "Urlaubsvertretung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben55"
+    },
+    {
+        "word": "Nebenkostenabrechnung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben56"
+    },
+    {
+        "word": "Hausschlüssel",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben57"
+    },
+    {
+        "word": "Kartoffelsalat",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben58"
+    },
+    {
+        "word": "Grillzange",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben59"
+    },
+    {
+        "word": "Selbstbedienungsrestaurant",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben60"
+    },
+    {
+        "word": "Fitnessstudiovertrag",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Fitnessstudio"],
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben61"
+    },
+    {
+        "word": "Treppenhausreinigung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben62"
+    },
+    {
+        "word": "Anhängerkupplung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben63"
+    },
+    {
+        "word": "Wasserkocher",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben64"
+    },
+    {
+        "word": "Kaffeevollautomat",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "themes": ["Kaffee"],
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben65"
+    },
+    {
+        "word": "Briefmarkensammlung",
+        "playersNeeded": 2,
+        "multiStep": false,
+        "category": "quizBuchstaben",
+        "id": "quizBuchstaben66"
     }
 ]

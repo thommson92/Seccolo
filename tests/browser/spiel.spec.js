@@ -1,5 +1,6 @@
 // Spielt Seccolo im echten Browser: von der Startseite bis zum Ende einer Runde und jedes einzelne Spiel
 
+import { readFile } from 'node:fs/promises';
 import { expect } from '@playwright/test';
 import { GAME_GROUPS } from '../../js/games.js';
 import {
@@ -107,8 +108,164 @@ test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuc
         await expect(tap).toHaveCount(0);
         await card(page).getByRole('button').click();
     }
-    await expect(card(page).locator('.results > div')).toHaveCount(3);
+    await expect(card(page).locator('.podium-place')).toHaveCount(3);
+    await expect(card(page).locator('.podium-place-1 .podium-medal').first()).toHaveText('🥇');
     await expect(nextButton(page)).toBeVisible();
+});
+
+test('nach dem Zapfen genügt ein einziges Tippen mit dem Finger', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 2), { game: 'bierzapfen' });
+    await card(page).getByRole('button').tap();
+    const touch = await page.context().newCDPSession(page);
+    for (const label of ['Weiter, jetzt zapft', 'Zur Auswertung']) {
+        const { x, y, width, height } = await page.locator('.tap-button').boundingBox();
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x + width / 2, y: y + height / 2 }] });
+        await page.clock.runFor(1000);
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+        await page.clock.runFor(1000);
+        const button = card(page).getByRole('button', { name: label });
+        await button.tap();
+        await expect(button).toHaveCount(0);
+    }
+    await expect(card(page).locator('.podium-place')).toHaveCount(2);
+});
+
+test('läuft das Glas über, überspringt das Loslassen den Knopf danach nicht', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 2), { game: 'bierzapfen' });
+    await card(page).getByRole('button').click();
+    await page.locator('.tap-button').hover();
+    await page.mouse.down();
+    await page.clock.runFor(6000);
+    const button = card(page).getByRole('button', { name: 'Weiter, jetzt zapft' });
+    await expect(button).toBeVisible();
+    await button.hover(); // Der gedrückte Finger liegt jetzt über dem neuen Knopf
+    await page.mouse.up();
+    await expect(button).toBeVisible();
+    await button.click();
+    await expect(page.locator('.tap-button')).toBeVisible();
+});
+
+test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3), { game: 'montagsmaler' });
+    for (let i = 0; i < 3; i++) await card(page).getByRole('button').click();
+    const time = page.locator('.drawing-board .fs-3');
+    const isDrawn = () => page.locator('.drawing-board canvas').evaluate(canvas =>
+        canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data.some(value => value !== 255));
+    const draw = () => page.locator('.drawing-board canvas').click({ position: { x: 40, y: 40 } });
+
+    await page.clock.runFor(10000);
+    await expect(time).toHaveText('45');
+    await expect(page.locator('.drawing-bar[inert]')).toHaveCount(2);
+    await draw();
+    expect(await isDrawn()).toBe(false);
+
+    await page.getByRole('button', { name: 'Countdown starten' }).click();
+    await expect(page.locator('.drawing-bar[inert]')).toHaveCount(0);
+    await draw();
+    expect(await isDrawn()).toBe(true);
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('40');
+    await page.clock.runFor(41000);
+    await expect(page.locator('.drawing-board')).toHaveCount(0);
+    await expect(nextButton(page)).toBeVisible();
+});
+
+test('im Text einer Karte stehen nur Namen und Schlücke fett', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 4), { game: 'kategorien' });
+    await expect(card(page).locator('h3')).toHaveText(/^Kategorie: .+!$/);
+    const bold = await card(page).locator('.card-task strong').allTextContents();
+    expect(bold).toHaveLength(2);
+    expect(bold[0]).toBe('2 Schlücke');
+    expect(NAMES).toContain(bold[1]);
+});
+
+// Öffnet ein einzelnes Spiel, in dem nur diese eine Karte vorkommt, immer wieder
+async function openCard(page, names, game, id) {
+    await page.route('**/activities/*.json', async route => {
+        // Von der Platte statt mit route.fetch(): Der Testserver hängt bei vielen Anfragen gleichzeitig
+        const file = new URL(`../..${new URL(route.request().url()).pathname}`, import.meta.url);
+        const cards = JSON.parse(await readFile(file, 'utf8'));
+        await route.fulfill({ json: cards.filter(other => other.id === id) });
+    });
+    await openGame(page, names, { game });
+}
+
+test('Countdown auf einer Karte: starten, anhalten, ablaufen lassen, weiterblättern', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgaben1', 'activitySingle31');
+    const time = card(page).getByRole('timer');
+    const button = card(page).getByRole('button');
+    await expect(time).toHaveText('30');
+    await button.click();
+    await page.clock.runFor(10000);
+    await expect(time).toHaveText('20');
+    await button.click();
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('20');
+
+    await button.click();
+    await page.clock.runFor(31000);
+    await expect(time).toHaveText('Zeit ist um!');
+    await expect(button).toHaveText('Nochmal starten');
+
+    // Weiterblättern setzt die Zeit zurück, auf der nächsten Karte läuft nichts mehr
+    await button.click();
+    await page.clock.runFor(2000);
+    await nextButton(page).click();
+    await page.clock.runFor(31000);
+    await expect(time).toHaveText('30');
+    await page.locator('#previousButton').click();
+    await expect(time).toHaveText('30');
+    await button.click();
+    await page.clock.runFor(1000);
+    await expect(time).toHaveText('29');
+});
+
+test('beim Weiterblättern verstummt die Hupe', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgaben1', 'activitySingle31');
+    await page.evaluate(() => {
+        window.closedAudios = 0;
+        const { close } = AudioContext.prototype;
+        AudioContext.prototype.close = function () {
+            window.closedAudios++;
+            return close.call(this);
+        };
+    });
+    await card(page).getByRole('button').click();
+    await page.clock.runFor(30000);
+    await expect(card(page).getByRole('timer')).toHaveText('Zeit ist um!');
+    expect(await page.evaluate(() => window.closedAudios)).toBe(0);
+    await nextButton(page).click();
+    expect(await page.evaluate(() => window.closedAudios)).toBe(1);
+});
+
+test('die Stoppuhr zählt hoch und bleibt beim Anhalten stehen', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgabenalle', 'activitiesAll33');
+    const time = card(page).getByRole('timer');
+    await card(page).getByRole('button', { name: 'Stoppuhr starten' }).click();
+    await page.clock.runFor(33000);
+    await card(page).getByRole('button', { name: 'Stopp' }).click();
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('33');
+});
+
+test('beim Buchstabenzählen verschwindet das Wort, solange der Countdown läuft', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3), { game: 'buchstaben' });
+    const word = (await card(page).textContent()).match(/„([^“]+)“(?!.*„)/)[1];
+    await card(page).getByRole('button', { name: 'Countdown starten' }).click();
+    await expect(card(page)).not.toContainText(word);
+    await expect(card(page).getByRole('button')).toHaveCount(0);
+    await page.clock.runFor(6000);
+    await expect(card(page)).toContainText('Zeit ist um!');
+    await card(page).getByRole('button', { name: 'Lösung zeigen' }).click();
+    await expect(card(page)).toContainText(word);
 });
 
 test('ein einzelnes Spiel geht nach 20 Karten weiter', async ({ openPhone }) => {
@@ -184,6 +341,17 @@ test('leere und doppelte Namen werden abgelehnt', async ({ openPhone }) => {
     await page.getByLabel('Spieler 2:').fill('Anna');
     await start.click();
     await expect(page.getByText('Keine doppelten Namen erlaubt!')).toBeVisible();
+});
+
+test('vom Home-Bildschirm gehören alle Seiten zur App', async ({ openPhone }) => {
+    const page = await openPhone();
+    for (const path of ['./', 'html/player.html?players=2', 'html/progress.html', gameUrl(NAMES.slice(0, 2))]) {
+        await page.goto(path);
+        const manifestUrl = await page.locator('link[rel="manifest"]').evaluate(link => link.href);
+        const manifest = await (await page.request.get(manifestUrl)).json();
+        expect(manifest.display).toBe('standalone');
+        expect(page.url().startsWith(new URL(manifest.scope, manifestUrl).href), `${path} liegt im Umfang der App`).toBe(true);
+    }
 });
 
 test('ein präparierter Link führt keinen fremden Code aus', async ({ openPhone }) => {

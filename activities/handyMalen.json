@@ -20,6 +20,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "handyMalen",
         "id": "handyMalen3"
     },
@@ -52,6 +53,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Regenschirm"],
         "category": "handyMalen",
         "id": "handyMalen7"
     },
@@ -76,6 +78,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Giraffe"],
         "category": "handyMalen",
         "id": "handyMalen10"
     },
@@ -92,6 +95,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Oktopus"],
         "category": "handyMalen",
         "id": "handyMalen12"
     },
@@ -340,6 +344,7 @@
         "playersNeeded": 2,
         "morePlayersFrom": 3,
         "multiStep": false,
+        "themes": ["Weihnachten"],
         "category": "handyMalen",
         "id": "handyMalen43"
     },

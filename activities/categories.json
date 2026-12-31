@@ -6,6 +6,7 @@
         "bombText": "Automarken",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "categories",
         "id": "categories0"
     },
@@ -15,6 +16,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Länder in der EU"],
         "category": "categories",
         "id": "categories1"
     },
@@ -33,6 +35,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Afrika"],
         "category": "categories",
         "id": "categories3"
     },
@@ -42,6 +45,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Südamerika"],
         "category": "categories",
         "id": "categories4"
     },
@@ -78,6 +82,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "categories",
         "id": "categories8"
     },
@@ -211,6 +216,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "categories",
         "id": "categories22"
     },
@@ -366,6 +372,7 @@
         "bombText": "Städte in Deutschland",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Städte nennen"],
         "category": "categories",
         "id": "categories38"
     },
@@ -394,6 +401,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Pokémon"],
         "category": "categories",
         "id": "categories41"
     },
@@ -403,6 +411,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "categories",
         "id": "categories42"
     },
@@ -422,6 +431,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "categories",
         "id": "categories44"
     },
@@ -431,6 +441,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "categories",
         "id": "categories45"
     },
@@ -450,6 +461,7 @@
         "bombText": "Sportarten",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "categories",
         "id": "categories47"
     },
@@ -459,6 +471,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "categories",
         "id": "categories48"
     },
@@ -544,6 +557,7 @@
         "bombText": "Ausreden fürs Zuspätkommen",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Ausreden fürs Zuspätkommen"],
         "category": "categories",
         "id": "categories57"
     },
@@ -583,6 +597,7 @@
         "bombText": "McDonalds-Produkte",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["McDonald’s"],
         "category": "categories",
         "id": "categories61"
     },
@@ -593,6 +608,7 @@
         "bombText": "Pizzen",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
         "category": "categories",
         "id": "categories62"
     },
@@ -665,17 +681,9 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Pokémon"],
         "category": "categories",
         "id": "categories70"
-    },
-    {
-        "text": [
-            "Kategorie: Deutsche Städte mit mehr als 100.000 Einwohnern! Wer etwas wiederholt oder keine Idee mehr hat, trinkt 2 Schlücke. X beginnt."
-        ],
-        "playersNeeded": 1,
-        "multiStep": false,
-        "category": "categories",
-        "id": "categories71"
     },
     {
         "text": [
@@ -903,6 +911,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Eurovision"],
         "category": "categories",
         "id": "categories95"
     },
@@ -912,6 +921,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "categories",
         "id": "categories96"
     },
@@ -921,6 +931,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "categories",
         "id": "categories97"
     },
@@ -948,6 +959,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "categories",
         "id": "categories100"
     },
@@ -976,6 +988,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "categories",
         "id": "categories103"
     },
@@ -985,6 +998,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Märchen"],
         "category": "categories",
         "id": "categories104"
     },

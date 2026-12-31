@@ -6,6 +6,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Titanic"],
         "category": "quizBlamieren",
         "id": "quizBlamieren1"
     },
@@ -26,6 +27,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizBlamieren",
         "id": "quizBlamieren3"
     },
@@ -36,6 +38,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Simpsons"],
         "category": "quizBlamieren",
         "id": "quizBlamieren4"
     },
@@ -46,6 +49,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizBlamieren",
         "id": "quizBlamieren5"
     },
@@ -56,26 +60,29 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizBlamieren",
         "id": "quizBlamieren6"
     },
     {
-        "story": "Er schläft bis zu 20 Stunden am Tag. Er bewegt sich kaum, isst jeden Tag dasselbe und wird trotzdem von allen geliebt. Nein, es geht nicht um deinen Mitbewohner, obwohl der auch ganz schön haarig ist. Unser Langschläfer sitzt im Baum, hat große runde Ohren und kaut Eukalyptusblätter, weshalb er vermutlich als einziges Tier nach Hustenbonbon riecht. Viele halten ihn für einen Bären, das ist er aber gar nicht. Wer einen Koala in freier Wildbahn sehen will, muss jedenfalls sehr lange im Flugzeug sitzen.",
+        "story": "Er schläft den größten Teil des Tages. Er bewegt sich kaum, isst jeden Tag dasselbe und wird trotzdem von allen geliebt. Nein, es geht nicht um deinen Mitbewohner, obwohl der auch ganz schön haarig ist. Unser Langschläfer sitzt im Baum, hat große runde Ohren und kaut Eukalyptusblätter, weshalb er vermutlich als einziges Tier nach Hustenbonbon riecht. Viele halten ihn für einen Bären, das ist er aber gar nicht. Wer einen Koala in freier Wildbahn sehen will, muss jedenfalls sehr lange im Flugzeug sitzen.",
         "question": "In welchem Land leben die Koalas?",
         "answer": "Australien",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Koala"],
         "category": "quizBlamieren",
         "id": "quizBlamieren7"
     },
     {
         "story": "Sie hat keine Augenbrauen, sie ist über 500 Jahre alt, und trotzdem wollen jeden Tag Tausende ein Foto mit ihr. Seit Jahrhunderten wird gerätselt, warum sie so komisch lächelt. Vielleicht hat ihr einfach jemand einen Witz erzählt, den sie nicht verstanden hat. Gemalt hat sie ein Italiener, der nebenbei noch Flugmaschinen erfunden und Leichen aufgeschnitten hat. Wer sie zum ersten Mal sieht, ist meistens enttäuscht, weil sie so klein ist und hinter dickem Glas hängt. Trotzdem steht man für die Mona Lisa gern zwei Stunden an, und zwar nicht in Italien.",
         "question": "In welcher Stadt hängt sie?",
-        "answer": "Paris, im Louvre",
+        "answer": "Paris",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Leonardo da Vinci", "Louvre"],
         "category": "quizBlamieren",
         "id": "quizBlamieren8"
     },
@@ -86,6 +93,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizBlamieren",
         "id": "quizBlamieren9"
     },
@@ -96,6 +104,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Kolumbus"],
         "category": "quizBlamieren",
         "id": "quizBlamieren10"
     },
@@ -106,16 +115,18 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Napoleon"],
         "category": "quizBlamieren",
         "id": "quizBlamieren11"
     },
     {
-        "story": "Er war Feldherr, er war der mächtigste Mann in Rom, und er hatte eine Affäre mit Kleopatra. Nur mit seinen Haaren hatte er kein Glück. Einen Lorbeerkranz trug er angeblich auch deshalb so gern, weil man darunter die kahle Stelle nicht sah. Im März 44 vor Christus lief dann eine Sitzung im Senat gründlich aus dem Ruder, und er bekam 23 Messerstiche. Berühmt blieb er trotzdem: Ein Salat heißt so ähnlich, das Wort Kaiser kommt von seinem Namen, und auch in jedem Kalender hängt er bis heute.",
+        "story": "Er war Feldherr, er war der mächtigste Mann in Rom, und er hatte eine Affäre in Ägypten. Nur mit seinen Haaren hatte er kein Glück. Einen Lorbeerkranz trug er angeblich auch deshalb so gern, weil man darunter die kahle Stelle nicht sah. Im März 44 vor Christus lief dann eine Sitzung im Senat gründlich aus dem Ruder, und er bekam 23 Messerstiche. Berühmt blieb er trotzdem: Ein Salat heißt so ähnlich, das Wort Kaiser kommt von seinem Namen, und auch in jedem Kalender hängt er bis heute.",
         "question": "Welcher Monat ist nach Julius Cäsar benannt?",
         "answer": "Juli",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "quizBlamieren",
         "id": "quizBlamieren12"
     },
@@ -126,18 +137,9 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Albert Einstein"],
         "category": "quizBlamieren",
         "id": "quizBlamieren13"
-    },
-    {
-        "story": "Ein Mönch hat 1517 die Nase voll. Die Kirche verkauft den Leuten Zettel, mit denen man seine Sünden loswird, was für manche hier am Tisch ein teurer Abend wäre. Also schreibt er eine Beschwerde, und zwar keine kurze, sondern gleich 95 Punkte. Die soll er dann an eine Kirchentür genagelt haben, sozusagen als erste Ein-Stern-Bewertung der Geschichte. Der Papst ist wenig begeistert, die Kirche spaltet sich, und wir haben bis heute den Reformationstag, an dem nicht alle in Deutschland frei haben.",
-        "question": "In welcher Stadt steht die Kirche mit dieser berühmten Tür?",
-        "answer": "Wittenberg",
-        "playersNeeded": 2,
-        "minPlayers": 3,
-        "multiStep": false,
-        "category": "quizBlamieren",
-        "id": "quizBlamieren14"
     },
     {
         "story": "Juli 1954, es regnet in Strömen. Elf Männer in schweren Lederschuhen stehen im Finale, und keiner gibt einen Pfennig auf sie. Schon nach acht Minuten liegen sie mit zwei Toren hinten, und in der Vorrunde haben sie gegen denselben Gegner sogar acht Stück kassiert. Zu Hause drängeln sich ganze Straßenzüge vor einem einzigen Radio. Dann fällt kurz vor Schluss ein Schuss aus dem Hintergrund, der Reporter verliert die Fassung, und Deutschland ist zum ersten Mal Weltmeister. Vom Wunder von Bern reden alle, vom Verlierer fast niemand.",
@@ -146,6 +148,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizBlamieren",
         "id": "quizBlamieren15"
     },
@@ -186,6 +189,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
         "category": "quizBlamieren",
         "id": "quizBlamieren19"
     },
@@ -206,6 +210,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Coca-Cola"],
         "category": "quizBlamieren",
         "id": "quizBlamieren21"
     },
@@ -226,6 +231,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Barbie"],
         "category": "quizBlamieren",
         "id": "quizBlamieren23"
     },
@@ -236,6 +242,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Apple"],
         "category": "quizBlamieren",
         "id": "quizBlamieren24"
     },
@@ -246,6 +253,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Penicillin"],
         "category": "quizBlamieren",
         "id": "quizBlamieren25"
     },
@@ -270,12 +278,13 @@
         "id": "quizBlamieren27"
     },
     {
-        "story": "1928 hat ein junger Zeichner richtig Pech. Er verliert die Rechte an seiner erfolgreichsten Figur, einem Hasen, und mehrere seiner Mitarbeiter gleich mit. Also muss schnell etwas Neues her. Er denkt an eine Maus und will sie Mortimer nennen, aber seine Frau hat eine bessere Idee. Zum Glück hört er auf sie. Die Maus bekommt große runde Ohren, wenig später weiße Handschuhe und wird berühmter als die meisten Schauspieler. Heute gehört Walt Disneys Firma gefühlt halb Hollywood, und angefangen hat das mit Micky Maus. Allein war Micky dabei aber nie, denn seine Freundin ist genauso alt.",
+        "story": "1928 hat ein junger Zeichner richtig Pech. Er verliert die Rechte an seiner erfolgreichsten Figur und mehrere seiner Mitarbeiter gleich mit. Also muss schnell etwas Neues her. Er denkt an eine Maus und will sie Mortimer nennen, aber seine Frau hat eine bessere Idee. Zum Glück hört er auf sie. Die Maus bekommt große runde Ohren, wenig später weiße Handschuhe und wird berühmter als die meisten Schauspieler. Heute gehört Walt Disneys Firma gefühlt halb Hollywood, und angefangen hat das mit Micky Maus. Allein war Micky dabei aber nie, denn seine Freundin ist genauso alt.",
         "question": "Wie heißt Mickys Freundin?",
         "answer": "Minnie, auch Minni Maus zählt",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Disney"],
         "category": "quizBlamieren",
         "id": "quizBlamieren28"
     },
@@ -316,6 +325,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
         "category": "quizBlamieren",
         "id": "quizBlamieren32"
     },
@@ -356,6 +366,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizBlamieren",
         "id": "quizBlamieren36"
     },
@@ -406,6 +417,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "quizBlamieren",
         "id": "quizBlamieren41"
     },
@@ -426,6 +438,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "quizBlamieren",
         "id": "quizBlamieren43"
     },
@@ -456,6 +469,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Barbarossa"],
         "category": "quizBlamieren",
         "id": "quizBlamieren46"
     },
@@ -516,6 +530,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizBlamieren",
         "id": "quizBlamieren52"
     },
@@ -526,6 +541,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizBlamieren",
         "id": "quizBlamieren53"
     },
@@ -680,12 +696,13 @@
         "id": "quizBlamieren68"
     },
     {
-        "story": "Napoleon hat halb Europa erobert, doch dann läuft es nicht mehr. Der Winter in Russland kostet ihn seine Armee, bei Leipzig verliert er die riesige Völkerschlacht, und man schickt ihn auf eine Insel. Dort büxt er aus, marschiert nach Paris und ist plötzlich wieder Kaiser. Das geht rund hundert Tage gut. Im Juni 1815 treffen ihn Briten und Preußen auf einem matschigen Feld in Belgien, und diesmal ist endgültig Schluss. Bis heute sagt man, jemand habe das erlebt, wenn er so richtig untergeht. Und 1974 gewinnen vier Schweden mit einem Lied, das genauso heißt, den Eurovision Song Contest und werden als ABBA weltberühmt.",
+        "story": "Jahrelang gewinnt Napoleon fast jede Schlacht, doch dann läuft es nicht mehr. Der Winter in Russland kostet ihn seine Armee, bei Leipzig verliert er die riesige Völkerschlacht, und man schickt ihn auf eine Insel. Dort büxt er aus, marschiert nach Paris und ist plötzlich wieder Kaiser. Das geht rund hundert Tage gut. Im Juni 1815 treffen ihn Briten und Preußen auf einem matschigen Feld in Belgien, und diesmal ist endgültig Schluss. Bis heute sagt man, jemand habe das erlebt, wenn er so richtig untergeht. Und 1974 gewinnen vier Schweden mit einem Lied, das genauso heißt, den Eurovision Song Contest und werden als ABBA weltberühmt.",
         "question": "Wie heißt der Ort dieser letzten Schlacht?",
         "answer": "Waterloo",
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Napoleon", "Eurovision"],
         "category": "quizBlamieren",
         "id": "quizBlamieren69"
     },
@@ -696,6 +713,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Napoleon"],
         "category": "quizBlamieren",
         "id": "quizBlamieren70"
     },
@@ -836,6 +854,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizBlamieren",
         "id": "quizBlamieren84"
     },
@@ -846,6 +865,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizBlamieren",
         "id": "quizBlamieren85"
     },
@@ -896,6 +916,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizBlamieren",
         "id": "quizBlamieren90"
     },
@@ -946,6 +967,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Karneval"],
         "category": "quizBlamieren",
         "id": "quizBlamieren95"
     },
@@ -1026,6 +1048,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Currywurst"],
         "category": "quizBlamieren",
         "id": "quizBlamieren103"
     },
@@ -1036,6 +1059,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Berge"],
         "category": "quizBlamieren",
         "id": "quizBlamieren104"
     },
@@ -1056,6 +1080,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizBlamieren",
         "id": "quizBlamieren106"
     },
@@ -1066,6 +1091,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Beatles"],
         "category": "quizBlamieren",
         "id": "quizBlamieren107"
     },
@@ -1076,6 +1102,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizBlamieren",
         "id": "quizBlamieren108"
     },
@@ -1086,6 +1113,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizBlamieren",
         "id": "quizBlamieren109"
     },
@@ -1106,6 +1134,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizBlamieren",
         "id": "quizBlamieren111"
     },
@@ -1126,6 +1155,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizBlamieren",
         "id": "quizBlamieren113"
     },
@@ -1136,6 +1166,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizBlamieren",
         "id": "quizBlamieren114"
     },
@@ -1146,6 +1177,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "quizBlamieren",
         "id": "quizBlamieren115"
     },
@@ -1176,6 +1208,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Tschernobyl"],
         "category": "quizBlamieren",
         "id": "quizBlamieren118"
     },
@@ -1196,6 +1229,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizBlamieren",
         "id": "quizBlamieren120"
     },
@@ -1206,6 +1240,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizBlamieren",
         "id": "quizBlamieren121"
     },
@@ -1226,6 +1261,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Dolly"],
         "category": "quizBlamieren",
         "id": "quizBlamieren123"
     },
@@ -1246,6 +1282,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "quizBlamieren",
         "id": "quizBlamieren125"
     },
@@ -1266,6 +1303,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizBlamieren",
         "id": "quizBlamieren127"
     },
@@ -1286,6 +1324,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizBlamieren",
         "id": "quizBlamieren129"
     },
@@ -1306,6 +1345,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizBlamieren",
         "id": "quizBlamieren131"
     },
@@ -1326,6 +1366,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Red Bull"],
         "category": "quizBlamieren",
         "id": "quizBlamieren133"
     },
@@ -1346,6 +1387,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizBlamieren",
         "id": "quizBlamieren135"
     },
@@ -1406,6 +1448,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizBlamieren",
         "id": "quizBlamieren141"
     },
@@ -1426,6 +1469,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Prinzessin Diana und Königshaus"],
         "category": "quizBlamieren",
         "id": "quizBlamieren143"
     },
@@ -1436,6 +1480,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Oscar"],
         "category": "quizBlamieren",
         "id": "quizBlamieren144"
     },
@@ -1446,6 +1491,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Fußball-WM"],
         "category": "quizBlamieren",
         "id": "quizBlamieren145"
     },
@@ -1456,6 +1502,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["ChatGPT"],
         "category": "quizBlamieren",
         "id": "quizBlamieren146"
     },
@@ -1486,6 +1533,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Louvre"],
         "category": "quizBlamieren",
         "id": "quizBlamieren149"
     },
@@ -1496,6 +1544,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizBlamieren",
         "id": "quizBlamieren150"
     },
@@ -1516,6 +1565,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizBlamieren",
         "id": "quizBlamieren152"
     },
@@ -1526,6 +1576,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["McDonald’s"],
         "category": "quizBlamieren",
         "id": "quizBlamieren153"
     },
@@ -1536,6 +1587,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Olympia"],
         "category": "quizBlamieren",
         "id": "quizBlamieren154"
     },
