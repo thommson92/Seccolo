@@ -27,7 +27,9 @@ export const GAME_GROUPS = [
             { id: 'wortwuerfel', label: 'Wortwürfel', categories: ['handyWortwuerfel'] },
             { id: 'entenrennen', label: 'Entenrennen', categories: ['handyEntenrennen'] },
             { id: 'bierzapfen', label: 'Bier zapfen', categories: ['handyBier'] },
-            { id: 'krokodil', label: 'Krokodil', categories: ['handyKrokodil'] }
+            { id: 'krokodil', label: 'Krokodil', categories: ['handyKrokodil'] },
+            { id: 'viergewinnt', label: 'Vier gewinnt', categories: ['handyVierGewinnt'] },
+            { id: 'tictactoe', label: 'Tic Tac Toe', categories: ['handyTicTacToe'] }
         ]
     },
     {

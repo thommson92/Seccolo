@@ -83,7 +83,9 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handyMaexchen.json` | `handyMaexchen` | Würfelspiel, eine Karte genügt | 1 |
 | `handyMalen.json` | `handyMalen` | Begriffe für Montagsmaler | 53 |
 | `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 44 |
+| `handyTicTacToe.json` | `handyTicTacToe` | Tic Tac Toe, eine Karte genügt | 1 |
 | `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 48 |
+| `handyVierGewinnt.json` | `handyVierGewinnt` | Vier gewinnt, eine Karte genügt | 1 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
 | `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 34 |
 | `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |

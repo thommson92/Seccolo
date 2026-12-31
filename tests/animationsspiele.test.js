@@ -3,6 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { describeBeers, describeLevel, deviation, LINE_LEVEL, OVERFLOW_LEVEL, rankBeers } from '../js/beertap.js';
+import { createBoard, findRow, FOUR, landingCell, TIC_TAC_TOE } from '../js/boardgames.js';
 import { describeBlocks, drawSips, SIP_WEIGHTS } from '../js/blocks.js';
 import { seatNeighbours } from '../js/crocodile.js';
 import { createRace, describeBet, DUCKS, INCIDENTS, READING_TIME } from '../js/duckrace.js';
@@ -144,4 +145,59 @@ test('Bier zapfen: Wer gleich weit danebenliegt, teilt sich den Platz', () => {
 test('Krokodil: höchstens drei, die nebeneinander sitzen', () => {
     assert.deepEqual(seatNeighbours('David', PLAYERS), ['David', 'Anna', 'Ben']);
     assert.deepEqual(seatNeighbours('Ben', ['Anna', 'Ben']), ['Ben', 'Anna']);
+});
+
+// Baut ein Brett aus einem Bild: x ist die erste Person, o die zweite, ein Punkt ein freies Feld
+const readBoard = rows => [...rows.join('')].map(sign => ({ x: 0, o: 1, '.': null })[sign]);
+
+test('Vier gewinnt: Steine fallen auf den untersten freien Platz, volle Spalten sind gesperrt', () => {
+    const board = createBoard(FOUR);
+    for (const row of [5, 4, 3, 2, 1, 0]) {
+        const cell = landingCell(board, 3, FOUR);
+        assert.equal(cell, row * 7 + 3);
+        board[cell] = row % 2;
+    }
+    assert.equal(landingCell(board, 3, FOUR), null);
+    assert.equal(landingCell(board, 2, FOUR), 37);
+});
+
+test('Tic Tac Toe: Belegte Felder sind gesperrt', () => {
+    const board = readBoard(['x..', '...', '...']);
+    assert.equal(landingCell(board, 0, TIC_TAC_TOE), null);
+    assert.equal(landingCell(board, 4, TIC_TAC_TOE), 4);
+});
+
+test('Vier gewinnt: Reihen in jede Richtung zählen, egal welcher Stein zuletzt kam', () => {
+    const boards = {
+        waagerecht: ['.......', '.......', '.......', '.......', '.......', '...xxxx'],
+        senkrecht: ['x......', 'x......', 'x......', 'x......', 'o......', 'o......'],
+        steigend: ['.......', '.......', '...x...', '..xo...', '.xoo...', 'xooo...'],
+        fallend: ['...x...', '....x..', '.....x.', '......x', '.......', '.......']
+    };
+    for (const [name, rows] of Object.entries(boards)) {
+        const board = readBoard(rows);
+        const stones = board.flatMap((stone, cell) => (stone === 0 ? [cell] : []));
+        for (const cell of stones) assert.deepEqual(findRow(board, cell, FOUR)?.sort((a, b) => a - b), stones, name);
+    }
+});
+
+test('Vier gewinnt: Drei Steine, Lücken und der Rand ergeben keine Reihe', () => {
+    for (const rows of [
+        ['.......', '.......', '.......', '.......', '.......', 'xxx.xxx'],
+        ['.......', '.......', '.......', '.......', 'xx.....', '.....xx'], // Läuft nicht in die nächste Reihe weiter
+        ['.......', '.......', '.......', '.......', '.......', 'xxxoxxx']
+    ]) {
+        const board = readBoard(rows);
+        board.forEach((stone, cell) => stone === 0 && assert.equal(findRow(board, cell, FOUR), null, rows.join()));
+    }
+});
+
+test('Tic Tac Toe: Alle acht Reihen gewinnen, ein volles Brett ohne Reihe nicht', () => {
+    for (const line of [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]]) {
+        const board = createBoard(TIC_TAC_TOE);
+        for (const cell of line) board[cell] = 1;
+        for (const cell of line) assert.deepEqual(findRow(board, cell, TIC_TAC_TOE)?.sort(), line);
+    }
+    const draw = readBoard(['xox', 'xoo', 'oxx']);
+    draw.forEach((_, cell) => assert.equal(findRow(draw, cell, TIC_TAC_TOE), null));
 });

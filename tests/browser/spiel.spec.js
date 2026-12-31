@@ -44,8 +44,8 @@ for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
     test(`einzelnes Spiel: ${label}`, async ({ openPhone }) => {
         const page = await openPhone();
         await openGame(page, NAMES.slice(0, 4), { game: id });
-        // Ein Entenrennen dauert lange und hat nur eine Karte, zweimal genügt
-        await playCards(page, id === 'entenrennen' ? 1 : 3);
+        // Entenrennen und Vier gewinnt dauern lange und haben nur eine Karte, zweimal genügt
+        await playCards(page, ['entenrennen', 'viergewinnt'].includes(id) ? 1 : 3);
         await finishCard(page);
     });
 }
@@ -93,6 +93,72 @@ test('beim Krokodil wählt ein Tippen den Zahn nur aus, erst der große Knopf dr
     await expect(page.locator('.croc-button').nth(1)).toBeDisabled();
     await expect(page.locator('.croc-button').nth(3)).toHaveAttribute('aria-pressed', 'false');
 });
+
+// Wählt nacheinander diese Spalten oder Felder und bestätigt jedes Mal
+async function placeStones(page, choices) {
+    for (const choice of choices) {
+        await page.locator('.board-choice').nth(choice - 1).click();
+        await page.locator('.board-confirm').click();
+    }
+}
+
+for (const { game, moves, result } of [
+    { game: 'viergewinnt', moves: [1, 2, 1, 2, 1, 2, 1], result: /^(\S+) gewinnt! (?!\1)\S+ trinkt 3 Schlücke\.$/ },
+    { game: 'viergewinnt', moves: [7, 1, 2, 1, 2, 1, 2, 1], result: /^(\S+) gewinnt! (?!\1)\S+ trinkt 3 Schlücke\.$/ },
+    { game: 'tictactoe', moves: [1, 4, 2, 5, 3], result: /^(\S+) gewinnt! (?!\1)\S+ trinkt 3 Schlücke\.$/ },
+    { game: 'tictactoe', moves: [1, 2, 3, 5, 4, 6, 8, 7, 9], result: 'Unentschieden! Ihr trinkt beide 2 Schlücke.' }
+]) {
+    test(`${game}: ${moves.join(', ')} beendet das Spiel`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await openGame(page, NAMES, { game });
+        const [, first, second] = (await card(page).locator('h3').textContent()).match(/! (\S+) gegen (\S+)$/);
+        expect(NAMES.indexOf(second)).toBe((NAMES.indexOf(first) + 1) % NAMES.length);
+        await card(page).getByRole('button').click();
+        await expect(card(page).locator('h3')).toHaveText(`${first} ist dran`);
+        await placeStones(page, moves.slice(0, -1));
+        await expect(card(page).locator('h3')).toHaveText(`${[first, second][(moves.length - 1) % 2]} ist dran`);
+        await placeStones(page, moves.slice(-1));
+        await expect(card(page).locator('h3')).toHaveText(result);
+        if (result instanceof RegExp) await expect(card(page).locator('h3')).toContainText(`${[first, second][(moves.length - 1) % 2]} gewinnt`);
+        await expect(card(page).locator('.board-choice:enabled')).toHaveCount(0);
+        await expect(nextButton(page)).toBeHidden();
+        await page.clock.runFor(1500);
+        await expect(nextButton(page)).toBeVisible();
+    });
+}
+
+test('bei Vier gewinnt und Tic Tac Toe wählt ein Tippen nur aus, erst der große Knopf setzt den Stein', async ({ openPhone }) => {
+    const page = await openPhone();
+    for (const game of ['viergewinnt', 'tictactoe']) {
+        await openGame(page, NAMES.slice(0, 2), { game });
+        await card(page).getByRole('button').click();
+        const stones = page.locator('.board .stone:not(.stone-preview)');
+        await expect(page.locator('.board-confirm')).toBeDisabled();
+        for (const choice of [0, 2, 1]) {
+            await page.locator('.board-choice').nth(choice).click();
+            await expect(page.locator('.board .stone-preview')).toHaveCount(1);
+            await expect(stones).toHaveCount(0);
+        }
+        await page.locator('.board-confirm').click();
+        await expect(stones).toHaveCount(1);
+        await expect(page.locator('.board-choice').nth(1).locator('.stone')).toHaveCount(1);
+        await expect(page.locator('.board .stone-preview')).toHaveCount(0);
+    }
+});
+
+for (const [width, height] of [[320, 568], [375, 667], [430, 932]]) {
+    test(`Vier gewinnt und Tic Tac Toe passen bei ${width} × ${height} ohne Scrollen auf den Bildschirm`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await page.setViewportSize({ width, height });
+        for (const game of ['viergewinnt', 'tictactoe']) {
+            await openGame(page, ['Maximilian', 'Christopher'], { game });
+            await card(page).getByRole('button').click();
+            await placeStones(page, [1]);
+            await expect(page.locator('.board')).toBeInViewport({ ratio: 1 });
+            await expect(page.locator('.board-confirm')).toBeInViewport({ ratio: 1 });
+        }
+    });
+}
 
 test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuch', async ({ openPhone }) => {
     const page = await openPhone();

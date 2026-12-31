@@ -72,6 +72,7 @@ async function checkCard(page) {
 export async function finishCard(page) {
     const buttons = card(page).locator('button:enabled:visible');
     const canvas = page.locator('.drawing-board canvas');
+    const boardConfirm = card(page).locator('.board-confirm:enabled');
     for (let step = 0; step < 300; step++) {
         await checkCard(page);
         if (await canvas.isVisible()) {
@@ -80,6 +81,8 @@ export async function finishCard(page) {
             await page.getByRole('button', { name: 'Erraten' }).click();
         } else if (await nextButton(page).isVisible()) {
             return;
+        } else if (await boardConfirm.isVisible()) {
+            await boardConfirm.click(); // Den gewählten Platz bei Vier gewinnt oder Tic Tac Toe gleich bestätigen
         } else if (await buttons.count() > 0) {
             await buttons.nth(step % await buttons.count()).click();
         } else {
