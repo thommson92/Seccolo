@@ -1,4 +1,4 @@
-// „Wer wird Promillionär?“: Reihum Fragen von Stufe 1 bis 5. Wer richtig liegt, dem gehört der Topf,
+// „Wer wird Promillionär?“: Fragen von Stufe 1 bis 5, mit jeder ist die nächste Person dran. Wer richtig liegt, dem gehört der Topf,
 // bis die nächste Person richtig liegt. Aufruf und onDone wie in js/minigames.js beschrieben, das Kartenformat steht in docs/karten.md.
 
 import { shuffle } from './deck.js';
@@ -101,10 +101,13 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
 
     showText(container, `Wer wird Promillionär? ${starter} beginnt`);
     addList(container, [
-        `Reihum bekommt jeder eine Frage mit drei Antworten, von Stufe 1 (leicht) bis Stufe ${LAST_STAGE} (schwer). Vorsagen ist verboten.`,
-        'Richtig: Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dir, bis die nächste Person richtig liegt.',
-        'Falsch: Du trinkst so viele Schlücke, wie die Stufe hoch ist, und das Spiel ist vorbei.',
-        `Ab Stufe ${FIRST_STAGE_TO_STOP} siehst du zuerst das Thema und darfst aufhören. Dann verteilt die Person ihre Schlücke, der der Topf gerade gehört.`,
+        `Es gibt bis zu ${LAST_STAGE} Fragen, von Stufe 1 (leicht) bis Stufe ${LAST_STAGE} (schwer). ${starter} bekommt die erste, ` +
+            'danach ist mit jeder Frage die nächste Person dran. Vorsagen ist verboten.',
+        ['Richtig:', 'Dir gehört der Topf. Darin liegen so viele Schlücke, wie die Stufe hoch ist. ' +
+            'Dann ist die nächste Person dran und kann ihn dir wegnehmen.'],
+        ['Falsch:', 'Du trinkst so viele Schlücke, wie die Stufe hoch ist. Das Spiel ist vorbei und der Topf verfällt.'],
+        ['Weiterspielen oder aufhören?', `Ab Stufe ${FIRST_STAGE_TO_STOP} siehst du zuerst nur das Thema und entscheidest dann. ` +
+            'Hörst du auf, ist das Spiel vorbei und die Person, der der Topf gehört, verteilt ihn.'],
         `Wer Stufe ${LAST_STAGE} schafft, verteilt sofort ${countSips(LAST_STAGE)}.`
     ], false, '');
     addButton(container, 'Erste Frage zeigen', () => showQuestion(1));

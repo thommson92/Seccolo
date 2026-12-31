@@ -25,12 +25,19 @@ export function passPhoneTo(container, player, label, onReady) {
     addButton(container, `Ich bin ${player}, ${label}`, onReady);
 }
 
+// Ein Eintrag ist ein Text oder [Stichwort, Text], das Stichwort steht dann fett davor
 export function addList(container, items, ordered = false, className = 'fs-5') {
     const list = document.createElement(ordered ? 'ol' : 'ul');
     list.className = `quiz-list ${className} mt-3 mb-0`;
     list.append(...items.map(item => {
         const entry = document.createElement('li');
-        entry.textContent = item;
+        if (Array.isArray(item)) {
+            const label = document.createElement('strong');
+            label.textContent = item[0];
+            entry.append(label, ` ${item[1]}`);
+        } else {
+            entry.textContent = item;
+        }
         return entry;
     }));
     container.appendChild(list);

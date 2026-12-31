@@ -118,7 +118,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 **Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
 
 - **Richtig:** Im Topf liegen so viele Schlücke, wie die Stufe hoch ist. Er gehört dieser Person, bis die nächste richtig liegt.
-- **Falsch:** Die Person trinkt so viele Schlücke, wie die Stufe hoch ist. Der Durchgang ist vorbei.
+- **Falsch:** Die Person trinkt so viele Schlücke, wie die Stufe hoch ist. Der Durchgang ist vorbei und der Topf verfällt.
 - **Aufhören:** Geht ab Stufe 3 (`FIRST_STAGE_TO_STOP`), bekannt ist dann nur das Thema. Die Person, der der Topf gehört, verteilt ihn.
 - **Stufe 5 geschafft:** Die Person verteilt sofort 5 Schlücke.
 
