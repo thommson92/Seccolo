@@ -137,6 +137,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Albert Einstein"],
         "category": "quizBlamieren",
         "id": "quizBlamieren13"
     },
@@ -188,6 +189,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
         "category": "quizBlamieren",
         "id": "quizBlamieren19"
     },
@@ -323,6 +325,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
         "category": "quizBlamieren",
         "id": "quizBlamieren32"
     },
@@ -1174,6 +1177,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "quizBlamieren",
         "id": "quizBlamieren115"
     },
