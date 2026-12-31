@@ -16,8 +16,8 @@ export function startDrawing(container, card, { drawn: [painter, ...guessers] },
     function showWord() {
         showText(container, card.word);
         addParagraph(container, `Male das in ${DRAW_SECONDS} Sekunden. Buchstaben und Zahlen sind verboten. ` +
-            'Leg das Handy dafür auf den Tisch.', 'mt-3 mb-0');
-        addButton(container, 'Verdecken und malen', () => openCanvas(showResult));
+            'Leg das Handy gleich auf den Tisch. Die Zeit läuft erst, wenn du dort den Countdown startest.', 'mt-3 mb-0');
+        addButton(container, 'Verdecken und zur Zeichenfläche', () => openCanvas(showResult));
     }
 
     function showResult(picture) {
@@ -58,6 +58,7 @@ function openCanvas(onFinish) {
     let width = WIDTHS.Mittel;
     let erasing = false;
     let activePointer = null;
+    let stopCountdown = null; // Gemalt wird erst, wenn der Countdown läuft
 
     function drawStroke({ points, color: strokeColor, width: strokeWidth }) {
         const size = canvas.width;
@@ -67,8 +68,9 @@ function openCanvas(onFinish) {
         context.lineJoin = 'round';
         context.beginPath();
         context.moveTo(points[0].x * size, points[0].y * size);
-        // Ein einzelner Punkt braucht auch eine Linie, sonst bleibt er unsichtbar
-        for (const { x, y } of points.length > 1 ? points.slice(1) : points) context.lineTo(x * size, y * size);
+        for (const { x, y } of points.slice(1)) context.lineTo(x * size, y * size);
+        // Eine Linie ohne Länge zeichnet der Browser nicht, ein einzelner Punkt braucht deshalb ein winziges Stück
+        if (points.length === 1) context.lineTo(points[0].x * size + 0.1, points[0].y * size);
         context.stroke();
     }
 
@@ -92,7 +94,7 @@ function openCanvas(onFinish) {
 
     // Nur ein Finger malt, der Handballen stört sonst
     canvas.addEventListener('pointerdown', event => {
-        if (activePointer !== null) return;
+        if (stopCountdown === null || activePointer !== null) return;
         activePointer = event.pointerId;
         canvas.setPointerCapture(event.pointerId);
         strokes.push({
@@ -119,6 +121,7 @@ function openCanvas(onFinish) {
     header.className = 'drawing-bar';
     const time = document.createElement('span');
     time.className = 'fs-3 fw-bold';
+    time.textContent = DRAW_SECONDS;
     const guessedButton = createButton('Erraten', 'btn btn-primary', () => finish());
     guessedButton.textContent = 'Erraten!';
     header.append(time, guessedButton);
@@ -172,13 +175,20 @@ function openCanvas(onFinish) {
     }, () => false);
     clearButton.textContent = 'Alles löschen';
 
-    board.append(header, canvas, tools);
+    const startButton = createButton('Countdown starten', 'btn btn-primary btn-lg drawing-start', () => {
+        startButton.remove();
+        header.inert = tools.inert = false;
+        stopCountdown = startCountdown(time, DRAW_SECONDS, () => finish());
+    });
+    startButton.textContent = 'Countdown starten';
+    header.inert = tools.inert = true;
+
+    board.append(header, canvas, tools, startButton);
     document.body.appendChild(board);
     document.body.classList.add('drawing-open');
     markActive();
     resize();
     window.addEventListener('resize', resize);
-    const stopCountdown = startCountdown(time, DRAW_SECONDS, () => finish());
 
     function finish() {
         stopCountdown();

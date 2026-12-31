@@ -2,7 +2,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { describeBeers, describeLevel, deviation, LINE_LEVEL, OVERFLOW_LEVEL } from '../js/beertap.js';
+import { describeBeers, describeLevel, deviation, LINE_LEVEL, OVERFLOW_LEVEL, rankBeers } from '../js/beertap.js';
 import { describeBlocks, drawSips, SIP_WEIGHTS } from '../js/blocks.js';
 import { seatNeighbours } from '../js/crocodile.js';
 import { createRace, describeBet, DUCKS, INCIDENTS, READING_TIME } from '../js/duckrace.js';
@@ -132,6 +132,13 @@ test('Bier zapfen: Der Abstand zum Strich entscheidet, Überlaufen ist am schlec
     assert.equal(describeBeers(beers([0.8, 0.7, OVERFLOW_LEVEL])), 'Clara trinkt 3 Schlücke, Anna verteilt 2 Schlücke.');
     assert.equal(describeBeers(beers([0.7, 0.9, 0.8])), 'Anna und Ben trinken je 3 Schlücke, Clara verteilt 2 Schlücke.');
     assert.equal(describeBeers(beers([0.7, 0.9])), 'Gleichstand! Beide trinken 1 Schluck.');
+});
+
+test('Bier zapfen: Wer gleich weit danebenliegt, teilt sich den Platz', () => {
+    const places = levels => rankBeers(levels.map((level, i) => ({ player: PLAYERS[i], level }))).map(({ player, place }) => `${player} ${place}`);
+    assert.deepEqual(places([OVERFLOW_LEVEL, 0.8, 0.7]), ['Ben 1', 'Clara 2', 'Anna 3']);
+    assert.deepEqual(places([0.7, 0.9, 0.8]), ['Clara 1', 'Anna 2', 'Ben 2']);
+    assert.deepEqual(places([0.79, 0.5, 0.81]), ['Anna 1', 'Clara 1', 'Ben 3']);
 });
 
 test('Krokodil: höchstens drei, die nebeneinander sitzen', () => {
