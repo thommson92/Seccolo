@@ -286,5 +286,77 @@
         "multiStep": false,
         "category": "singlePlayerSatzbildung",
         "id": "satzbildung31"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Lama', 'kündigen' und 'parfümiert'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung32"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Matratze', 'versteigern' und 'berühmt'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung33"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Regenwurm', 'diskutieren' und 'arrogant'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung34"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Zwiebel', 'entführen' und 'dankbar'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung35"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Trompete', 'verschlucken' und 'pünktlich'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung36"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Papagei', 'erpressen' und 'schüchtern'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung37"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Luftballon', 'heulen' und 'reich'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung38"
+    },
+    {
+        "text": [
+            "X bilde einen Satz oder eine Story aus den Worten 'Bratwurst', 'meditieren' und 'eitel'. Trinke 2 Schlücke wenn du scheiterst, andernfalls verteile 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerSatzbildung",
+        "id": "satzbildung39"
     }
 ]

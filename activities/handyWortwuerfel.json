@@ -156,5 +156,97 @@
         "themes": ["Zahnarzt"],
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel21"
+    },
+    {
+        "word": "schimpft mit einer Zimmerpflanze",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel22"
+    },
+    {
+        "word": "gratuliert der Person rechts zum Geburtstag",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel23"
+    },
+    {
+        "word": "erklärt, wie man Spaghetti kocht",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Nudeln"],
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel24"
+    },
+    {
+        "word": "kündigt den Job",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel25"
+    },
+    {
+        "word": "bittet um mehr Gehalt",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel26"
+    },
+    {
+        "word": "meldet ein entlaufenes Huhn",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel27"
+    },
+    {
+        "word": "feiert ein Tor",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel28"
+    },
+    {
+        "word": "entdeckt eine Spinne",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel29"
+    },
+    {
+        "word": "beschreibt den Weg zur Toilette",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel30"
+    },
+    {
+        "word": "streitet mit dem Navi",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel31"
+    },
+    {
+        "word": "eröffnet ein Buffet",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel32"
+    },
+    {
+        "word": "bittet um ein Autogramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel33"
+    },
+    {
+        "word": "beschwert sich über laute Nachbarn",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel34"
     }
 ]

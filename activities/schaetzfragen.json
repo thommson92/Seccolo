@@ -960,5 +960,23 @@
         "multiStep": false,
         "category": "schaetzfrage",
         "id": "schaetzfragen80"
+    },
+    {
+        "question": "Wie lang ist das Ufer des Bodensees, in Kilometern?",
+        "answer": "273 Kilometer",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen81"
+    },
+    {
+        "question": "Wie lang ist eine Bowlingbahn von der Foullinie bis zum ersten Pin, in Metern?",
+        "answer": "Rund 18 Meter",
+        "playersNeeded": 2,
+        "morePlayersFrom": 3,
+        "multiStep": false,
+        "category": "schaetzfrage",
+        "id": "schaetzfragen82"
     }
 ]

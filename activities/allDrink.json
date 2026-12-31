@@ -795,5 +795,131 @@
         "multiStep": false,
         "category": "allDrink",
         "id": "allDrink88"
+    },
+    {
+        "text": [
+            "Alle, die mehr als zwei Geschwister haben, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink89"
+    },
+    {
+        "text": [
+            "Alle, die im Sommer Geburtstag haben, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink90"
+    },
+    {
+        "text": [
+            "Alle, die sich schon mal aus der eigenen Wohnung ausgesperrt haben, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink91"
+    },
+    {
+        "text": [
+            "Alle, die noch nie Schnecken oder Austern gegessen haben, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink92"
+    },
+    {
+        "text": [
+            "Alle, die ihre Steuererklärung für letztes Jahr schon gemacht haben, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink93"
+    },
+    {
+        "text": [
+            "Alle, die schon mal mit Kleidung in einen Pool oder See gesprungen sind, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink94"
+    },
+    {
+        "text": [
+            "Alle, die heute zu Fuß hergekommen sind, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink95"
+    },
+    {
+        "text": [
+            "Alle, die schon mal auf einer Party eingeschlafen sind, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink96"
+    },
+    {
+        "text": [
+            "Die Person mit dem längsten Nachnamen trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink97"
+    },
+    {
+        "text": [
+            "Alle, die schon mal eine Wette verloren haben, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink98"
+    },
+    {
+        "text": [
+            "Alle, die im selben Bundesland geboren sind, in dem ihr gerade spielt, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink99"
+    },
+    {
+        "text": [
+            "Alle, die noch nie Ski oder Snowboard gefahren sind, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink100"
+    },
+    {
+        "text": [
+            "Alle mit Locken verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink101"
+    },
+    {
+        "text": [
+            "Alle, die schon mal in der falschen Bahn oder im falschen Bus saßen, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink102"
     }
 ]

@@ -40,6 +40,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Cocktails"],
         "category": "quizZocken",
         "id": "quizZocken3"
     },
@@ -639,5 +640,19 @@
         "themes": ["Weihnachten"],
         "category": "quizZocken",
         "id": "quizZocken44"
+    },
+    {
+        "topic": "Japan",
+        "questions": [
+            { "question": "Wie heißt die Hauptstadt von Japan?", "answer": "Tokio" },
+            { "question": "Wie heißen Comics aus Japan?", "answer": "Manga" },
+            { "question": "Wie heißt die japanische Kunst, Papier zu falten?", "answer": "Origami" },
+            { "question": "Wie heißt der höchste Berg von Japan?", "answer": "Fuji, auch Fujiyama zählt" },
+            { "question": "Welche Stadt war über 1.000 Jahre lang Sitz des Kaisers, bevor es Tokio wurde?", "answer": "Kyoto" }
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "quizZocken",
+        "id": "quizZocken45"
     }
 ]
