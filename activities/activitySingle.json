@@ -63,6 +63,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "singlePlayerActivity",
         "id": "activitySingle6"
     },
@@ -119,6 +120,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "singlePlayerActivity",
         "id": "activitySingle12"
     },
@@ -133,10 +135,11 @@
     },
     {
         "text": [
-            "X stelle einen Film pantomimisch dar. Wer ihn zuerst errät, verteilt 2 Schlücke."
+            "X, zeige pantomimisch, wie man ein bestimmtes Gericht isst. Wer das Gericht zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Pantomime"],
         "category": "singlePlayerActivity",
         "id": "activitySingle14"
     },
@@ -146,6 +149,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen", "Pantomime"],
         "category": "singlePlayerActivity",
         "id": "activitySingle15"
     },
@@ -200,6 +204,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Zungenbrecher"],
         "category": "singlePlayerActivity",
         "id": "activitySingle21"
     },
@@ -243,7 +248,7 @@
     },
     {
         "text": [
-            "X gib einer beliebigen Person ein spontanes Kompliment oder trinke 1 Schluck."
+            "X, sage zu jeder Person hier ein Tier, das zu ihr passt, oder trinke 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -276,6 +281,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "singlePlayerActivity",
         "id": "activitySingle29"
     },
@@ -285,6 +291,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Dates"],
         "category": "singlePlayerActivity",
         "id": "activitySingle30"
     },
@@ -322,6 +329,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nachrichtensprecher und Reporter"],
         "category": "singlePlayerActivity",
         "id": "activitySingle34"
     },
@@ -380,6 +388,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Geräusche und Maschinen"],
         "category": "singlePlayerActivity",
         "id": "activitySingle38"
     },
@@ -398,6 +407,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Ananas auf Pizza"],
         "category": "singlePlayerActivity",
         "id": "activitySingle40"
     },
@@ -407,6 +417,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["ChatGPT"],
         "category": "singlePlayerActivity",
         "id": "activitySingle41"
     },
@@ -425,6 +436,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Dates"],
         "category": "singlePlayerActivity",
         "id": "activitySingle43"
     },
@@ -434,6 +446,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nachrichtensprecher und Reporter"],
         "category": "singlePlayerActivity",
         "id": "activitySingle44"
     },
@@ -535,6 +548,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["„Ich liebe dich“"],
         "category": "singlePlayerActivity",
         "id": "activitySingle55"
     },
@@ -553,6 +567,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "singlePlayerActivity",
         "id": "activitySingle57"
     },
@@ -562,6 +577,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "singlePlayerActivity",
         "id": "activitySingle58"
     },
@@ -598,6 +614,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Geräusche und Maschinen"],
         "category": "singlePlayerActivity",
         "id": "activitySingle62"
     },
@@ -607,6 +624,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Geräusche und Maschinen"],
         "category": "singlePlayerActivity",
         "id": "activitySingle63"
     },
@@ -634,6 +652,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Zungenbrecher"],
         "category": "singlePlayerActivity",
         "id": "activitySingle66"
     },
@@ -697,12 +716,13 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "singlePlayerActivity",
         "id": "activitySingle73"
     },
     {
         "text": [
-            "X, sprich bis zu deiner nächsten Karte von dir selbst nur in der dritten Person. Vergisst du es, trinkst du 2 Schlücke."
+            "X, beginne bis zu deiner nächsten Karte jeden Satz mit „Ehrlich gesagt“. Vergisst du es, trinkst du 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,
@@ -733,6 +753,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Tier erraten"],
         "category": "singlePlayerActivity",
         "id": "activitySingle77"
     },
@@ -747,7 +768,7 @@
     },
     {
         "text": [
-            "X, trinke bis zu deiner nächsten Karte nur mit der schwachen Hand. Vergisst du es, trinkst du 2 Schlücke."
+            "X, bedanke dich bis zu deiner nächsten Karte nach jedem Schluck bei deinem Glas. Vergisst du es, trinkst du 2 Schlücke."
         ],
         "playersNeeded": 1,
         "multiStep": false,

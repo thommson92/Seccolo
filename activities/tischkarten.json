@@ -6,6 +6,7 @@
         "playersNeeded": 0,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Gemeinsam zählen"],
         "category": "tableActivity",
         "id": "tischkarten0"
     },
@@ -36,6 +37,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Gerichtsverhandlung und Verhör"],
         "category": "tableActivity",
         "id": "tischkarten3"
     },
@@ -76,6 +78,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen"],
         "category": "tableActivity",
         "id": "tischkarten7"
     },
@@ -136,6 +139,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Siezen und kein Ja oder Nein"],
         "category": "tableActivity",
         "id": "tischkarten14"
     },
@@ -206,6 +210,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["In welcher Faust"],
         "category": "tableActivity",
         "id": "tischkarten21"
     },
@@ -226,6 +231,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Wer reagiert zuletzt"],
         "category": "tableActivity",
         "id": "tischkarten23"
     },
@@ -286,6 +292,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Film erraten"],
         "category": "tableActivity",
         "id": "tischkarten29"
     },
@@ -306,6 +313,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Berühmte Person erraten"],
         "category": "tableActivity",
         "id": "tischkarten31"
     },
@@ -316,6 +324,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Lied erraten oder summen", "Nachrichtensprecher und Reporter"],
         "category": "tableActivity",
         "id": "tischkarten32"
     },
@@ -356,6 +365,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Film erraten"],
         "category": "tableActivity",
         "id": "tischkarten36"
     },
@@ -376,6 +386,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Berühmte Person erraten"],
         "category": "tableActivity",
         "id": "tischkarten38"
     },
@@ -446,6 +457,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Siezen und kein Ja oder Nein"],
         "category": "tableActivity",
         "id": "tischkarten45"
     },
@@ -526,6 +538,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "tableActivity",
         "id": "tischkarten53"
     },
@@ -556,6 +569,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "tableActivity",
         "id": "tischkarten56"
     },
@@ -721,16 +735,6 @@
     },
     {
         "text": [
-            "X und X, nennt auf 3 gleichzeitig eine Eissorte. Sagt ihr in fünf Versuchen einmal dieselbe, verteilt jeder 2 Schlücke, sonst trinkt ihr beide 2."
-        ],
-        "playersNeeded": 2,
-        "minPlayers": 2,
-        "multiStep": false,
-        "category": "tableActivity",
-        "id": "tischkarten73"
-    },
-    {
-        "text": [
             "X, erfinde zu einem Gegenstand auf dem Tisch eine dramatische Lebensgeschichte. Nach 20 Sekunden entscheiden die anderen, ob sie gerührt sind. Wenn ja, verteilst du 2 Schlücke, sonst trinkst du sie."
         ],
         "playersNeeded": 1,
@@ -746,6 +750,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Verkaufen und Werbung"],
         "category": "tableActivity",
         "id": "tischkarten75"
     },
@@ -756,6 +761,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "tableActivity",
         "id": "tischkarten76"
     },
@@ -776,6 +782,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Mit dem Glas reden"],
         "category": "tableActivity",
         "id": "tischkarten78"
     },
@@ -796,6 +803,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Gerichtsverhandlung und Verhör"],
         "category": "tableActivity",
         "id": "tischkarten80"
     },
@@ -886,6 +894,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Lieblingsgetränk"],
         "category": "tableActivity",
         "id": "tischkarten89"
     },
@@ -896,6 +905,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "tableActivity",
         "id": "tischkarten90"
     },
@@ -916,6 +926,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["In welcher Faust"],
         "category": "tableActivity",
         "id": "tischkarten92"
     },
@@ -966,6 +977,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Wahrheit oder Lüge"],
         "category": "tableActivity",
         "id": "tischkarten97"
     },
@@ -1011,11 +1023,12 @@
     },
     {
         "text": [
-            "Doppelt oder nichts! X soll 2 Schlücke trinken, darf X aber zu einer Runde Schere, Stein, Papier herausfordern. Wer sie verliert, trinkt 4."
+            "Herausforderung! X soll 2 Schlücke trinken, darf X aber zu einer Runde Schere, Stein, Papier herausfordern. Wer sie verliert, trinkt 4."
         ],
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Schere, Stein, Papier"],
         "category": "tableActivity",
         "id": "tischkarten102"
     },
@@ -1056,6 +1069,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Berühmte Person erraten"],
         "category": "tableActivity",
         "id": "tischkarten106"
     },
@@ -1086,18 +1100,9 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Tier erraten"],
         "category": "tableActivity",
         "id": "tischkarten109"
-    },
-    {
-        "text": [
-            "X, fasse einen Film als reißerische Schlagzeile zusammen. Wer ihn zuerst errät, verteilt 2 Schlücke. Errät ihn niemand, trinkst du 2."
-        ],
-        "playersNeeded": 1,
-        "minPlayers": 2,
-        "multiStep": false,
-        "category": "tableActivity",
-        "id": "tischkarten110"
     },
     {
         "text": [
@@ -1116,6 +1121,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Städte nennen"],
         "category": "tableActivity",
         "id": "tischkarten112"
     },
@@ -1126,6 +1132,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Film erraten"],
         "category": "tableActivity",
         "id": "tischkarten113"
     },
@@ -1146,18 +1153,9 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "themes": ["Rückwärts"],
         "category": "tableActivity",
         "id": "tischkarten115"
-    },
-    {
-        "text": [
-            "X buchstabiert den Vornamen von X rückwärts, sofort und im ersten Versuch. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
-        ],
-        "playersNeeded": 2,
-        "minPlayers": 2,
-        "multiStep": false,
-        "category": "tableActivity",
-        "id": "tischkarten116"
     },
     {
         "text": [

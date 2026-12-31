@@ -4,6 +4,7 @@
         "answer": "2007",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Apple"],
         "category": "quizJahr",
         "id": "quizJahr1"
     },
@@ -20,6 +21,7 @@
         "answer": "2002",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Euro und D-Mark"],
         "category": "quizJahr",
         "id": "quizJahr3"
     },
@@ -28,6 +30,7 @@
         "answer": "1912",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Titanic"],
         "category": "quizJahr",
         "id": "quizJahr4"
     },
@@ -36,6 +39,7 @@
         "answer": "1969",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Mond und Raumfahrt"],
         "category": "quizJahr",
         "id": "quizJahr5"
     },
@@ -44,6 +48,7 @@
         "answer": "1810",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizJahr",
         "id": "quizJahr6"
     },
@@ -52,6 +57,7 @@
         "answer": "1516",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Oktoberfest und Reinheitsgebot"],
         "category": "quizJahr",
         "id": "quizJahr7"
     },
@@ -60,6 +66,7 @@
         "answer": "1961",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Berliner Mauer"],
         "category": "quizJahr",
         "id": "quizJahr8"
     },
@@ -76,6 +83,7 @@
         "answer": "1986",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Tschernobyl"],
         "category": "quizJahr",
         "id": "quizJahr10"
     },
@@ -84,6 +92,7 @@
         "answer": "1971",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["McDonald’s"],
         "category": "quizJahr",
         "id": "quizJahr11"
     },
@@ -108,6 +117,7 @@
         "answer": "1970",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Lindenstraße und Tatort"],
         "category": "quizJahr",
         "id": "quizJahr14"
     },
@@ -116,6 +126,7 @@
         "answer": "1981",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["„Wetten, dass..?“"],
         "category": "quizJahr",
         "id": "quizJahr15"
     },
@@ -124,6 +135,7 @@
         "answer": "1997",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "quizJahr",
         "id": "quizJahr16"
     },
@@ -132,6 +144,7 @@
         "answer": "2010",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eurovision"],
         "category": "quizJahr",
         "id": "quizJahr17"
     },
@@ -140,6 +153,7 @@
         "answer": "2006",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Planeten"],
         "category": "quizJahr",
         "id": "quizJahr18"
     },
@@ -156,6 +170,7 @@
         "answer": "1886",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Coca-Cola"],
         "category": "quizJahr",
         "id": "quizJahr20"
     },
@@ -164,6 +179,7 @@
         "answer": "1987",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Red Bull"],
         "category": "quizJahr",
         "id": "quizJahr21"
     },
@@ -172,6 +188,7 @@
         "answer": "1959",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Barbie"],
         "category": "quizJahr",
         "id": "quizJahr22"
     },
@@ -180,6 +197,7 @@
         "answer": "1989",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Simpsons"],
         "category": "quizJahr",
         "id": "quizJahr23"
     },
@@ -196,6 +214,7 @@
         "answer": "1996",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Dolly"],
         "category": "quizJahr",
         "id": "quizJahr25"
     },
@@ -204,6 +223,7 @@
         "answer": "2022",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["ChatGPT"],
         "category": "quizJahr",
         "id": "quizJahr26"
     },
@@ -220,6 +240,7 @@
         "answer": "1492",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kolumbus"],
         "category": "quizJahr",
         "id": "quizJahr28"
     },
@@ -228,6 +249,7 @@
         "answer": "1997",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Prinzessin Diana und Königshaus"],
         "category": "quizJahr",
         "id": "quizJahr29"
     },
@@ -244,6 +266,7 @@
         "answer": "2005",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "quizJahr",
         "id": "quizJahr31"
     },
@@ -252,6 +275,7 @@
         "answer": "1889",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Eiffelturm und Bauwerke"],
         "category": "quizJahr",
         "id": "quizJahr32"
     },
@@ -268,6 +292,7 @@
         "answer": "1886",
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Autos"],
         "category": "quizJahr",
         "id": "quizJahr34"
     }

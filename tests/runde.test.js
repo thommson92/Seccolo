@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import {
     adaptRound, adaptRule, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, fitsPlayers, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
     hasThreeWordGamesInARow, mergePlayedIds, MINORITY_RULE, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
-    rememberPlayers, replacePlaceholders, shuffle
+    rememberPlayers, replacePlaceholders, sharesTheme, shuffle
 } from '../js/deck.js';
 import { loadAllCards } from './helpers.js';
 
@@ -19,17 +19,43 @@ const SETTINGS = [2, 3, 5, 12].flatMap(playerCount =>
     [false, true].map(tableMode => ({ playerCount, tableMode }))
 );
 
-function forManyRounds(check) {
-    for (const settings of SETTINGS) {
-        for (let i = 0; i < REPEATS; i++) check(createRound(cards, settings), settings);
-    }
-}
+// Einmal gemischt und von mehreren Tests geprüft, das spart etwa die Hälfte der Zeit
+const manyRounds = SETTINGS.flatMap(settings =>
+    Array.from({ length: REPEATS }, () => ({ round: createRound(cards, settings), settings }))
+);
+const forManyRounds = check => manyRounds.forEach(({ round, settings }) => check(round, settings));
 
 test('eine Runde hat 31 Karten und keine doppelt', () => forManyRounds(round => {
     assert.equal(round.length, 31);
     const ids = round.filter(card => !isEnd(card)).map(card => card.id);
     assert.equal(new Set(ids).size, ids.length);
 }));
+
+// Karten, deren Thema in derselben Runde schon vorkam. Das Ende einer Trinkregel gehört zu ihrem Anfang
+function findRepeatedThemes(round) {
+    const started = round.filter(card => !isEnd(card));
+    return started.filter((card, i) => sharesTheme(card, started.slice(0, i))).map(card => card.id);
+}
+
+test('Themen und Wörter zählen als gemeinsames Thema', () => {
+    const [potter, wizard, word] = [{ themes: ['Harry Potter', 'Film'] }, { themes: ['Harry Potter'] }, { word: 'Film' }];
+    assert.ok(sharesTheme(potter, [{}, wizard]));
+    assert.ok(sharesTheme(word, [potter]));
+    assert.ok(!sharesTheme(word, [wizard]));
+    assert.ok(!sharesTheme({}, [{}]));
+});
+
+test('jedes Thema kommt pro Runde nur einmal vor, auch nach vielen Runden', () => {
+    forManyRounds(round => assert.deepEqual(findRepeatedThemes(round), []));
+    for (const settings of SETTINGS) {
+        let playedIds = [];
+        for (let i = 1; i <= 60; i++) {
+            const round = createRound(cards, { ...settings, playedIds });
+            assert.deepEqual(findRepeatedThemes(round), [], `Runde ${i}, ${JSON.stringify(settings)}`);
+            playedIds = mergePlayedIds(round, playedIds);
+        }
+    }
+});
 
 test('alle Karten passen zu Spielerzahl und Spielort', () => forManyRounds((round, { playerCount, tableMode }) => {
     for (const card of round) {
@@ -159,6 +185,7 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
             }
             const ids = adapted.filter(card => !isEnd(card)).map(card => card.id);
             assert.equal(new Set(ids).size, ids.length);
+            assert.deepEqual(findRepeatedThemes(adapted), []);
             for (const category of ['drinkRules', 'drinkRuleFinished', 'geheimauftrag', 'geheimauftragEnde']) {
                 const position = cards => cards.findIndex(card => card.category === category);
                 assert.equal(position(adapted), position(round));

@@ -41,6 +41,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Usain Bolt"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch5"
     },
@@ -131,6 +132,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["„Wetten, dass..?“"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch15"
     },
@@ -158,6 +160,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["„Wer wird Millionär?“"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch18"
     },
@@ -176,6 +179,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch20"
     },
@@ -185,6 +189,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Napoleon"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch21"
     },
@@ -194,6 +199,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch22"
     },
@@ -212,6 +218,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Rom und Cäsar"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch24"
     },
@@ -230,6 +237,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Leonardo da Vinci"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch26"
     },
@@ -257,6 +265,7 @@
         "status": "erfunden",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch29"
     },
@@ -293,6 +302,7 @@
         "status": "erfunden",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Simpsons"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch33"
     },
@@ -455,6 +465,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch51"
     },
@@ -464,6 +475,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bundeskanzler"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch52"
     },
@@ -527,6 +539,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Apple"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch59"
     },
@@ -572,6 +585,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Harry Potter"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch64"
     },
@@ -671,6 +685,7 @@
         "status": "lebt",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Oscar"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch75"
     },

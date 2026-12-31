@@ -166,6 +166,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": true,
+        "themes": ["Strauß"],
         "category": "sprichwort",
         "id": "sprichwort16"
     },

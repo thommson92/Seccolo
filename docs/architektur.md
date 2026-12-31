@@ -6,7 +6,7 @@ Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards5`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards6`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
@@ -41,6 +41,8 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 | `tableActivity` | 2 am Tisch, sonst 1 |
 
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
+
+Jedes Thema kommt pro Runde höchstens einmal vor, auch über verschiedene Spiele hinweg. Themen stehen in `themes` auf den Karten, dazu zählt das `word` einer Karte. `drawNewThemes()` überspringt Karten, deren Thema schon in der Runde ist, auch beim Anpassen an eine neue Spielerzahl. Gezogen wird zuerst aus den Kategorien mit den wenigsten ungespielten Karten (`byFewestUnplayed()`), sonst wären deren letzte Karten oft durch Themen anderer Spiele gesperrt. Reicht das nicht, kommt eher eine schon gespielte Karte zurück als ein Thema zweimal. Bei einzeln gewählten Spielen gilt die Regel nicht. Lücken im Text wie `{kategorie}` prüft sie nicht, sie werden erst beim Anzeigen gefüllt.
 
 Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handyspiele wechseln sich ab, und zwischen zwei langen Spielen liegt immer mindestens eine kurze Karte. `shuffleUntil()` mischt alle Karten außer Trinkregel und Geheimauftrag so lange neu, bis die Reihenfolge drei weitere Regeln erfüllt:
 

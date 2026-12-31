@@ -37,6 +37,7 @@
         "exampleNumber": 3,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Dates"],
         "category": "handySkala",
         "id": "handySkala4"
     },
@@ -137,6 +138,7 @@
         "exampleNumber": 10,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Superkräfte"],
         "category": "handySkala",
         "id": "handySkala14"
     },
@@ -197,6 +199,7 @@
         "exampleNumber": 2,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Ausreden fürs Zuspätkommen"],
         "category": "handySkala",
         "id": "handySkala20"
     },
@@ -257,6 +260,7 @@
         "exampleNumber": 9,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Urlaub"],
         "category": "handySkala",
         "id": "handySkala26"
     },

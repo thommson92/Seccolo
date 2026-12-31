@@ -15,7 +15,7 @@ const cards = await loadAllCards();
 const KNOWN_FIELDS = [
     'text', 'word', 'topic', 'question', 'answer', 'asOf', 'questions', 'story', 'items', 'wrong', 'variants',
     'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'playersNeeded',
-    'minPlayers', 'needsSpace', 'multiStep', 'category', 'id'
+    'minPlayers', 'needsSpace', 'multiStep', 'themes', 'category', 'id'
 ];
 
 // Sammelt alle Verstöße, damit ein Lauf jede fehlerhafte Karte nennt
@@ -154,6 +154,16 @@ test('jeder Karteninhalt kommt nur einmal vor', () => {
     // Dasselbe Wort darf bei Imposter und beim Buchstabenzählen vorkommen
     const content = card => JSON.stringify(card.text ?? [card.category, card.word, card.question, card.questions, card.items, card.mission, card.low, card.high]);
     assert.deepEqual(findDuplicates(cards.map(content)), []);
+});
+
+// Ein Tippfehler im Thema würde sonst nicht auffallen
+test('jedes Thema steht auf mindestens zwei Karten', () => {
+    checkCards(card => {
+        if (card.themes === undefined) return null;
+        if (!Array.isArray(card.themes) || !card.themes.length || findDuplicates(card.themes).length) return 'themes muss eine Liste ohne Doppelte sein';
+    });
+    const themes = cards.flatMap(card => card.themes || []);
+    assert.deepEqual([...new Set(themes)].filter(theme => themes.indexOf(theme) === themes.lastIndexOf(theme)), []);
 });
 
 test('Quizkarten sind eindeutig lösbar', () => checkCards(card => {
