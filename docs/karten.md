@@ -98,7 +98,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 28 |
 | `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 38 |
 | `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
-| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für alle, zum Teil aus Quizify | 101 |
+| `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für zwei oder drei, zum Teil aus Quizify | 101 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
@@ -136,7 +136,7 @@ Stand 31.12.2026: 1.973 Einträge. 21 Karten haben `needsSpace`.
   | `quizBlamieren` | `story` ohne Fragezeichen, `question`, `answer`. Die Geschichte führt zu einer naheliegenden Antwort, gefragt wird etwas anderes. Die Frage bleibt aber bei der Person, der Sache oder dem Ereignis der Geschichte. Ein oder zwei Hinweise in der Geschichte führen auch ohne Vorwissen zur Lösung, der deutlichste steht am Schluss |
 
 - **Quizfragen** sind Allgemeinwissen für 18 bis Ende 30, eindeutig und leicht bis mittelschwer. Beim Zocken dürfen die Fragen für 4 und 5 Schlücke richtig schwer sein. Lösungen vorher an einer Quelle prüfen und nichts fragen, das sich bald ändert.
-- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 1`, die Regeln stehen in `js/quiz.js`. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
+- **Schätzfragen** haben `question`, `answer` und immer `playersNeeded: 2` mit `morePlayersFrom: 3`, die Regeln stehen in `js/quiz.js`. Die Lösung ist eine ganze Zahl ohne Komma, notfalls in einer kleineren Einheit (Zentimeter statt Meter) oder gerundet mit „Rund“. Bei Längen, Gewichten und Geschwindigkeiten steht die Einheit schon in der Frage. Ändert sich eine Zahl mit der Zeit, zum Beispiel Einwohner oder Rekorde, gehört der Datenstand dazu: nach `asOf`, oder in Frage oder Lösung, wenn sie das Jahr ohnehin nennt. Die Karten `activitiesDouble…` und `activitiesTripple…` in dieser Datei haben ihre alten IDs behalten. Beim Hochzählen für neue Zweier- und Dreierkarten deshalb auch hier nach der höchsten Nummer sehen.
 - **Abstimmungen** zwischen zwei Antworten enden genau mit „Die Minderheit trinkt 2 Schlücke.“ oder haben einen zweiten Text. Zu zweit ersetzt das Spiel diesen Satz durch eine eigene Regel.
 - **50 Runden ohne doppelte Karte** sind das Ziel für jede Kategorie. Für die Kategorien in `ENOUGH_FOR_50_ROUNDS` in `tests/runde.test.js` prüft das `npm test`.
 - **Schwierigkeitsstufen** gelten für `quizPromillionaer` und als Anhaltspunkt für `quizZocken`. Vorbild sind die Geldbeträge bei „Wer wird Millionär?“:

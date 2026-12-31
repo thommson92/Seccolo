@@ -115,7 +115,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch. Aufgelöst wird erst nach der Frage |
 
-**Schätzfragen** (Kategorie `schaetzfrage`) laufen ebenfalls über `js/quiz.js`, zählen aber als kurze Karte und nicht zu den fünf Quizspielen einer Runde. Die ausgeloste Person schätzt zuerst, danach reihum alle anderen. Zu zweit verteilt nur, wer näher dran ist. Steht in der Karte `asOf`, erscheint der Datenstand bei Frage und Lösung.
+**Schätzfragen** (Kategorie `schaetzfrage`) laufen ebenfalls über `js/quiz.js`, zählen aber als kurze Karte und nicht zu den fünf Quizspielen einer Runde. Ab drei Spielern schätzen drei ausgeloste Personen gegeneinander, zu zweit beide, immer in der Reihenfolge der Namen auf der Karte. Zu zweit verteilt nur, wer näher dran ist. Steht in der Karte `asOf`, erscheint der Datenstand bei Frage und Lösung.
 
 **Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
 

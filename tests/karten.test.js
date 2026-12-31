@@ -125,10 +125,11 @@ test('Abstimmungen zwischen zwei Antworten sagen, was Daumen hoch und runter hei
     if (card.text.length === 1 && !card.text[0].endsWith(` ${MINORITY_RULE}`)) return `muss mit „${MINORITY_RULE}“ enden`;
 }));
 
-test('Schätzfragen nennen den Datenstand getrennt von der Lösung', () => checkCards(card => {
+test('Schätzfragen haben keine Kommazahlen und nennen den Datenstand getrennt von der Lösung', () => checkCards(card => {
     if (card.asOf !== undefined && (card.category !== 'schaetzfrage' || !/\b20\d\d$/.test(card.asOf))) return 'asOf gibt es nur bei Schätzfragen und endet mit einem Jahr';
     if (card.category !== 'schaetzfrage') return null;
     if (!card.question.endsWith('?')) return 'question muss eine Frage sein';
+    if (/\d,\d/.test(card.question + card.answer)) return 'keine Kommazahlen, lieber eine kleinere Einheit oder gerundet';
     if (/\bStand\b/.test(card.answer)) return 'der Datenstand gehört nach asOf';
 }));
 
