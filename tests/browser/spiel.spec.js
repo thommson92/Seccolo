@@ -174,6 +174,22 @@ test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async (
     await expect(nextButton(page)).toBeVisible();
 });
 
+for (const [width, height] of [[375, 667], [390, 763], [430, 932]]) {
+    test(`die Auflösung von Montagsmaler passt bei ${width} × ${height} ohne Scrollen auf den Bildschirm`, async ({ openPhone }) => {
+        const page = await openPhone();
+        await page.setViewportSize({ width, height });
+        await openGame(page, ['Maximilian', 'Alexandra', 'Christopher'], { game: 'montagsmaler' });
+        for (let i = 0; i < 3; i++) await card(page).getByRole('button').click();
+        const drawn = await page.locator('.drawing-board canvas').boundingBox();
+        await finishCard(page);
+        await expect(nextButton(page)).toBeInViewport({ ratio: 1 });
+        expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBeLessThanOrEqual(0);
+        const shown = await card(page).locator('canvas').boundingBox();
+        expect(shown.height).toBeGreaterThan(140);
+        expect(Math.abs(shown.width / shown.height - drawn.width / drawn.height)).toBeLessThan(0.02); // Nicht verzerrt
+    });
+}
+
 test('im Text einer Karte stehen nur Namen und Schlücke fett', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 4), { game: 'kategorien' });
