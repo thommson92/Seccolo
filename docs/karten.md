@@ -72,7 +72,7 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 50 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 111 |
 | `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 38 |
-| `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 123 Fragen, auf die man falsch antworten muss | 1 |
+| `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 186 Fragen, auf die man falsch antworten muss | 1 |
 | `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 38 |
 | `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken, je eine Karte mit Würfel und mit Münze. Mehr braucht es nicht, sie wechseln sich ab | 2 |
