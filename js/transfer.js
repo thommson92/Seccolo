@@ -5,10 +5,10 @@
 // in einem QR-Code besonders wenig Platz. Karten stehen nicht mit ihrer ID im Code, sondern mit ihrer Stelle
 // in der Kartenliste. Ein Fingerabdruck der Liste stellt sicher, dass beide Handys dieselbe haben.
 
-import { formOf, optionsOf, toForm } from './deck.js';
+import { formOf, optionsOf, PHONE_CATEGORIES, QUIZ_CATEGORIES, toForm } from './deck.js';
 
 const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
-const FORMAT = 2; // Erhöhen, wenn sich der Aufbau des Codes ändert
+const FORMAT = 3; // Erhöhen, wenn sich der Aufbau des Codes ändert
 
 const CARD_FORMS = ['normal', 'bomb', 'end'];
 const MAX_MENTIONS = 31;
@@ -95,7 +95,8 @@ function describeCards(cards) {
     const ids = cards.map(card => card.id);
     const options = [...new Set(cards.flatMap(optionsOf))];
     const categories = [...new Set([...cards.map(card => card.category), 'bombe'])];
-    return { ids, options, categories, fingerprint: checksum([...ids, ...options].join('\n'), 20) };
+    const games = categories.filter(category => [...QUIZ_CATEGORIES, ...PHONE_CATEGORIES].includes(category));
+    return { ids, options, categories, games, fingerprint: checksum([...ids, ...options].join('\n'), 20) };
 }
 
 // Zu jeder Kategorie merkt sich playerHistory zwei Listen, siehe rememberPlayers() in js/deck.js
@@ -149,8 +150,8 @@ function readRound(reader, players, allCards) {
 
 // round ist der Rest einer angefangenen Runde oder null, dann beginnt auf dem anderen Handy eine neue.
 // settings sind die übrigen Angaben aus dem Link zum Spiel, zum Beispiel "mode=tisch"
-export function createCode({ players, settings, playedIds, usedOptions, playerHistory, round = null }, cards) {
-    const { ids, options, categories, fingerprint } = describeCards(cards);
+export function createCode({ players, settings, playedIds, usedOptions, playerHistory, recentGames, round = null }, cards) {
+    const { ids, options, categories, games, fingerprint } = describeCards(cards);
     const writer = createWriter();
     writer.number(players.length, 4);
     players.forEach(player => writer.text(player));
@@ -158,6 +159,7 @@ export function createCode({ players, settings, playedIds, usedOptions, playerHi
     writer.number(fingerprint, 20);
     writeList(writer, playedIds, ids, ORDERED_CARDS);
     writeList(writer, usedOptions, options, ORDERED_OPTIONS);
+    writeList(writer, recentGames, games, games.length);
     for (const { key, limit } of historyKeys(categories)) {
         const recent = (playerHistory[key] || []).map(name => players.indexOf(name)).filter(i => i !== -1).slice(0, limit);
         writer.number(recent.length, 3);
@@ -191,16 +193,17 @@ export function readCode(code, cards) {
     if (!valid) throw new Error('Ungültige Spieler');
     const settings = reader.text();
 
-    const { ids, options, categories, fingerprint } = describeCards(cards);
+    const { ids, options, categories, games, fingerprint } = describeCards(cards);
     if (reader.number(20) !== fingerprint) return { players, settings, progress: null };
 
     const playedIds = readList(reader, ids);
     const usedOptions = readList(reader, options);
+    const recentGames = readList(reader, games);
     const playerHistory = {};
     for (const { key } of historyKeys(categories)) {
         const names = Array.from({ length: reader.number(3) }, () => players[reader.number(4)]).filter(Boolean);
         if (names.length > 0) playerHistory[key] = names;
     }
     const round = reader.number(1) === 1 ? readRound(reader, players, cards) : null;
-    return { players, settings, progress: { playedIds, usedOptions, playerHistory, round } };
+    return { players, settings, progress: { playedIds, usedOptions, playerHistory, recentGames, round } };
 }

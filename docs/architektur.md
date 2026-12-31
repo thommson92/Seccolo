@@ -12,7 +12,7 @@ Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [
 
 Liegen beim Spielstart noch keine Karten in `sessionStorage`, lädt `game.html` sie selbst nach. Das passiert bei langsamem Netz oder einem direkt geöffneten Link. Unvollständig geladene Karten werden nicht gemerkt. Ändert sich das Kartenformat, bekommt der Schlüssel in `js/cards.js` eine neue Nummer. Kommt gar keine Datei an, erscheint ein Hinweis mit „Nochmal versuchen“.
 
-Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde. Beides lässt sich auf der Seite „Spielfortschritt“ zurücksetzen. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
+Was schon gespielt wurde, verwaltet `js/session.js`. Jede Karte wird beim Anzeigen gemerkt. Das gilt dauerhaft in diesem Browser, auch nach „Beenden“, einem Neuladen mitten in der Runde oder an einem anderen Abend. Genauso lange merkt sich `playerHistory`, wer bei welcher Kategorie zuletzt ausgelost wurde, und `recentGames`, welche Quiz- und Handyspiele zuletzt dran waren. Alles lässt sich auf der Seite „Spielfortschritt“ zurücksetzen. Safari löscht die Daten nach sieben Tagen Nutzung ohne Besuch der Seite, außer bei Seccolo auf dem Home-Bildschirm. Die Karten selbst bleiben in `sessionStorage`, damit neue nach einem Update ankommen.
 
 Spielerzahl, Spielort und das gewählte Spiel merkt sich die Startseite beim Tippen auf „Weiter“ oder den Fortschrittskreis in `sessionStorage` unter `settings`, ebenfalls über `js/session.js`. Wer von der Namenseingabe oder aus dem Spiel zurückkommt, findet sie wieder so vor. `autocomplete="off"` am Formular verhindert, dass der Browser dort einen älteren Stand einsetzt.
 
@@ -26,8 +26,8 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 
 | Kategorie | Karten pro Runde |
 | --- | --- |
-| Quizspiele (`QUIZ_CATEGORIES`) | 6 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizPromillionaer` und `quizZocken` (`RIVALS`). Zu zweit passen nur fünf Spiele, dort kommt eins doppelt vor, aber nie `quizPromillionaer` |
-| Handyspiele (`PHONE_CATEGORIES`) | 6 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt, ebenso höchstens eins von `handyGluecksrad` und `handyWuerfelblock` (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
+| Quizspiele (`QUIZ_CATEGORIES`) | 5 verschiedene (`QUIZ_COUNT`), dabei höchstens eins von `quizPromillionaer` und `quizZocken` (`RIVALS`) |
+| Handyspiele (`PHONE_CATEGORIES`) | 7 verschiedene (`PHONE_COUNT`), dazu zählen `bombe` und `imposter`, von denen höchstens eins vorkommt, ebenso höchstens eins von `handyGluecksrad` und `handyWuerfelblock` (`RIVALS`). Bomben kommen aus den Karten in `categories.json` mit `bombText` |
 | `drinkRules` oder `geheimauftrag` | 1, zufällig eins von beiden |
 | `sprichwort`, `categories`, `aufdieEins` | je 1 |
 | `koffer` oder `singlePlayerSatzbildung` | 1, zufällig eins von beiden |
@@ -40,11 +40,13 @@ Zuständig ist `js/deck.js`. Zuerst fallen Karten weg, die mehr Spieler brauchen
 | `tripplePlayerActivity` | keine bei zwei Spielern, sonst 1 |
 | `tableActivity` | 2 am Tisch, sonst 1 |
 
+Welche Quiz- und Handyspiele drankommen, lost `drawGames()` aus und nimmt zuerst die, die am längsten nicht dran waren. `js/game.js` merkt sich dafür jedes angezeigte Spiel in `localStorage` unter `recentGames` (`rememberGame()`). Ab drei Spielern kommt so jedes Handyspiel in drei Runden mindestens einmal vor. Von den Quizspielen wiederholen sich meist zwei in der nächsten Runde, weil es nur acht gibt.
+
 `drawCards()` nimmt zuerst ungespielte Karten. Ist eine Kategorie durchgespielt, kommen die Karten zurück, die am längsten nicht dran waren. So bleibt jede Runde vollständig.
 
 Jedes Thema kommt pro Runde höchstens einmal vor, auch über verschiedene Spiele hinweg. Themen stehen in `themes` auf den Karten, dazu zählt das `word` einer Karte. `drawNewThemes()` überspringt Karten, deren Thema schon in der Runde ist, auch beim Anpassen an eine neue Spielerzahl. Gezogen wird zuerst aus den Kategorien mit den wenigsten ungespielten Karten (`byFewestUnplayed()`), sonst wären deren letzte Karten oft durch Themen anderer Spiele gesperrt. Reicht das nicht, kommt eher eine schon gespielte Karte zurück als ein Thema zweimal. Bei einzeln gewählten Spielen gilt die Regel nicht. Lücken im Text wie `{kategorie}` prüft sie nicht, sie werden erst beim Anzeigen gefüllt.
 
-Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handyspiele wechseln sich ab, und zwischen zwei langen Spielen liegt immer mindestens eine kurze Karte. `shuffleUntil()` mischt alle Karten außer Trinkregel und Geheimauftrag so lange neu, bis die Reihenfolge drei weitere Regeln erfüllt:
+Danach legt `createPattern()` fest, wo die langen Spiele liegen: Quiz- und Handyspiele wechseln sich ab, nur an einer zufälligen Stelle folgen zwei Handyspiele aufeinander, weil es mehr davon gibt. Zwischen zwei langen Spielen liegt immer mindestens eine kurze Karte. `shuffleUntil()` mischt alle Karten außer Trinkregel und Geheimauftrag so lange neu, bis die Reihenfolge drei weitere Regeln erfüllt:
 
 - Die erste Karte ist ein leichter Einstieg (`EASY_START`), also kein Quiz, kein Handyspiel, kein Koffer, keine Satzbildung und keine Aufgabe für einzelne Personen, für zwei, für drei oder für den Tisch.
 - Zwischen zwei Karten derselben Kategorie liegen mindestens drei andere (`MIN_CARDS_BETWEEN`). Bombe und `categories` zählen dabei als dieselbe Kategorie.
@@ -58,7 +60,7 @@ Der Kreis oben rechts auf der Startseite füllt sich mit dem Anteil gespielter K
 
 - **Gruppen:** Sie kommen aus `GAME_GROUPS` in `js/games.js`, ein neues Spiel dort erscheint von selbst. Dazu kommt „Sonstige Karten“ mit dem, was es nur in gemischten Runden gibt (`OTHER_GROUP`). Ein Test prüft, dass keine Kategorie fehlt.
 - **Zählweise:** Bombe und Kategorien nutzen dieselben Karten und zählen gemeinsam. „Falsche Antwort“ zählt ihre Fragen über `usedOptions`. Spiele mit nur einer Karte wie Mäxchen fehlen. Gezählt werden alle Karten, auch solche, die zur Spielerzahl oder zum Spielort nicht passen.
-- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war. Inhalte für Textlücken, die auch eine andere Gruppe nutzt, bleiben gemerkt.
+- **Zurücksetzen:** Alles über `forgetProgress()` oder eine Gruppe über `forgetCategories()`. Vergessen wird auch, wer bei diesen Spielen zuletzt dran war und welche davon zuletzt vorkamen. Inhalte für Textlücken, die auch eine andere Gruppe nutzt, bleiben gemerkt.
 - **Unvollständig geladen:** Fehlt eine Kartendatei, zeigt die Seite nur einen Hinweis und die Startseite keinen Bogen, weil die Zahlen falsch wären.
 
 ## Einzelne Spiele
@@ -111,7 +113,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch. Aufgelöst wird erst nach der Frage |
 
-**Schätzfragen** (Kategorie `schaetzfrage`) laufen ebenfalls über `js/quiz.js`, zählen aber als kurze Karte und nicht zu den sechs Quizspielen einer Runde. Die ausgeloste Person schätzt zuerst, danach reihum alle anderen. Zu zweit verteilt nur, wer näher dran ist. Steht in der Karte `asOf`, erscheint der Datenstand bei Frage und Lösung.
+**Schätzfragen** (Kategorie `schaetzfrage`) laufen ebenfalls über `js/quiz.js`, zählen aber als kurze Karte und nicht zu den fünf Quizspielen einer Runde. Die ausgeloste Person schätzt zuerst, danach reihum alle anderen. Zu zweit verteilt nur, wer näher dran ist. Steht in der Karte `asOf`, erscheint der Datenstand bei Frage und Lösung.
 
 **Wer wird Promillionär?** (Kategorie `quizPromillionaer`) hat einen eigenen Ablauf in `js/promillionaer.js`. Ausgelost wird nur, wer beginnt, danach geht es in Sitzreihenfolge weiter. Eine Karte ist ein Durchgang mit bis zu fünf Fragen:
 
@@ -134,7 +136,7 @@ Kein Browser kann den Speicher eines anderen lesen. Das QR-Symbol in der Kopfzei
 
 - **Angefangene Runde:** Die kommenden Karten gehen in ihrer Reihenfolge mit, dazu wer wie oft genannt wurde und wer in einer laufenden Trinkregel oder einem Geheimauftrag steht. Die sichtbare Karte spielt die Gruppe auf dem alten Handy zu Ende. Ein Spiel mit eigenem Ablauf, das noch niemand begonnen hat, geht dagegen mit denselben Personen mit. Die Startseite legt den Rest der Runde in `sessionStorage` unter `startedRound` ab, `js/game.js` verbraucht ihn beim Start. Ist keine Karte mehr übrig, beginnt eine neue Runde.
 
-- **Inhalt:** Namen in Sitzreihenfolge, die übrigen Angaben aus dem Link zum Spiel (zum Beispiel `mode=tisch`), `playedIds`, `usedOptions` und `playerHistory`. Neue Angaben im Link zum Spiel werden ohne Änderung mitgenommen.
+- **Inhalt:** Namen in Sitzreihenfolge, die übrigen Angaben aus dem Link zum Spiel (zum Beispiel `mode=tisch`), `playedIds`, `usedOptions`, `playerHistory` und `recentGames`. Neue Angaben im Link zum Spiel werden ohne Änderung mitgenommen.
 - **Datenschutz:** Der Code steht hinter dem `#`, der Browser schickt ihn beim Öffnen nicht an den Server. Wer den Link hat, kann die Namen lesen.
 - **Länge:** `js/transfer.js` schreibt die Stelle einer Karte in der Kartenliste statt ihrer ID. Nur bei den neuesten Einträgen bleibt die Reihenfolge erhalten, bei den Karten für etwa eine Runde (`ORDERED_CARDS`). Mit 8 Spielern sind es etwa 300 Zeichen nach einer Runde und etwa 700 nach vielen, dazu bis zu 100 für eine angefangene Runde.
 - **Verschiedene Kartenstände:** Ein Fingerabdruck der Karten steht im Code. Passt er nicht, weil gerade etwas veröffentlicht wurde, kommen nur Namen und Angaben an, und die Startseite weist darauf hin.

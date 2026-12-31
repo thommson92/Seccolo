@@ -6,7 +6,7 @@ import { countProgress, forgetCategories } from '../js/progress.js';
 import { loadAllCards } from './helpers.js';
 
 const cards = await loadAllCards();
-const NOTHING = { playedIds: [], usedOptions: [], playerHistory: {} };
+const NOTHING = { playedIds: [], usedOptions: [], playerHistory: {}, recentGames: [] };
 const idsOf = category => cards.filter(card => card.category === category).map(card => card.id);
 const falscheAntwort = cards.find(card => card.category === 'falscheAntwort');
 const gameIn = (progress, label) => progress.groups.flatMap(group => group.games).find(game => game.label === label);
@@ -47,7 +47,8 @@ test('eine Gruppe zurücksetzen lässt die anderen unverändert', () => {
     const allPlayed = {
         playedIds: cards.map(card => card.id),
         usedOptions: falscheAntwort.items,
-        playerHistory: { categories: ['A'], 'categories:first': ['A'], bombe: ['B'], quizJahr: ['C'], 'quizJahr:first': ['C'] }
+        playerHistory: { categories: ['A'], 'categories:first': ['A'], bombe: ['B'], quizJahr: ['C'], 'quizJahr:first': ['C'] },
+        recentGames: ['bombe', 'quizJahr']
     };
     const before = countProgress(cards, allPlayed);
     const talking = before.groups.find(group => group.label === 'Reden und Raten');
@@ -56,6 +57,7 @@ test('eine Gruppe zurücksetzen lässt die anderen unverändert', () => {
         assert.equal(group.played, group.label === talking.label ? 0 : group.count, group.label);
     }
     assert.deepEqual(rest.playerHistory, { quizJahr: ['C'], 'quizJahr:first': ['C'] });
+    assert.deepEqual(rest.recentGames, ['quizJahr']);
 });
 
 test('das Zurücksetzen behält Einträge und Reihenfolgen anderer Gruppen', () => {
@@ -63,7 +65,8 @@ test('das Zurücksetzen behält Einträge und Reihenfolgen anderer Gruppen', () 
         playedIds: [],
         // „Tiere“ steht auf einer Karte aus „Aufgaben“ und auf einer aus „Reden und Raten“
         usedOptions: ['Tiere', 'Automarken', ...falscheAntwort.items.slice(0, 2)],
-        playerHistory: { bombe: ['A'], 'bombe:first': ['A'], vote: ['B'], quizJahr: ['C'] }
+        playerHistory: { bombe: ['A'], 'bombe:first': ['A'], vote: ['B'], quizJahr: ['C'] },
+        recentGames: []
     };
     const groups = countProgress(cards, NOTHING).groups;
     const reset = label => forgetCategories(groups.find(group => group.label === label).categories, cards, stored);
