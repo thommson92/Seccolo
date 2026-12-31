@@ -474,5 +474,284 @@
         "multiStep": false,
         "category": "singlePlayerActivity",
         "id": "activitySingle48"
+    },
+    {
+        "text": [
+            "X, verrate, was du an dir selbst am liebsten magst, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle49"
+    },
+    {
+        "text": [
+            "X, verrate, wen du als Letztes im Internet gesucht hast, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle50"
+    },
+    {
+        "text": [
+            "X, verrate, wofür du dich zuletzt entschuldigen musstest, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle51"
+    },
+    {
+        "text": [
+            "X, verrate, welche Lüge du am häufigsten erzählst, oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle52"
+    },
+    {
+        "text": [
+            "X, verrate, wer hier dir zuletzt richtig geholfen hat. Stoßt darauf an und trinkt beide 1 Schluck. Fällt dir niemand ein, trinkst du 3."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle53"
+    },
+    {
+        "text": [
+            "X, verrate, welche Eigenschaft von dir andere unterschätzen, oder trinke 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle54"
+    },
+    {
+        "text": [
+            "X, sage „Ich liebe dich“ so, dass es wie eine Drohung klingt. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle55"
+    },
+    {
+        "text": [
+            "X, bestelle ein Bier, als ginge es um Leben und Tod. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle56"
+    },
+    {
+        "text": [
+            "X, begrüße dein Getränk wie einen alten Freund nach zehn Jahren. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle57"
+    },
+    {
+        "text": [
+            "X, mach mit deinem Glas Schluss, aber so schonend wie möglich. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle58"
+    },
+    {
+        "text": [
+            "X, sprich 20 Sekunden lang ausführlich über das Wetter, als wäre es ein Skandal. Lacht jemand, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle59"
+    },
+    {
+        "text": [
+            "X, sage dreimal hintereinander „Nein“: einmal wütend, einmal verliebt und einmal gelogen. Erraten die anderen die Reihenfolge nicht, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle60"
+    },
+    {
+        "text": [
+            "X, spiele nur mit dem Gesicht, wie du in eine Zitrone beißt, ein Geschenk nicht magst und dich ertappt fühlst, in beliebiger Reihenfolge. Alle anderen raten die Reihenfolge, jeder einmal. Wer richtig liegt, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle61"
+    },
+    {
+        "text": [
+            "X, mache das Geräusch eines Haushaltsgeräts. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle62"
+    },
+    {
+        "text": [
+            "X, mache das Geräusch einer Sportart, ohne dich zu bewegen. Wer sie zuerst errät, verteilt 2 Schlücke. Errät sie niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle63"
+    },
+    {
+        "text": [
+            "X, erfinde in 20 Sekunden einen Feiertag, den Deutschland dringend braucht. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle64"
+    },
+    {
+        "text": [
+            "X, erfinde einen Cocktail, der nach dir benannt ist, mit drei Zutaten und einer Begründung. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle65"
+    },
+    {
+        "text": [
+            "X, sage „Fischers Fritz fischt frische Fische“ dreimal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle66"
+    },
+    {
+        "text": [
+            "X, sage „Zehn zahme Ziegen ziehen zehn Zentner Zucker zum Zoo“ zweimal schnell und ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle67"
+    },
+    {
+        "text": [
+            "X, sage „Der Cottbuser Postkutscher putzt den Cottbuser Postkutschkasten“ ohne Fehler. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle68"
+    },
+    {
+        "text": [
+            "X, nenne in 10 Sekunden fünf Dinge, die man nicht im Handgepäck mitnehmen darf. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle69"
+    },
+    {
+        "text": [
+            "X, nenne in 15 Sekunden fünf Tiere mit genau vier Buchstaben. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle70"
+    },
+    {
+        "text": [
+            "X, erkläre in 15 Sekunden die Farbe Blau jemandem, der noch nie etwas gesehen hat. Überzeugst du die anderen, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle71"
+    },
+    {
+        "text": [
+            "X, nenne alle Monate in alphabetischer Reihenfolge. Du hast 45 Sekunden. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle72"
+    },
+    {
+        "text": [
+            "X, nenne die Wochentage rückwärts, beginnend mit Sonntag, in höchstens 5 Sekunden. Klappt es, verteilst du 2 Schlücke, sonst trinkst du sie."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle73"
+    },
+    {
+        "text": [
+            "X, sprich bis zu deiner nächsten Karte von dir selbst nur in der dritten Person. Vergisst du es, trinkst du 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle74"
+    },
+    {
+        "text": [
+            "X, trink einen Schluck, ohne eine Miene zu verziehen, während die anderen dich anstarren. Klappt es, verteilst du 3 Schlücke, sonst trinkst du noch 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle75"
+    },
+    {
+        "text": [
+            "X, versuche, nur eine Augenbraue zu heben. Klappt es, verteilst du 3 Schlücke, sonst trinkst du 1."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle76"
+    },
+    {
+        "text": [
+            "X, forme mit den Händen ein Tier. Wer es zuerst errät, verteilt 2 Schlücke. Errät es niemand, trinkst du 2."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle77"
+    },
+    {
+        "text": [
+            "X, tausche bis zu deiner nächsten Karte ein Kleidungsstück oder ein Accessoire mit einer anderen Person oder trinke 3 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle78"
+    },
+    {
+        "text": [
+            "X, trinke bis zu deiner nächsten Karte nur mit der schwachen Hand. Vergisst du es, trinkst du 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "singlePlayerActivity",
+        "id": "activitySingle79"
     }
 ]
