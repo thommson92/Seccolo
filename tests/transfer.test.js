@@ -2,7 +2,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createRound, mergePlayedIds, rememberPlayers, shuffle } from '../js/deck.js';
+import { createRound, mergePlayedIds, rememberGame, rememberPlayers, shuffle } from '../js/deck.js';
 import { createCode, readCode } from '../js/transfer.js';
 import { loadAllCards } from './helpers.js';
 
@@ -13,14 +13,16 @@ const options = [...new Set(cards.flatMap(card => [card.bombText, ...(card.varia
 function playRounds(count, names = players) {
     let playedIds = [];
     let playerHistory = {};
+    let recentGames = [];
     for (let i = 0; i < count; i++) {
-        const round = createRound(cards, { playerCount: names.length, playedIds });
+        const round = createRound(cards, { playerCount: names.length, playedIds, recentGames });
         for (const card of round) {
             playedIds = mergePlayedIds([card], playedIds);
             playerHistory = rememberPlayers(card, shuffle(names).slice(0, 2), playerHistory);
+            recentGames = rememberGame(card, recentGames);
         }
     }
-    return { players: names, settings: 'mode=tisch', playedIds, usedOptions: options.slice(0, count * 3), playerHistory };
+    return { players: names, settings: 'mode=tisch', playedIds, usedOptions: options.slice(0, count * 3), playerHistory, recentGames };
 }
 
 test('Spieler, Einstellungen und gespielte Karten kommen vollständig an', () => {
@@ -32,6 +34,7 @@ test('Spieler, Einstellungen und gespielte Karten kommen vollständig an', () =>
         assert.deepEqual([...received.progress.playedIds].sort(), [...state.playedIds].sort());
         assert.deepEqual([...received.progress.usedOptions].sort(), [...state.usedOptions].sort());
         assert.deepEqual(received.progress.playedIds.slice(0, 31), state.playedIds.slice(0, 31), 'neueste zuerst');
+        assert.deepEqual(received.progress.recentGames, state.recentGames);
     }
 });
 

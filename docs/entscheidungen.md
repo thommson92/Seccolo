@@ -4,6 +4,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
+| 31.12.2026 | Quiz- und Handyspiele, die zuletzt dran waren, kommen in der nächsten Runde erst nach den anderen. Pro Runde 5 Quizspiele und 7 Handyspiele statt je 6 | Vorschlag von Claude, von Thomson freigegeben. Vorher kamen von 6 Handyspielen im Schnitt 2 bis 3 und von 6 Quizspielen fast 5 gleich in der nächsten Runde wieder |
 | 31.12.2026 | Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg. Themen stehen als `themes` auf den Karten | Wunsch von Thomson. Vorher wiederholte sich in fast jeder fünften Runde ein Thema, zum Beispiel Harry Potter im Quiz und bei „Wer bin ich?“ |
 | 31.12.2026 | 17 Karten entfernt und 37 geändert, weil es sie in einem anderen Spiel oder in derselben Kategorie fast gleich schon gab. Ihre Nummern bleiben frei | Von Thomson einzeln durchgesehen |
 | 31.12.2026 | Beim Krokodil wählt ein Tippen den Zahn nur aus, erst ein großer Knopf drückt ihn. Sieben statt neun Zähne, dafür breiter | Wunsch von Thomson: Niemand soll verlieren, weil der Finger verrutscht. Die Lösung ist Vorschlag von Claude |
@@ -40,7 +41,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | 29.12.2026 | Gespielte Karten dauerhaft in `localStorage` merken, mit Knopf „Gespielte Karten vergessen“ (seit 30.12.2026 auf der Seite „Spielfortschritt“) | Teil derselben Entscheidung. Vorher war nach dem Schließen des Tabs alles vergessen |
 | 29.12.2026 | Bei jedem Spiel kommen zuerst die Personen dran, die dort am längsten nicht dran waren, auch über mehrere Runden. Dass alle pro Runde gleich oft genannt werden, geht vor | Wunsch von Thomson. Dieselbe Person musste zwei Runden hintereinander bei „Blamieren oder Kassieren“ antreten |
 | 28.12.2026 | Beim Zocken richtet sich die Schwierigkeit nach dem Einsatz: Jedes Thema hat fünf Fragen, für 1 Schluck die leichteste, für 5 die schwerste | Wunsch von Thomson. Bei 5 Schlücken kam vorher oft eine leichte Frage |
-| 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten | Wunsch von Thomson |
+| 27.12.2026 | 30 statt 20 Karten pro Runde, die Kategorien wachsen etwa im gleichen Verhältnis: 6 Quiz- und 6 Handyspiele, 18 kurze Karten. **Überholt** seit 31.12.2026, jetzt 5 und 7 | Wunsch von Thomson |
 | 27.12.2026 | Bombe oder Imposter und Koffer oder Satzbildung kommen wieder nie zusammen in einer Runde vor | Entscheidung vom 25.12.2026, galt seit den Quiz- und Handyspielen nicht mehr |
 | 27.12.2026 | Die Bombe explodiert nach 10 bis 30 statt 15 bis 45 Sekunden | Rückmeldung von Thomson, sie dauerte zu lang |
 | 26.12.2026 | Beim Geheimauftrag darf die Runde den Auftrag jederzeit erraten. Richtig: Die Person trinkt 2 Schlücke. Falsch: Wer geraten hat, trinkt 2 | Wunsch von Thomson. Vorher stand nirgends, dass die anderen aufpassen sollen |
