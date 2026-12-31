@@ -111,6 +111,71 @@ test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuc
     await expect(nextButton(page)).toBeVisible();
 });
 
+// Öffnet ein einzelnes Spiel, in dem nur diese eine Karte vorkommt, immer wieder
+async function openCard(page, names, game, id) {
+    await page.route('**/activities/*.json', async route => {
+        const response = await route.fetch();
+        const cards = await response.json();
+        await route.fulfill({ response, json: cards.filter(other => other.id === id) });
+    });
+    await openGame(page, names, { game });
+}
+
+test('Countdown auf einer Karte: starten, anhalten, ablaufen lassen, weiterblättern', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgaben1', 'activitySingle31');
+    const time = card(page).getByRole('timer');
+    const button = card(page).getByRole('button');
+    await expect(time).toHaveText('30');
+    await button.click();
+    await page.clock.runFor(10000);
+    await expect(time).toHaveText('20');
+    await button.click();
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('20');
+
+    await button.click();
+    await page.clock.runFor(31000);
+    await expect(time).toHaveText('Zeit ist um!');
+    await expect(button).toHaveText('Nochmal starten');
+
+    // Weiterblättern setzt die Zeit zurück, auf der nächsten Karte läuft nichts mehr
+    await button.click();
+    await page.clock.runFor(2000);
+    await nextButton(page).click();
+    await page.clock.runFor(31000);
+    await expect(time).toHaveText('30');
+    await page.locator('#previousButton').click();
+    await expect(time).toHaveText('30');
+    await button.click();
+    await page.clock.runFor(1000);
+    await expect(time).toHaveText('29');
+});
+
+test('die Stoppuhr zählt hoch und bleibt beim Anhalten stehen', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openCard(page, NAMES.slice(0, 3), 'aufgabenalle', 'activitiesAll33');
+    const time = card(page).getByRole('timer');
+    await card(page).getByRole('button', { name: 'Stoppuhr starten' }).click();
+    await page.clock.runFor(33000);
+    await card(page).getByRole('button', { name: 'Stopp' }).click();
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('33');
+});
+
+test('beim Buchstabenzählen verschwindet das Wort, solange der Countdown läuft', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3), { game: 'buchstaben' });
+    const word = (await card(page).textContent()).match(/„([^“]+)“(?!.*„)/)[1];
+    await card(page).getByRole('button', { name: 'Countdown starten' }).click();
+    await expect(card(page)).not.toContainText(word);
+    await expect(card(page).getByRole('button')).toHaveCount(0);
+    await page.clock.runFor(6000);
+    await expect(card(page)).toContainText('Zeit ist um!');
+    await card(page).getByRole('button', { name: 'Lösung zeigen' }).click();
+    await expect(card(page)).toContainText(word);
+});
+
 test('ein einzelnes Spiel geht nach 20 Karten weiter', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 3), { game: 'kategorien' });

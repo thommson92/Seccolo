@@ -50,7 +50,7 @@ Danach http://localhost:5500/ öffnen. Der Port passt zur Chrome-Konfiguration i
 | `js/throwing.js` | Aussehen und Bewegung von Würfel und Münze |
 | `js/quiz.js` | Ablauf und Regeln der Quizspiele |
 | `js/promillionaer.js` | Ablauf und Regeln von „Wer wird Promillionär?“ |
-| `js/timer.js`, `js/sound.js` | Countdown und Töne |
+| `js/timer.js`, `js/sound.js` | Countdown, Stoppuhr und Töne |
 | `js/wakelock.js` | Bildschirm während des Spiels anlassen |
 | `js/session.js` | Merkt sich dauerhaft im Browser, was gespielt wurde und wer bei welchem Spiel dran war, und bis zum Schließen des Tabs die Einstellungen der Startseite und die Namen |
 | `js/handover.js`, `js/transfer.js` | QR-Code und Link zum Weiterspielen auf einem anderen Handy, Aufbau des Codes darin |

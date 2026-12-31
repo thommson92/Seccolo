@@ -299,6 +299,7 @@
         "minPlayers": 3,
         "multiStep": false,
         "themes": ["Lied erraten oder summen"],
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll31"
     },
@@ -313,11 +314,12 @@
     },
     {
         "text": [
-            "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
+            "Schließt alle die Augen und hebt nach gefühlten 30 Sekunden die Hand. X nimmt das Handy und stoppt die Zeit. Wer am weitesten daneben liegt, trinkt 2 Schlücke."
         ],
         "playersNeeded": 1,
         "minPlayers": 3,
         "multiStep": false,
+        "stopwatch": true,
         "category": "allPlayerActivity",
         "id": "activitiesAll33"
     },
@@ -582,19 +584,21 @@
     },
     {
         "text": [
-            "Einigt euch in 30 Sekunden auf einen Film, den alle hier gesehen haben. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Einigt euch in 30 Sekunden auf einen Film, den alle hier gesehen haben. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll60"
     },
     {
         "text": [
-            "Findet in einer Minute drei Dinge, die auf alle hier zutreffen, aber nicht auf jeden Menschen. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute drei Dinge, die auf alle hier zutreffen, aber nicht auf jeden Menschen. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll61"
     },
@@ -685,6 +689,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll71"
     },
@@ -909,6 +914,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 5,
         "category": "allPlayerActivity",
         "id": "activitiesAll95"
     },
@@ -1041,6 +1047,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll109"
     },
@@ -1050,6 +1057,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 20,
         "category": "allPlayerActivity",
         "id": "activitiesAll110"
     },
@@ -1110,28 +1118,31 @@
     },
     {
         "text": [
-            "Findet in einer Minute eine Sache, die noch niemand hier je gemacht hat, aber alle gern machen würden. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute eine Sache, die noch niemand hier je gemacht hat, aber alle gern machen würden. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll117"
     },
     {
         "text": [
-            "Einigt euch in 30 Sekunden auf ein Lied, das alle hier mitsingen könnten. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Einigt euch in 30 Sekunden auf ein Lied, das alle hier mitsingen könnten. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 30,
         "category": "allPlayerActivity",
         "id": "activitiesAll118"
     },
     {
         "text": [
-            "Findet in einer Minute eine Fähigkeit, die niemand hier beherrscht. X stoppt die Zeit. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
+            "Findet in einer Minute eine Fähigkeit, die niemand hier beherrscht. Schafft ihr es, verteilt jeder 1 Schluck, sonst trinken alle 2."
         ],
-        "playersNeeded": 1,
+        "playersNeeded": 0,
         "multiStep": false,
+        "seconds": 60,
         "category": "allPlayerActivity",
         "id": "activitiesAll119"
     },

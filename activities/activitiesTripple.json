@@ -99,6 +99,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "seconds": 15,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple11"
     },
@@ -127,6 +128,7 @@
         "playersNeeded": 3,
         "multiStep": false,
         "themes": ["Geräusche und Maschinen"],
+        "seconds": 15,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple13"
     },
@@ -233,6 +235,7 @@
         "playersNeeded": 3,
         "multiStep": false,
         "themes": ["Verkaufen und Werbung"],
+        "seconds": 15,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple27"
     },
@@ -252,6 +255,7 @@
         ],
         "playersNeeded": 3,
         "multiStep": false,
+        "seconds": 30,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple29"
     },
@@ -363,6 +367,7 @@
         "playersNeeded": 3,
         "multiStep": false,
         "themes": ["Einigt euch"],
+        "seconds": 20,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple49"
     },
@@ -486,6 +491,7 @@
         "playersNeeded": 3,
         "multiStep": false,
         "themes": ["Einigt euch"],
+        "seconds": 20,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple62"
     }
