@@ -85,15 +85,17 @@ export function startScale(container, card, { drawn: [player] }, onDone) {
         showText(container, `Die Zahl war ${secret}!`);
         addParagraph(container, `Ihr habt ${guess} getippt.`, 'fs-5 mt-3 mb-0');
         addParagraph(container, distance <= 1
-            ? `${distance === 0 ? 'Genau richtig' : 'Nur 1 daneben'}: ${player} verteilt 3 Schlücke.`
-            : `${distance} daneben: Ihr spielt zusammen, also trinken alle 1 Schluck, auch ${player}.`, 'mt-3 mb-0');
+            ? `${distance === 0 ? 'Genau richtig' : 'Nur 1 daneben, das zählt'}: Niemand muss trinken.`
+            : `${distance} daneben: Alle trinken 2 Schlücke, auch ${player}.`, 'mt-3 mb-0');
         onDone();
     }
 
     showText(container, 'Geheime Zahl!');
     addParagraph(container, `${player} sieht gleich heimlich eine Zahl von 1 bis 10 und eine Skala, zum Beispiel von „harmlos“ bis „gefährlich“.`, 'mt-3');
     addParagraph(container, `${player} nennt euch dann ein Beispiel, das auf der Skala genau bei dieser Zahl liegt. ` +
-        'Alle anderen erraten daraus gemeinsam die Zahl. Höchstens 1 daneben zählt als richtig.', 'mb-0');
+        'Alle anderen erraten daraus gemeinsam die Zahl.');
+    addParagraph(container, 'Ihr seid ein Team: Erratet ihr die Zahl, muss niemand trinken. Sonst trinken alle 2 Schlücke. ' +
+        'Höchstens 1 daneben zählt als richtig.', 'mb-0');
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, player, 'Zahl zeigen', showSecret));
 }
 
@@ -108,7 +110,7 @@ export function startWhoAmI(container, card, { drawn: [player] }, onDone) {
     function showName() {
         showText(container, card.word);
         container.firstElementChild.classList.add('forehead');
-        addParagraph(container, 'Beantwortet fünf Fragen nur mit Ja oder Nein. Danach tippt jemand anderes hier:', 'mt-3 mb-0');
+        addParagraph(container, 'Beantwortet fünf Fragen nur mit Ja oder Nein und eine Frage ganz konkret. Danach tippt jemand anderes hier:', 'mt-3 mb-0');
         addButton(container, 'Name verdecken', askForGuess);
     }
 
@@ -125,7 +127,10 @@ export function startWhoAmI(container, card, { drawn: [player] }, onDone) {
     showText(container, `Wer bin ich? ${player} ist dran`);
     addParagraph(container, `Bereich: ${card.topic} (${card.status})`, 'fs-5 mt-3 mb-0');
     addParagraph(container, 'Du bist jemand Berühmtes. Tippe auf Start und halte dir das Handy so an die Stirn, dass alle anderen ' +
-        'den Bildschirm sehen. Stelle fünf Fragen, die man mit Ja oder Nein beantworten kann.', 'mt-3 mb-0');
+        'den Bildschirm sehen.', 'mt-3');
+    addParagraph(container, 'Du darfst fünf Fragen stellen, die man mit Ja oder Nein beantworten kann. Dazu kommt eine Frage, ' +
+        'auf die du eine konkrete Antwort bekommst, zum Beispiel: „In welcher Serie habe ich mitgespielt?“ ' +
+        'Nur nach dem Namen darfst du nicht fragen.', 'mb-0');
     addButton(container, 'Start', countDown);
 }
 
