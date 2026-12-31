@@ -64,6 +64,7 @@ export function showHandover(container, { players, cards, round, hint }) {
         playedIds: session.playedIds.load(),
         usedOptions: session.usedOptions.load(),
         playerHistory: session.playerHistory.load(),
+        recentGames: session.recentGames.load(),
         round
     }, cards);
     const address = `${new URL('../', window.location.href.split(/[?#]/)[0]).href}#`;
