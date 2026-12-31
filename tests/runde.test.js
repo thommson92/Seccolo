@@ -87,15 +87,18 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
     }
 });
 
-// Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein
-const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'schaetzfrage', 'single', 'singlePlayerActivity',
-    'tableActivity', 'vote'];
+// Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein.
+// Zu zweit braucht ein Quizspiel dafür bis zu 50 Karten, ein Handyspiel bis zu 30
+const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'quizJahr', 'quizSortieren', 'quizStimmts',
+    'schaetzfrage', 'single', 'singlePlayerActivity', 'tableActivity', 'tripplePlayerActivity', 'vote'];
 
 test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
     for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {
         let playedIds = [];
+        let recentGames = [];
         for (let i = 1; i <= 50; i++) {
-            const round = createRound(cards, { ...settings, playedIds });
+            const round = createRound(cards, { ...settings, playedIds, recentGames });
+            for (const card of round) recentGames = rememberGame(card, recentGames);
             const repeated = round.filter(card => ENOUGH_FOR_50_ROUNDS.includes(card.category) && playedIds.includes(card.id));
             assert.deepEqual(repeated.map(card => card.id), [], `Runde ${i}, ${JSON.stringify(settings)}`);
             playedIds = mergePlayedIds(round, playedIds);

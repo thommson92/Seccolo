@@ -5,6 +5,7 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 31.12.2026 | Quiz- und Handyspiele, die zuletzt dran waren, kommen in der nächsten Runde erst nach den anderen. Pro Runde 5 Quizspiele und 7 Handyspiele statt je 6 | Vorschlag von Claude, von Thomson freigegeben. Vorher kamen von 6 Handyspielen im Schnitt 2 bis 3 und von 6 Quizspielen fast 5 gleich in der nächsten Runde wieder |
+| 31.12.2026 | Vom Home-Bildschirm läuft Seccolo über `manifest.webmanifest` als eigene App, ohne Adresse und Safari-Leisten. Die Leiste mit der Uhrzeit ist auf Start- und Namensseite grün | Wunsch von Thomson. Die Safari-Leisten hatten keinen Nutzen, das iPhone hielt die Unterseiten nur für fremd |
 | 31.12.2026 | Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg. Themen stehen als `themes` auf den Karten | Wunsch von Thomson. Vorher wiederholte sich in fast jeder fünften Runde ein Thema, zum Beispiel Harry Potter im Quiz und bei „Wer bin ich?“ |
 | 31.12.2026 | 17 Karten entfernt und 37 geändert, weil es sie in einem anderen Spiel oder in derselben Kategorie fast gleich schon gab. Ihre Nummern bleiben frei | Von Thomson einzeln durchgesehen |
 | 31.12.2026 | Beim Krokodil wählt ein Tippen den Zahn nur aus, erst ein großer Knopf drückt ihn. Sieben statt neun Zähne, dafür breiter | Wunsch von Thomson: Niemand soll verlieren, weil der Finger verrutscht. Die Lösung ist Vorschlag von Claude |

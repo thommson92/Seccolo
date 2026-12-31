@@ -76,6 +76,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt7"
     },
@@ -300,6 +301,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "themes": ["Schachfiguren"],
         "category": "quizWerLuegt",
         "id": "quizWerLuegt27"
     },

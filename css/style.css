@@ -15,6 +15,28 @@
     }
 }
 
+/* Fester Streifen am oberen Rand in der Farbe der Seite. iOS übernimmt seine Farbe für die Leiste mit der Uhrzeit,
+   und beim Scrollen verschwindet der Inhalt dahinter, statt in die Unschärfe zu laufen. */
+@media (display-mode: standalone) {
+    .page::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1020; /* Über der Seite, unter Dialogen und Zeichenfläche */
+        height: var(--top-inset);
+        background-color: var(--bs-body-bg);
+    }
+    /* Seiten mit grünem Kopf: Die Grundfarbe färbt die Leiste oben, sichtbar bleibt der dunkle Verlauf darüber */
+    .page-green {
+        background: linear-gradient(var(--bs-body-bg), var(--bs-body-bg)) var(--seccolo-green);
+    }
+    .page-green::before {
+        background-color: var(--seccolo-green);
+    }
+}
+
 /* Seitenaufbau: füllt immer den ganzen Bildschirm */
 .page {
     display: flex;
@@ -34,7 +56,8 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.25rem 1.5rem;
-    padding: 0 var(--edge-right) var(--edge-bottom) var(--edge-left);
+    /* Die letzte Zeile ist kurz und mittig, runde Ecken stören sie nicht. Sie darf deshalb bis knapp über den Home-Strich */
+    padding: 0 var(--edge-right) max(1rem, calc(env(safe-area-inset-bottom, 0px) - 0.5rem)) var(--edge-left);
     color: #adb5bd;
     font-size: 0.9rem;
 }
@@ -95,10 +118,10 @@
 .hero-logo {
     width: clamp(5rem, 15vh, 10rem);
 }
-/* Im Vollbild braucht der obere Rand mehr Platz, die Startseite soll trotzdem ohne Scrollen passen */
+/* Im Vollbild füllt das Glas den Platz, den der Rest der Startseite (rund 44.5rem) übrig lässt. So passt sie ohne Scrollen */
 @media (display-mode: standalone) {
     .hero-logo {
-        width: clamp(4.5rem, 10vh, 7rem);
+        width: clamp(4.5rem, calc(100vh - var(--top-inset) - 44.5rem), 9rem);
     }
 }
 .hero .wordmark {
@@ -414,6 +437,44 @@ summary.progress-row::after {
     font-size: 1.15rem;
     line-height: 1.6;
     text-align: left;
+}
+
+/* „Wer wird Promillionär?“: Name und Topf so groß wie die Überschrift, alles andere in einer Größe */
+.highlight {
+    text-wrap: balance;
+    margin-top: 1rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: 0.9rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+}
+#activityContainer .highlight + h3 {
+    margin-top: 1rem;
+}
+.highlight-turn {
+    background-color: var(--seccolo-green);
+    color: #212529;
+}
+.highlight-pot {
+    background-color: #e3d3a3;
+    color: #212529;
+}
+.highlight-title {
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+.outcomes {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 0.75rem;
+    margin: 1rem 0 0;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    text-align: left;
+}
+.outcomes dd {
+    margin: 0;
 }
 
 /* Handyspiele */

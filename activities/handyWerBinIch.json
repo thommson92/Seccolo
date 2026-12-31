@@ -69,6 +69,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Michael Jackson"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch8"
     },
@@ -78,6 +79,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Freddie Mercury"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch9"
     },
@@ -228,6 +230,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Albert Einstein"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch25"
     },
@@ -247,6 +250,7 @@
         "status": "lebt nicht mehr",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Mozart und Beethoven"],
         "category": "handyWerBinIch",
         "id": "handyWerBinIch27"
     },
