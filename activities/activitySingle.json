@@ -35,6 +35,7 @@
         "playersNeeded": 1,
         "needsSpace": true,
         "multiStep": false,
+        "seconds": 3,
         "category": "singlePlayerActivity",
         "id": "activitySingle3"
     },
@@ -64,6 +65,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Rückwärts"],
+        "seconds": 60,
         "category": "singlePlayerActivity",
         "id": "activitySingle6"
     },
@@ -92,6 +94,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 5,
         "category": "singlePlayerActivity",
         "id": "activitySingle9"
     },
@@ -101,6 +104,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 5,
         "category": "singlePlayerActivity",
         "id": "activitySingle10"
     },
@@ -111,6 +115,7 @@
         "playersNeeded": 1,
         "needsSpace": true,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle11"
     },
@@ -168,6 +173,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle17"
     },
@@ -224,6 +230,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle23"
     },
@@ -301,6 +308,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 30,
         "category": "singlePlayerActivity",
         "id": "activitySingle31"
     },
@@ -330,6 +338,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Nachrichtensprecher und Reporter"],
+        "seconds": 60,
         "category": "singlePlayerActivity",
         "id": "activitySingle34"
     },
@@ -349,6 +358,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 20,
         "category": "singlePlayerActivity",
         "id": "activitySingle35"
     },
@@ -370,6 +380,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle36"
     },
@@ -408,6 +419,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Ananas auf Pizza"],
+        "seconds": 20,
         "category": "singlePlayerActivity",
         "id": "activitySingle40"
     },
@@ -447,6 +459,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Nachrichtensprecher und Reporter"],
+        "seconds": 20,
         "category": "singlePlayerActivity",
         "id": "activitySingle44"
     },
@@ -587,6 +600,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 20,
         "category": "singlePlayerActivity",
         "id": "activitySingle59"
     },
@@ -635,6 +649,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 20,
         "category": "singlePlayerActivity",
         "id": "activitySingle64"
     },
@@ -683,6 +698,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle69"
     },
@@ -692,6 +708,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 15,
         "category": "singlePlayerActivity",
         "id": "activitySingle70"
     },
@@ -701,6 +718,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 15,
         "category": "singlePlayerActivity",
         "id": "activitySingle71"
     },
@@ -710,6 +728,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 45,
         "category": "singlePlayerActivity",
         "id": "activitySingle72"
     },
@@ -720,6 +739,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Rückwärts"],
+        "seconds": 5,
         "category": "singlePlayerActivity",
         "id": "activitySingle73"
     },
@@ -877,6 +897,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 15,
         "category": "singlePlayerActivity",
         "id": "activitySingle90"
     },
@@ -965,6 +986,7 @@
         "playersNeeded": 1,
         "multiStep": false,
         "themes": ["Städte nennen"],
+        "seconds": 15,
         "category": "singlePlayerActivity",
         "id": "activitySingle99"
     },
@@ -974,6 +996,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 10,
         "category": "singlePlayerActivity",
         "id": "activitySingle100"
     },
@@ -983,6 +1006,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "seconds": 45,
         "category": "singlePlayerActivity",
         "id": "activitySingle101"
     },

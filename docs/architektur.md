@@ -6,7 +6,7 @@ Seccolo besteht aus vier statischen Seiten: den dreien aus der Tabelle und dem [
 
 | Schritt | Seite | Was passiert | Übergabe an den nächsten Schritt |
 | --- | --- | --- | --- |
-| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards6`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
+| 1 | `index.html` | `js/index.js` lädt über `js/cards.js` vorab die Kartendateien | Karten in `sessionStorage` unter `cards7`, Spielerzahl, Spielort und Spiel als `?players=4&mode=tisch&game=imposter`. Bei einer gemischten Runde ist `game` leer |
 | 2 | `html/player.html` | `js/player.js` fragt die Namen ab, prüft auf leere und doppelte | Namen als `?player1=…&player2=…`, am Tisch zusätzlich `mode=tisch`, bei einem einzelnen Spiel `game` |
 | 3 | `html/game.html` | `js/game.js` holt die Karten, lässt `js/deck.js` die Runde zusammenstellen und zeigt sie an | Die ID jeder angezeigten Karte sofort in `localStorage` unter `playedIds` |
 
@@ -83,6 +83,8 @@ Lücken wie `{kategorie}` füllt `fillBlanks()` in `js/deck.js` beim Anzeigen. W
 
 Am Ende einer Trinkregel erscheinen dieselben Namen wie am Anfang (`rulePlayers` in `js/game.js`). Spielt niemand davon mehr mit, entfällt die Karte.
 
+Karten mit `seconds` bekommen unter dem Text einen Countdown, Karten mit `stopwatch` eine Stoppuhr (`addCardTimer()` in `js/timer.js`). Die letzten drei Sekunden ticken, am Ende ertönt eine Hupe (`playTimeUp()` in `js/sound.js`). Wer weiter- oder zurückblättert, setzt die Zeit mit `resetCardTimer()` zurück, damit sie nicht in die nächste Karte hinein hupt. Dieselbe Hupe beendet Tabu, Montagsmaler und die fünf Sekunden bei „Buchstaben zählen“.
+
 Spiele mit eigenem Ablauf stehen in der Liste `MINIGAMES` in `js/minigames.js`. `showMinigame()` in `js/game.js` lost die Spieler aus, blendet „Weiter“ aus und startet das passende Spiel. Es meldet sich über `onDone`, sobald es weitergehen darf.
 
 - **Bombe:** Sie explodiert nach zufälligen 10 bis 30 Sekunden (`BOMB_MIN_SECONDS`, `BOMB_MAX_SECONDS`). Wo der Browser es unterstützt, kommen Ton und Vibration dazu.
@@ -109,7 +111,7 @@ Die Quizspiele laufen in `js/quiz.js`. `quizSteps()` macht aus einer Karte die S
 | `quizWerLuegt` | Finde den Fehler | Zwei gegeneinander, eine dritte Person liest vor und sieht die Lösung. Wer die falsche Antwort hört, klopft oder buzzert. Wer sich irrt, trinkt und ist gesperrt |
 | `quizSortieren` | Sortieren | Zwei bringen vier Dinge gemeinsam in die richtige Reihenfolge |
 | `quizJahr` | Wann war das? | Zwei schätzen nacheinander ein Jahr, die zuerst ausgeloste Person beginnt |
-| `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes. Es steht ganz unten, damit niemand es vor den Regeln vorliest |
+| `quizBuchstaben` | Buchstaben zählen | Zwei zählen im Kopf die Buchstaben eines Wortes. Es steht ganz unten, damit niemand es vor den Regeln vorliest. Mit dem Start des Countdowns verschwindet es |
 | `quizZocken` | Zocken | Eine Person setzt 1 bis 5 Schlücke, bevor sie die Frage zum Thema hört. Der Spielleiter tippt den Einsatz an, je höher er ist, desto schwerer ist die Frage |
 | `quizBlamieren` | Blamieren oder Kassieren | Zwei gegeneinander, eine dritte Person liest eine lange Geschichte vor und sieht die Lösung. Beide dürfen jederzeit reinrufen, haben aber nur einen Versuch. Aufgelöst wird erst nach der Frage |
 
@@ -167,4 +169,5 @@ Stand 29.12.2026.
 
 - **Der QR-Code öffnet den normalen Browser,** auch wenn Seccolo auf dem Home-Bildschirm liegt. Beide haben getrennte Speicher.
 - **Das alte Handy erfährt nichts vom Wechsel.** Spielt dort jemand weiter, laufen beide Runden getrennt.
-- **Textkarten mit Zeitangabe haben keinen Timer.** Die Gruppe muss selbst stoppen.
+- **Karten mit einer Zeit pro Zug haben keinen Countdown,** zum Beispiel die Städtekette mit fünf Sekunden pro Stadt. Die Gruppe zählt selbst.
+- **Im Stummmodus bleibt das iPhone still.** Das Ende des Countdowns ist dann nur zu sehen.

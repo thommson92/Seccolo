@@ -14,7 +14,7 @@ const cards = await loadAllCards();
 // Alle Angaben, die eine Karte haben darf. Beschrieben in docs/karten.md
 const KNOWN_FIELDS = [
     'text', 'word', 'topic', 'question', 'answer', 'asOf', 'questions', 'story', 'items', 'wrong', 'variants',
-    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'playersNeeded',
+    'itemsShown', 'low', 'high', 'example', 'exampleNumber', 'status', 'mission', 'morePlayersFrom', 'bombText', 'duoText', 'thumbs', 'coin', 'seconds', 'stopwatch', 'playersNeeded',
     'minPlayers', 'needsSpace', 'multiStep', 'themes', 'category', 'id'
 ];
 
@@ -134,6 +134,22 @@ test('Schätzfragen nennen den Datenstand getrennt von der Lösung', () => check
 
 test('eine Münze gibt es nur auf Textkarten', () => checkCards(card => {
     if (card.coin !== undefined && (card.coin !== true || !card.text)) return 'coin muss true sein und braucht einen text';
+}));
+
+// Hier gilt die Zeit pro Zug, oder sie gehört zur Frage. Dafür gibt es keinen Countdown
+const NO_COUNTDOWN = [
+    'activitiesDouble82', 'activitiesDouble85', 'activitiesDouble115', 'tischkarten41', 'tischkarten51', 'vote52'
+];
+
+test('Textkarten mit einer Zeitangabe haben einen passenden Countdown', () => checkCards(card => {
+    if (card.stopwatch !== undefined && (card.stopwatch !== true || !card.text || card.seconds)) return 'stopwatch muss true sein, braucht einen text und schließt seconds aus';
+    if (card.seconds !== undefined && (!Number.isInteger(card.seconds) || card.seconds < 1 || !card.text)) return 'seconds muss eine ganze Zahl sein und braucht einen text';
+    if (card.seconds && (card.coin || card.multiStep)) return 'seconds geht nicht zusammen mit coin oder multiStep';
+    const text = card.text?.[0] ?? '';
+    if (card.stopwatch || NO_COUNTDOWN.includes(card.id)) return null;
+    const named = /\bMinuten?\b/.test(text) ? 60 : Number(text.match(/(\d+)[ -]Sekunden/)?.[1]) || undefined;
+    if (/Sekunde|Minute/.test(text) !== Boolean(card.seconds)) return 'seconds fehlt oder die Zeit steht nicht im Text';
+    if (card.seconds !== named) return `seconds passt nicht zum Text (${named})`;
 }));
 
 test('Lücken im Text lassen sich füllen', () => checkCards(card => {
