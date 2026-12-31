@@ -18,17 +18,16 @@ test('aufhören darf man erst ab Stufe 3', () => {
 });
 
 test('wer falsch liegt, trinkt so viel, wie die Stufe hoch ist', () => {
-    assert.equal(describeEnd('wrong', 1, players, 'Anna'), 'Anna trinkt 1 Schluck.');
-    assert.equal(describeEnd('wrong', 4, players, 'Anna'), 'David trinkt 4 Schlücke.');
+    assert.equal(describeEnd('wrong', 1, players, 'Anna'), 'Anna trinkt 1 Schluck!');
+    assert.equal(describeEnd('wrong', 4, players, 'Anna'), 'David trinkt 4 Schlücke!');
 });
 
 test('hört jemand auf, verteilt die Person davor den Topf', () => {
-    assert.equal(describeEnd('stopped', 3, players, 'Anna'),
-        'Carla hört auf. Der Topf gehört Ben: Ben verteilt 2 Schlücke, gern auch an Carla.');
+    assert.equal(describeEnd('stopped', 3, players, 'Anna'), 'Ben verteilt 2 Schlücke!');
 });
 
 test('wer Stufe 5 schafft, verteilt 5 Schlücke', () => {
-    assert.equal(describeEnd('finished', 5, players, 'Anna'), 'Anna hat Stufe 5 geschafft und verteilt 5 Schlücke!');
+    assert.equal(describeEnd('finished', 5, players, 'Anna'), 'Anna verteilt 5 Schlücke!');
 });
 
 // Gerade so viel vom Browser, wie js/view.js braucht, um den Ablauf durchzuklicken
@@ -36,6 +35,7 @@ class FakeElement {
     children = [];
     textContent = '';
     append(...elements) { this.children.push(...elements); }
+    prepend(element) { this.children = [element, ...this.children.filter(child => child !== element)]; }
     appendChild(element) { this.children.push(element); }
     replaceChildren(...elements) { this.children = elements; }
     addEventListener(type, listener) { this[type] = listener; }
@@ -66,16 +66,16 @@ function play(t, labels) {
 test('eine falsche Antwort auf Stufe 1 beendet das Spiel und zeigt die Lösung', t => {
     const text = play(t, ['Erste Frage zeigen', 'Falsch 1']);
     assert.match(text, /Richtig ist: Richtig 1/);
-    assert.match(text, /Anna trinkt 1 Schluck\./);
+    assert.match(text, /Anna trinkt 1 Schluck!/);
 });
 
 test('wer auf Stufe 3 aufhört, überlässt den Topf der Person davor', t => {
     const text = play(t, ['Erste Frage zeigen', 'Richtig 1', 'Frage zeigen', 'Richtig 2', 'Aufhören']);
-    assert.match(text, /Carla hört auf\. Der Topf gehört Ben: Ben verteilt 2 Schlücke/);
+    assert.match(text, /Carla hört auf .*Ben verteilt 2 Schlücke!/);
 });
 
 test('fünf richtige Antworten führen bis zum Ende von Stufe 5', t => {
     const text = play(t, ['Erste Frage zeigen', 'Richtig 1', 'Frage zeigen', 'Richtig 2', 'Weiterspielen', 'Richtig 3',
         'Weiterspielen', 'Richtig 4', 'Weiterspielen', 'Richtig 5']);
-    assert.match(text, /Anna hat Stufe 5 geschafft und verteilt 5 Schlücke!/);
+    assert.match(text, /Anna verteilt 5 Schlücke!/);
 });
