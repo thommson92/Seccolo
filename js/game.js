@@ -10,6 +10,7 @@ import { splitTitle } from './emphasis.js';
 import { showHandover } from './handover.js';
 import { isMinigame, startMinigame } from './minigames.js';
 import * as session from './session.js';
+import { addCardTimer, resetCardTimer } from './timer.js';
 import { addCoin, addParagraph, addThumbs, emphasizeNames, showTask, showText } from './view.js';
 import { keepScreenOn } from './wakelock.js';
 
@@ -94,11 +95,18 @@ function showCardText(text) {
     showTask(activityContainer, title, replacePlaceholders(task, cardPlayers));
 }
 
+// Was unter dem Text einer Karte steht: Münze, Countdown oder Stoppuhr
+function addTools(card) {
+    if (card.coin) addCoin(activityContainer);
+    if (card.seconds || card.stopwatch) addCardTimer(activityContainer, card.seconds);
+}
+
 // Textkarte noch einmal anzeigen, nachdem sich die Spieler geändert haben
 function refreshCardText(card) {
+    resetCardTimer();
     showCardText(shownText);
     if (card.thumbs && shownText !== card.text[1]) addThumbs(activityContainer, card.thumbs);
-    if (card.coin) addCoin(activityContainer);
+    addTools(card);
 }
 
 // Lücken im Text füllen und merken, was schon dran war, auch über mehrere Runden
@@ -141,6 +149,7 @@ function restoreCard({ elements, exploded }) {
 }
 
 function goBack() {
+    resetCardTimer();
     if (pastIndex === null) {
         currentCard = captureCard();
         pastIndex = pastCards.length;
@@ -152,6 +161,7 @@ function goBack() {
 }
 
 function goForward() {
+    resetCardTimer();
     if (pastIndex !== null) {
         pastIndex++;
         const isCurrent = pastIndex === pastCards.length;
@@ -277,6 +287,7 @@ function showMinigame(card) {
 
 // Nächste Karte anzeigen oder den zweiten Text der aktuellen
 function showNextCard() {
+    resetCardTimer();
     activityContainer.classList.remove('bomb-exploded');
     if (game && currentIndex >= round.length) {
         // Einzelne Spiele gehen weiter, bis jemand auf "Beenden" tippt
@@ -329,7 +340,7 @@ function showNextCard() {
         if (card.category === 'drinkRules') rulePlayers = cardPlayers;
         showCardText(fillCardText(card));
         if (card.thumbs) addThumbs(activityContainer, card.thumbs);
-        if (card.coin) addCoin(activityContainer);
+        addTools(card);
     }
     updateControls();
 }

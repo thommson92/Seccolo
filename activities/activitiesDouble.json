@@ -6,6 +6,7 @@
         "playersNeeded": 2,
         "multiStep": false,
         "themes": ["Pantomime"],
+        "seconds": 10,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble0"
     },
@@ -74,6 +75,7 @@
         "playersNeeded": 2,
         "needsSpace": true,
         "multiStep": false,
+        "seconds": 10,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble8"
     },
@@ -203,6 +205,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble22"
     },
@@ -213,6 +216,7 @@
         "playersNeeded": 2,
         "multiStep": false,
         "themes": ["Nicht lachen"],
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble23"
     },
@@ -273,6 +277,7 @@
         "playersNeeded": 2,
         "multiStep": false,
         "themes": ["Nicht lachen"],
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble29"
     },
@@ -293,6 +298,7 @@
         "playersNeeded": 2,
         "multiStep": false,
         "themes": ["Nicht lachen", "Komplimente und Lob"],
+        "seconds": 30,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble36"
     },
@@ -405,6 +411,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble58"
     },
@@ -499,6 +506,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble69"
     },
@@ -544,6 +552,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "seconds": 15,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble75"
     },
@@ -677,6 +686,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "seconds": 60,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble89"
     },
@@ -687,6 +697,7 @@
         "playersNeeded": 2,
         "multiStep": false,
         "themes": ["Reden und Trinksprüche"],
+        "seconds": 20,
         "category": "doublePlayerActivity",
         "id": "activitiesDouble90"
     },

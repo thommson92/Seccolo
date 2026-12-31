@@ -354,6 +354,13 @@ summary.progress-row::after {
 .sips {
     white-space: nowrap; /* Zahl und „Schlücke“ bleiben zusammen */
 }
+/* Lange Titel wie „Gerichtsverhandlung!“ passen auf schmalen Handys nicht in eine Zeile */
+@media (max-width: 374px) {
+    #activityContainer h3 {
+        -webkit-hyphens: auto;
+        hyphens: auto;
+    }
+}
 .card-task {
     margin: 0;
     font-size: var(--text-large);
@@ -512,7 +519,12 @@ summary.progress-row::after {
 .countdown {
     font-size: 4rem;
     font-weight: bold;
-    line-height: 1.2;
+    line-height: 4.8rem;
+    font-variant-numeric: tabular-nums;
+}
+/* Gleiche Zeilenhöhe wie die Zahl, damit am Ende nichts springt */
+.countdown-over {
+    font-size: var(--text-large);
 }
 
 /* Münze und Würfel, die Bewegung steht in js/throwing.js */

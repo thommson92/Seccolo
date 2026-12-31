@@ -38,6 +38,7 @@
         "minPlayers": 3,
         "multiStep": false,
         "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten3"
     },
@@ -68,6 +69,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten6"
     },
@@ -190,6 +192,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 10,
         "category": "tableActivity",
         "id": "tischkarten19"
     },
@@ -200,6 +203,7 @@
         "playersNeeded": 2,
         "minPlayers": 3,
         "multiStep": false,
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten20"
     },
@@ -407,6 +411,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten40"
     },
@@ -447,6 +452,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten44"
     },
@@ -458,6 +464,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Siezen und kein Ja oder Nein"],
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten45"
     },
@@ -468,6 +475,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 60,
         "category": "tableActivity",
         "id": "tischkarten46"
     },
@@ -478,6 +486,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten47"
     },
@@ -488,6 +497,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 30,
         "category": "tableActivity",
         "id": "tischkarten48"
     },
@@ -498,6 +508,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten49"
     },
@@ -508,6 +519,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten50"
     },
@@ -620,6 +632,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 10,
         "category": "tableActivity",
         "id": "tischkarten61"
     },
@@ -690,6 +703,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten68"
     },
@@ -740,6 +754,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten74"
     },
@@ -751,6 +766,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Verkaufen und Werbung"],
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten75"
     },
@@ -762,6 +778,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Mit dem Glas reden"],
+        "seconds": 15,
         "category": "tableActivity",
         "id": "tischkarten76"
     },
@@ -772,6 +789,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten77"
     },
@@ -783,6 +801,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Mit dem Glas reden"],
+        "seconds": 15,
         "category": "tableActivity",
         "id": "tischkarten78"
     },
@@ -805,6 +824,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Gerichtsverhandlung und Verhör"],
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten80"
     },
@@ -815,6 +835,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten81"
     },
@@ -845,6 +866,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 5,
         "category": "tableActivity",
         "id": "tischkarten84"
     },
@@ -1009,6 +1031,7 @@
         "playersNeeded": 2,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten100"
     },
@@ -1144,6 +1167,7 @@
         "playersNeeded": 1,
         "minPlayers": 2,
         "multiStep": false,
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten114"
     },
@@ -1155,6 +1179,7 @@
         "minPlayers": 2,
         "multiStep": false,
         "themes": ["Rückwärts"],
+        "seconds": 20,
         "category": "tableActivity",
         "id": "tischkarten115"
     },
