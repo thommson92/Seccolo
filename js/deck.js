@@ -4,6 +4,7 @@ const FOLLOW_UP_DISTANCE = 5; // So viele Positionen später endet eine Trinkreg
 const MIN_CARDS_BETWEEN = 3; // So viele andere Karten liegen mindestens zwischen zwei derselben Kategorie
 const MAX_SHUFFLES = 5000; // Verhindert eine Endlosschleife, falls keine Mischung alle Regeln erfüllt
 
+const LAST_ROUNDS = 5; // Ab so wenigen übrigen Runden achtet die Auslosung darauf, dass die letzten Karten zusammenpassen
 const DRAW_ATTEMPTS = 200; // So viele Auslosungen für den Rest der Runde werden verglichen
 const LONG_CARD_WEIGHT = 3; // So viel stärker zählen Wiederholungen bei Quiz- und Handyspielen
 
@@ -217,11 +218,21 @@ export const sharesTheme = (card, others) => {
     return themesOf(card).some(theme => themes.has(theme));
 };
 
+// Reichen die ungespielten Karten nur noch für wenige Runden, kommen die zuerst, deren Thema sich darunter am öftesten
+// wiederholt. Sonst blieben am Ende zwei Karten zum selben Thema übrig, die nicht zusammen in eine Runde dürfen.
+function splitThemes(cards, count, playedIds) {
+    const played = new Set(playedIds);
+    const unplayed = cards.filter(card => !played.has(card.id));
+    if (unplayed.length > count * LAST_ROUNDS) return cards;
+    const sharing = new Map(unplayed.map(card => [card, unplayed.filter(other => sharesTheme(card, [other])).length]));
+    return [...unplayed.sort((a, b) => sharing.get(b) - sharing.get(a)), ...cards.filter(card => played.has(card.id))];
+}
+
 // Zieht wie drawCards(), aber möglichst keine Karte, deren Thema schon auf einer anderen in roundCards vorkommt.
 // Lieber kommt eine schon gespielte Karte zurück als dasselbe Thema zweimal in einer Runde.
 function drawNewThemes(cards, count, playedIds, roundCards) {
     const drawn = [];
-    const waiting = drawCards(cards, cards.length, playedIds);
+    const waiting = splitThemes(drawCards(cards, cards.length, playedIds), count, playedIds);
     while (drawn.length < count && waiting.length > 0) {
         const index = waiting.findIndex(card => !sharesTheme(card, [...roundCards, ...drawn]));
         drawn.push(...waiting.splice(Math.max(0, index), 1));
@@ -229,13 +240,17 @@ function drawNewThemes(cards, count, playedIds, roundCards) {
     return drawn;
 }
 
-// Je weniger ungespielte Karten eine Kategorie noch hat, desto früher wird gezogen, damit deren Themen noch frei sind.
+// Je weniger ungespielte Karten eine Kategorie nach dieser Runde noch übrig hätte, desto früher wird gezogen, damit deren
+// Themen noch frei sind.
 // Ganz durchgespielte kommen zuletzt, dort sind wieder alle Karten möglich.
 function byFewestUnplayed(counts, cards, playedIds) {
     const played = new Set(playedIds);
-    const unplayed = ([category]) => cardsOf(category, cards).filter(card => !played.has(card.id)).length || Infinity;
+    const spare = ([category, count]) => {
+        const unplayed = cardsOf(category, cards).filter(card => !played.has(card.id)).length;
+        return unplayed === 0 ? Infinity : unplayed - count;
+    };
     return shuffle(Object.entries(counts))
-        .map(entry => ({ entry, left: unplayed(entry) }))
+        .map(entry => ({ entry, left: spare(entry) }))
         .sort((a, b) => (a.left === b.left ? 0 : a.left - b.left))
         .map(({ entry }) => entry);
 }
