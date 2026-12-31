@@ -343,5 +343,45 @@
         "multiStep": false,
         "category": "drinkRules",
         "id": "drinkRules33"
+    },
+    {
+        "text": [
+            "Komplimente kosten ab sofort: Wer eins bekommt, trinkt 1 Schluck.",
+            "Komplimente sind wieder kostenlos."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules34"
+    },
+    {
+        "text": [
+            "X du bist ab sofort der Barkeeper. Wer nachschenken möchte, muss dich höflich darum bitten. Sonst 1 Schluck.",
+            "X hat Feierabend. Alle schenken sich wieder selbst nach."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules35"
+    },
+    {
+        "text": [
+            "Niemand darf ab sofort den Namen von X sagen. Bei Verstoß 1 Schluck.",
+            "Der Name von X darf wieder gesagt werden."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules36"
+    },
+    {
+        "text": [
+            "X du darfst ab sofort niemandem mehr zunicken und nicht den Kopf schütteln. Für jedes Vergessen trinkst du einen Schluck.",
+            "X darf wieder nicken und den Kopf schütteln."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules37"
     }
 ]

@@ -220,5 +220,33 @@
         "multiStep": false,
         "category": "handyWortwuerfel",
         "id": "handyWortwuerfel30"
+    },
+    {
+        "word": "streitet mit dem Navi",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel31"
+    },
+    {
+        "word": "eröffnet ein Buffet",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel32"
+    },
+    {
+        "word": "bittet um ein Autogramm",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel33"
+    },
+    {
+        "word": "beschwert sich über laute Nachbarn",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handyWortwuerfel",
+        "id": "handyWortwuerfel34"
     }
 ]

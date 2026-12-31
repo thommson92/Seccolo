@@ -283,6 +283,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Brett- und Kartenspiele"],
         "category": "aufdieEins",
         "id": "aufDieEins30"
     },
@@ -413,5 +414,52 @@
         "multiStep": false,
         "category": "aufdieEins",
         "id": "aufDieEins44"
+    },
+    {
+        "text": [
+            "X welches Grillgut setzt du auf die 1? Wer diesem Grillgut nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Grillen"],
+        "category": "aufdieEins",
+        "id": "aufDieEins45"
+    },
+    {
+        "text": [
+            "X welches Getränk am Morgen setzt du auf die 1? Wer diesem Getränk nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins46"
+    },
+    {
+        "text": [
+            "X welches Kindheitsspiel setzt du auf die 1? Wer diesem Spiel nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins47"
+    },
+    {
+        "text": [
+            "X welche Schokolade setzt du auf die 1? Wer dieser Schokolade nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins48"
+    },
+    {
+        "text": [
+            "X welches Trinkspiel setzt du auf die 1? Wer diesem Spiel nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Brett- und Kartenspiele"],
+        "category": "aufdieEins",
+        "id": "aufDieEins49"
     }
 ]

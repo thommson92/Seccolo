@@ -201,5 +201,68 @@
         "multiStep": false,
         "category": "geheimauftrag",
         "id": "geheimauftrag30"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir etwas zum Naschen zu geben.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag31"
+    },
+    {
+        "mission": "Bring jemanden dazu, die Arme in die Luft zu strecken.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag32"
+    },
+    {
+        "mission": "Bring jemanden dazu, eine Tür oder ein Fenster zu öffnen oder zu schließen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag33"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir etwas vom Boden aufzuheben.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag34"
+    },
+    {
+        "mission": "Bring jemanden dazu, dir einen Schluck zu spendieren oder für dich zu trinken.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag35"
+    },
+    {
+        "mission": "Bring jemanden dazu, „Echt jetzt?“ oder „Im Ernst?“ zu sagen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag36"
+    },
+    {
+        "mission": "Bring zwei Personen dazu, miteinander anzustoßen.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag37"
+    },
+    {
+        "mission": "Bau das Wort „Kartoffelsalat“ in ein normales Gespräch ein.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag38"
+    },
+    {
+        "mission": "Bau das Wort „Bürgermeister“ in ein normales Gespräch ein.",
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "geheimauftrag",
+        "id": "geheimauftrag39"
     }
 ]

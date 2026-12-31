@@ -178,6 +178,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Brett- und Kartenspiele"],
         "category": "categories",
         "id": "categories18"
     },

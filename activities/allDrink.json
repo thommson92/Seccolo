@@ -876,5 +876,50 @@
         "multiStep": false,
         "category": "allDrink",
         "id": "allDrink97"
+    },
+    {
+        "text": [
+            "Alle, die schon mal eine Wette verloren haben, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink98"
+    },
+    {
+        "text": [
+            "Alle, die im selben Bundesland geboren sind, in dem ihr gerade spielt, verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink99"
+    },
+    {
+        "text": [
+            "Alle, die noch nie Ski oder Snowboard gefahren sind, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink100"
+    },
+    {
+        "text": [
+            "Alle mit Locken verteilen 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink101"
+    },
+    {
+        "text": [
+            "Alle, die schon mal in der falschen Bahn oder im falschen Bus saßen, trinken 2 Schlücke."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "allDrink",
+        "id": "allDrink102"
     }
 ]

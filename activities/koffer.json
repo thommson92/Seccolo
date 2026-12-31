@@ -306,5 +306,33 @@
         "multiStep": false,
         "category": "koffer",
         "id": "koffer33"
+    },
+    {
+        "text": [
+            "Ich packe meine Nachttischschublade und lege hinein ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer34"
+    },
+    {
+        "text": [
+            "Ich gehe ins Museum und klaue ... X beginnt. Reihum wird alles wiederholt und etwas ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer35"
+    },
+    {
+        "text": [
+            "Ich gehe zum Grillen und lege auf den Rost ... X beginnt. Reihum wird alles wiederholt und etwas ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Grillen"],
+        "category": "koffer",
+        "id": "koffer36"
     }
 ]
