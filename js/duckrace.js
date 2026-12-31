@@ -127,12 +127,15 @@ function showRace(container, onWinner) {
     });
     const stage = createSvg('svg', { viewBox: '0 0 330 372', class: 'scene', 'aria-hidden': 'true' }, ...drawTrack(), ...lanes.map(({ element }) => element));
 
+    const shown = DUCKS.map(() => null); // Zwischenfall, der gerade zu sehen ist
     function draw() {
         race.ducks.forEach(({ progress, incident }, i) => {
             const { sign, element } = lanes[i];
             element.setAttribute('transform', `translate(${START_X + Math.min(progress, 1.02) * (GOAL_X - START_X)} ${54 + i * LANE_HEIGHT})`);
+            if (incident === shown[i]) return;
+            shown[i] = incident;
             element.setAttribute('class', incident ? `duck duck-${incident.motion}` : 'duck');
-            if (sign.textContent !== (incident?.sign ?? '')) sign.textContent = incident?.sign ?? '';
+            sign.textContent = incident?.sign ?? '';
         });
     }
 

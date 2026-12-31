@@ -43,7 +43,8 @@ for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
     test(`einzelnes Spiel: ${label}`, async ({ openPhone }) => {
         const page = await openPhone();
         await openGame(page, NAMES.slice(0, 4), { game: id });
-        await playCards(page, 3);
+        // Ein Entenrennen dauert lange und hat nur eine Karte, zweimal genügt
+        await playCards(page, id === 'entenrennen' ? 1 : 3);
         await finishCard(page);
     });
 }
