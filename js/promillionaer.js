@@ -3,7 +3,7 @@
 
 import { shuffle } from './deck.js';
 import { countSips } from './quiz.js';
-import { addButton, addChoices, addList, addParagraph, showText } from './view.js';
+import { addButton, addChoices, addList, addParagraph, setText, showText } from './view.js';
 
 export const LAST_STAGE = 5;
 const FIRST_STAGE_TO_STOP = 3; // Vorher liegt so wenig im Topf, dass Aufhören fast nichts kosten würde
@@ -40,7 +40,7 @@ function addOutcomes(container, outcomes) {
         const term = document.createElement('dt');
         term.textContent = when;
         const description = document.createElement('dd');
-        description.textContent = result;
+        setText(description, result);
         list.append(term, description);
     }
     container.appendChild(list);
@@ -109,6 +109,6 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
         ['Weiterspielen oder aufhören?', `Ab Stufe ${FIRST_STAGE_TO_STOP} siehst du zuerst nur das Thema und entscheidest dann. ` +
             'Hörst du auf, ist das Spiel vorbei und die Person, der der Topf gehört, verteilt ihn.'],
         `Wer Stufe ${LAST_STAGE} schafft, verteilt sofort ${countSips(LAST_STAGE)}.`
-    ], false, '');
+    ]);
     addButton(container, 'Erste Frage zeigen', () => showQuestion(1));
 }

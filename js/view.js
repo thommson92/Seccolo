@@ -1,7 +1,30 @@
 // Bausteine für die Anzeige. Texte immer nur als reinen Text einfügen, nie per innerHTML:
 // Spielernamen kommen aus der URL und könnten sonst fremdes HTML oder JavaScript einschleusen.
 
+import { splitEmphasis } from './emphasis.js';
 import { createCoin } from './throwing.js';
+
+let names = [];
+
+// Diese Namen stehen in Kartentexten fett. Die Liste darf sich später ändern
+export function emphasizeNames(players) {
+    names = players;
+}
+
+// Fügt einen Text ein, Namen und Schlücke darin fett
+export function setText(element, text) {
+    const parts = splitEmphasis(String(text), names);
+    if (!parts.some(({ bold }) => bold)) {
+        element.textContent = text;
+        return;
+    }
+    element.replaceChildren(...parts.map(part => {
+        const piece = document.createElement(part.bold ? 'strong' : 'span');
+        if (/^\d/.test(part.text)) piece.className = 'sips';
+        piece.textContent = part.text;
+        return piece;
+    }));
+}
 
 // Ersetzt den bisherigen Inhalt durch eine Überschrift
 export function showText(container, text) {
@@ -10,9 +33,16 @@ export function showText(container, text) {
     container.replaceChildren(heading);
 }
 
+// Textkarte: die Aufgabe in großer Schrift, darüber der Name des Spiels, falls sie einen hat
+export function showTask(container, title, task) {
+    container.replaceChildren();
+    if (title) showText(container, title);
+    addParagraph(container, task, 'card-task');
+}
+
 export function addParagraph(container, text, className = '') {
     const paragraph = document.createElement('p');
-    paragraph.textContent = text;
+    setText(paragraph, text);
     paragraph.className = className;
     container.appendChild(paragraph);
     return paragraph;
@@ -26,17 +56,19 @@ export function passPhoneTo(container, player, label, onReady) {
 }
 
 // Ein Eintrag ist ein Text oder [Stichwort, Text], das Stichwort steht dann fett davor
-export function addList(container, items, ordered = false, className = 'fs-5') {
+export function addList(container, items, ordered = false) {
     const list = document.createElement(ordered ? 'ol' : 'ul');
-    list.className = `quiz-list ${className} mt-3 mb-0`;
+    list.className = 'quiz-list mt-3 mb-0';
     list.append(...items.map(item => {
         const entry = document.createElement('li');
         if (Array.isArray(item)) {
             const label = document.createElement('strong');
             label.textContent = item[0];
-            entry.append(label, ` ${item[1]}`);
+            const text = document.createElement('span');
+            setText(text, ` ${item[1]}`);
+            entry.append(label, text);
         } else {
-            entry.textContent = item;
+            setText(entry, item);
         }
         return entry;
     }));
@@ -46,8 +78,8 @@ export function addList(container, items, ordered = false, className = 'fs-5') {
 // Abstimmung mit dem Daumen: zeigt, welche Antwort oben und welche unten ist
 export function addThumbs(container, [up, down]) {
     addParagraph(container, 'Auf 3 stimmen alle gleichzeitig mit dem Daumen ab:', 'mt-3 mb-0');
-    addParagraph(container, `👍 Daumen hoch: ${up}`, 'fs-5 mt-2 mb-0');
-    addParagraph(container, `👎 Daumen runter: ${down}`, 'fs-5 mb-0');
+    addParagraph(container, `👍 Daumen hoch: ${up}`, 'mt-2 mb-0');
+    addParagraph(container, `👎 Daumen runter: ${down}`, 'mb-0');
 }
 
 // Mehrere Knöpfe nebeneinander, von denen einer gewählt wird
