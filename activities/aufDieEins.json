@@ -5,6 +5,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Nudeln"],
         "category": "aufdieEins",
         "id": "aufDieEins0"
     },
@@ -50,6 +51,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "aufdieEins",
         "id": "aufDieEins5"
     },
@@ -68,6 +70,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Frühstück"],
         "category": "aufdieEins",
         "id": "aufDieEins7"
     },
@@ -215,6 +218,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Käse"],
         "category": "aufdieEins",
         "id": "aufDieEins23"
     },

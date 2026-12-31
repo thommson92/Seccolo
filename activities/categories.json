@@ -16,6 +16,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Länder in der EU"],
         "category": "categories",
         "id": "categories1"
     },
@@ -34,6 +35,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Afrika"],
         "category": "categories",
         "id": "categories3"
     },
@@ -43,6 +45,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Südamerika"],
         "category": "categories",
         "id": "categories4"
     },
@@ -458,6 +461,7 @@
         "bombText": "Sportarten",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "categories",
         "id": "categories47"
     },
@@ -467,6 +471,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Sportarten"],
         "category": "categories",
         "id": "categories48"
     },

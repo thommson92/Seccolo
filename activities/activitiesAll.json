@@ -1086,6 +1086,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Fitnessstudio"],
         "category": "allPlayerActivity",
         "id": "activitiesAll113"
     },

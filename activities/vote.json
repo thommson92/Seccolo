@@ -472,6 +472,7 @@
         "thumbs": ["Kaffee", "Tee"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Kaffee"],
         "category": "vote",
         "id": "vote44"
     },
@@ -550,6 +551,7 @@
         "thumbs": ["Nie wieder Käse", "Nie wieder Schokolade"],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Käse"],
         "category": "vote",
         "id": "vote51"
     },

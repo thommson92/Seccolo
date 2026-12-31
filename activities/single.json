@@ -362,6 +362,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Kaffee"],
         "category": "single",
         "id": "single40"
     },

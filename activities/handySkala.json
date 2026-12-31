@@ -27,6 +27,7 @@
         "exampleNumber": 8,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Kater und Nüchternwerden"],
         "category": "handySkala",
         "id": "handySkala3"
     },
@@ -37,7 +38,7 @@
         "exampleNumber": 3,
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Dates"],
+        "themes": ["Fitnessstudio", "Dates"],
         "category": "handySkala",
         "id": "handySkala4"
     },
@@ -230,6 +231,7 @@
         "exampleNumber": 4,
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Bungee und Fallschirm"],
         "category": "handySkala",
         "id": "handySkala23"
     },
@@ -293,5 +295,158 @@
         "multiStep": false,
         "category": "handySkala",
         "id": "handySkala29"
+    },
+    {
+        "low": "Langweiliges Gesprächsthema",
+        "high": "Bestes Gesprächsthema",
+        "example": "Das Wetter",
+        "exampleNumber": 2,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala30"
+    },
+    {
+        "low": "Schlechter Ort für den ersten Kuss",
+        "high": "Perfekter Ort für den ersten Kuss",
+        "example": "Riesenrad",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Dates"],
+        "category": "handySkala",
+        "id": "handySkala31"
+    },
+    {
+        "low": "Verzeihe ich sofort",
+        "high": "Verzeihe ich nie",
+        "example": "Eine Stunde zu spät kommen",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala32"
+    },
+    {
+        "low": "Rausgeworfenes Geld",
+        "high": "Jeden Cent wert",
+        "example": "Kaffee zum Mitnehmen",
+        "exampleNumber": 4,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala33"
+    },
+    {
+        "low": "Schlechtes Versteck",
+        "high": "Perfektes Versteck",
+        "example": "Unter dem Bett",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala34"
+    },
+    {
+        "low": "Lernt man in fünf Minuten",
+        "high": "Lernt man nie",
+        "example": "Chinesisch",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala35"
+    },
+    {
+        "low": "Harmloser Wetteinsatz",
+        "high": "Wahnsinniger Wetteinsatz",
+        "example": "Glatze rasieren",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala36"
+    },
+    {
+        "low": "Langweiligste Sportart",
+        "high": "Spannendste Sportart",
+        "example": "Golf",
+        "exampleNumber": 3,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Sportarten"],
+        "category": "handySkala",
+        "id": "handySkala37"
+    },
+    {
+        "low": "Passiert mir nie",
+        "high": "Passiert mir ständig",
+        "example": "Schlüssel verlegen",
+        "exampleNumber": 7,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala38"
+    },
+    {
+        "low": "Sehr gesund",
+        "high": "Extrem ungesund",
+        "example": "Energydrink",
+        "exampleNumber": 7,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala39"
+    },
+    {
+        "low": "Extrem kalt",
+        "high": "Extrem heiß",
+        "example": "Badewanne",
+        "exampleNumber": 7,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala40"
+    },
+    {
+        "low": "Riecht herrlich",
+        "high": "Stinkt bestialisch",
+        "example": "Fischmarkt",
+        "exampleNumber": 8,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala41"
+    },
+    {
+        "low": "Keine Angst",
+        "high": "Panische Angst",
+        "example": "Zahnarzt",
+        "exampleNumber": 6,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala42"
+    },
+    {
+        "low": "Völlig überbewertet",
+        "high": "Völlig unterschätzt",
+        "example": "Mittagsschlaf",
+        "exampleNumber": 9,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "handySkala",
+        "id": "handySkala43"
+    },
+    {
+        "low": "Schlechtestes Frühstück",
+        "high": "Bestes Frühstück",
+        "example": "Kalte Pizza",
+        "exampleNumber": 5,
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Frühstück"],
+        "category": "handySkala",
+        "id": "handySkala44"
     }
 ]

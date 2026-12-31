@@ -729,6 +729,7 @@
         ],
         "playersNeeded": 0,
         "multiStep": false,
+        "themes": ["Bungee und Fallschirm"],
         "category": "allDrink",
         "id": "allDrink81"
     },

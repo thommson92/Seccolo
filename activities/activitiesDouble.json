@@ -449,6 +449,7 @@
         ],
         "playersNeeded": 2,
         "multiStep": false,
+        "themes": ["Kaffee"],
         "category": "doublePlayerActivity",
         "id": "activitiesDouble62"
     },
