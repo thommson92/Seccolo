@@ -869,8 +869,9 @@ summary.progress-row::after {
     min-height: 6.5rem !important;
     border-radius: 1.25rem;
     box-shadow: 0 0.5rem 0 #3c593c;
-    font-size: 1.35rem;
+    font-size: 1.75rem;
     font-weight: 700;
+    line-height: 1.2;
     touch-action: none;
     user-select: none;
     -webkit-user-select: none;
@@ -881,6 +882,53 @@ summary.progress-row::after {
     transform: translateY(0.4rem);
     box-shadow: 0 0.1rem 0 #3c593c;
 }
+
+/* Siegertreppchen: Der erste Platz steht in der Mitte */
+.podium {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+.podium-place {
+    flex: 0 1 8rem;
+    min-width: 0;
+    text-align: center;
+}
+.podium-place:first-child {
+    order: 1;
+}
+.podium-place:nth-child(3) {
+    order: 2;
+}
+.podium-medal {
+    font-size: 3.25rem;
+    line-height: 1.2;
+}
+.podium-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+}
+.podium-result {
+    margin-bottom: 0.4rem;
+    line-height: 1.25;
+}
+.podium-step {
+    padding-top: 0.4rem;
+    border-radius: 0.5rem 0.5rem 0 0;
+    background-color: var(--seccolo-green-dark);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.podium-place-1 .podium-step { height: 7rem; }
+.podium-place-2 .podium-step { height: 5rem; }
+.podium-place-3 .podium-step { height: 3.5rem; }
 
 /* Krokodil: Über jedem unteren Zahn liegt ein unsichtbarer Knopf */
 .croc {
@@ -1008,6 +1056,16 @@ summary.progress-row::after {
     width: 100%;
     background-color: white;
     touch-action: none;
+}
+.drawing-start {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+}
+.drawing-bar[inert] {
+    opacity: 0.35;
 }
 .drawing-bar {
     display: flex;

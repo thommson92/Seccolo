@@ -60,6 +60,7 @@ export async function finishCard(page) {
     for (let step = 0; step < 300; step++) {
         await checkCard(page);
         if (await canvas.isVisible()) {
+            await page.getByRole('button', { name: 'Countdown starten' }).click();
             await canvas.click();
             await page.getByRole('button', { name: 'Erraten' }).click();
         } else if (await nextButton(page).isVisible()) {
