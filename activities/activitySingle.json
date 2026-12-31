@@ -596,6 +596,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reihenfolge der Stimmungen"],
         "category": "singlePlayerActivity",
         "id": "activitySingle60"
     },
@@ -885,6 +886,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reihenfolge der Stimmungen"],
         "category": "singlePlayerActivity",
         "id": "activitySingle91"
     },
