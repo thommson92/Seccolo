@@ -96,6 +96,6 @@ export function startWuerfelblock(container, card, { drawn: [jumper], players },
 
     showText(container, `Würfelblock! ${jumper} springt`);
     addParagraph(container, 'Über dem Glas drehen sich nacheinander drei Blöcke. Tippe auf den Bildschirm, dann springt es und hält den Block an.', 'mt-3 mb-0');
-    addList(container, ['Wen trifft es?', 'Trinken oder verteilen?', 'Wie viele Schlücke, von 0 bis 6?'], true, '');
+    addList(container, ['Wen trifft es?', 'Trinken oder verteilen?', 'Wie viele Schlücke, von 0 bis 6?'], true);
     addButton(container, 'Los geht\'s', play);
 }

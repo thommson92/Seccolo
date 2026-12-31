@@ -4,7 +4,7 @@
 import { shuffle } from './deck.js';
 import { createPath, createSvg } from './svg.js';
 import { createElement } from './throwing.js';
-import { addButton, addChoices, addParagraph, showText } from './view.js';
+import { addButton, addChoices, addParagraph, setText, showText } from './view.js';
 
 const LINE = '#343a40';
 const START_X = 12;
@@ -215,7 +215,7 @@ export function startEntenrennen(container, card, { drawn: [starter], players },
         showText(container, `${DUCKS[winner].name} gewinnt!`);
         const list = createElement('results mt-3', ...bets.map(bet => {
             const line = createElement(bet.duck === winner ? 'result-good' : '');
-            line.textContent = describeBet(bet, winner);
+            setText(line, describeBet(bet, winner));
             return line;
         }));
         container.append(list, stage); // Die Schlücke zuerst, damit alle sie ohne Scrollen sehen

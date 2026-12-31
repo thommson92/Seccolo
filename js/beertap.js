@@ -103,7 +103,7 @@ function pour(container, player, onPoured) {
 
     showText(container, `${player}, zapf bis zum Strich!`);
     container.appendChild(scene);
-    const hint = addParagraph(container, 'Das Bier muss an den Strich, nicht der Schaum. Loslassen ist endgültig.', 'mt-2 mb-0');
+    const hint = addParagraph(container, 'Das Bier zählt, nicht der Schaum. Loslassen ist endgültig.', 'mt-2 mb-0');
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'btn btn-primary tap-button';
@@ -209,7 +209,7 @@ export function startBier(container, card, { drawn }, onDone) {
 
     showText(container, `Bier zapfen! ${drawn.slice(0, -1).join(', ')} und ${drawn.at(-1)} treten an`);
     addParagraph(container, `${drawn[0]} beginnt. Halte den großen Knopf gedrückt, dann läuft das Bier. Lass los, sobald das Bier selbst am roten Strich steht. Der Schaum darüber zählt nicht.`, 'mt-3');
-    addParagraph(container, 'Du hast nur einen Versuch: Nach dem Loslassen darfst du nicht noch einmal zapfen.', 'fw-bold');
+    addParagraph(container, 'Du hast nur einen Versuch: Nach dem Loslassen darfst du nicht noch einmal zapfen.');
     addParagraph(container, `Wer am weitesten danebenliegt, trinkt ${WORST_SIPS} Schlücke. Wer am nächsten dran ist, verteilt ${BEST_SIPS}. ` +
         'Läuft das Glas über, ist das der schlechteste Versuch.', 'mb-0');
     addButton(container, 'Los geht\'s', next);
