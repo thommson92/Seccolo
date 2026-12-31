@@ -46,11 +46,26 @@ export async function openGame(page, names, settings) {
 
 export const isOver = async page => (await card(page).textContent()).includes('Das Spiel ist vorbei');
 
+// Was größer sein darf als der übrige Text, weil man es über den Tisch hinweg liest oder weil es zu einem Bild gehört
+const OTHER_SIZES = 'svg, .bomb, .countdown, .coin, .coin-result, .forehead, .block, .podium-medal';
+
+// Alle Schriftgrößen auf der Karte in Pixeln, ohne die Ausnahmen
+export const textSizes = page => card(page).evaluate((element, otherSizes) => {
+    const texts = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    const sizes = new Set();
+    while (texts.nextNode()) {
+        const parent = texts.currentNode.parentElement;
+        if (texts.currentNode.textContent.trim() && !parent.closest(otherSizes)) sizes.add(parseFloat(getComputedStyle(parent).fontSize));
+    }
+    return [...sizes];
+}, OTHER_SIZES);
+
 // Eine Karte darf weder leer sein noch Platzhalter oder fehlende Werte zeigen. "X-Strahlen" kommt in einer Geschichte vor.
 async function checkCard(page) {
     const text = await card(page).textContent();
     expect(text.trim()).not.toBe('');
     expect(text).not.toMatch(/\bX\b(?!-)|\{\w+\}|\bundefined\b|\bNaN\b|\[object/);
+    expect([20, 28], `Schriftgrößen auf „${text}“`).toEqual(expect.arrayContaining(await textSizes(page)));
 }
 
 // Tippt sich durch ein Spiel mit eigenem Ablauf, bis "Weiter" erscheint. Bei einer Auswahl wechselt die Antwort.

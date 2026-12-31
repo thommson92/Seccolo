@@ -156,6 +156,16 @@ test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async (
     await expect(nextButton(page)).toBeVisible();
 });
 
+test('im Text einer Karte stehen nur Namen und Schlücke fett', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 4), { game: 'kategorien' });
+    await expect(card(page).locator('h3')).toHaveText(/^Kategorie: .+!$/);
+    const bold = await card(page).locator('.card-task strong').allTextContents();
+    expect(bold).toHaveLength(2);
+    expect(bold[0]).toBe('2 Schlücke');
+    expect(NAMES).toContain(bold[1]);
+});
+
 test('ein einzelnes Spiel geht nach 20 Karten weiter', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES.slice(0, 3), { game: 'kategorien' });

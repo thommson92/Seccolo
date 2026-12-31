@@ -34,7 +34,7 @@ test('wer Stufe 5 schafft, verteilt 5 Schlücke', () => {
 class FakeElement {
     children = [];
     textContent = '';
-    append(...elements) { this.children.push(...elements); }
+    append(...elements) { this.children.push(...elements.map(element => element instanceof FakeElement ? element : Object.assign(new FakeElement(), { textContent: element }))); }
     prepend(element) { this.children = [element, ...this.children.filter(child => child !== element)]; }
     appendChild(element) { this.children.push(element); }
     replaceChildren(...elements) { this.children = elements; }

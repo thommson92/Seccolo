@@ -4,8 +4,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
     adaptRound, adaptRule, createRound, drawCards, drawGames, drawPlayersFor, fillBlanks, fitsPlayers, hasEasyStart, hasLongCardsInARow, hasSameCategoryWithin,
-    hasThreeWordGamesInARow, mergePlayedIds, MINORITY_RULE, PHONE_CATEGORIES, playersOnCard, QUIZ_CATEGORIES,
-    rememberPlayers, replacePlaceholders, sharesTheme, shuffle
+    hasThreeWordGamesInARow, mergePlayedIds, MINORITY_RULE, PHONE_CATEGORIES, PHONE_COUNT, playersOnCard, QUIZ_CATEGORIES, QUIZ_COUNT,
+    rememberGame, rememberPlayers, replacePlaceholders, sharesTheme, shuffle
 } from '../js/deck.js';
 import { loadAllCards } from './helpers.js';
 
@@ -88,15 +88,17 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
 });
 
 // Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein.
-// Die Quizspiele fehlen noch: Sie werden zufällig gezogen, je Spiel braucht es bis zu 70 Karten in 50 Runden
-const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'schaetzfrage', 'single', 'singlePlayerActivity',
-    'tableActivity', 'tripplePlayerActivity', 'vote'];
+// Zu zweit braucht ein Quizspiel dafür bis zu 50 Karten, ein Handyspiel bis zu 30
+const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'quizJahr', 'quizSortieren', 'quizStimmts',
+    'schaetzfrage', 'single', 'singlePlayerActivity', 'tableActivity', 'tripplePlayerActivity', 'vote'];
 
 test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
     for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {
         let playedIds = [];
+        let recentGames = [];
         for (let i = 1; i <= 50; i++) {
-            const round = createRound(cards, { ...settings, playedIds });
+            const round = createRound(cards, { ...settings, playedIds, recentGames });
+            for (const card of round) recentGames = rememberGame(card, recentGames);
             const repeated = round.filter(card => ENOUGH_FOR_50_ROUNDS.includes(card.category) && playedIds.includes(card.id));
             assert.deepEqual(repeated.map(card => card.id), [], `Runde ${i}, ${JSON.stringify(settings)}`);
             playedIds = mergePlayedIds(round, playedIds);
@@ -114,8 +116,8 @@ test('Abstimmungen haben zu zweit eine eigene Regel', () => {
 test('„Wer wird Promillionär?“ kommt auch dann nur einmal vor, wenn Kartendateien fehlen', () => {
     const available = cards.filter(card => !['quizJahr', 'quizSortieren', 'quizWerLuegt'].includes(card.category));
     for (let i = 0; i < REPEATS; i++) {
-        const games = drawGames(QUIZ_CATEGORIES, available, 6, ['quizPromillionaer']);
-        assert.equal(games.length, 6);
+        const games = drawGames(QUIZ_CATEGORIES, available, QUIZ_COUNT, { once: ['quizPromillionaer'] });
+        assert.equal(games.length, QUIZ_COUNT);
         assert.ok(games.filter(category => category === 'quizPromillionaer').length <= 1, games.join());
     }
     const onlyPromillionaire = cards.filter(card => !QUIZ_CATEGORIES.includes(card.category) || card.category === 'quizPromillionaer');
@@ -123,8 +125,38 @@ test('„Wer wird Promillionär?“ kommt auch dann nur einmal vor, wenn Kartend
     // Ohne die Begrenzung, also beim einzelnen Quizspiel, wechseln sich alle gleichmäßig ab
     const single = drawGames(QUIZ_CATEGORIES, cards, 20);
     assert.ok(single.every((category, i) => i < 7 || category === single[i - 7]), single.join());
-    assert.deepEqual(drawGames(['quizPromillionaer'], cards, 3, ['quizPromillionaer']), ['quizPromillionaer']);
+    assert.deepEqual(drawGames(['quizPromillionaer'], cards, 3, { once: ['quizPromillionaer'] }), ['quizPromillionaer']);
 });
+
+test('Handyspiele wiederholen sich nicht in der nächsten Runde, Quizspiele so selten wie möglich', () => {
+    for (const settings of SETTINGS) {
+        for (let i = 0; i < 20; i++) {
+            let recentGames = [];
+            let last = [];
+            const evening = new Set();
+            for (let roundNumber = 1; roundNumber <= 6; roundNumber++) {
+                const round = createRound(cards, { ...settings, recentGames });
+                for (const card of round) recentGames = rememberGame(card, recentGames);
+                const repeated = games => games.filter(category => last.includes(category) && countCategory(round, category) > 0);
+                const info = `Runde ${roundNumber}, ${JSON.stringify(settings)}`;
+                // Zu zweit gibt es weniger Spiele, dort lassen sich einzelne Wiederholungen nicht vermeiden
+                assert.ok(repeated(PHONE_CATEGORIES).length <= (settings.playerCount === 2 ? 3 : 1), `${info}: ${repeated(PHONE_CATEGORIES)}`);
+                if (settings.playerCount > 2) assert.ok(repeated(QUIZ_CATEGORIES).length <= 3, `${info}: ${repeated(QUIZ_CATEGORIES)}`);
+                last = categories(round);
+                if (roundNumber <= 3) last.forEach(category => evening.add(category));
+            }
+            if (settings.playerCount > 2) assert.ok(PHONE_CATEGORIES.every(category => evening.has(category)), [...evening].join());
+        }
+    }
+});
+
+test('zwei Quizspiele folgen nie aufeinander und zwei Handyspiele höchstens einmal', () => forManyRounds(round => {
+    const kinds = categories(round).filter(category => [...QUIZ_CATEGORIES, ...PHONE_CATEGORIES].includes(category))
+        .map(category => (QUIZ_CATEGORIES.includes(category) ? 'quiz' : 'phone'));
+    const inARow = kind => kinds.filter((other, i) => i > 0 && other === kind && kinds[i - 1] === kind).length;
+    assert.equal(inARow('quiz'), 0, kinds.join());
+    assert.ok(inARow('phone') <= 1, kinds.join());
+}));
 
 test('jede Kategorie kommt im Spiel vor', () => {
     const played = new Set();
@@ -192,21 +224,19 @@ for (const [from, to] of [[3, 2], [2, 3], [4, 5], [5, 4]]) {
                 const position = cards => cards.findIndex(card => card.category === category);
                 assert.equal(position(adapted), position(round));
             }
-            assertGames(adapted, Math.min(from, to));
+            assertGames(adapted);
             assert.equal(hasLongCardsInARow(adapted), false);
             // Kurz vor Schluss kann es unvermeidbar sein, dass sich eine Kategorie wiederholt
             if (nextIndex <= 10) assert.equal(hasSameCategoryWithin(adapted, 1), false);
         }));
 }
 
-// Sechs verschiedene Quizspiele und sechs verschiedene Handyspiele. Zu zweit passen nur fünf Quizspiele in eine Runde,
-// deshalb darf dort eins doppelt vorkommen
-function assertGames(round, playerCount) {
-    for (const games of [QUIZ_CATEGORIES, PHONE_CATEGORIES]) {
+// Lauter verschiedene Quizspiele und Handyspiele
+function assertGames(round) {
+    for (const [games, count] of [[QUIZ_CATEGORIES, QUIZ_COUNT], [PHONE_CATEGORIES, PHONE_COUNT]]) {
         const categories = round.map(card => card.category).filter(category => games.includes(category));
-        assert.equal(categories.length, 6);
-        const minimum = games === QUIZ_CATEGORIES && playerCount === 2 ? 5 : 6;
-        assert.ok(new Set(categories).size >= minimum, categories.join());
+        assert.equal(categories.length, count);
+        assert.equal(new Set(categories).size, count, categories.join());
     }
     assert.ok(countCategory(round, 'bombe') + countCategory(round, 'imposter') <= 1, 'Bombe und Imposter in einer Runde');
     const stakes = ['quizPromillionaer', 'quizZocken'].filter(category => categories(round).includes(category));
@@ -234,7 +264,7 @@ test('jede Runde enthält die vorgesehene Anzahl je Kategorie', () => forManyRou
     assert.ok(countCategory(round, 'falscheAntwort') <= 1);
     assert.equal(countCategory(round, 'singlePlayerActivity') + countCategory(round, 'falscheAntwort'), tableMode && !pair ? 1 : 2);
     assert.equal(countCategory(round, 'drinkRules') + countCategory(round, 'geheimauftrag'), 1);
-    assertGames(round, playerCount);
+    assertGames(round);
 }));
 
 test('eine Runde beginnt leicht, hat Abstand zwischen gleichen Kategorien und kurze Karten zwischen langen Spielen', () => forManyRounds(round => {

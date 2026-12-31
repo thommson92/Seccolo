@@ -53,6 +53,10 @@ test('nach der Runde startet das andere Handy eine neue ohne Wiederholungen', as
     await expect(second.locator('#handoverButton')).toBeEnabled();
     expect(new URL(second.url()).searchParams.get('mode')).toBe('tisch');
     expect((await stored(second, 'playedIds')).length).toBe(playedBefore.length + 1);
+    // Auch welche Quiz- und Handyspiele zuletzt dran waren, kommt mit. Eine Runde beginnt nie mit so einem Spiel
+    const recentGames = await stored(first, 'recentGames');
+    expect(recentGames).toHaveLength(12);
+    expect(await stored(second, 'recentGames')).toEqual(recentGames);
 });
 
 test('ein abgeschnittener Link meldet sich verständlich', async ({ openPhone }) => {
