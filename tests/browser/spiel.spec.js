@@ -107,7 +107,52 @@ test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuc
         await expect(tap).toHaveCount(0);
         await card(page).getByRole('button').click();
     }
-    await expect(card(page).locator('.results > div')).toHaveCount(3);
+    await expect(card(page).locator('.podium-place')).toHaveCount(3);
+    await expect(card(page).locator('.podium-place-1 .podium-medal').first()).toHaveText('🥇');
+    await expect(nextButton(page)).toBeVisible();
+});
+
+test('nach dem Zapfen genügt ein einziges Tippen mit dem Finger', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 2), { game: 'bierzapfen' });
+    await card(page).getByRole('button').tap();
+    const touch = await page.context().newCDPSession(page);
+    for (const label of ['Weiter, jetzt zapft', 'Zur Auswertung']) {
+        const { x, y, width, height } = await page.locator('.tap-button').boundingBox();
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x + width / 2, y: y + height / 2 }] });
+        await page.clock.runFor(1000);
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+        await page.clock.runFor(1000);
+        const button = card(page).getByRole('button', { name: label });
+        await button.tap();
+        await expect(button).toHaveCount(0);
+    }
+    await expect(card(page).locator('.podium-place')).toHaveCount(2);
+});
+
+test('bei Montagsmaler läuft die Zeit erst ab „Countdown starten“', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES.slice(0, 3), { game: 'montagsmaler' });
+    for (let i = 0; i < 3; i++) await card(page).getByRole('button').click();
+    const time = page.locator('.drawing-board .fs-3');
+    const isDrawn = () => page.locator('.drawing-board canvas').evaluate(canvas =>
+        canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data.some(value => value !== 255));
+    const draw = () => page.locator('.drawing-board canvas').click({ position: { x: 40, y: 40 } });
+
+    await page.clock.runFor(10000);
+    await expect(time).toHaveText('45');
+    await expect(page.locator('.drawing-bar[inert]')).toHaveCount(2);
+    await draw();
+    expect(await isDrawn()).toBe(false);
+
+    await page.getByRole('button', { name: 'Countdown starten' }).click();
+    await expect(page.locator('.drawing-bar[inert]')).toHaveCount(0);
+    await draw();
+    expect(await isDrawn()).toBe(true);
+    await page.clock.runFor(5000);
+    await expect(time).toHaveText('40');
+    await page.clock.runFor(41000);
+    await expect(page.locator('.drawing-board')).toHaveCount(0);
     await expect(nextButton(page)).toBeVisible();
 });
 

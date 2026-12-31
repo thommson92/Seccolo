@@ -5,6 +5,10 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
 | 31.12.2026 | Countdown mit Hupe direkt auf Textkarten mit Zeitangabe (Feld `seconds`) und bei „Buchstaben zählen“, dazu eine Stoppuhr für die gefühlten 30 Sekunden. Der Satz „X stoppt die Zeit“ entfällt | Wunsch von Thomson: Niemand soll dafür ein zweites Handy brauchen |
+| 31.12.2026 | „Geheime Zahl“ ist eine Team-Aufgabe: Erraten heißt, niemand trinkt, sonst trinken alle 2 Schlücke | Wunsch von Thomson. Vorher verteilte nur die Person mit der Zahl, die anderen hatten keinen Grund, richtig zu raten |
+| 31.12.2026 | Bei „Wer bin ich?“ gibt es zu den fünf Ja-oder-Nein-Fragen eine Frage mit konkreter Antwort | Wunsch von Thomson, mit fünf Fragen war es zu schwer. Dass nach dem Namen nicht gefragt werden darf, ist Vorschlag von Claude |
+| 31.12.2026 | Bei „Blamieren oder Kassieren“ wird eine frühe Antwort erst nach der Frage aufgelöst | Wunsch von Thomson, damit auch die andere Person noch antworten kann |
+| 31.12.2026 | Bei Montagsmaler startet der Countdown erst auf der Zeichenfläche | Wunsch von Thomson. Vorher lief die Zeit schon, während man das Handy hinlegte |
 | 31.12.2026 | Vom Home-Bildschirm läuft Seccolo über `manifest.webmanifest` als eigene App, ohne Adresse und Safari-Leisten. Die Leiste mit der Uhrzeit ist auf Start- und Namensseite grün | Wunsch von Thomson. Die Safari-Leisten hatten keinen Nutzen, das iPhone hielt die Unterseiten nur für fremd |
 | 31.12.2026 | Jedes Thema kommt pro Runde höchstens einmal vor, über alle Spiele hinweg. Themen stehen als `themes` auf den Karten | Wunsch von Thomson. Vorher wiederholte sich in fast jeder fünften Runde ein Thema, zum Beispiel Harry Potter im Quiz und bei „Wer bin ich?“ |
 | 31.12.2026 | 17 Karten entfernt und 37 geändert, weil es sie in einem anderen Spiel oder in derselben Kategorie fast gleich schon gab. Ihre Nummern bleiben frei | Von Thomson einzeln durchgesehen |

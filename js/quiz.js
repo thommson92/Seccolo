@@ -138,13 +138,14 @@ const QUIZ_GAMES = {
         title: 'Blamieren oder Kassieren!',
         main: `${first} gegen ${second}`,
         rules: 'Gleich wird eine Geschichte vorgelesen. Beide dürfen ihre Lösung jederzeit reinrufen, auch mittendrin. ' +
-            'Aber jeder hat nur einen Versuch, und der ist entweder richtig oder falsch.',
+            'Aber jeder hat nur einen Versuch. Kommt eine Antwort früh, wird sie noch nicht aufgelöst: ' +
+            'Die Geschichte und die Frage werden zu Ende gelesen, damit auch die andere Person antworten kann.',
         button: 'Geschichte zeigen'
     }, {
         story: card.story,
         question: card.question,
         readerNote: `Lösung: ${card.answer}`,
-        rules: 'Ruft jemand eine falsche Lösung rein, lies für die andere Person weiter.',
+        rules: 'Ruft jemand eine Lösung rein, verrate noch nicht, ob sie stimmt. Lies bis zur Frage weiter, damit auch die andere Person antworten kann.',
         button: SHOW_SOLUTION
     }, {
         title: card.answer,

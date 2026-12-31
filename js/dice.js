@@ -68,6 +68,7 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
     function showResult() {
         const lied = isLie(roll, claim);
         showText(container, lied ? `${current()} hat gelogen!` : `${current()} hat nicht gelogen!`);
+        if (claim === MAEXCHEN) addParagraph(container, 'Bei Mäxchen wird sofort aufgedeckt, höher geht es nicht.', 'mt-3 mb-0');
         addParagraph(container, `Angesagt: ${claimLabel(claim)}. Gewürfelt: ${claimLabel(roll)}.`, 'fs-5 mt-3 mb-0');
         addParagraph(container, `${lied ? current() : next()} trinkt 3 Schlücke.`, 'mt-3 mb-0');
         onDone();
@@ -77,7 +78,9 @@ export function startMaexchen(container, card, { drawn: [starter], players }, on
     addParagraph(container, 'Reihum würfelt jeder einmal heimlich und sagt einen Wert an, der höher ist als der letzte. ' +
         'Lügen ist erlaubt. Die nächste Person glaubt es oder deckt auf. Ihr braucht keine Würfel, das Handy würfelt.', 'mt-3');
     addParagraph(container, 'Die höhere Zahl steht vorn. Am wenigsten zählt 31, dann geht es hoch bis 65. ' +
-        'Mehr zählen die Päsche von 1 bis 6, am meisten Mäxchen, also 2 und 1.', 'mb-0');
+        'Mehr zählen die Päsche von 1 bis 6, am meisten Mäxchen, also 2 und 1.');
+    addParagraph(container, 'Mit dem Aufdecken endet das Spiel: Wer gelogen hat, trinkt 3 Schlücke. War es die Wahrheit, trinkt die nächste Person. ' +
+        'Sagt jemand Mäxchen an, wird sofort aufgedeckt, denn höher geht es nicht.', 'mb-0');
     addButton(container, 'Los geht\'s', () => passPhoneTo(container, starter, 'anfangen', askForRoll));
 }
 

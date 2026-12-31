@@ -17,10 +17,33 @@ export const playerAt = (players, starter, stage) =>
 // Wie ein Durchgang endet. how ist 'wrong', 'stopped' oder 'finished', stage die Stufe, um die es dabei ging.
 export function describeEnd(how, stage, players, starter) {
     const player = playerAt(players, starter, stage);
-    if (how === 'finished') return `${player} hat Stufe ${stage} geschafft und verteilt ${countSips(stage)}!`;
-    if (how === 'wrong') return `${player} trinkt ${countSips(stage)}.`;
-    const owner = playerAt(players, starter, stage - 1);
-    return `${player} hört auf. Der Topf gehört ${owner}: ${owner} verteilt ${countSips(stage - 1)}, gern auch an ${player}.`;
+    if (how === 'finished') return `${player} verteilt ${countSips(stage)}!`;
+    if (how === 'wrong') return `${player} trinkt ${countSips(stage)}!`;
+    return `${playerAt(players, starter, stage - 1)} verteilt ${countSips(stage - 1)}!`;
+}
+
+// Farbiges Feld für das Wichtigste auf der Karte: wer dran ist oder was im Topf liegt, darunter die Einzelheiten
+function addHighlight(container, text, details, className) {
+    const box = document.createElement('div');
+    box.className = `highlight ${className}`;
+    addParagraph(box, text, 'highlight-title');
+    if (details) addParagraph(box, details, 'mb-0');
+    container.appendChild(box);
+    return box;
+}
+
+// Was bei welcher Entscheidung passiert, je Zeile ein Fall und seine Folge
+function addOutcomes(container, outcomes) {
+    const list = document.createElement('dl');
+    list.className = 'outcomes';
+    for (const [when, result] of outcomes) {
+        const term = document.createElement('dt');
+        term.textContent = when;
+        const description = document.createElement('dd');
+        description.textContent = result;
+        list.append(term, description);
+    }
+    container.appendChild(list);
 }
 
 export function startPromillionaer(container, card, { drawn: [starter], players }, onDone) {
@@ -29,12 +52,19 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
     const playerOn = stage => playerAt(order, starter, stage);
     const questionOn = stage => card.questions[stage - 1];
 
+    const addTurn = stage =>
+        addHighlight(container, playerOn(stage), `Stufe ${stage} von ${LAST_STAGE}: ${questionOn(stage).topic}`, 'highlight-turn');
+
+    const answerOutcomes = stage => [
+        ['Richtig', stage === LAST_STAGE ? `Du verteilst ${countSips(stage)}` : `Dein Topf: ${countSips(stage)}`],
+        ['Falsch', `Du trinkst ${countSips(stage)}`]
+    ];
+
     function showQuestion(stage) {
-        const { topic, question, answer, wrong } = questionOn(stage);
-        const player = playerOn(stage);
+        const { question, answer, wrong } = questionOn(stage);
         showText(container, question);
-        addParagraph(container, `${player}, Stufe ${stage} von ${LAST_STAGE}. Thema: ${topic}`, 'mt-3 mb-0');
-        addParagraph(container, `Tippe auf die Antwort, die ${player} nennt.`, 'mt-3 mb-0');
+        container.prepend(addTurn(stage)); // Wer dran ist, steht über der Frage
+        addOutcomes(container, answerOutcomes(stage));
         const choices = shuffle([answer, ...wrong]).map((text, i) => ({ label: `${'ABC'[i]}: ${text}`, value: text }));
         addChoices(container, choices, choice => {
             if (choice !== answer) showEnd('wrong', stage);
@@ -46,16 +76,15 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
     // Nach einer richtigen Antwort: Der Topf ist gewachsen, die nächste Person ist dran
     function showPot(stage) {
         const next = stage + 1;
-        const player = playerOn(next);
+        const owner = playerOn(stage);
         showText(container, `Richtig! ${questionOn(stage).answer}`);
-        addParagraph(container, `Im Topf: ${countSips(stage)}. Er gehört jetzt ${playerOn(stage)}.`, 'fs-5 mt-3 mb-0');
-        addParagraph(container, `${player}, du bist dran mit Stufe ${next}. Das Thema ist: ${questionOn(next).topic}`, 'fs-5 mt-3 mb-0');
+        addHighlight(container, `Im Topf: ${countSips(stage)}`, `Der Topf gehört ${owner}`, 'highlight-pot');
+        addTurn(next);
         if (!canStop(next)) {
             addButton(container, 'Frage zeigen', () => showQuestion(next));
             return;
         }
-        addParagraph(container, `Weiterspielen: Bei einer falschen Antwort trinkst du ${countSips(next)}. ` +
-            `Aufhören: ${playerOn(stage)} verteilt ${countSips(stage)}.`, 'mt-3 mb-0');
+        addOutcomes(container, [...answerOutcomes(next), ['Aufhören', `${owner} verteilt ${countSips(stage)}`]]);
         addChoices(container, [{ label: 'Weiterspielen', value: true }, { label: 'Aufhören', value: false }], goOn => {
             if (goOn) showQuestion(next);
             else showEnd('stopped', next);
@@ -64,9 +93,9 @@ export function startPromillionaer(container, card, { drawn: [starter], players 
 
     function showEnd(how, stage) {
         const { answer } = questionOn(stage);
-        const titles = { wrong: `Falsch! Richtig ist: ${answer}`, finished: `Richtig! ${answer}`, stopped: 'Der Topf wird verteilt!' };
+        const titles = { wrong: `Falsch! Richtig ist: ${answer}`, finished: `Richtig! ${answer}`, stopped: `${playerOn(stage)} hört auf` };
         showText(container, titles[how]);
-        addParagraph(container, describeEnd(how, stage, order, starter), 'fs-5 mt-3 mb-0');
+        addHighlight(container, describeEnd(how, stage, order, starter), '', 'highlight-turn');
         onDone();
     }
 
