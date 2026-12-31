@@ -223,5 +223,88 @@
         "multiStep": false,
         "category": "koffer",
         "id": "koffer24"
+    },
+    {
+        "text": [
+            "Ich packe meinen Kulturbeutel und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer25"
+    },
+    {
+        "text": [
+            "Ich packe meinen Arztkoffer und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer26"
+    },
+    {
+        "text": [
+            "Ich packe mein Piratenschiff und nehme mit ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer27"
+    },
+    {
+        "text": [
+            "Ich packe meine Tiefkühltruhe und lege hinein ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer28"
+    },
+    {
+        "text": [
+            "Ich packe meinen Geschenkkorb und lege hinein ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer29"
+    },
+    {
+        "text": [
+            "Ich packe meinen Zauberhut und ziehe heraus ... X beginnt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer30"
+    },
+    {
+        "text": [
+            "Ich gehe in den Zoo und sehe ... X beginnt. Reihum werden alle Tiere wiederholt und eines ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Tiere im Zoo"],
+        "category": "koffer",
+        "id": "koffer31"
+    },
+    {
+        "text": [
+            "Ich bestelle eine Pizza mit ... X beginnt. Reihum werden alle Zutaten wiederholt und eine ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Pizza, Döner, Burger"],
+        "category": "koffer",
+        "id": "koffer32"
+    },
+    {
+        "text": [
+            "Ich mache eine Weltreise und besuche ... X beginnt. Reihum werden alle Länder wiederholt und eines ergänzt. Verlierer trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "koffer",
+        "id": "koffer33"
     }
 ]

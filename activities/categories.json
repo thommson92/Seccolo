@@ -692,6 +692,7 @@
         "bombText": "Tiere im Zoo",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Tiere im Zoo"],
         "category": "categories",
         "id": "categories72"
     },
@@ -902,6 +903,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Feiertage"],
         "category": "categories",
         "id": "categories94"
     },

@@ -232,5 +232,116 @@
         "multiStep": false,
         "category": "drinkRules",
         "id": "drinkRules22"
+    },
+    {
+        "text": [
+            "X du gibst ab sofort den Schluck frei. Getrunken wird erst, wenn du „Zum Wohl“ sagst. Wer früher trinkt, trinkt 1 Schluck extra.",
+            "X muss nichts mehr freigeben. Es darf wieder jederzeit getrunken werden."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules23"
+    },
+    {
+        "text": [
+            "Zahlen sind ab sofort verboten. Bei Verstoß 1 Schluck. (Vorlesen zählt nicht)",
+            "Es dürfen wieder Zahlen gesagt werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules24"
+    },
+    {
+        "text": [
+            "X du darfst ab sofort nicht mehr lachen. Wer dich zum Lachen bringt, verteilt 2 Schlücke.",
+            "X darf wieder lachen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Nicht lachen"],
+        "category": "drinkRules",
+        "id": "drinkRules25"
+    },
+    {
+        "text": [
+            "X du suchst dir jetzt einen neuen Vornamen aus. Wer dich noch beim alten nennt, trinkt 1 Schluck.",
+            "X heißt wieder ganz normal."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules26"
+    },
+    {
+        "text": [
+            "Niemand darf sich ab sofort ins Gesicht fassen. Bei Verstoß 1 Schluck.",
+            "Das eigene Gesicht darf wieder angefasst werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules27"
+    },
+    {
+        "text": [
+            "X du hast ab sofort immer recht. Wer dir widerspricht, trinkt 1 Schluck.",
+            "X hat nicht mehr immer recht. Widerspruch ist wieder erlaubt."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules28"
+    },
+    {
+        "text": [
+            "X du trinkst ab sofort für jedes „Äh“ und „Ähm“ einen Schluck. Die anderen hören genau hin.",
+            "X darf wieder „Äh“ und „Ähm“ sagen."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules29"
+    },
+    {
+        "text": [
+            "Wer trinkt, muss ab sofort jemandem dabei in die Augen schauen. Bei Verstoß 1 Schluck extra.",
+            "Beim Trinken darf wieder jeder hinschauen, wo er will."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules30"
+    },
+    {
+        "text": [
+            "Verschränkte Arme sind ab sofort verboten. Bei Verstoß 1 Schluck.",
+            "Die Arme dürfen wieder verschränkt werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules31"
+    },
+    {
+        "text": [
+            "X du trägst ab sofort die Verantwortung. Bei jedem Verschütten trinkst du 2 Schlücke, egal wem es passiert.",
+            "X ist nicht mehr verantwortlich. Jeder haftet wieder selbst."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules32"
+    },
+    {
+        "text": [
+            "Wer ab sofort jemanden unterbricht, trinkt 1 Schluck.",
+            "Es darf wieder dazwischengeredet werden."
+        ],
+        "playersNeeded": 0,
+        "multiStep": false,
+        "category": "drinkRules",
+        "id": "drinkRules33"
     }
 ]

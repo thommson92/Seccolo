@@ -68,12 +68,12 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `activitiesDouble.json` | `doublePlayerActivity` | Aufgaben für zwei | 106 |
 | `activitiesTripple.json` | `tripplePlayerActivity` | Aufgaben für drei | 52 |
 | `activitySingle.json` | `singlePlayerActivity` | Aufgaben für eine Person | 103 |
-| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 88 |
-| `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 38 |
+| `allDrink.json` | `allDrink` | „Alle, die …, trinken“ | 97 |
+| `aufDieEins.json` | `aufdieEins` | „Was setzt du auf die 1?“ | 45 |
 | `categories.json` | `categories` | Reihum Begriffe zu einer Kategorie nennen, 49 davon auch als Bombe | 111 |
-| `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 23 |
+| `drinkRules.json` | `drinkRules` | Trinkregeln, die einige Karten lang gelten | 34 |
 | `falscheAntwort.json` | `falscheAntwort` | Eine Karte mit 46 Fragen, auf die man falsch antworten muss | 1 |
-| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 20 |
+| `geheimauftrag.json` | `geheimauftrag` | Heimliche Aufträge für fünf Karten | 29 |
 | `handyBier.json` | `handyBier` | Bier zapfen, eine Karte genügt | 1 |
 | `handyBoeseSechs.json` | `handyBoeseSechs` | Zocken mit Würfel oder Münze, eine Karte genügt | 1 |
 | `handyEntenrennen.json` | `handyEntenrennen` | Entenrennen, eine Karte genügt | 1 |
@@ -85,26 +85,26 @@ Die Inhalte dürfen kein großes `X` enthalten.
 | `handySkala.json` | `handySkala` | „Geheime Zahl“, Skalen von 1 bis 10 | 44 |
 | `handyVerboten.json` | `handyVerboten` | Begriffe mit vier verbotenen Wörtern | 48 |
 | `handyWerBinIch.json` | `handyWerBinIch` | Berühmte Personen und Figuren | 82 |
-| `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 21 |
+| `handyWortwuerfel.json` | `handyWortwuerfel` | Aufgaben für den Wortwürfel | 30 |
 | `handyWuerfelblock.json` | `handyWuerfelblock` | Würfelblock, eine Karte genügt | 1 |
 | `imposter.json` | `imposter` | Geheime Wörter mit Thema | 85 |
-| `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 25 |
+| `koffer.json` | `koffer` | Varianten von „Ich packe meinen Koffer“ | 34 |
 | `quizBlamieren.json` | `quizBlamieren` | „Blamieren oder Kassieren“, Geschichten mit einer Frage am Ende | 154 |
 | `quizBuchstaben.json` | `quizBuchstaben` | „Buchstaben zählen“, lange deutsche Wörter | 66 |
 | `quizJahr.json` | `quizJahr` | „Wann war das?“, Jahreszahlen | 67 |
 | `quizPromillionaer.json` | `quizPromillionaer` | „Wer wird Promillionär?“, je Karte fünf Fragen mit steigender Stufe | 75 |
 | `quizSortieren.json` | `quizSortieren` | „Sortieren“, vier Dinge in der richtigen Reihenfolge | 64 |
 | `quizStimmts.json` | `quizStimmts` | „Stimmt’s?“, Irrtümer und erstaunliche Fakten | 66 |
-| `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 41 |
-| `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 44 |
-| `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 32 |
+| `quizWerLuegt.json` | `quizWerLuegt` | „Finde den Fehler“, eine falsche Antwort in einer Liste | 43 |
+| `quizZocken.json` | `quizZocken` | „Zocken“, je Thema fünf Fragen von leicht bis schwer | 45 |
+| `satzbildung.json` | `singlePlayerSatzbildung` | Satz aus drei Wörtern bilden | 37 |
 | `schaetzfragen.json` | `schaetzfrage` | Schätzfragen für zwei oder drei, zum Teil aus Quizify | 100 |
 | `single.json` | `single` | Trinkkarten für eine Person | 51 |
 | `sprichwort.json` | `sprichwort` | Sprichwort ergänzen, mit Auflösung | 77 |
 | `tischkarten.json` | `tableActivity` | Aktivitäten für den Tisch, im Tischmodus doppelt so oft | 115 |
 | `vote.json` | `vote` | Abstimmungen | 63 |
 
-Stand 31.12.2026: 2.043 Einträge. 21 Karten haben `needsSpace`.
+Stand 31.12.2026: 2.104 Einträge. 21 Karten haben `needsSpace`.
 
 ## Besonderheiten
 

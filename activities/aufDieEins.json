@@ -99,6 +99,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Cocktails"],
         "category": "aufdieEins",
         "id": "aufDieEins10"
     },
@@ -348,5 +349,69 @@
         "multiStep": false,
         "category": "aufdieEins",
         "id": "aufDieEins37"
+    },
+    {
+        "text": [
+            "X welchen Kuchen setzt du auf die 1? Wer diesem Kuchen nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins38"
+    },
+    {
+        "text": [
+            "X welchen Schokoriegel setzt du auf die 1? Wer diesem Riegel nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins39"
+    },
+    {
+        "text": [
+            "X welchen Feiertag setzt du auf die 1? Wer diesem Feiertag nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "themes": ["Feiertage"],
+        "category": "aufdieEins",
+        "id": "aufDieEins40"
+    },
+    {
+        "text": [
+            "X welchen Supermarkt setzt du auf die 1? Wer diesem Supermarkt nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins41"
+    },
+    {
+        "text": [
+            "X welches Gewürz setzt du auf die 1? Wer diesem Gewürz nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins42"
+    },
+    {
+        "text": [
+            "X welches Möbelstück setzt du auf die 1? Wer diesem Möbelstück nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins43"
+    },
+    {
+        "text": [
+            "X welchen Schnaps setzt du auf die 1? Wer diesem Schnaps nicht mit gutem Gewissen zustimmen kann, trinkt 2 Schlücke."
+        ],
+        "playersNeeded": 1,
+        "multiStep": false,
+        "category": "aufdieEins",
+        "id": "aufDieEins44"
     }
 ]
