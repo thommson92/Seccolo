@@ -12,11 +12,12 @@ const LIFT_TIME = 350;
 const LOOK_TIME = 900;
 
 // Wie schwer jede Runde ist: Anzahl der Tausche und wie viele Millisekunden der erste und der letzte dauern.
-// Ziel von Thomson: nüchtern schaffen es 80 bis 90 %, betrunken etwa 50 %. Die Werte sind geschätzt.
+// Stehen für eine Runde mehrere Stufen da, entscheidet der Zufall. Ziel von Thomson: nüchtern schaffen es 80 bis 90 %,
+// betrunken etwa 50 %. Die Werte sind geschätzt.
 export const ROUNDS = [
-    { swaps: 6, slowest: 520, fastest: 380 },
-    { swaps: 8, slowest: 450, fastest: 300 },
-    { swaps: 9, slowest: 400, fastest: 240 }
+    [{ swaps: 6, slowest: 520, fastest: 380 }],
+    [{ swaps: 8, slowest: 450, fastest: 300 }],
+    [{ swaps: 9, slowest: 400, fastest: 240 }, { swaps: 11, slowest: 340, fastest: 190 }]
 ];
 const MISS_SIPS = 3;
 
@@ -115,7 +116,7 @@ const sips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);
 export function startHuetchenspiel(container, card, { drawn: [player] }, onDone) {
     function playRound(index) {
         const round = index + 1;
-        playShells(container, ROUNDS[index], (isHit, stage) => {
+        playShells(container, randomOf(ROUNDS[index]), (isHit, stage) => {
             const isLast = round === ROUNDS.length;
             const praise = isLast ? 'Alle drei gefunden!' : 'Gefunden!';
             showText(container, isHit ? `${praise} ${player} verteilt ${sips(round)}.` : `Daneben! ${player} trinkt ${sips(MISS_SIPS)}.`);

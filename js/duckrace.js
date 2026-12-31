@@ -11,6 +11,8 @@ const START_X = 12;
 const GOAL_X = 250;
 const LANE_HEIGHT = 82;
 const START_DELAY = 1000;
+const FINISH_PAUSE = 2000; // So lange ist der Sieger zu sehen, bevor die Schlücke erscheinen
+export const READING_TIME = 3.5; // So viele Sekunden bleibt jeder Zwischenfall mindestens stehen
 const MAX_FRAME = 0.1; // Sekunden. Nach einer Unterbrechung geht das Rennen dort weiter, wo es war
 
 // own steht vor Endungen: „ihr“ wird zu „ihrem“ oder „ihre“
@@ -24,35 +26,35 @@ export const DUCKS = [
 // Was unterwegs passieren kann. motion ist die Bewegung aus css/style.css, seconds die Dauer,
 // speed der Weg pro Sekunde (1 ist die ganze Strecke) und sign das Zeichen über der Ente.
 export const INCIDENTS = [
-    { motion: 'trip', seconds: 1.1, speed: 0, sign: '💫', tell: ({ name }) => `${name} stolpert über die eigenen Füße!` },
-    { motion: 'sleep', seconds: 1.8, speed: 0, sign: '💤', tell: ({ name }) => `${name} macht ein Nickerchen …` },
-    { motion: 'sip', seconds: 1.5, speed: 0, sign: '🍺', tell: ({ name, own }) => `${name} nippt kurz an ${own}em Getränk.` },
-    { motion: 'back', seconds: 1.3, speed: -0.05, sign: '⁉️', tell: ({ name }) => `${name} läuft in die falsche Richtung!` },
-    { motion: 'hop', seconds: 1.6, speed: 0.03, sign: '🫧', tell: ({ name }) => `${name} hat Schluckauf!` },
-    { motion: 'dance', seconds: 1.6, speed: 0, sign: '🎵', tell: ({ name, own }) => `${name} hört ${own} Lieblingslied und muss tanzen!` },
-    { motion: 'stand', seconds: 1.3, speed: 0, sign: '🤳', tell: ({ name }) => `${name} bleibt für ein Selfie stehen.` },
-    { motion: 'stand', seconds: 1.5, speed: 0, sign: '📱', tell: ({ name }) => `${name} schreibt der alten Liebe eine Nachricht …` },
-    { motion: 'sip', seconds: 1.4, speed: 0, sign: '🍟', tell: ({ name }) => `${name} findet eine Pommes und macht Pause.` },
-    { motion: 'dance', seconds: 1.6, speed: 0, sign: '🎤', tell: ({ name }) => `${name} singt plötzlich Karaoke!` },
-    { motion: 'stand', seconds: 1.4, speed: 0, sign: '❓', tell: ({ name }) => `${name} hat vergessen, wo das Ziel ist.` },
-    { motion: 'hop', seconds: 1.3, speed: 0, sign: '👋', tell: ({ name, own }) => `${name} winkt ${own}en Fans zu.` },
-    { motion: 'zigzag', seconds: 1.8, speed: 0.03, sign: '🌀', tell: ({ name }) => `${name} läuft Schlangenlinien.` },
-    { motion: 'rush', seconds: 1.1, speed: 0.17, sign: '💨', tell: ({ name }) => `${name} riecht Freibier und gibt Gas!` },
-    { motion: 'rush', seconds: 1.2, speed: 0.15, sign: '🚽', tell: ({ name }) => `${name} muss dringend aufs Klo und rennt!` },
-    { motion: 'stand', seconds: 1.1, speed: 0.16, sign: '🚕', tell: ({ name }) => `${name} nimmt heimlich ein Stück das Taxi!` },
-    { motion: 'dive', seconds: 1.5, speed: 0.13, sign: '', tell: ({ name }) => `${name} taucht ab und kommt weiter vorn wieder hoch!` },
-    { motion: 'zigzag', seconds: 1.2, speed: 0.15, sign: '🌊', tell: ({ name }) => `${name} wird von einer Welle nach vorn geschoben!` }
+    { motion: 'trip', seconds: 1.8, speed: 0, sign: '💫', tell: ({ name }) => `${name} stolpert über die eigenen Füße!` },
+    { motion: 'sleep', seconds: 2.9, speed: 0, sign: '💤', tell: ({ name }) => `${name} macht ein Nickerchen …` },
+    { motion: 'sip', seconds: 2.4, speed: 0, sign: '🍺', tell: ({ name, own }) => `${name} nippt kurz an ${own}em Getränk.` },
+    { motion: 'back', seconds: 2.1, speed: -0.028, sign: '⁉️', tell: ({ name }) => `${name} läuft in die falsche Richtung!` },
+    { motion: 'hop', seconds: 2.6, speed: 0.017, sign: '🫧', tell: ({ name }) => `${name} hat Schluckauf!` },
+    { motion: 'dance', seconds: 2.6, speed: 0, sign: '🎵', tell: ({ name, own }) => `${name} hört ${own} Lieblingslied und muss tanzen!` },
+    { motion: 'stand', seconds: 2.1, speed: 0, sign: '🤳', tell: ({ name }) => `${name} bleibt für ein Selfie stehen.` },
+    { motion: 'stand', seconds: 2.4, speed: 0, sign: '📱', tell: ({ name }) => `${name} schreibt der alten Liebe eine Nachricht …` },
+    { motion: 'sip', seconds: 2.2, speed: 0, sign: '🍟', tell: ({ name }) => `${name} findet eine Pommes und macht Pause.` },
+    { motion: 'dance', seconds: 2.6, speed: 0, sign: '🎤', tell: ({ name }) => `${name} singt plötzlich Karaoke!` },
+    { motion: 'stand', seconds: 2.2, speed: 0, sign: '❓', tell: ({ name }) => `${name} hat vergessen, wo das Ziel ist.` },
+    { motion: 'hop', seconds: 2.1, speed: 0, sign: '👋', tell: ({ name, own }) => `${name} winkt ${own}en Fans zu.` },
+    { motion: 'zigzag', seconds: 2.9, speed: 0.017, sign: '🌀', tell: ({ name }) => `${name} läuft Schlangenlinien.` },
+    { motion: 'rush', seconds: 1.8, speed: 0.094, sign: '💨', tell: ({ name }) => `${name} riecht Freibier und gibt Gas!` },
+    { motion: 'rush', seconds: 1.9, speed: 0.083, sign: '🚽', tell: ({ name }) => `${name} muss dringend aufs Klo und rennt!` },
+    { motion: 'stand', seconds: 1.8, speed: 0.088, sign: '🚕', tell: ({ name }) => `${name} nimmt heimlich ein Stück das Taxi!` },
+    { motion: 'dive', seconds: 2.4, speed: 0.072, sign: '', tell: ({ name }) => `${name} taucht ab und kommt weiter vorn wieder hoch!` },
+    { motion: 'zigzag', seconds: 1.9, speed: 0.083, sign: '🌊', tell: ({ name }) => `${name} wird von einer Welle nach vorn geschoben!` }
 ];
 
 // Ein Rennen ohne Anzeige. step(seconds) bewegt alle Enten und meldet einen neuen Zwischenfall als { duck, incident }
 export function createRace() {
-    const ducks = DUCKS.map(() => ({ progress: 0, speed: 0.066 + Math.random() * 0.014, incident: null, rest: 0 }));
-    let waiting = 1.2;
+    const ducks = DUCKS.map(() => ({ progress: 0, speed: 0.028 + Math.random() * 0.006, incident: null, rest: 0 }));
+    let waiting = 2;
     let upcoming = [];
 
     function startIncident() {
         const free = ducks.filter(duck => !duck.incident);
-        waiting = 1.3 + Math.random() * 0.9;
+        waiting = READING_TIME + Math.random();
         if (free.length === 0) return null;
         // Derselbe Zwischenfall kommt erst wieder, wenn alle anderen dran waren
         if (upcoming.length === 0) upcoming = shuffle(INCIDENTS);
@@ -155,7 +157,8 @@ function showRace(container, onWinner) {
             element.setAttribute('class', i === winner ? 'duck duck-hop' : 'duck duck-sleep duck-lost');
             sign.textContent = i === winner ? '🏆' : '';
         });
-        onWinner(winner, stage);
+        report.textContent = `${DUCKS[winner].name} gewinnt!`;
+        setTimeout(() => onWinner(winner, stage), FINISH_PAUSE);
     }
     setTimeout(() => {
         report.textContent = 'Los!';
@@ -198,13 +201,12 @@ export function startEntenrennen(container, card, { drawn: [starter], players },
 
     function showResult(winner, stage) {
         showText(container, `${DUCKS[winner].name} gewinnt!`);
-        container.appendChild(stage);
         const list = createElement('results mt-3', ...bets.map(bet => {
             const line = createElement(bet.duck === winner ? 'result-good' : '');
             line.textContent = describeBet(bet, winner);
             return line;
         }));
-        container.appendChild(list);
+        container.append(list, stage); // Die Schlücke zuerst, damit alle sie ohne Scrollen sehen
         onDone();
     }
 

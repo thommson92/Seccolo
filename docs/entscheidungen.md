@@ -4,7 +4,9 @@ Neue Einträge kommen oben dazu. Eine überholte Entscheidung bleibt stehen und 
 
 | Zeitpunkt | Entscheidung | Grund |
 | --- | --- | --- |
-| 31.12.2026 | Hütchenspiel in drei Runden, jede schwerer. Ein Treffer verteilt 1, 2 und 3 Schlücke, der erste Fehler kostet 3 und beendet das Spiel | Idee mit den drei Runden von Thomson, die Schlücke sind Vorschlag von Claude |
+| 31.12.2026 | Beim Krokodil wählt ein Tippen den Zahn nur aus, erst ein großer Knopf drückt ihn. Sieben statt neun Zähne, dafür breiter | Wunsch von Thomson: Niemand soll verlieren, weil der Finger verrutscht. Die Lösung ist Vorschlag von Claude |
+| 31.12.2026 | Das Entenrennen dauert knapp 30 Sekunden, die Texte sind groß und bleiben mindestens 3,5 Sekunden stehen | Rückmeldung von Thomson. Auch wer schräg auf das Handy in der Tischmitte schaut, soll mitlesen können |
+| 31.12.2026 | Hütchenspiel in drei Runden, jede schwerer. Ein Treffer verteilt 1, 2 und 3 Schlücke, der erste Fehler kostet 3 und beendet das Spiel. Wie schwer die dritte ist, entscheidet der Zufall | Idee mit den drei Runden von Thomson, die Schlücke sind Vorschlag von Claude |
 | 31.12.2026 | Entenrennen, Bier zapfen und Krokodil als weitere Handyspiele. Bier zapfen und Krokodil spielen höchstens drei, beim Krokodil sitzen sie nebeneinander | Wunsch von Thomson. Mit acht Personen dauert es zu lange, und das Handy soll nicht weit wandern |
 | 31.12.2026 | Beim Krokodil sind die oberen Zähne bis zum Zuschnappen nicht zu sehen | Rückmeldung von Thomson: Man hielt sie für anklickbar |
 | 31.12.2026 | Vier neue Handyspiele: Glücksrad, Würfelblock, Hütchenspiel und Wortwürfel, einzeln wählbar und in der gemischten Runde. Von Glücksrad und Würfelblock kommt pro Runde höchstens eins vor | Auswahl von Thomson aus 18 Vorschlägen. Die Begrenzung ist Vorschlag von Claude, beide sind reines Glück |

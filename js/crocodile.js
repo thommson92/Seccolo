@@ -1,11 +1,12 @@
 // Krokodil: Zwei oder drei Sitznachbarn drücken reihum einen Zahn, bei einem schnappt das Maul zu.
+// Ein Tippen wählt den Zahn nur aus, erst der große Knopf drückt ihn. Wer verrutscht, verliert also nicht.
 // Aufruf und onDone wie in js/minigames.js beschrieben. seatNeighbours() greift nicht auf die Seite zu und ist testbar.
 
 import { createPath, createSvg } from './svg.js';
 import { createElement } from './throwing.js';
 import { addButton, addParagraph, showText } from './view.js';
 
-const TEETH = 9;
+const TEETH = 7;
 const MAX_PLAYERS = 3;
 const SNAP_DELAY = 420; // Kurze Spannung zwischen Drücken und Zuschnappen
 const SNAP_TIME = 1200;
@@ -26,7 +27,7 @@ export function seatNeighbours(starter, players, count = MAX_PLAYERS) {
 // Lage der unteren Zähne auf einem Bogen, x und y sind die Mitte am Zahnfleisch
 const toothPosition = index => {
     const side = (index - (TEETH - 1) / 2) / ((TEETH - 1) / 2);
-    return { x: 165 + side * 112, y: 284 - side * side * 42, angle: side * -9 };
+    return { x: 165 + side * 108, y: 284 - side * side * 42, angle: side * -9 };
 };
 
 function createCrocodile() {
@@ -41,7 +42,7 @@ function createCrocodile() {
     };
     const teeth = Array.from({ length: TEETH }, (_, i) => {
         const { x, y, angle } = toothPosition(i);
-        const tooth = createPath('M-12 0L-9-32Q0-43 9-32L12 0Z', TOOTH, { ...line(2.5), class: 'croc-tooth' });
+        const tooth = createPath('M-15 0L-12-34Q0-47 12-34L15 0Z', TOOTH, { ...line(2.5), class: 'croc-tooth' });
         return { tooth, group: createSvg('g', { transform: `translate(${x} ${y}) rotate(${angle})` }, tooth) };
     });
     const upperTeeth = [60, 95, 130, 165, 200, 235, 270].map((x, i) =>
@@ -67,9 +68,10 @@ function createCrocodile() {
         createSvg('clipPath', { id: 'crocLowerJaw' }, createSvg('rect', { y: 264, width: WIDTH, height: 120 })),
         lower, jaw);
 
-    const press = index => {
-        teeth[index].tooth.classList.add('croc-pressed');
-        const look = (toothPosition(index).x / WIDTH - 0.5) * 14;
+    const press = index => teeth[index].tooth.classList.add('croc-pressed');
+    const choose = index => {
+        teeth.forEach(({ tooth }, i) => tooth.classList.toggle('croc-chosen', i === index));
+        const look = index === null ? 0 : (toothPosition(index).x / WIDTH - 0.5) * 14;
         pupils.forEach(pupil => { pupil.style.transform = `translateX(${look}px)`; });
     };
     // Beim Zuschnappen verdeckt der Oberkiefer den hinteren Teil des Mauls
@@ -77,37 +79,54 @@ function createCrocodile() {
         scene.classList.add('croc-shut');
         setTimeout(() => lower.setAttribute('clip-path', 'url(#crocLowerJaw)'), 110);
     };
-    return { scene, press, snap };
+    return { scene, choose, press, snap };
 }
 
 export function startKrokodil(container, card, { drawn: [starter], players }, onDone) {
     const team = seatNeighbours(starter, players);
 
     function play() {
-        const { scene, press, snap } = createCrocodile();
+        const { scene, choose, press, snap } = createCrocodile();
         const badTooth = Math.floor(Math.random() * TEETH);
         let turn = 0;
+        let chosen = null;
         const buttons = Array.from({ length: TEETH }, (_, i) => {
             const { x, y } = toothPosition(i);
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'croc-button';
             button.setAttribute('aria-label', `Zahn ${i + 1}`);
+            button.setAttribute('aria-pressed', 'false');
             button.style.left = `${x / WIDTH * 100}%`;
             button.style.top = `${(y - 18) / HEIGHT * 100}%`;
-            button.addEventListener('click', () => pressTooth(i));
+            button.addEventListener('click', () => chooseTooth(i));
             return button;
         });
         const stage = createElement('croc', scene, ...buttons);
         const heading = () => container.querySelector('h3');
 
-        function pressTooth(index) {
+        const confirm = document.createElement('button');
+        confirm.type = 'button';
+        confirm.className = 'btn btn-primary croc-confirm';
+
+        // Ohne Auswahl ist der große Knopf gesperrt
+        function chooseTooth(index) {
+            chosen = index;
+            choose(index);
+            buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+            confirm.disabled = index === null;
+            confirm.textContent = index === null ? 'Wähle unten einen Zahn' : 'Diesen Zahn drücken';
+        }
+
+        function pressTooth() {
             const player = team[turn % team.length];
+            const index = chosen;
             press(index);
+            chooseTooth(null);
             buttons[index].disabled = true;
             if (index === badTooth) {
                 buttons.forEach(button => { button.disabled = true; });
-                hint.textContent = '';
+                confirm.parentElement.remove();
                 setTimeout(() => {
                     snap();
                     if (navigator.vibrate) navigator.vibrate(400);
@@ -122,11 +141,13 @@ export function startKrokodil(container, card, { drawn: [starter], players }, on
 
         showText(container, `${starter}, drück einen Zahn!`);
         container.appendChild(stage);
-        const hint = addParagraph(container, 'Tippe unten auf einen weißen Zahn.', 'mt-3 mb-0');
+        confirm.addEventListener('click', pressTooth);
+        container.appendChild(createElement('card-action', confirm));
+        chooseTooth(null);
     }
 
     showText(container, `Krokodil! ${team.slice(0, -1).join(', ')} und ${team.at(-1)} spielen`);
-    addParagraph(container, `${starter} beginnt. Drück einen Zahn im Unterkiefer und gib das Handy weiter.`, 'mt-3');
+    addParagraph(container, `${starter} beginnt. Tippe auf einen Zahn im Unterkiefer, bis der richtige leuchtet. Erst der große Knopf darunter drückt ihn. Danach gibst du das Handy weiter.`, 'mt-3');
     addParagraph(container, 'Ein Zahn ist empfindlich, aber niemand weiß, welcher. Wer ihn drückt, wird gebissen und trinkt 3 Schlücke.', 'mb-0');
     addButton(container, 'Maul auf', play);
 }

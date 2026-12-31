@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { describeBeers, describeLevel, deviation, LINE_LEVEL, OVERFLOW_LEVEL } from '../js/beertap.js';
 import { describeBlocks, drawSips, SIP_WEIGHTS } from '../js/blocks.js';
 import { seatNeighbours } from '../js/crocodile.js';
-import { createRace, describeBet, DUCKS, INCIDENTS } from '../js/duckrace.js';
+import { createRace, describeBet, DUCKS, INCIDENTS, READING_TIME } from '../js/duckrace.js';
 import { createSwaps, ROUNDS, swapTimes } from '../js/shellgame.js';
 import { BLANK, describeField, FIELDS, neighboursOf } from '../js/wheel.js';
 import { WAYS } from '../js/wordroll.js';
@@ -44,7 +44,7 @@ test('Glücksrad: Die Nachbarn stimmen auch am Anfang und Ende der Sitzreihe', (
 });
 
 test('Hütchenspiel: nie zweimal derselbe Tausch, der Ball ist immer gleich oft dabei und landet überall', () => {
-    for (const { swaps: count } of ROUNDS) {
+    for (const { swaps: count } of ROUNDS.flat()) {
         const ends = [0, 0, 0];
         for (let i = 0; i < 3000; i++) {
             const start = i % 3;
@@ -67,13 +67,13 @@ test('Hütchenspiel: nie zweimal derselbe Tausch, der Ball ist immer gleich oft 
 });
 
 test('Hütchenspiel: wird in jeder Runde und von Runde zu Runde schneller', () => {
-    ROUNDS.forEach((round, i) => {
+    ROUNDS.flat().forEach((round, i, levels) => {
         const times = swapTimes(round);
         assert.equal(times[0], round.slowest);
         assert.equal(times.at(-1), round.fastest);
         assert.ok(times.every((time, k) => k === 0 || time < times[k - 1]));
         if (i === 0) return;
-        assert.ok(round.swaps > ROUNDS[i - 1].swaps && round.slowest < ROUNDS[i - 1].slowest && round.fastest < ROUNDS[i - 1].fastest);
+        assert.ok(round.swaps > levels[i - 1].swaps && round.slowest < levels[i - 1].slowest && round.fastest < levels[i - 1].fastest);
     });
 });
 
@@ -89,21 +89,26 @@ test('Entenrennen: Jede Ente gewinnt etwa gleich oft, und es dauert weder zu kur
         while (race.winner() === -1) {
             race.step(0.05);
             seconds += 0.05;
-            assert.ok(seconds < 40, 'Das Rennen nimmt kein Ende');
+            assert.ok(seconds < 60, 'Das Rennen nimmt kein Ende');
         }
         wins[race.winner()]++;
         total += seconds;
     }
     for (const amount of wins) assert.ok(amount / count > 0.2 && amount / count < 0.3, wins.join());
-    assert.ok(total / count > 8 && total / count < 20, `im Schnitt ${total / count} Sekunden`);
+    assert.ok(total / count > 24 && total / count < 34, `im Schnitt ${total / count} Sekunden`);
 });
 
 test('Entenrennen: In einem Rennen passiert nichts doppelt, und jeder Satz passt zu jeder Ente', () => {
     const race = createRace();
     const seen = [];
+    let shown = Infinity; // So lange steht der letzte Satz schon da
     while (race.winner() === -1) {
         const news = race.step(0.05);
-        if (news) seen.push(news.incident);
+        shown += 0.05;
+        if (!news) continue;
+        assert.ok(shown >= READING_TIME, `nur ${shown} Sekunden zu lesen`);
+        shown = 0;
+        seen.push(news.incident);
     }
     assert.ok(seen.length >= 3 && new Set(seen).size === seen.length);
     for (const { tell } of INCIDENTS) {

@@ -48,6 +48,23 @@ for (const { id, label } of GAME_GROUPS.flatMap(group => group.games)) {
     });
 }
 
+test('beim Krokodil wählt ein Tippen den Zahn nur aus, erst der große Knopf drückt ihn', async ({ openPhone }) => {
+    const page = await openPhone();
+    await openGame(page, NAMES, { game: 'krokodil' });
+    await card(page).getByRole('button').click();
+    const confirm = page.locator('.croc-confirm');
+    await expect(confirm).toBeDisabled();
+    for (const i of [0, 3, 1]) {
+        await page.locator('.croc-button').nth(i).click();
+        await expect(page.locator('.croc-button[aria-pressed="true"]')).toHaveAttribute('aria-label', `Zahn ${i + 1}`);
+        await expect(page.locator('.croc-pressed')).toHaveCount(0);
+    }
+    await confirm.click();
+    await expect(page.locator('.croc-pressed')).toHaveCount(1);
+    await expect(page.locator('.croc-button').nth(1)).toBeDisabled();
+    await expect(page.locator('.croc-button').nth(3)).toHaveAttribute('aria-pressed', 'false');
+});
+
 test('beim Bier zapfen treten höchstens drei an, und jeder hat nur einen Versuch', async ({ openPhone }) => {
     const page = await openPhone();
     await openGame(page, NAMES, { game: 'bierzapfen' });

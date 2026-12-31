@@ -699,6 +699,8 @@ summary.progress-row::after {
 }
 .results > div {
     padding: 0.35rem 0.6rem;
+    font-size: 1.35rem;
+    line-height: 1.3;
 }
 .results > div + div {
     border-top: 1px solid #dee2e6;
@@ -740,8 +742,10 @@ summary.progress-row::after {
     padding-inline: 0.25rem;
 }
 .race-report {
-    min-height: 3em;
-    font-weight: 600;
+    min-height: 3.9em;
+    font-size: 1.45rem;
+    font-weight: 700;
+    line-height: 1.3;
 }
 .duck-sign {
     font-size: 26px;
@@ -783,7 +787,7 @@ summary.progress-row::after {
     animation-duration: 0.12s;
 }
 .duck-dive .duck-body {
-    animation: duck-dive 1.5s ease-in-out;
+    animation: duck-dive 2.4s ease-in-out;
 }
 @keyframes duck-waddle { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
 @keyframes duck-trip { to { transform: rotate(360deg); } }
@@ -828,8 +832,8 @@ summary.progress-row::after {
 }
 .croc-button {
     position: absolute;
-    width: 9%;
-    height: 19%;
+    width: 11%;
+    height: 21%;
     padding: 0;
     border: 0;
     border-radius: 0.5rem;
@@ -846,6 +850,16 @@ summary.progress-row::after {
     transition: transform 0.15s, opacity 0.15s;
 }
 @keyframes croc-tooth { to { transform: translateY(-4px); } }
+.croc-chosen {
+    animation: none;
+    fill: #f2c14e;
+    transform: translateY(-9px) scale(1.18);
+}
+.croc-confirm {
+    width: 100%;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
 .croc-pressed {
     animation: none;
     opacity: 0.5;
