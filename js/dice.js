@@ -95,14 +95,13 @@ export const coinPot = hits => 2 ** hits;
 // Ein falscher Tipp kostet das bisher Gesammelte, beim ersten Wurf den Einsatz von 2 Schlücken
 export const coinLoss = hits => coinPot(Math.max(1, hits));
 
-export function startBoeseSechs(container, card, { drawn: [player] }, onDone) {
-    showText(container, `${player}, Würfel oder Münze?`);
-    addParagraph(container, `🎲 Jeder Wurf ohne 6 bringt 1 Schluck, höchstens ${MAX_ROLLS} Würfe.`, 'mt-3');
-    addParagraph(container, `🪙 Kopf oder Zahl richtig getippt bringt ${coinPot(1)}, dann ${coinPot(2)}, dann ${coinPot(3)} Schlücke.`);
-    addParagraph(container, 'Nach jedem Wurf darfst du aufhören und verteilen. Geht einer schief, trinkst du selbst.', 'mb-0');
-    addChoices(container, [{ label: 'Würfel', value: playDie }, { label: 'Münze', value: playCoin }],
-        play => play(container, player, onDone));
+// Zwei Karten, eine mit Würfel und eine mit Münze (coin). Sie wechseln sich ab, weil drawCards() in js/deck.js
+// zuerst eine ungespielte Karte zieht und danach die, die am längsten nicht dran war.
+export function startBoeseSechs(container, { coin }, { drawn: [player] }, onDone) {
+    (coin ? playCoin : playDie)(container, player, onDone);
 }
+
+const STOP_RULE = 'Nach jedem Wurf darfst du aufhören und verteilen. Geht einer schief, trinkst du selbst.';
 
 function playDie(container, player, onDone) {
     let collected = 0;
@@ -143,17 +142,22 @@ function playDie(container, player, onDone) {
         onDone();
     }
 
-    rollOnce();
+    showText(container, `Böse Sechs! ${player} ist dran`);
+    addParagraph(container, `🎲 Jeder Wurf ohne 6 bringt 1 Schluck, höchstens ${MAX_ROLLS} Würfe.`, 'mt-3');
+    addParagraph(container, STOP_RULE, 'mb-0');
+    addButton(container, 'Würfeln', rollOnce);
 }
 
 function playCoin(container, player, onDone) {
     const { coin, flip } = createCoin(); // Dieselbe Münze für alle Würfe, sie bleibt mit der letzten Seite nach oben liegen
     let hits = 0;
 
+    const addSides = () => addChoices(container, COIN_SIDES.map(side => ({ label: side, value: side })), toss);
+
     function askForSide() {
         showText(container, `${player}, Kopf oder Zahl?`);
         addParagraph(container, `Richtig: ${sips(coinPot(hits + 1))} zum Verteilen. Falsch: Du trinkst ${sips(coinLoss(hits))}.`, 'mt-3 mb-0');
-        addChoices(container, COIN_SIDES.map(side => ({ label: side, value: side })), toss);
+        addSides();
     }
 
     function toss(guess) {
@@ -189,7 +193,10 @@ function playCoin(container, player, onDone) {
         onDone();
     }
 
-    askForSide();
+    showText(container, `Münzwurf! ${player} ist dran`);
+    addParagraph(container, `🪙 Kopf oder Zahl richtig getippt bringt ${coinPot(1)}, dann ${coinPot(2)}, dann ${coinPot(3)} Schlücke.`, 'mt-3');
+    addParagraph(container, STOP_RULE, 'mb-0');
+    addSides();
 }
 
 const sips = count => (count === 1 ? '1 Schluck' : `${count} Schlücke`);

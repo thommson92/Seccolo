@@ -394,3 +394,16 @@ test('sinkt die Zahl auf 2, kommen keine Spiele mehr, die eine dritte Person bra
 
 test('ohne Wechsel zwischen 2 und 3 Spielern bleibt die Runde unverändert', () =>
     forManyChanges(4, 5, ({ round, adapted }) => assert.deepEqual(adapted, round)));
+
+test('auch in gemischten Runden wechselt Böse Sechs zwischen Würfel und Münze', () => {
+    let playedIds = [];
+    const shown = [];
+    for (let i = 0; i < 40; i++) {
+        for (const card of createRound(cards, { playerCount: 4, playedIds })) {
+            if (card.category === 'handyBoeseSechs') shown.push(Boolean(card.coin));
+            playedIds = mergePlayedIds([card], playedIds);
+        }
+    }
+    assert.ok(shown.length > 5);
+    assert.ok(shown.every((coin, i) => i === 0 || coin !== shown[i - 1]));
+});
