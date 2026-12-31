@@ -260,6 +260,7 @@
         "answer": "42",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Zähne"],
         "category": "schaetzfrage",
         "id": "schaetzfragen10"
     },
@@ -507,6 +508,7 @@
         "asOf": "2026",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["ICE"],
         "category": "schaetzfrage",
         "id": "schaetzfragen39"
     },
@@ -516,6 +518,7 @@
         "asOf": "2026",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["ICE"],
         "category": "schaetzfrage",
         "id": "schaetzfragen40"
     },
@@ -758,6 +761,7 @@
         "answer": "236",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "schaetzfrage",
         "id": "schaetzfragen68"
     },
@@ -766,6 +770,7 @@
         "answer": "73",
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "schaetzfrage",
         "id": "schaetzfragen69"
     },

@@ -87,9 +87,10 @@ test('auch nach 40 Runden in Folge bleibt jede Runde vollständig', () => {
     }
 });
 
-// Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein
+// Ziel sind 50 Runden ohne doppelte Karte, in jeder Kategorie. Wer eine weitere Kategorie so weit ausbaut, trägt sie hier ein.
+// Die Quizspiele fehlen noch: Sie werden zufällig gezogen, je Spiel braucht es bis zu 70 Karten in 50 Runden
 const ENOUGH_FOR_50_ROUNDS = ['allPlayerActivity', 'doublePlayerActivity', 'schaetzfrage', 'single', 'singlePlayerActivity',
-    'tableActivity', 'vote'];
+    'tableActivity', 'tripplePlayerActivity', 'vote'];
 
 test('50 Runden lang wiederholt sich in den ausgebauten Kategorien keine Karte', () => {
     for (const settings of SETTINGS.filter(({ playerCount }) => playerCount <= 3)) {

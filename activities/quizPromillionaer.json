@@ -64,7 +64,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Leonardo da Vinci"],
+        "themes": ["Leonardo da Vinci", "Michael Jackson", "Elvis Presley"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer5"
     },
@@ -92,6 +92,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Schärfe"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer7"
     },
@@ -334,6 +335,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer25"
     },
@@ -512,6 +514,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Skat"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer38"
     },
@@ -539,6 +542,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Last Christmas"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer40"
     },
@@ -661,7 +665,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Planeten"],
+        "themes": ["Planeten", "Schachfiguren"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer49"
     },
@@ -728,7 +732,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Chinesische Mauer"],
+        "themes": ["Chinesische Mauer", "Zähne"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer54"
     },
@@ -781,6 +785,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Reality-TV und Ruhm"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer58"
     },
@@ -985,7 +990,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Lindenstraße und Tatort"],
+        "themes": ["Lindenstraße und Tatort", "Elvis Presley", "Freddie Mercury"],
         "category": "quizPromillionaer",
         "id": "quizPromillionaer73"
     },

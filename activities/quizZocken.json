@@ -82,6 +82,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Flaggen"],
         "category": "quizZocken",
         "id": "quizZocken6"
     },
@@ -270,7 +271,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
-        "themes": ["Breaking Bad", "Simpsons"],
+        "themes": ["Breaking Bad", "Simpsons", "Friends und Game of Thrones"],
         "category": "quizZocken",
         "id": "quizZocken19"
     },
@@ -329,6 +330,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Schlager"],
         "category": "quizZocken",
         "id": "quizZocken23"
     },
