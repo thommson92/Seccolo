@@ -428,6 +428,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["US-Präsidenten"],
         "category": "categories",
         "id": "categories44"
     },
@@ -953,6 +954,7 @@
         ],
         "playersNeeded": 1,
         "multiStep": false,
+        "themes": ["Friends und Game of Thrones"],
         "category": "categories",
         "id": "categories100"
     },

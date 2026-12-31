@@ -494,5 +494,24 @@
         "seconds": 20,
         "category": "tripplePlayerActivity",
         "id": "activitiesTripple62"
+    },
+    {
+        "text": [
+            "X und X, sagt auf 3 gleichzeitig, welches Lied X unter der Dusche singen würde. Danach löst die Person auf. Wer richtig liegt, verteilt 3 Schlücke, wer falsch liegt, trinkt 1."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple63"
+    },
+    {
+        "text": [
+            "Paartherapie! X ist Therapeut, X und X sind das Paar und streiten über den Abwasch. Schluss ist erst, wenn alle eine Lösung sinnvoll finden. Wer bis dahin lacht, trinkt 2 Schlücke, egal wer."
+        ],
+        "playersNeeded": 3,
+        "multiStep": false,
+        "themes": ["Nicht lachen"],
+        "category": "tripplePlayerActivity",
+        "id": "activitiesTripple64"
     }
 ]
