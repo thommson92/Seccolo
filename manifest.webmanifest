@@ -1,0 +1,15 @@
+{
+    "name": "Seccolo",
+    "short_name": "Seccolo",
+    "description": "Trinkspiel für eure Runde mit einem einzigen Handy",
+    "lang": "de",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#212529",
+    "theme_color": "#8fbc8f",
+    "icons": [
+        { "src": "img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+        { "src": "img/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+    ]
+}

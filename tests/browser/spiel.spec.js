@@ -231,6 +231,17 @@ test('leere und doppelte Namen werden abgelehnt', async ({ openPhone }) => {
     await expect(page.getByText('Keine doppelten Namen erlaubt!')).toBeVisible();
 });
 
+test('vom Home-Bildschirm gehören alle Seiten zur App', async ({ openPhone }) => {
+    const page = await openPhone();
+    for (const path of ['./', 'html/player.html?players=2', 'html/progress.html', gameUrl(NAMES.slice(0, 2))]) {
+        await page.goto(path);
+        const manifestUrl = await page.locator('link[rel="manifest"]').evaluate(link => link.href);
+        const manifest = await (await page.request.get(manifestUrl)).json();
+        expect(manifest.display).toBe('standalone');
+        expect(page.url().startsWith(new URL(manifest.scope, manifestUrl).href), `${path} liegt im Umfang der App`).toBe(true);
+    }
+});
+
 test('ein präparierter Link führt keinen fremden Code aus', async ({ openPhone }) => {
     const page = await openPhone();
     const names = [1, 2, 3].map(i => `<img class="fremd" src="x" onerror="window.fremd=${i}">`);
